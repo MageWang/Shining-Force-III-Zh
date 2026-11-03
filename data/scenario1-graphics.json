@@ -9,7 +9,7 @@
       "bytes": 143360,
       "sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7",
       "purpose": "title_screen",
-      "status": "confirmed_untranslated",
+      "status": "local_preview_runtime_verified",
       "format": "big-endian-rgb555",
       "regions": [
         {
@@ -19,20 +19,22 @@
           "height": 224
         }
       ],
-      "runtime_verified": false,
+      "runtime_verified": true,
       "patch_integrated": false,
       "proposed_labels_zh": [
         "第一部",
         "阿斯皮亞巨神"
       ],
-      "preserve_brand_and_copyright": true
+      "preserve_brand_and_copyright": true,
+      "compiled_preview_sha256": "37d82750b4be16e03b7358794167842ba07dd52262b1931ca94602c85c3bf20f",
+      "local_test_image_integrated": true
     },
     {
       "file": "ENDLOGO.SPR",
       "bytes": 143360,
       "sha256": "71ef4ee592f8f5cc1e86a87ff58fdc11202d3a01b5340d6b315b1869301e7888",
       "purpose": "ending_screen",
-      "status": "confirmed_untranslated",
+      "status": "held_pending_user_review",
       "format": "big-endian-rgb555",
       "regions": [
         {
@@ -47,7 +49,8 @@
       "proposed_labels_zh": [
         "終"
       ],
-      "preserve_brand_and_copyright": true
+      "preserve_brand_and_copyright": true,
+      "approval": "not_approved"
     },
     {
       "file": "NOWLOAD.SPR",
@@ -108,9 +111,17 @@
       "bytes": 442368,
       "sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20",
       "purpose": "six_chapter_banners",
-      "status": "confirmed_untranslated",
+      "status": "local_preview_pending_runtime",
       "format": "big-endian-rgb555",
       "regions": [
+        {
+          "id": "held-end-strip",
+          "offset": 0,
+          "width": 48,
+          "height": 576,
+          "protected": true,
+          "status": "held_pending_user_review"
+        },
         {
           "id": "chapter-1",
           "offset": 55296,
@@ -118,7 +129,8 @@
           "height": 96,
           "heading_zh": "第一章",
           "title_zh": "薩拉班德浮城的夢魘",
-          "translation_status": "reviewed_draft_not_rendered"
+          "translation_status": "rendered_local_preview",
+          "runtime_verified": false
         },
         {
           "id": "chapter-2",
@@ -127,7 +139,8 @@
           "height": 96,
           "heading_zh": "第二章",
           "title_zh": "橫貫大陸鐵路",
-          "translation_status": "reviewed_draft_not_rendered"
+          "translation_status": "rendered_local_preview",
+          "runtime_verified": false
         },
         {
           "id": "chapter-3",
@@ -136,7 +149,12 @@
           "height": 96,
           "heading_zh": "第三章",
           "title_zh": "目標：艾爾貝瑟姆守護神像",
-          "translation_status": "reviewed_draft_not_rendered"
+          "translation_status": "rendered_local_preview",
+          "render_lines_zh": [
+            "目標：",
+            "艾爾貝瑟姆守護神像"
+          ],
+          "runtime_verified": false
         },
         {
           "id": "chapter-4",
@@ -145,7 +163,8 @@
           "height": 96,
           "heading_zh": "第四章",
           "title_zh": "阿斯皮尼亞共和國的叛亂",
-          "translation_status": "reviewed_draft_not_rendered"
+          "translation_status": "rendered_local_preview",
+          "runtime_verified": false
         },
         {
           "id": "chapter-5",
@@ -154,7 +173,8 @@
           "height": 96,
           "heading_zh": "第五章",
           "title_zh": "瞭望塔遺跡",
-          "translation_status": "reviewed_draft_not_rendered"
+          "translation_status": "rendered_local_preview",
+          "runtime_verified": false
         },
         {
           "id": "chapter-6",
@@ -163,7 +183,8 @@
           "height": 96,
           "heading_zh": "第六章",
           "title_zh": "阿斯皮亞巨神",
-          "translation_status": "reviewed_draft_not_rendered"
+          "translation_status": "rendered_local_preview",
+          "runtime_verified": false
         },
         {
           "id": "blank-banner",
@@ -174,12 +195,21 @@
       ],
       "runtime_verified": false,
       "patch_integrated": false,
-      "unresolved_prefix_bytes": 55296
+      "held_end_prefix_bytes": 55296,
+      "end_prefix_layout": {
+        "tile_width": 48,
+        "tile_height": 48,
+        "tile_bytes": 4608,
+        "identical_copies": 12,
+        "status": "held_pending_user_review"
+      },
+      "compiled_preview_sha256": "73651164cf092fbf2f86667bd535a21eb4c85718b5ef84f9442529147f63ed61",
+      "local_test_image_integrated": true
     }
   ],
   "limitations": [
-    "Unresolved STTL1 prefix; preview regions are confirmed by local visual inspection only.",
-    "No image writes, new patch, game runtime or save/trilogy validation in this audit.",
-    "Titles are reviewed drafts; pixel layout, engine use and width remain pending."
+    "End artwork and program-embedded labels are held pending user confirmation.",
+    "No released integration; title graphics verified in runtime, six chapter transitions pending.",
+    "Game use of the duplicated End tiles remains unverified; all original End bytes are preserved."
   ]
 }

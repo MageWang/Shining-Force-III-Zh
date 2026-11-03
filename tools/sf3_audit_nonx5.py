@@ -91,7 +91,7 @@ def audit(image, out):
               'limitations': ['ASCII matches are candidates, not confirmed visible text.',
                               'Keyword heuristics omit other labels, short strings and non-ASCII encodings.',
                               'Media, compressed resources and non-ASCII text are not text-decoded.',
-                              'The initial STTL1 region has unresolved layout and is not previewed.',
+                              'The STTL1 End prefix is preserved pending user confirmation.',
                               'SPR previews do not establish runtime placement or transparency.']}
     (out / 'audit.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return summary

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "validation_date": "2026-11-03",
+  "baseline_release": "B30-R2",
+  "assets": [
+    {
+      "file": "LOGO.SPR",
+      "bytes": 143360,
+      "source_sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7",
+      "target_sha256": "37d82750b4be16e03b7358794167842ba07dd52262b1931ca94602c85c3bf20f",
+      "changed_bytes": 19588
+    },
+    {
+      "file": "STTL1.SPR",
+      "bytes": 442368,
+      "source_sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20",
+      "target_sha256": "73651164cf092fbf2f86667bd535a21eb4c85718b5ef84f9442529147f63ed61",
+      "changed_bytes": 88191
+    }
+  ],
+  "english_and_r2_compilation_identical": true,
+  "end_artwork_preserved": true,
+  "program_embedded_labels_preserved": true,
+  "sttl_end_prefix_preserved_bytes": 55296,
+  "sttl_blank_banner_preserved_bytes": 55296,
+  "fixture": {
+    "baseline_sha256": "85dc919e5d2eb9dc6a8a0ca59779cdea5a17b52ae77dc488e46acfd9854c612e",
+    "target_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+    "changed_files": [
+      "LOGO.SPR",
+      "STTL1.SPR"
+    ],
+    "only_expected_assets_changed": true,
+    "end_unchanged": true,
+    "all_x5_and_program_labels_unchanged": true,
+    "source_unchanged": true,
+    "release": false,
+    "files_compared": 1192,
+    "audio_sha256": "6bed8e1f830b32833676b75bc3cec9c831b44e8f0789a37eb4c1a0efb9d25e1e",
+    "audio_unchanged": true
+  },
+  "runtime": {
+    "emulator": "Beetle Saturn libretro",
+    "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
+    "fresh_boot_frames": 3000,
+    "title_screen_verified": true,
+    "chapter_transition_verified": false,
+    "evidence": [
+      {
+        "frame": 2100,
+        "sha256": "6522fa2526e8e22249323bcf578ed027899c59fa0f0b9e69816db1d0fe391e5c"
+      },
+      {
+        "frame": 2999,
+        "sha256": "6522fa2526e8e22249323bcf578ed027899c59fa0f0b9e69816db1d0fe391e5c"
+      }
+    ]
+  },
+  "synthetic_tests_passed": 19,
+  "release_created": false,
+  "screenshots_or_original_assets_embedded": false,
+  "limitations": [
+    "Only title graphics were verified inside the game; six chapter transitions remain pending.",
+    "End artwork and all program-embedded labels remain held for user review.",
+    "No normal-save continuation, full playthrough or trilogy inheritance test in this step."
+  ]
+}

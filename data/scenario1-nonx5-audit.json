@@ -57,7 +57,14 @@
   "limits": [
     "Keyword candidates are not confirmed visible text.",
     "35 CPK movies, 20 SEQ, 11 TON and VOICE.DAT were not ASCII-scanned.",
-    "No decompression, non-ASCII text decoding or runtime placement validation.",
-    "STTL1 prefix layout remains unresolved."
-  ]
+    "No decompression, non-ASCII text decoding or runtime placement validation."
+  ],
+  "follow_up": {
+    "sttl_prefix_identified": "12 identical 48x48 End tiles",
+    "end_and_program_labels": "held_pending_user_review",
+    "chapter_assets": "compiled_local_preview",
+    "title_graphics": "verified_in_emulator",
+    "current_sprite_preview_regions": 13,
+    "validation": "data/graphics-preview-validation.json"
+  }
 }
