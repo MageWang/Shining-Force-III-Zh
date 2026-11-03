@@ -178,5 +178,228 @@
     "locations": [
       "X5DST_J.BIN:09:C3"
     ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "1d66ac2d4709338b",
+    "locations": [
+      "X5BTL305.BIN:09:EC"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "7c9adf0751d26ff5",
+    "locations": [
+      "X5BTL305.BIN:09:F4"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "ee11fd6935377700",
+    "locations": [
+      "X5BTL305.BIN:09:F6"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "0e9f992acd12da2a",
+    "locations": [
+      "X5BTL305.BIN:09:F7"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "b39a058e1905d346",
+    "locations": [
+      "X5BTL305.BIN:09:FC"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "bb1b6dbcc2b91d3c",
+    "locations": [
+      "X5BTL305.BIN:09:FD"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "0e50cffc481d38a0",
+    "locations": [
+      "X5BTL305.BIN:09:FE"
+    ]
+  },
+  {
+    "set": "coastal_pursuit",
+    "key": "360e19aee2b0a791",
+    "locations": [
+      "X5BTL305.BIN:09:FF"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "b119c1675ad45c8c",
+    "locations": [
+      "X5FUTTO.BIN:09:82"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "688f90ca795967c8",
+    "locations": [
+      "X5FUTTO.BIN:09:83"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "8216f1f01bf12374",
+    "locations": [
+      "X5FUTTO.BIN:09:8B"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "de9e47fe4a0ff017",
+    "locations": [
+      "X5FUTTO.BIN:09:92"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "126ccd652357489f",
+    "locations": [
+      "X5HOWLET.BIN:09:A2",
+      "X5HOW_J.BIN:09:85"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5HOWLET.BIN:09:A3",
+      "X5HOWLET.BIN:09:A5"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5HOWLET.BIN:09:A4",
+      "X5HOW_J.BIN:09:87"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5HOWLET.BIN:09:A6",
+      "X5HOW_J.BIN:09:89"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5HOWLET.BIN:09:A7",
+      "X5HOW_J.BIN:09:8A"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "13fdfc24ecb1f20c",
+    "locations": [
+      "X5HOWLET.BIN:09:A8"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "4098f823a27a6bf8",
+    "locations": [
+      "X5HOWLET.BIN:09:A9"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "eb6d6e7a07254a33",
+    "locations": [
+      "X5HOWLET.BIN:09:AA"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "201ee0a25792c5da",
+    "locations": [
+      "X5HOWLET.BIN:09:AB"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "65571916d4bc07ed",
+    "locations": [
+      "X5HOWLET.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "01a8c53a633bcb6f",
+    "locations": [
+      "X5HOWLET.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "c5e1ac915b70de36",
+    "locations": [
+      "X5HOWLET.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "342144a8f80e550e",
+    "locations": [
+      "X5HOWLET.BIN:09:AF"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "5bea894eaa9d3564",
+    "locations": [
+      "X5HOW_J.BIN:09:84"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "37d950080afca7d7",
+    "locations": [
+      "X5HOW_J.BIN:09:86",
+      "X5HOW_J.BIN:09:88"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "3e6a7a07d2a87c16",
+    "locations": [
+      "X5HOW_J.BIN:09:8B"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "fbbbeb6922dce7bf",
+    "locations": [
+      "X5HOW_J.BIN:09:8D"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "ae07861896f55681",
+    "locations": [
+      "X5HOW_J.BIN:09:8E"
+    ]
+  },
+  {
+    "set": "border_snow_villages",
+    "key": "43c95931a3bc221c",
+    "locations": [
+      "X5HOW_J.BIN:09:8F"
+    ]
   }
 ]

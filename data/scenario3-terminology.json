@@ -146,6 +146,96 @@
       "english": "Jonny",
       "approved_zh_tw": "強尼",
       "status": "provisional"
+    },
+    {
+      "english": "Foothill",
+      "approved_zh_tw": "山麓村",
+      "status": "provisional"
+    },
+    {
+      "english": "Sacred Dragon Relic",
+      "approved_zh_tw": "聖龍遺物",
+      "status": "provisional"
+    },
+    {
+      "english": "Sacred Dragon cave",
+      "approved_zh_tw": "聖龍洞穴",
+      "status": "provisional"
+    },
+    {
+      "english": "Snow fairies",
+      "approved_zh_tw": "雪妖精",
+      "status": "provisional"
+    },
+    {
+      "english": "Snow witch",
+      "approved_zh_tw": "雪魔女",
+      "status": "provisional"
+    },
+    {
+      "english": "Remotest",
+      "approved_zh_tw": "雷莫提斯特",
+      "status": "provisional"
+    },
+    {
+      "english": "Ancient Road",
+      "approved_zh_tw": "古道",
+      "status": "provisional"
+    },
+    {
+      "english": "Orichalcum",
+      "approved_zh_tw": "山銅",
+      "status": "provisional"
+    },
+    {
+      "english": "Bowlet",
+      "approved_zh_tw": "鮑雷特山",
+      "status": "provisional"
+    },
+    {
+      "english": "Defenda",
+      "approved_zh_tw": "迪芬達",
+      "status": "provisional"
+    },
+    {
+      "english": "Great Lighthouse",
+      "approved_zh_tw": "大燈塔",
+      "status": "provisional"
+    },
+    {
+      "english": "Dragon Graveyard",
+      "approved_zh_tw": "龍之墓園",
+      "status": "provisional"
+    },
+    {
+      "english": "Dark Staff",
+      "approved_zh_tw": "暗之法杖",
+      "status": "provisional"
+    },
+    {
+      "english": "Godchild",
+      "approved_zh_tw": "神子",
+      "status": "provisional"
+    },
+    {
+      "english": "Bulzome Temple",
+      "approved_zh_tw": "布爾佐姆神殿",
+      "status": "provisional"
+    },
+    {
+      "english": "champions of the light",
+      "approved_zh_tw": "光之勇士",
+      "status": "provisional"
+    },
+    {
+      "english": "Evolution",
+      "approved_zh_tw": "進化",
+      "status": "provisional"
+    },
+    {
+      "english": "Destonia Castle",
+      "approved_zh_tw": "德斯托尼亞城堡",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

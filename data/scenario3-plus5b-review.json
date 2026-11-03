@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-04",
+  "baseline_unique_translations": 939,
+  "denominator_unique_source_keys": 8047,
+  "requested_percentage_points": 5,
+  "required_new_unique_keys": 403,
+  "new_unique_keys": 467,
+  "total_unique_translations": 1406,
+  "coverage_percent": 17.472349944078537,
+  "increase_percentage_points": 5.803404995650554,
+  "selected_positions": 504,
+  "groups": [
+    {
+      "set": "castle_assault",
+      "selected_positions": 131,
+      "new_unique_keys": 131,
+      "banks": [
+        "X5BTL304.BIN"
+      ]
+    },
+    {
+      "set": "coastal_pursuit",
+      "selected_positions": 159,
+      "new_unique_keys": 151,
+      "banks": [
+        "X5BTL305.BIN"
+      ]
+    },
+    {
+      "set": "border_snow_villages",
+      "selected_positions": 214,
+      "new_unique_keys": 185,
+      "banks": [
+        "X5BTL309.BIN",
+        "X5FUTTO.BIN",
+        "X5HOWLET.BIN",
+        "X5HOW_J.BIN"
+      ]
+    }
+  ],
+  "source_key_errors": 0,
+  "control_or_glyph_errors": 0,
+  "static_default_name_width_flags": 0,
+  "static_width_budget_px": 204,
+  "custom_names_and_dynamic_fields_runtime_verified": false,
+  "new_banks_runtime_verified": false,
+  "new_deferred_positions": 0,
+  "previous_deferred_positions_not_counted": 24,
+  "canonical_reuse_resolutions": [],
+  "scope": "Translation-data coverage only; not plot or delivery completion."
+}

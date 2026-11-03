@@ -1,9 +1,12 @@
 {
   "schema_version": 1,
-  "date": "2026-11-03",
+  "date": "2026-11-04",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "translation_json_canonical_sha256": {
     "translations/scenario3/battle_common.json": "a44bce6eb686c94858c2102131b3be786b020ef1bfe122760d411f5c14242ba1",
+    "translations/scenario3/border_snow_villages.json": "a64c3498a88cc24aab5f76c3fe7bdb857edd116301bf44568cd8fd6bf2ef96b6",
+    "translations/scenario3/castle_assault.json": "1ec6ab08513394df6d4744f3095e6b7e707003ffb0195cf3184b2ed2d523c8a3",
+    "translations/scenario3/coastal_pursuit.json": "c2d650f83e80d92b2f382813aca6b164764b991fb111fbb8af50ff9def060cfa",
     "translations/scenario3/destonia_church.json": "7929ee0837adb04812e7cd9bf9f296cf90f37f3e139bee36b89ca24be650d41c",
     "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
     "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
@@ -11,9 +14,9 @@
     "translations/scenario3/fleet_route.json": "2f5d27fad7603cc1086dab7a9a724a0feca0eb1c1d2a5569c7fcdbfb777d6e13",
     "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
-    "data/scenario3-bindings.json": "13d97e89041dab1cc0ee015c7a5f875e8a2b7a3e7de39819f574f93ca298793f",
+    "data/scenario3-bindings.json": "5d35a40178b7b4ba88829572471cee77c4b7cb6afea69c44584b57000c86a90f",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "3d2de5f8465f2b91606e597cb3f46993d16ab124a57437ec21f312090f4dc20b"
+    "data/scenario3-terminology.json": "c08bc662c700223e4cfbc49ec2bb8fd1f16f491d7b710756c0b2376541411625"
   },
   "translations": [
     "ui",
@@ -23,12 +26,15 @@
     "battle_common",
     "fleet_route",
     "destonia_church",
-    "destonia_interiors"
+    "destonia_interiors",
+    "castle_assault",
+    "coastal_pursuit",
+    "border_snow_villages"
   ],
   "mode": "report-only; no all-bank image created",
   "bank_count": 75,
   "all_checks_passed": true,
-  "translated_positions_if_all_banks_compiled": 16682,
+  "translated_positions_if_all_banks_compiled": 17186,
   "limit_bytes": 65536,
   "largest_bank": "X5DST_I.BIN",
   "largest_bytes": 65052,
@@ -110,27 +116,27 @@
     },
     {
       "bank": "X5BTL304.BIN",
-      "bytes": 52496,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 60240,
+      "translated_positions": 343,
+      "cjk_glyphs": 668,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5BTL305.BIN",
-      "bytes": 53892,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 61388,
+      "translated_positions": 371,
+      "cjk_glyphs": 696,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5BTL309.BIN",
-      "bytes": 46808,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 51408,
+      "translated_positions": 241,
+      "cjk_glyphs": 456,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -407,9 +413,9 @@
     },
     {
       "bank": "X5FUTTO.BIN",
-      "bytes": 56980,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 64688,
+      "translated_positions": 286,
+      "cjk_glyphs": 614,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -479,18 +485,18 @@
     },
     {
       "bank": "X5HOWLET.BIN",
-      "bytes": 56740,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 63740,
+      "translated_positions": 282,
+      "cjk_glyphs": 580,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5HOW_J.BIN",
-      "bytes": 48768,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 54748,
+      "translated_positions": 253,
+      "cjk_glyphs": 527,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
