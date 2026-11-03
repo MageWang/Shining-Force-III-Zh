@@ -27,4 +27,4 @@
 
 ## 後續工作（2026-11-03）
 
-第一部交接見 [SCENARIO1-HANDOFF.md](SCENARIO1-HANDOFF.md)，後續改從第三部開始。第三部已盤點 75 庫並準備 187 筆去重 UI 譯文，尚無中文可玩版；目前任務見 [SCENARIO3-PROGRESS.md](SCENARIO3-PROGRESS.md)。本機 repo 暫不上傳 GitHub。
+第一部交接見 [SCENARIO1-HANDOFF.md](SCENARIO1-HANDOFF.md)，後續改從第三部開始。第三部已盤點 75 庫，累積 243 筆去重譯文（187 筆 UI、56 筆開場）。DREAM 內部測試映像已確認部分中文對話正常顯示；75 庫完成目前譯文的編碼與容量檢查，但未全部寫入映像，也未逐庫遊玩。尚無第三部正式發佈版，第二部未開始；詳見 [第三部進度](SCENARIO3-PROGRESS.md)與[整體評估](SCENARIO3-ASSESSMENT.md)。本機 repo 暫不上傳 GitHub。

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "language": "zh-TW",
+  "entries": [
+    {
+      "english": "Fey",
+      "approved_zh_tw": "菲",
+      "status": "inherited"
+    },
+    {
+      "english": "Gabriel",
+      "approved_zh_tw": "加百列",
+      "status": "inherited"
+    },
+    {
+      "english": "Fiale",
+      "approved_zh_tw": "菲亞雷",
+      "status": "inherited"
+    },
+    {
+      "english": "Ship Key",
+      "approved_zh_tw": "船鑰匙",
+      "status": "inherited"
+    },
+    {
+      "english": "Elbesem",
+      "approved_zh_tw": "艾爾貝瑟姆",
+      "status": "inherited"
+    },
+    {
+      "english": "Baby Dragon",
+      "approved_zh_tw": "幼龍",
+      "status": "provisional"
+    },
+    {
+      "english": "Stella",
+      "approved_zh_tw": "史黛拉",
+      "status": "provisional"
+    },
+    {
+      "english": "Rhineside",
+      "approved_zh_tw": "萊茵賽德",
+      "status": "provisional"
+    }
+  ],
+  "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"
+}

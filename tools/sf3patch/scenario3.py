@@ -1,0 +1,138 @@
+"""Conservative Scenario 3 prototype compilation without engine/name patches."""
+import hashlib
+import json
+import re
+import struct
+from pathlib import Path
+
+from .codec import BASE, build_bank, read_words, u32
+from .controls import canonical
+from .project import ROOT, manifest, sha
+from .rendering import bdf, words_for
+
+CONTROL = re.compile(r'<[0-9A-F]{2}>')
+
+
+def validate_text(raw, text):
+    if not raw or raw[0] != 0 or raw[-1] != 0 or any(ord(c) < 32 for c in text):
+        raise ValueError('Source boundaries or literal control characters are invalid')
+    if not text.startswith('<00>') or not text.endswith('<00>'):
+        raise ValueError('Missing text boundaries')
+    if CONTROL.findall(canonical(raw)) != CONTROL.findall(text):
+        raise ValueError('Source/translation control sequence mismatch')
+    tokens = re.findall(r'<[0-9A-F]{2}>|.', text, re.S)
+    index = 0
+    while index < len(tokens):
+        token = tokens[index]
+        index += 1
+        if token in ('<08>', '<09>', '<11>'):
+            if index >= len(tokens) or CONTROL.fullmatch(tokens[index]) is None:
+                raise ValueError('Separated control argument')
+            index += 1
+
+
+def load_rules(disc, stems):
+    files = {r['name']: r for r in disc.files}
+    decoded = {}
+    page0, sites, seen = {}, {}, set()
+    for stem in stems:
+        if re.fullmatch(r'[a-z0-9_]+', stem) is None:
+            raise ValueError('Invalid translation stem')
+        rows = json.loads((ROOT / 'translations/scenario3' / (stem + '.json')).read_text(encoding='utf-8'))
+        for row in rows:
+            if set(row) != {'key', 'location', 'zh'}:
+                raise ValueError('Unexpected translation fields')
+            match = re.fullmatch(r'(X5[A-Z0-9_]+\.BIN):([0-9A-F]{2}:[0-9A-F]{2})', row['location'])
+            if not match or row['key'] in seen:
+                raise ValueError('Invalid location or duplicate translation key')
+            name, identity = match.groups()
+            if name not in decoded:
+                rec = files[name]
+                decoded[name] = {r['id']: r for r in read_words(disc.read(rec['lba'], rec['size']))}
+            source = decoded[name][identity]
+            raw = b'\0' + bytes(source['words'])
+            if hashlib.sha256(raw).hexdigest()[:16] != row['key']:
+                raise ValueError('Translation location/key mismatch')
+            validate_text(raw, row['zh'])
+            if source['page'] == 1:
+                raise ValueError('Name-page translation is outside this prototype')
+            if stem == 'ui':
+                if source['page'] != 0:
+                    raise ValueError('Shared UI must be bound to page zero')
+                page0[row['key']] = row['zh']
+            else:
+                sites[(name, identity)] = row['zh']
+            seen.add(row['key'])
+    return page0, sites
+
+
+def load_glyphs():
+    fonts = manifest('B30-R2')['fonts']
+    glyphs = {}
+    for path in reversed(list(fonts)):
+        if sha(ROOT / path) != fonts[path]:
+            raise ValueError('Font SHA-256 mismatch')
+        glyphs.update(bdf(ROOT / path))
+    return glyphs
+
+
+def compile_bank(name, original, page0, sites, glyphs):
+    if u32(original, 0) != BASE + 48:
+        raise ValueError('Unexpected glyph table start')
+    if any(u32(original, offset) for offset in (4, 8, 16, 20, 28, 32, 40, 44)):
+        raise ValueError('Unrecognized nonzero header fields')
+    records = read_words(original)
+    chosen = {}
+    for row in records:
+        key = hashlib.sha256(b'\0' + bytes(row['words'])).hexdigest()[:16]
+        text = sites.get((name, row['id']))
+        if text is None and row['page'] == 0:
+            text = page0.get(key)
+        if text is not None:
+            if row['page'] == 1:
+                raise ValueError('Name-page edits are outside this prototype')
+            chosen[row['id']] = text
+    original_font = original[48:u32(original, 12) - BASE]
+    if len(original_font) % 26:
+        raise ValueError('Unexpected font stride')
+    # Common UI must keep the same codes when a scene adds its own dialogue.
+    shared = sorted({c for text in page0.values() for c in text if ord(c) >= 128})
+    needed = {c for text in chosen.values() for c in text if ord(c) >= 128}
+    chars = shared + sorted(needed - set(shared))
+    if set(chars) - glyphs.keys():
+        raise ValueError('Missing Chinese glyphs')
+    if len(original_font) != 224 * 26:
+        raise ValueError('Unexpected low-code font table size')
+    # S3 uses a separate fixed-width table for codes >= 256. Header +12 is
+    # that table's base, not the end of all glyph data / start of Huffman data.
+    start = 256
+    mapping = {c: start + i for i, c in enumerate(chars)}
+    if mapping and max(mapping.values()) >= 32768:
+        raise ValueError('Glyph range exceeds the prototype bound')
+    high_font = bytearray(len(mapping) * 24)
+    for char, slot in mapping.items():
+        at = (slot - 256) * 24
+        high_font[at:at + 24] = struct.pack('>12H', *glyphs[char][1])
+    revised = [dict(row, words=words_for(chosen[row['id']], mapping) if row['id'] in chosen else list(row['words']))
+               for row in records]
+    compiled, statistics = build_bank(original, revised, original_font + high_font)
+    compiled = bytearray(compiled)
+    struct.pack_into('>I', compiled, 12, BASE + 48 + len(original_font))
+    compiled = bytes(compiled)
+    if len(compiled) > 65536:
+        raise ValueError(f'Text bank exceeds 64 KiB: {len(compiled)}')
+    if read_words(compiled) != revised:
+        raise ValueError('Compiled record roundtrip mismatch')
+    if compiled[48:48 + len(original_font)] != original_font:
+        raise ValueError('Original glyphs changed')
+    if any(old['words'] != new['words'] for old, new in zip(records, revised) if old['id'] not in chosen):
+        raise ValueError('Unselected source records changed')
+    return compiled, mapping, {'bank': name, 'source_bytes': len(original), 'bytes': len(compiled),
+                              'translated_positions': len(chosen), 'translated_ids': sorted(chosen),
+                              'cjk_glyphs': len(chars), 'new_glyph_start': start,
+                              'high_glyph_stride': 24, 'high_glyph_width': 14,
+                              'high_glyph_base': u32(compiled, 12),
+                              'shared_ui_glyphs': len(shared),
+                              'original_font_preserved': True, 'unselected_records_preserved': True,
+                              'name_page_preserved': True, 'roundtrip_verified': True,
+                              'within_64k': True, 'max_record': statistics['max_record']}

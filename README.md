@@ -6,7 +6,7 @@
 
 第一部最新可玩版為 **B30-R3**，已完成本階段交接；工作重心轉至 **第三部**，第二部尚未開始。第一部尚有全流程與存檔繼承待驗證，詳見[階段交接](docs/SCENARIO1-HANDOFF.md)。
 
-第三部已完成 75 個 X5 的來源盤點及 187 筆選單譯文資料，尚無中文可玩版。後續見[第三部進度](docs/SCENARIO3-PROGRESS.md)與[逐項紀錄](docs/PROGRESS.md)。End 與程式硬編碼字維持[待確認](docs/PENDING-USER-REVIEW.md)。
+第三部已有 243 筆去重譯文（187 筆選單、56 筆開場），單庫內部測試映像已確認部分開場中文正常顯示，尚未正式發佈。75 庫完成目前譯文的容量檢查，劇情與全流程仍在早期階段。詳見[第三部進度](docs/SCENARIO3-PROGRESS.md)、[整體評估](docs/SCENARIO3-ASSESSMENT.md)與[逐項紀錄](docs/PROGRESS.md)。End 與程式硬編碼字維持[待確認](docs/PENDING-USER-REVIEW.md)。
 
 ## 第一部使用方式
 

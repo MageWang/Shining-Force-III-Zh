@@ -1,6 +1,6 @@
 # Scenario 3 inventory
 
-Scenario 3 is the next project target after the Scenario 1 release. This document is the source inventory. A separate 187-key UI seed is now prepared; Scenario 3 still has no compiled or playable localized build.
+Scenario 3 is the next project target after the Scenario 1 release. This document records the initial source inventory. Subsequent work has produced 243 translation keys and an internal single-bank Chinese prototype; selected opening and menu samples display correctly. There is no formal Scenario 3 release. See the [current assessment](SCENARIO3-ASSESSMENT.md).
 
 ## Verified source and parsing
 
@@ -10,7 +10,7 @@ All 75 X5 `.BIN` banks decoded successfully: 189,125 records total, 153,443 on p
 
 Re-encoding checks passed for `X5DREAM.BIN` and `X5BTL304.BIN`; each rebuilt bank decoded back to the original words and remained below 65,536 bytes. The checked font slice is 5,824 bytes (224 slots). This only establishes these representative banks against the current codec; it does not establish Scenario 3 engine/font compatibility. Header pointer offsets are recorded per bank because they must be checked against Scenario 3 engine code rather than assumed from Scenario 1.
 
-Known page observations show why page categories must remain bank-specific: `X5DREAM.BIN` page 8 has FrostBlade/MetalJacket shared skills and page 9 has generic field descriptions; `X5BTL304.BIN` page 8 has shared skills, page 9 shared battle messages, and page 10 distinct trial story; `X5OP201.BIN` page 8 has equipment prompts. Broader script mapping remains pending. These observations and the per-bank classification-pending labels are recorded in metadata. The opening-bank candidates (`X5DREAM.BIN`, `X5SAMPLE.BIN`) are filename-based leads, not confirmed runtime sequencing. The battle filename list is also recorded in metadata.
+Known page observations show why page categories must remain bank-specific: `X5DREAM.BIN` page 8 has FrostBlade/MetalJacket shared skills and page 9 mixes generic field descriptions and the opening block; `X5BTL304.BIN` page 8 has shared skills, page 9 shared battle messages, and page 10 distinct trial story; `X5OP201.BIN` page 8 has equipment prompts. Broader script mapping remains pending. These observations and the initial per-bank classification labels are recorded in metadata. DREAM was subsequently confirmed through the S3 loading table, a runtime RAM bank match, and opening screenshots; SAMPLE's table entries identify test maps. See the [opening scope](SCENARIO3-OPENING-SCOPE.md) for evidence. The battle filename list is also recorded in metadata.
 
 ## Reuse boundary and private context
 

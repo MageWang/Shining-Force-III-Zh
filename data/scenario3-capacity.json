@@ -1,0 +1,703 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-03",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "translation_json_canonical_sha256": {
+    "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
+    "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
+    "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
+    "data/scenario3-terminology.json": "e7ea3448d60a05327c1bba38ea7e21393bd7ccce254e3d4a43e180bb96179569"
+  },
+  "translations": [
+    "ui",
+    "opening"
+  ],
+  "mode": "report-only; no all-bank image created",
+  "bank_count": 75,
+  "all_checks_passed": true,
+  "translated_positions_if_all_banks_compiled": 15956,
+  "limit_bytes": 65536,
+  "largest_bank": "X5FUTTO.BIN",
+  "largest_bytes": 56980,
+  "minimum_remaining_bytes": 8556,
+  "native_high_font_stride": 24,
+  "shared_ui_glyphs": 283,
+  "banks": [
+    {
+      "bank": "X5ASBRK3.BIN",
+      "bytes": 56412,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5ASCASL.BIN",
+      "bytes": 53176,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5ASPI_H.BIN",
+      "bytes": 49752,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BARRIE.BIN",
+      "bytes": 56064,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BEER.BIN",
+      "bytes": 48752,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BEERIN.BIN",
+      "bytes": 56572,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BEER_C.BIN",
+      "bytes": 47312,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BEER_J.BIN",
+      "bytes": 47384,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL304.BIN",
+      "bytes": 52496,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL305.BIN",
+      "bytes": 53892,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL309.BIN",
+      "bytes": 46808,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL311.BIN",
+      "bytes": 54084,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL313.BIN",
+      "bytes": 54172,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL314.BIN",
+      "bytes": 47124,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL317.BIN",
+      "bytes": 51496,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL318.BIN",
+      "bytes": 50416,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL320.BIN",
+      "bytes": 48532,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL324.BIN",
+      "bytes": 49124,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL325.BIN",
+      "bytes": 49400,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL399.BIN",
+      "bytes": 48348,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL89.BIN",
+      "bytes": 45260,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL91.BIN",
+      "bytes": 55216,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL92.BIN",
+      "bytes": 56384,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTL99.BIN",
+      "bytes": 45184,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTLA3.BIN",
+      "bytes": 45840,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTLA5.BIN",
+      "bytes": 53260,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BTLAHL.BIN",
+      "bytes": 56240,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5BUBBLE.BIN",
+      "bytes": 48860,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DLMAIN.BIN",
+      "bytes": 56400,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DLMANT.BIN",
+      "bytes": 50604,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DLMA_C.BIN",
+      "bytes": 47292,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DLMA_J.BIN",
+      "bytes": 52292,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DREAM.BIN",
+      "bytes": 55040,
+      "translated_positions": 268,
+      "cjk_glyphs": 499,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DST_C.BIN",
+      "bytes": 55660,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DST_I.BIN",
+      "bytes": 55896,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DST_J.BIN",
+      "bytes": 51372,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5DST_T.BIN",
+      "bytes": 48528,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5FED89.BIN",
+      "bytes": 47408,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5FEDEND.BIN",
+      "bytes": 47104,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5FNKA01.BIN",
+      "bytes": 55244,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5FNKA6.BIN",
+      "bytes": 54744,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5FUTTO.BIN",
+      "bytes": 56980,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5FUT_CJ.BIN",
+      "bytes": 49316,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5GL_C.BIN",
+      "bytes": 49240,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5GL_J.BIN",
+      "bytes": 50976,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5GUILD.BIN",
+      "bytes": 54908,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5HARBOR.BIN",
+      "bytes": 46216,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5HNEND2.BIN",
+      "bytes": 46004,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5HNSNOP.BIN",
+      "bytes": 52376,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5HOWLET.BIN",
+      "bytes": 56740,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5HOW_J.BIN",
+      "bytes": 48768,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5IWAOKA.BIN",
+      "bytes": 46004,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "bytes": 48504,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5KANSHO.BIN",
+      "bytes": 44780,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMIN2.BIN",
+      "bytes": 56092,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMO1C.BIN",
+      "bytes": 47860,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMO2C.BIN",
+      "bytes": 50832,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMO2J.BIN",
+      "bytes": 53756,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMO3J.BIN",
+      "bytes": 54312,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMOIN.BIN",
+      "bytes": 56932,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMON.BIN",
+      "bytes": 54576,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMONC.BIN",
+      "bytes": 47436,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMO_C.BIN",
+      "bytes": 55932,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5LEMO_J.BIN",
+      "bytes": 54768,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5MAYA.BIN",
+      "bytes": 54508,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5MAYAIN.BIN",
+      "bytes": 55332,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5MAYA_J.BIN",
+      "bytes": 49220,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5NEOPRO.BIN",
+      "bytes": 44592,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5NISI.BIN",
+      "bytes": 55284,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5OHRAL.BIN",
+      "bytes": 56952,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5OHRA_J.BIN",
+      "bytes": 47648,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5OP201.BIN",
+      "bytes": 47316,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5SAMPLE.BIN",
+      "bytes": 56612,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5SHOP_T.BIN",
+      "bytes": 56596,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    },
+    {
+      "bank": "X5Z_AS.BIN",
+      "bytes": 56252,
+      "translated_positions": 212,
+      "cjk_glyphs": 283,
+      "roundtrip_verified": true,
+      "name_page_preserved": true,
+      "unselected_records_preserved": true
+    }
+  ],
+  "limitation": "Current small translation set only; repeat after additions. Capacity does not prove layout or runtime coverage."
+}

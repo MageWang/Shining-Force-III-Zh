@@ -12,7 +12,7 @@ The run found 256 page-00 records and 226 distinct source keys. It selected **18
 
 ## Limits
 
-This seed has not been compiled into a bank or patch and is not playable. The fact that a translated row appears in `X5DREAM.BIN` does not prove runtime bank coverage or that Scenario 1 cached names/engine offsets apply to Scenario 3. Source-bank sharing and runtime-bank coverage remain unverified; engine compatibility and broader page mapping are pending. No Scenario 1 cached-name or engine-offset assumptions are made.
+The seed was subsequently compiled with 56 opening records into an internal DREAM prototype; selected opening dialogue has been visually checked in Beetle Saturn. This does not establish complete UI coverage, installation in all banks, or compatibility of Scenario 1 cached names/engine offsets with Scenario 3. See the [current assessment](SCENARIO3-ASSESSMENT.md) and [native build notes](SCENARIO3-NATIVE-BUILD.md). There is no formal Scenario 3 release yet.
 
 Regenerate the private candidate with:
 

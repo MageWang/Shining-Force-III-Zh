@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "source inventory plus reviewed translations and selected single-bank runtime samples",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "x5_bank_count": 75,
+  "record_count": 189125,
+  "raw_key": {
+    "unique": 8047,
+    "records_with_byte_keys": 189125,
+    "unkeyable_words_over_255_records": 0,
+    "one_bank": 5486,
+    "multiple_but_not_all_75_banks": 2054,
+    "all_75_banks": 507
+  },
+  "english_text": {
+    "unique_full_raw_including_control_differences": 8047,
+    "unique_after_control_token_removal": 7930,
+    "unique_texts_containing_letters": 7841,
+    "unique_keys_containing_letters": 7938,
+    "positions_with_letter_text": 178957,
+    "positions_without_letter_text": 10168,
+    "unique_keys_without_letter_text": 109,
+    "empty_text_positions": 726,
+    "empty_text_unique_keys": 13,
+    "nonempty_symbol_control_candidate_positions_not_excluded": 9442,
+    "nonempty_symbol_control_candidate_unique_keys_not_excluded": 96,
+    "uncanonicalizable_positions": 0,
+    "classification_note": "Pure symbol/control candidates are flagged, not subtracted; code, names and player-name records remain unclassified. Letter/nonletter classification is mechanical only."
+  },
+  "raw_text_bank_frequency": {
+    "one_bank": 5434,
+    "multiple_but_not_all_75_banks": 2002,
+    "all_75_banks": 494
+  },
+  "translations": {
+    "files": 2,
+    "unique_translation_keys": 243,
+    "ui_keys": 187,
+    "opening_keys": 56,
+    "keys_matching_source_strings": 243,
+    "keys_not_in_source": 0,
+    "matched_source_positions_across_all_banks": 17060,
+    "reviewed_ui_source_positions": 212,
+    "reviewed_opening_source_positions": 56,
+    "raw_key_data_coverage_percent": 3.02,
+    "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion."
+  },
+  "structural_pages": {
+    "page_0_7_records": 153443,
+    "page_8_plus_records": 35682,
+    "interpretation": "Structural bank/page grouping only; page 8 and above is not presumed to be story."
+  },
+  "phase": {
+    "scenario1": "B30-R3 stage handoff completed",
+    "scenario2": "not started",
+    "scenario3": "native font and early opening prototype; large majority of story pending"
+  },
+  "runtime": {
+    "status": "selected opening, menu and Synbios-name samples visually verified",
+    "evidence": "data/scenario3-prototype-validation.json",
+    "all_ui_or_opening_branches_verified": false,
+    "full_game_or_save_inheritance_verified": false
+  },
+  "integration": {
+    "installed_banks": 1,
+    "installed_bank_names": [
+      "X5DREAM.BIN"
+    ],
+    "translated_positions_in_installed_banks": 268,
+    "capacity_report_banks": 75,
+    "capacity_report_translated_positions": 15956,
+    "formal_release": false
+  }
+}
