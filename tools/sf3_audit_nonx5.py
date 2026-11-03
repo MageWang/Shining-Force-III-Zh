@@ -33,9 +33,11 @@ def ascii_candidates(data):
 def audit(image, out):
     config = manifest()
     digest = sha(image)
-    allowed = {config['source_sha256']: 'english-v24', config['target_sha256']: config['release']}
+    previous = manifest('B30-R2')
+    allowed = {config['source_sha256']: 'english-v24', previous['target_sha256']: previous['release'],
+               config['target_sha256']: config['release']}
     if digest not in allowed:
-        raise ValueError('Image SHA-256 is neither the supported English v24 source nor frozen R2 target')
+        raise ValueError('Image SHA-256 is not a supported English v24 or released Scenario 1 image')
     out = out.resolve()
     if not out.is_relative_to((ROOT / 'build').resolve()):
         raise ValueError('Audit contains original text and previews; output must be under ignored build/')
@@ -69,7 +71,10 @@ def audit(image, out):
             if name not in by_name:
                 continue
             profile = by_name[name]
-            if len(data) != profile['bytes'] or hashlib.sha256(data).hexdigest() != profile['sha256']:
+            expected = profile['sha256']
+            if digest == config['target_sha256']:
+                expected = config.get('graphics', {}).get('asset_sha256', {}).get(name, expected)
+            if len(data) != profile['bytes'] or hashlib.sha256(data).hexdigest() != expected:
                 raise ValueError(f'{name}: sprite profile hash/size mismatch')
             for region in profile['regions']:
                 filename = Path(name).stem + '-' + region['id'] + '.png'

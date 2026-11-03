@@ -9,7 +9,7 @@
       "bytes": 143360,
       "sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7",
       "purpose": "title_screen",
-      "status": "local_preview_runtime_verified",
+      "status": "released_B30_R3",
       "format": "big-endian-rgb555",
       "regions": [
         {
@@ -20,14 +20,15 @@
         }
       ],
       "runtime_verified": true,
-      "patch_integrated": false,
+      "patch_integrated": true,
       "proposed_labels_zh": [
         "第一部",
         "阿斯皮亞巨神"
       ],
       "preserve_brand_and_copyright": true,
       "compiled_preview_sha256": "37d82750b4be16e03b7358794167842ba07dd52262b1931ca94602c85c3bf20f",
-      "local_test_image_integrated": true
+      "local_test_image_integrated": true,
+      "integrated_release": "B30-R3"
     },
     {
       "file": "ENDLOGO.SPR",
@@ -111,7 +112,7 @@
       "bytes": 442368,
       "sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20",
       "purpose": "six_chapter_banners",
-      "status": "local_preview_pending_runtime",
+      "status": "released_B30_R3",
       "format": "big-endian-rgb555",
       "regions": [
         {
@@ -129,7 +130,7 @@
           "height": 96,
           "heading_zh": "第一章",
           "title_zh": "薩拉班德浮城的夢魘",
-          "translation_status": "rendered_local_preview",
+          "translation_status": "integrated_B30_R3_runtime_pending",
           "runtime_verified": false
         },
         {
@@ -139,7 +140,7 @@
           "height": 96,
           "heading_zh": "第二章",
           "title_zh": "橫貫大陸鐵路",
-          "translation_status": "rendered_local_preview",
+          "translation_status": "integrated_B30_R3_runtime_pending",
           "runtime_verified": false
         },
         {
@@ -149,7 +150,7 @@
           "height": 96,
           "heading_zh": "第三章",
           "title_zh": "目標：艾爾貝瑟姆守護神像",
-          "translation_status": "rendered_local_preview",
+          "translation_status": "integrated_B30_R3_runtime_pending",
           "render_lines_zh": [
             "目標：",
             "艾爾貝瑟姆守護神像"
@@ -163,7 +164,7 @@
           "height": 96,
           "heading_zh": "第四章",
           "title_zh": "阿斯皮尼亞共和國的叛亂",
-          "translation_status": "rendered_local_preview",
+          "translation_status": "integrated_B30_R3_runtime_pending",
           "runtime_verified": false
         },
         {
@@ -173,7 +174,7 @@
           "height": 96,
           "heading_zh": "第五章",
           "title_zh": "瞭望塔遺跡",
-          "translation_status": "rendered_local_preview",
+          "translation_status": "integrated_B30_R3_runtime_pending",
           "runtime_verified": false
         },
         {
@@ -183,7 +184,7 @@
           "height": 96,
           "heading_zh": "第六章",
           "title_zh": "阿斯皮亞巨神",
-          "translation_status": "rendered_local_preview",
+          "translation_status": "integrated_B30_R3_runtime_pending",
           "runtime_verified": false
         },
         {
@@ -194,7 +195,7 @@
         }
       ],
       "runtime_verified": false,
-      "patch_integrated": false,
+      "patch_integrated": true,
       "held_end_prefix_bytes": 55296,
       "end_prefix_layout": {
         "tile_width": 48,
@@ -204,12 +205,13 @@
         "status": "held_pending_user_review"
       },
       "compiled_preview_sha256": "73651164cf092fbf2f86667bd535a21eb4c85718b5ef84f9442529147f63ed61",
-      "local_test_image_integrated": true
+      "local_test_image_integrated": true,
+      "integrated_release": "B30-R3"
     }
   ],
   "limitations": [
-    "End artwork and program-embedded labels are held pending user confirmation.",
-    "No released integration; title graphics verified in runtime, six chapter transitions pending.",
-    "Game use of the duplicated End tiles remains unverified; all original End bytes are preserved."
+    "B30-R3 is released locally; End artwork and embedded program labels remain held.",
+    "Title verified in runtime; six chapter transitions and complete playthrough remain unverified.",
+    "All original End bytes, blank banner and upstream credits are preserved."
   ]
 }

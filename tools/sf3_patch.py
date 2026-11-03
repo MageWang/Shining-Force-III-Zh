@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply or reproduce the SF3 Scenario 1 Traditional Chinese B30-R2 patch."""
+"""Apply or reproduce a released SF3 Scenario 1 Traditional Chinese patch."""
 import argparse
 import hashlib
 import json
@@ -29,10 +29,10 @@ def package(source, audio, out, config, rebuild=False):
         target = work / (prefix + '-Track1.bin')
         if rebuild:
             report = build(source, target, config)
-            patch = bps.make(source, target, dict(game=config['game'], base=config['base'],
-                             language='zh-TW', milestone='B30-R2 integrated progress'))
+            patch = bps.make(source, target, config.get('patch_metadata', dict(game=config['game'], base=config['base'],
+                             language='zh-TW', milestone='B30-R2 integrated progress')))
             if hashlib.sha256(patch).hexdigest() != config['patch_sha256']:
-                raise ValueError('Rebuilt BPS differs from frozen R2')
+                raise ValueError('Rebuilt BPS differs from frozen release')
             (work / (prefix + '.bps')).write_bytes(patch)
         else:
             target.write_bytes(bps.apply(source.read_bytes(), (ROOT / config['patch']).read_bytes()))
@@ -57,17 +57,19 @@ def package(source, audio, out, config, rebuild=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
-    commands.add_parser('verify', help='Check repository data and release hashes, without a game image')
+    verifier = commands.add_parser('verify', help='Check repository data and release hashes, without a game image')
+    verifier.add_argument('--release', help='Archived release such as B30-R2; default is current')
     for command in ('apply', 'build', 'context'):
         sub = commands.add_parser(command)
         sub.add_argument('--source', type=Path, required=True, help='English v24 raw Track 1 BIN')
         sub.add_argument('--out', type=Path, required=True, help='New output directory (context: new JSON file in build/)')
+        sub.add_argument('--release', help='Archived release such as B30-R2; default is current')
         if command != 'context':
             sub.add_argument('--audio', type=Path, help='Matching raw Track 2; required to produce a two-track CUE')
     args = parser.parse_args()
     try:
-        checked = verify()
-        config = manifest()
+        checked = verify(args.release)
+        config = manifest(args.release)
         if args.command == 'verify':
             result = checked
         elif args.command == 'context':

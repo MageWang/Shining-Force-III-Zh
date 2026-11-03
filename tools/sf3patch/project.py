@@ -21,8 +21,14 @@ def sha(path):
     return digest.hexdigest()
 
 
-def manifest():
-    return json.loads((ROOT / 'data/scenario1.json').read_text(encoding='utf-8'))
+def manifest(release=None):
+    current = json.loads((ROOT / 'data/scenario1.json').read_text(encoding='utf-8'))
+    if release is None or release == current['release']:
+        return current
+    if not re.fullmatch(r'B30-R[0-9]+', release):
+        raise ValueError('Unknown Scenario 1 release')
+    path = ROOT / 'data/releases' / ('scenario1-' + release.lower() + '.json')
+    return json.loads(path.read_text(encoding='utf-8'))
 
 
 def translation_rows(config):
@@ -54,8 +60,8 @@ def translation_rows(config):
             yield row
 
 
-def verify():
-    config = manifest()
+def verify(release=None):
+    config = manifest(release)
     for path, expected in {config['patch']: config['patch_sha256'], **config['fonts']}.items():
         if sha(ROOT / path) != expected:
             raise ValueError(f'Hash mismatch: {path}')

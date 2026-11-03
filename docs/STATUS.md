@@ -1,20 +1,20 @@
-﻿# 狀態
+# 狀態
 
-目前版本標記：**B30-R2**。此補丁專案仍在驗證中，不能視為完整或已全面測試的三部曲繁體中文版。
+第一部最新版本：**B30-R3**，本階段交接完成；目前開始第三部。這不代表第一部已完整通關驗證或三部曲全部中文化。
 
 ## 已記錄的範圍
 
 - `data/scenario1.json` 將來源定為 English v24，記錄來源 SHA-256：`e41ce410d792064cda2421d16a96a613a885f814a169cc5515eb0aff4cbed147`。
-- Manifest 記錄目標輸出 SHA-256：`85dc919e5d2eb9dc6a8a0ca59779cdea5a17b52ae77dc488e46acfd9854c612e`，補丁檔雜湊：`f56197d29488ebf5f3e59a3131cb8c0df6a6c784ed9f351920c8c107dfddd51e`。
+- Manifest 記錄目標輸出 SHA-256：`0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b`，補丁檔雜湊：`0fac6570a1e74fbd2f15c6fbf4de4ac8c3e88436fe471f5b735e69e79e197e91`。
 - Manifest 標示 `source_inputs_embedded: false`、`fully_localized: false`。
 
 ## 已知限制與待驗證事項
 
-- 六章及標題副標已編譯成本機圖像預覽，中文標題通過模擬器檢查；尚未發布新整合版，六次章節轉場仍待測。End 與程式硬編碼字依使用者指示[只列清單等待確認](PENDING-USER-REVIEW.md)。壓縮資源及其他文字仍待盤點。
+- 六章及標題副標已整合至 R3，中文標題與開場通過最終 CUE 模擬器檢查；六次章節轉場仍待測。End 與程式硬編碼字依使用者指示[只列清單等待確認](PENDING-USER-REVIEW.md)。壓縮資源及其他文字仍待盤點。
 - 完整遊玩流程、一般存檔行為及三部曲繼承尚未驗證。
 - 仍有 173 個保留來源代碼、2 個 FSS 標籤及 6 個 PC 預留名稱。
 - 玩家可編輯名稱仍使用 ASCII 儲存。
-- 不應將 B30-R2 描述為已完成或已驗證的三部曲版本。
+- 第一部階段收尾不代表三部曲已完成。
 
 ## 公開版本整理驗證（2026-10-30）
 
@@ -27,4 +27,4 @@
 
 ## 後續工作（2026-11-03）
 
-目前延續第一部圖像與非 X5 中文化；可玩版仍為 B30-R2，沒有另出版本。本輪圖像製作與測試見 [GRAPHICS-BUILD.md](GRAPHICS-BUILD.md)，公開進度逐項記於 [PROGRESS.md](PROGRESS.md)，本機 repo 依使用者指示暫不上傳 GitHub。
+第一部交接見 [SCENARIO1-HANDOFF.md](SCENARIO1-HANDOFF.md)，後續改從第三部開始。第三部已盤點 75 庫並準備 187 筆去重 UI 譯文，尚無中文可玩版；目前任務見 [SCENARIO3-PROGRESS.md](SCENARIO3-PROGRESS.md)。本機 repo 暫不上傳 GitHub。

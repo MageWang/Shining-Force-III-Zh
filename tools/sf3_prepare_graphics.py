@@ -14,7 +14,7 @@ from sf3patch.rendering import bdf
 
 
 def prepare(image, out):
-    config = manifest()
+    config = manifest('B30-R2')
     digest = sha(image)
     if digest not in (config['source_sha256'], config['target_sha256']):
         raise ValueError('Expected the supported English v24 or R2 Track 1 image')

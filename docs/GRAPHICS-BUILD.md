@@ -32,4 +32,4 @@ python tools/sf3_prepare_graphics.py --image "英文或 R2 Track 1 BIN 路徑" -
 
 Beetle Saturn 自全新啟動執行 3,000 幀，第 2,100 及 2,999 幀可見中文標題「第一部／阿斯皮亞巨神」。這證明新標題已被遊戲載入；六個章名仍只完成原生資源預覽，尚未證明六次章節轉場都正確。
 
-機器可讀的驗證摘要為 `data/graphics-preview-validation.json`。暫時映像、畫面證據與核心輸出留在本機 build/，不是新的正式可玩版本；最新正式測試版仍為 B30-R2。
+機器可讀的驗證摘要為 `data/graphics-preview-validation.json`。暫時映像、畫面證據與核心輸出留在本機 build/，不是新的正式可玩版本；後續已依使用者指示整合為 B30-R3，詳見第一部交接；本頁保留先前製作與預覽紀錄。

@@ -1,17 +1,53 @@
 {
   "schema_version": 1,
   "instruction_date": "2026-11-03",
-  "allowed_graphics_files": ["STTL1.SPR", "LOGO.SPR"],
-  "held_graphics_files": ["ENDLOGO.SPR"],
+  "allowed_graphics_files": [
+    "STTL1.SPR",
+    "LOGO.SPR"
+  ],
+  "held_graphics_files": [
+    "ENDLOGO.SPR"
+  ],
   "protected_ranges": {
-    "STTL1.SPR": [[0, 55296], [387072, 442368]]
+    "STTL1.SPR": [
+      [
+        0,
+        55296
+      ],
+      [
+        387072,
+        442368
+      ]
+    ]
   },
   "logo_edit_rectangles": [
-    {"id": "scenario", "x": 109, "y": 92, "width": 104, "height": 17, "text_zh": "第一部", "scale": 1},
-    {"id": "subtitle", "x": 42, "y": 113, "width": 238, "height": 34, "text_zh": "阿斯皮亞巨神", "scale": 2}
+    {
+      "id": "scenario",
+      "x": 109,
+      "y": 92,
+      "width": 104,
+      "height": 17,
+      "text_zh": "第一部",
+      "scale": 1
+    },
+    {
+      "id": "subtitle",
+      "x": 42,
+      "y": 113,
+      "width": 238,
+      "height": 34,
+      "text_zh": "阿斯皮亞巨神",
+      "scale": 2
+    }
   ],
-  "held_categories": ["ending_end_artwork", "program_embedded_labels", "staff_credit_labels"],
+  "held_categories": [
+    "ending_end_artwork",
+    "program_embedded_labels",
+    "staff_credit_labels"
+  ],
   "review_document": "docs/PENDING-USER-REVIEW.md",
   "output_stage": "local_assets_preview",
-  "publish_or_replace_r2": false
+  "release_integration_authorized": true,
+  "authorized_release": "B30-R3",
+  "replace_r2": false
 }

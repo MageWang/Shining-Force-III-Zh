@@ -1,0 +1,937 @@
+[
+  {
+    "key": "7de3077c8d74c7af",
+    "location": "X5DREAM.BIN:00:00",
+    "zh": "<00>選擇存檔<06><00>"
+  },
+  {
+    "key": "d82063f4d639304a",
+    "location": "X5DREAM.BIN:00:01",
+    "zh": "<00>選擇選項<06><00>"
+  },
+  {
+    "key": "3c4545f08f3e15f8",
+    "location": "X5DREAM.BIN:00:02",
+    "zh": "<00>系統記憶體或卡匣？<06><00>"
+  },
+  {
+    "key": "b5fa5ccc8365df8b",
+    "location": "X5DREAM.BIN:00:03",
+    "zh": "<00>要刪除此存檔嗎？<06><00>"
+  },
+  {
+    "key": "f4aff570cdf2f0f0",
+    "location": "X5DREAM.BIN:00:04",
+    "zh": "<00>要覆寫此存檔嗎？<06><00>"
+  },
+  {
+    "key": "0058ae9ab2189e8e",
+    "location": "X5DREAM.BIN:00:05",
+    "zh": "<00><08><07>系統記憶體<03>空間不足<06><00>"
+  },
+  {
+    "key": "d4874c573b5aca6d",
+    "location": "X5DREAM.BIN:00:06",
+    "zh": "<00><08><07>卡匣記憶體<03>空間不足<06><00>"
+  },
+  {
+    "key": "f804640bd74ac832",
+    "location": "X5DREAM.BIN:00:07",
+    "zh": "<00><08><07>記憶體不足，無法<03>複製存檔<06><00>"
+  },
+  {
+    "key": "3e2e3c0b0e9372cd",
+    "location": "X5DREAM.BIN:00:08",
+    "zh": "<00><08><07>記憶體不足<03>無法儲存存檔<06><00>"
+  },
+  {
+    "key": "41ddc473985380e0",
+    "location": "X5DREAM.BIN:00:09",
+    "zh": "<00><08><07>找不到卡匣<06><00>"
+  },
+  {
+    "key": "4e6faff0b7d543ee",
+    "location": "X5DREAM.BIN:00:0A",
+    "zh": "<00><08><07>無法寫入<03>卡匣<06><00>"
+  },
+  {
+    "key": "4baed82b68dbd2b2",
+    "location": "X5DREAM.BIN:00:0B",
+    "zh": "<00><08><07>無法使用此存檔<06><00>"
+  },
+  {
+    "key": "c51fbb6e824556c4",
+    "location": "X5DREAM.BIN:00:0D",
+    "zh": "<00><08><07>寫入失敗！<00>"
+  },
+  {
+    "key": "12ebb03d87b586fc",
+    "location": "X5DREAM.BIN:00:0E",
+    "zh": "<00>沒有存檔<00>"
+  },
+  {
+    "key": "3708501719918ccc",
+    "location": "X5DREAM.BIN:00:0F",
+    "zh": "<00><08><07>系統記憶體尚未就緒。<03>請使用 Saturn 記憶體管理員<03>清除系統記憶體。<1E><00>"
+  },
+  {
+    "key": "f8d8d230e1d1d2d9",
+    "location": "X5DREAM.BIN:00:10",
+    "zh": "<00><08><07>卡匣記憶體尚未就緒。<03>請使用 Saturn 記憶體管理員<03>清除卡匣記憶體。<1E><00>"
+  },
+  {
+    "key": "d62efdba28cebd91",
+    "location": "X5DREAM.BIN:00:11",
+    "zh": "<00><08><08>選擇要複製的存檔<02><00>"
+  },
+  {
+    "key": "996bbb0e636e1679",
+    "location": "X5DREAM.BIN:00:12",
+    "zh": "<00><08><08>選擇要刪除的存檔<02><00>"
+  },
+  {
+    "key": "1616c6c68460c310",
+    "location": "X5DREAM.BIN:00:13",
+    "zh": "<00><08><08>選擇要覆寫的存檔<02><00>"
+  },
+  {
+    "key": "9a3c2be4d22c473d",
+    "location": "X5DREAM.BIN:00:14",
+    "zh": "<00><08><08>選擇要讀取的存檔<02><00>"
+  },
+  {
+    "key": "d909b0eca0588282",
+    "location": "X5DREAM.BIN:00:15",
+    "zh": "<00><08><08>選擇要開始的存檔<02><00>"
+  },
+  {
+    "key": "cbe40496f926c4a5",
+    "location": "X5DREAM.BIN:00:16",
+    "zh": "<00>新增<00>"
+  },
+  {
+    "key": "02290a8ecbe3991f",
+    "location": "X5DREAM.BIN:00:17",
+    "zh": "<00>覆寫<00>"
+  },
+  {
+    "key": "ce902a75ed46ec15",
+    "location": "X5DREAM.BIN:00:18",
+    "zh": "<00>從頭開始<00>"
+  },
+  {
+    "key": "a1e347b23bc86b62",
+    "location": "X5DREAM.BIN:00:19",
+    "zh": "<00>存檔編號<00>"
+  },
+  {
+    "key": "ef4fd6e3504ce04f",
+    "location": "X5DREAM.BIN:00:1A",
+    "zh": "<00>系統<00>"
+  },
+  {
+    "key": "068811ebdfb1d8cb",
+    "location": "X5DREAM.BIN:00:1B",
+    "zh": "<00>卡匣<00>"
+  },
+  {
+    "key": "fdfaa0bd9dac1fc3",
+    "location": "X5DREAM.BIN:00:1C",
+    "zh": "<00>開始方式<00>"
+  },
+  {
+    "key": "58c2ce3db10b1c04",
+    "location": "X5DREAM.BIN:00:1D",
+    "zh": "<00>開始<00>"
+  },
+  {
+    "key": "8077f1ef31a21b7d",
+    "location": "X5DREAM.BIN:00:1E",
+    "zh": "<00>繼續<00>"
+  },
+  {
+    "key": "e7515c87e9aa3e23",
+    "location": "X5DREAM.BIN:00:1F",
+    "zh": "<00>複製<00>"
+  },
+  {
+    "key": "2519d4a15151b121",
+    "location": "X5DREAM.BIN:00:20",
+    "zh": "<00>刪除<00>"
+  },
+  {
+    "key": "52da7fed39746808",
+    "location": "X5DREAM.BIN:00:21",
+    "zh": "<00>記憶體<00>"
+  },
+  {
+    "key": "610c509306339365",
+    "location": "X5DREAM.BIN:00:24",
+    "zh": "<00><08><08>沒有可繼續的存檔<05><00>"
+  },
+  {
+    "key": "fe6c3da19d8be4f3",
+    "location": "X5DREAM.BIN:00:25",
+    "zh": "<00><08><08>沒有可覆寫的存檔<05><00>"
+  },
+  {
+    "key": "46166cec9621092e",
+    "location": "X5DREAM.BIN:00:26",
+    "zh": "<00><08><08>沒有可複製的存檔<05><00>"
+  },
+  {
+    "key": "957fed5c1fa92910",
+    "location": "X5DREAM.BIN:00:27",
+    "zh": "<00><08><08>沒有可刪除的存檔<05><00>"
+  },
+  {
+    "key": "f58f7056b9dad060",
+    "location": "X5DREAM.BIN:00:28",
+    "zh": "<00><08><08>沒有可讀取的存檔<05><00>"
+  },
+  {
+    "key": "b318ec1555fef333",
+    "location": "X5DREAM.BIN:00:29",
+    "zh": "<00><08><07>系統記憶體尚未就緒。請使用<03>Saturn 控制面板中的記憶體管理畫面<03>清除系統記憶體。<02><00>"
+  },
+  {
+    "key": "28bf5d945e724825",
+    "location": "X5DREAM.BIN:00:2A",
+    "zh": "<00><08><08>要取代<03>上一章的存檔嗎？<05><00>"
+  },
+  {
+    "key": "83768dbbbc71ade3",
+    "location": "X5DREAM.BIN:00:2B",
+    "zh": "<00><08><08>要刪除此存檔嗎？<05><00>"
+  },
+  {
+    "key": "362b7ca66c290608",
+    "location": "X5DREAM.BIN:00:2C",
+    "zh": "<00><08><08>要覆寫此存檔嗎？<05><00>"
+  },
+  {
+    "key": "f10480a64f2df393",
+    "location": "X5DREAM.BIN:00:2E",
+    "zh": "<00><08><06>平假名<00>"
+  },
+  {
+    "key": "006ce6ebfb545d70",
+    "location": "X5DREAM.BIN:00:2F",
+    "zh": "<00><08><06>片假名<00>"
+  },
+  {
+    "key": "85bd442c70667a81",
+    "location": "X5DREAM.BIN:00:30",
+    "zh": "<00><08><06>英文<00>"
+  },
+  {
+    "key": "303cd0f4d2663954",
+    "location": "X5DREAM.BIN:00:31",
+    "zh": "<00><08><06>退格<00>"
+  },
+  {
+    "key": "040ce9f9acae0c6b",
+    "location": "X5DREAM.BIN:00:32",
+    "zh": "<00><08><06>完成<00>"
+  },
+  {
+    "key": "9ff6adb188bb5ef4",
+    "location": "X5DREAM.BIN:00:33",
+    "zh": "<00>已鎖定<02><00>"
+  },
+  {
+    "key": "966b56f4be808dbd",
+    "location": "X5DREAM.BIN:00:34",
+    "zh": "<00>金幣總數<00>"
+  },
+  {
+    "key": "5981a044eb8c8cbe",
+    "location": "X5DREAM.BIN:00:35",
+    "zh": "<00>金幣<00>"
+  },
+  {
+    "key": "b36649ace77140b5",
+    "location": "X5DREAM.BIN:00:37",
+    "zh": "<00>咒文代碼錯誤<00>"
+  },
+  {
+    "key": "15d4e3f701bd1d6a",
+    "location": "X5DREAM.BIN:00:38",
+    "zh": "<00><12><13><03>加入隊伍！<1E><00>"
+  },
+  {
+    "key": "cd4f7ae955b78da2",
+    "location": "X5DREAM.BIN:00:3B",
+    "zh": "<00><10>收到了道具：<14><1E><00>"
+  },
+  {
+    "key": "7361975af12d0da6",
+    "location": "X5DREAM.BIN:00:3E",
+    "zh": "<00>查看<00>"
+  },
+  {
+    "key": "79a0c2d655c622ea",
+    "location": "X5DREAM.BIN:00:3F",
+    "zh": "<00>咒文<00>"
+  },
+  {
+    "key": "369a2ed361ec3c8d",
+    "location": "X5DREAM.BIN:00:40",
+    "zh": "<00>物品<00>"
+  },
+  {
+    "key": "f555f2392a54f5b5",
+    "location": "X5DREAM.BIN:00:41",
+    "zh": "<00>狀態<00>"
+  },
+  {
+    "key": "3ac7e5ab5b12c708",
+    "location": "X5DREAM.BIN:00:42",
+    "zh": "<00>提示<00>"
+  },
+  {
+    "key": "c231e41a105be38c",
+    "location": "X5DREAM.BIN:00:43",
+    "zh": "<00>交付<00>"
+  },
+  {
+    "key": "e83b59cc730f68e3",
+    "location": "X5DREAM.BIN:00:44",
+    "zh": "<00>拿取<00>"
+  },
+  {
+    "key": "5b8936b8617a3efc",
+    "location": "X5DREAM.BIN:00:45",
+    "zh": "<00>轉交<00>"
+  },
+  {
+    "key": "535653df61fee798",
+    "location": "X5DREAM.BIN:00:48",
+    "zh": "<00>地圖<00>"
+  },
+  {
+    "key": "f4e7b330f702e45a",
+    "location": "X5DREAM.BIN:00:49",
+    "zh": "<00>存檔<00>"
+  },
+  {
+    "key": "e737c85369a9be00",
+    "location": "X5DREAM.BIN:00:4A",
+    "zh": "<00>購買<00>"
+  },
+  {
+    "key": "880f0c33c4467d7b",
+    "location": "X5DREAM.BIN:00:4B",
+    "zh": "<00>出售<00>"
+  },
+  {
+    "key": "7704e2e83c86f39e",
+    "location": "X5DREAM.BIN:00:4C",
+    "zh": "<00>修理<00>"
+  },
+  {
+    "key": "639fb631eca6dddd",
+    "location": "X5DREAM.BIN:00:4D",
+    "zh": "<00>交易<00>"
+  },
+  {
+    "key": "58182c9cf8957439",
+    "location": "X5DREAM.BIN:00:4E",
+    "zh": "<00>攻擊<00>"
+  },
+  {
+    "key": "c651eedd01457777",
+    "location": "X5DREAM.BIN:00:51",
+    "zh": "<00>待命<00>"
+  },
+  {
+    "key": "a611ab49b03ea6fa",
+    "location": "X5DREAM.BIN:00:53",
+    "zh": "<00>交談<00>"
+  },
+  {
+    "key": "b152a3cf747c5777",
+    "location": "X5DREAM.BIN:00:54",
+    "zh": "<00>移動<00>"
+  },
+  {
+    "key": "d247be0b0df8e165",
+    "location": "X5DREAM.BIN:00:56",
+    "zh": "<00>使用<00>"
+  },
+  {
+    "key": "b475973a67146b3d",
+    "location": "X5DREAM.BIN:00:58",
+    "zh": "<00>裝備<00>"
+  },
+  {
+    "key": "d31d58e24bd4d6e3",
+    "location": "X5DREAM.BIN:00:59",
+    "zh": "<00>丟棄<00>"
+  },
+  {
+    "key": "dad3c5a2a877e534",
+    "location": "X5DREAM.BIN:00:5C",
+    "zh": "<00>佩戴飾品<00>"
+  },
+  {
+    "key": "b54fb41e69149f5f",
+    "location": "X5DREAM.BIN:00:5D",
+    "zh": "<00>使用飾品<00>"
+  },
+  {
+    "key": "8a360d0345f39a49",
+    "location": "X5DREAM.BIN:00:5E",
+    "zh": "<00>未裝備<00>"
+  },
+  {
+    "key": "982b1e3ea53846ac",
+    "location": "X5DREAM.BIN:00:5F",
+    "zh": "<00>無法裝備<00>"
+  },
+  {
+    "key": "74e94757e0686be9",
+    "location": "X5DREAM.BIN:00:60",
+    "zh": "<00>卸下<00>"
+  },
+  {
+    "key": "f165be2823184e96",
+    "location": "X5DREAM.BIN:00:61",
+    "zh": "<00>武器<00>"
+  },
+  {
+    "key": "486085b59ba4e459",
+    "location": "X5DREAM.BIN:00:62",
+    "zh": "<00>飾品<00>"
+  },
+  {
+    "key": "eb34999e5b4eeda9",
+    "location": "X5DREAM.BIN:00:64",
+    "zh": "<00>無法卸下<00>"
+  },
+  {
+    "key": "a2bf5629a463aa4d",
+    "location": "X5DREAM.BIN:00:65",
+    "zh": "<00>轉職後<00>"
+  },
+  {
+    "key": "4d27b9b2bce21f56",
+    "location": "X5DREAM.BIN:00:66",
+    "zh": "<00>復活<00>"
+  },
+  {
+    "key": "5e8669a889f3e7b9",
+    "location": "X5DREAM.BIN:00:67",
+    "zh": "<00>治療<00>"
+  },
+  {
+    "key": "2d4ed114dd352c8f",
+    "location": "X5DREAM.BIN:00:68",
+    "zh": "<00>轉職<00>"
+  },
+  {
+    "key": "bdec1087b845ca9d",
+    "location": "X5DREAM.BIN:00:69",
+    "zh": "<00>存檔<00>"
+  },
+  {
+    "key": "91a10eae2f118bc0",
+    "location": "X5DREAM.BIN:00:6A",
+    "zh": "<00>無法轉職<00>"
+  },
+  {
+    "key": "0726a752c7077fed",
+    "location": "X5DREAM.BIN:00:6C",
+    "zh": "<00>出戰隊伍<00>"
+  },
+  {
+    "key": "a40bfe14694f260e",
+    "location": "X5DREAM.BIN:00:6D",
+    "zh": "<00>預備隊<00>"
+  },
+  {
+    "key": "f884b0915f929602",
+    "location": "X5DREAM.BIN:00:6E",
+    "zh": "<00>要讓誰加入隊伍？<00>"
+  },
+  {
+    "key": "89f83be31264d96b",
+    "location": "X5DREAM.BIN:00:6F",
+    "zh": "<00>要讓誰留在預備隊？<00>"
+  },
+  {
+    "key": "cfef21debc85f6fe",
+    "location": "X5DREAM.BIN:00:71",
+    "zh": "<00>預備隊沒有人<00>"
+  },
+  {
+    "key": "43a1a22b2ba27145",
+    "location": "X5DREAM.BIN:00:72",
+    "zh": "<00>手動<00>"
+  },
+  {
+    "key": "0a7e7e2b2d419d8d",
+    "location": "X5DREAM.BIN:00:73",
+    "zh": "<00>自動<00>"
+  },
+  {
+    "key": "c95690a530196715",
+    "location": "X5DREAM.BIN:00:74",
+    "zh": "<00>請下達指令<00>"
+  },
+  {
+    "key": "85d008e8d5a180a2",
+    "location": "X5DREAM.BIN:00:77",
+    "zh": "<00>是<00>"
+  },
+  {
+    "key": "cd0d5d45177c7adf",
+    "location": "X5DREAM.BIN:00:78",
+    "zh": "<00>否<00>"
+  },
+  {
+    "key": "789f5c793e51c14d",
+    "location": "X5DREAM.BIN:00:7B",
+    "zh": "<00><08><07>平假名<00>"
+  },
+  {
+    "key": "bbe26ae7edec359a",
+    "location": "X5DREAM.BIN:00:7D",
+    "zh": "<00><08><07>英文<00>"
+  },
+  {
+    "key": "d6c4bf008c813208",
+    "location": "X5DREAM.BIN:00:7E",
+    "zh": "<00><08><07>退格<00>"
+  },
+  {
+    "key": "40da1cc97be248b7",
+    "location": "X5DREAM.BIN:00:7F",
+    "zh": "<00><08><07>完成<00>"
+  },
+  {
+    "key": "54adf5570b731255",
+    "location": "X5DREAM.BIN:00:80",
+    "zh": "<00>要交換哪兩位？<00>"
+  },
+  {
+    "key": "b23dfe07a37f9e13",
+    "location": "X5DREAM.BIN:00:88",
+    "zh": "<00>抗魔法<00>"
+  },
+  {
+    "key": "3b121075db0515fa",
+    "location": "X5DREAM.BIN:00:89",
+    "zh": "<00>抗吐息<00>"
+  },
+  {
+    "key": "1173590ba5904095",
+    "location": "X5DREAM.BIN:00:8B",
+    "zh": "<00><08><07>姓名<07><00>"
+  },
+  {
+    "key": "fd4db3560ae92ba9",
+    "location": "X5DREAM.BIN:00:8C",
+    "zh": "<00><08><07>職業<07><00>"
+  },
+  {
+    "key": "4bd7394ad8842357",
+    "location": "X5DREAM.BIN:00:8D",
+    "zh": "<00>距離升級<00>"
+  },
+  {
+    "key": "95ff8c11a72ceab1",
+    "location": "X5DREAM.BIN:00:8E",
+    "zh": "<00><08><07>最大 HP<07><00>"
+  },
+  {
+    "key": "aa27d4ccd8c2b258",
+    "location": "X5DREAM.BIN:00:8F",
+    "zh": "<00><08><07>最大 MP<07><00>"
+  },
+  {
+    "key": "beba296f487b0d7b",
+    "location": "X5DREAM.BIN:00:90",
+    "zh": "<00>金幣總數<00>"
+  },
+  {
+    "key": "f1f005f66870a774",
+    "location": "X5DREAM.BIN:00:91",
+    "zh": "<00>搭檔妖精<00>"
+  },
+  {
+    "key": "a9715f8d6691b8ea",
+    "location": "X5DREAM.BIN:00:92",
+    "zh": "<00>遊戲時間<00>"
+  },
+  {
+    "key": "a1fd61a623a57a9d",
+    "location": "X5DREAM.BIN:00:93",
+    "zh": "<00><08><02>詛咒<00>"
+  },
+  {
+    "key": "fdc88547b9384964",
+    "location": "X5DREAM.BIN:00:94",
+    "zh": "<00><08><05>中毒<00>"
+  },
+  {
+    "key": "0a0afad743851a3c",
+    "location": "X5DREAM.BIN:00:95",
+    "zh": "<00><08><05>劇毒<00>"
+  },
+  {
+    "key": "85f4ccd8bf72acb7",
+    "location": "X5DREAM.BIN:00:96",
+    "zh": "<00>健康<00>"
+  },
+  {
+    "key": "7857dd1523d9be69",
+    "location": "X5DREAM.BIN:00:97",
+    "zh": "<00><08><04>倒下<00>"
+  },
+  {
+    "key": "c32b322fc7fe475f",
+    "location": "X5DREAM.BIN:00:98",
+    "zh": "<00><08><07>瀕死<00>"
+  },
+  {
+    "key": "63d434fc6cde626b",
+    "location": "X5DREAM.BIN:00:9B",
+    "zh": "<00>道具<00>"
+  },
+  {
+    "key": "8355c445abe7a89a",
+    "location": "X5DREAM.BIN:00:9C",
+    "zh": "<00>友情<00>"
+  },
+  {
+    "key": "a276a88f4213fcb9",
+    "location": "X5DREAM.BIN:00:A0",
+    "zh": "<00><08><07>移動<07><00>"
+  },
+  {
+    "key": "db247dab7f260905",
+    "location": "X5DREAM.BIN:00:A3",
+    "zh": "<00><08><07>效果<07><00>"
+  },
+  {
+    "key": "596f24ef45ecfff3",
+    "location": "X5DREAM.BIN:00:A4",
+    "zh": "<00><08><07>支援<07><00>"
+  },
+  {
+    "key": "97921ca39fc688f1",
+    "location": "X5DREAM.BIN:00:A5",
+    "zh": "<00><08><07>擊倒<07><00>"
+  },
+  {
+    "key": "6b97c518b8024567",
+    "location": "X5DREAM.BIN:00:A6",
+    "zh": "<00><08><07>敗北<07><00>"
+  },
+  {
+    "key": "95874bf45a6a07f5",
+    "location": "X5DREAM.BIN:00:A7",
+    "zh": "<00><08><07>治療<07><00>"
+  },
+  {
+    "key": "9ad24a36e9599d79",
+    "location": "X5DREAM.BIN:00:B0",
+    "zh": "<00><08><07>等級<07><00>"
+  },
+  {
+    "key": "24e63f31c4c1a13b",
+    "location": "X5DREAM.BIN:00:B1",
+    "zh": "<00><08><07>必殺技<07><00>"
+  },
+  {
+    "key": "243b36df240732dc",
+    "location": "X5DREAM.BIN:00:B2",
+    "zh": "<00><08><07>同伴支援<07><00>"
+  },
+  {
+    "key": "baf5452c255d7c21",
+    "location": "X5DREAM.BIN:00:B3",
+    "zh": "<00><08><07>同伴<07><00>"
+  },
+  {
+    "key": "a0e39db146aab47d",
+    "location": "X5DREAM.BIN:00:B6",
+    "zh": "<00><08><07>距離下次升級<07><00>"
+  },
+  {
+    "key": "4c31ddaac8552bd8",
+    "location": "X5DREAM.BIN:00:BE",
+    "zh": "<00>安撫<00>"
+  },
+  {
+    "key": "7a01adb555ca25b2",
+    "location": "X5DREAM.BIN:00:BF",
+    "zh": "<00>抗性<00>"
+  },
+  {
+    "key": "5aff06ff9d60ff84",
+    "location": "X5DREAM.BIN:00:C1",
+    "zh": "<00>支援<00>"
+  },
+  {
+    "key": "bf0f8b73b5403972",
+    "location": "X5DREAM.BIN:00:C2",
+    "zh": "<00><08><05>緩速<00>"
+  },
+  {
+    "key": "48cdde04a61f25cc",
+    "location": "X5DREAM.BIN:00:C3",
+    "zh": "<00><08><05>睡眠<00>"
+  },
+  {
+    "key": "724ef1ab9d023931",
+    "location": "X5DREAM.BIN:00:C4",
+    "zh": "<00><08><05>混亂<00>"
+  },
+  {
+    "key": "36aef0c8208d37da",
+    "location": "X5DREAM.BIN:00:C5",
+    "zh": "<00><08><05>幻象<00>"
+  },
+  {
+    "key": "2590fb4ea430d3df",
+    "location": "X5DREAM.BIN:00:C6",
+    "zh": "<00><08><05>沉默<00>"
+  },
+  {
+    "key": "4092fdcaa00251d4",
+    "location": "X5DREAM.BIN:00:C7",
+    "zh": "<00><08><05>麻痺<00>"
+  },
+  {
+    "key": "4df8aa628fc8a583",
+    "location": "X5DREAM.BIN:00:C8",
+    "zh": "<00><08><05>中毒<00>"
+  },
+  {
+    "key": "9e8a2d77570fc61e",
+    "location": "X5DREAM.BIN:00:C9",
+    "zh": "<00><08><05>魅惑<00>"
+  },
+  {
+    "key": "e84ff10cf27aa83c",
+    "location": "X5DREAM.BIN:00:CA",
+    "zh": "<00><08><05>附身<00>"
+  },
+  {
+    "key": "c1641f5e47ed8c5a",
+    "location": "X5DREAM.BIN:00:CB",
+    "zh": "<00><08><05>詛咒<00>"
+  },
+  {
+    "key": "e099bc118c18694e",
+    "location": "X5DREAM.BIN:00:CC",
+    "zh": "<00><08><05>治癒祈禱<00>"
+  },
+  {
+    "key": "42b88bc6cb8faf7b",
+    "location": "X5DREAM.BIN:00:CD",
+    "zh": "<00><08><05>狂暴<00>"
+  },
+  {
+    "key": "b6cabc17974d5716",
+    "location": "X5DREAM.BIN:00:CE",
+    "zh": "<00><08><05>凍結<00>"
+  },
+  {
+    "key": "e20ac664ace241a2",
+    "location": "X5DREAM.BIN:00:D1",
+    "zh": "<00><08><04>倒下<00>"
+  },
+  {
+    "key": "0ec62477bca3f6e5",
+    "location": "X5DREAM.BIN:00:D2",
+    "zh": "<00><08><07>瀕死<00>"
+  },
+  {
+    "key": "6fc5eb5d51c16ba9",
+    "location": "X5DREAM.BIN:00:D3",
+    "zh": "<00>隨時間恢復<00>"
+  },
+  {
+    "key": "78ac3f26b3fd7fcd",
+    "location": "X5DREAM.BIN:00:D6",
+    "zh": "<00>解除詛咒<00>"
+  },
+  {
+    "key": "38b672aaea5224ee",
+    "location": "X5DREAM.BIN:00:D7",
+    "zh": "<00>裝備<00>"
+  },
+  {
+    "key": "d411343b4c6fee43",
+    "location": "X5DREAM.BIN:00:D9",
+    "zh": "<00>陷入沉睡，無法喚醒<00>"
+  },
+  {
+    "key": "9edb3e036564154e",
+    "location": "X5DREAM.BIN:00:DA",
+    "zh": "<00>陷入混亂，敵我不分<00>"
+  },
+  {
+    "key": "a9cfd530f57f2ca8",
+    "location": "X5DREAM.BIN:00:DB",
+    "zh": "<00>暈眩，命中率降低<00>"
+  },
+  {
+    "key": "00de8c41cf50c3c6",
+    "location": "X5DREAM.BIN:00:DD",
+    "zh": "<00>身體麻痺<00>"
+  },
+  {
+    "key": "78525963092e591a",
+    "location": "X5DREAM.BIN:00:DE",
+    "zh": "<00>身中毒素，每回合損失 HP<00>"
+  },
+  {
+    "key": "2572a89d1f99d4df",
+    "location": "X5DREAM.BIN:00:DF",
+    "zh": "<00>遭敵人魅惑，會攻擊同伴<00>"
+  },
+  {
+    "key": "85340a8021235e7f",
+    "location": "X5DREAM.BIN:00:E1",
+    "zh": "<00>陷入狂暴，會攻擊範圍內所有人<00>"
+  },
+  {
+    "key": "08f714918e9be983",
+    "location": "X5DREAM.BIN:00:E2",
+    "zh": "<00>雙腳凍結，無法移動<00>"
+  },
+  {
+    "key": "bfaf69ed8d15f073",
+    "location": "X5DREAM.BIN:00:E3",
+    "zh": "<00>其他<00>"
+  },
+  {
+    "key": "e6b21968765f6637",
+    "location": "X5DREAM.BIN:00:E4",
+    "zh": "<00>武器<00>"
+  },
+  {
+    "key": "8779191b90b4d2f2",
+    "location": "X5DREAM.BIN:00:E5",
+    "zh": "<00>頭部防具<00>"
+  },
+  {
+    "key": "e4d64cef45c4681b",
+    "location": "X5DREAM.BIN:00:E6",
+    "zh": "<00>手部防具<00>"
+  },
+  {
+    "key": "19e5fc86d8213ec1",
+    "location": "X5DREAM.BIN:00:E7",
+    "zh": "<00>身體防具<00>"
+  },
+  {
+    "key": "adb963aa9d273b7e",
+    "location": "X5DREAM.BIN:00:E8",
+    "zh": "<00>強化防具<00>"
+  },
+  {
+    "key": "d6cfa344c9417a63",
+    "location": "X5DREAM.BIN:00:E9",
+    "zh": "<00>飾品<00>"
+  },
+  {
+    "key": "2850787ea6b56577",
+    "location": "X5DREAM.BIN:00:EA",
+    "zh": "<00>魔法<00>"
+  },
+  {
+    "key": "4a1619d5ae6b3b43",
+    "location": "X5DREAM.BIN:00:EB",
+    "zh": "<00>道具<00>"
+  },
+  {
+    "key": "fdcb59026b874285",
+    "location": "X5DREAM.BIN:00:ED",
+    "zh": "<00>可使用道具<00>"
+  },
+  {
+    "key": "51322e4c7bd4305e",
+    "location": "X5DREAM.BIN:00:EE",
+    "zh": "<00>可轉交道具<00>"
+  },
+  {
+    "key": "4a3f0b876d620919",
+    "location": "X5DREAM.BIN:00:EF",
+    "zh": "<00>可丟棄道具<00>"
+  },
+  {
+    "key": "c869f5c332074c80",
+    "location": "X5DREAM.BIN:00:F0",
+    "zh": "<00>可裝備道具<00>"
+  },
+  {
+    "key": "312d2b88399411d9",
+    "location": "X5DREAM.BIN:00:F1",
+    "zh": "<00>可交易道具<00>"
+  },
+  {
+    "key": "bd8337b0273372ab",
+    "location": "X5DREAM.BIN:00:F2",
+    "zh": "<00>可出售道具<00>"
+  },
+  {
+    "key": "fd5a52351ddcc216",
+    "location": "X5DREAM.BIN:00:F3",
+    "zh": "<00>損壞道具<00>"
+  },
+  {
+    "key": "0a8fb4d4b8e9d4bc",
+    "location": "X5DREAM.BIN:00:F6",
+    "zh": "<00>沒有此物品<00>"
+  },
+  {
+    "key": "3a197bb1408dee83",
+    "location": "X5DREAM.BIN:00:F7",
+    "zh": "<00>不記得了<00>"
+  },
+  {
+    "key": "3fff1c64b8d28203",
+    "location": "X5DREAM.BIN:00:F8",
+    "zh": "<00>即將損壞<00>"
+  },
+  {
+    "key": "93a90fbbb40d4a1a",
+    "location": "X5DREAM.BIN:00:F9",
+    "zh": "<00>已裝備<00>"
+  },
+  {
+    "key": "5938c8ea248d6ff4",
+    "location": "X5DREAM.BIN:00:FA",
+    "zh": "<00>設定：<00>"
+  },
+  {
+    "key": "b3592a03284dc6ea",
+    "location": "X5DREAM.BIN:00:FB",
+    "zh": "<00>訊息速度<00>"
+  },
+  {
+    "key": "59f33242b19f4c90",
+    "location": "X5DREAM.BIN:00:FC",
+    "zh": "<00>訊息陰影<00>"
+  },
+  {
+    "key": "12459ebfbcc28155",
+    "location": "X5DREAM.BIN:00:FD",
+    "zh": "<00>視窗顏色<00>"
+  },
+  {
+    "key": "b03f80b8dcc4d46d",
+    "location": "X5DREAM.BIN:00:FE",
+    "zh": "<00>視窗亮度<00>"
+  },
+  {
+    "key": "28c6f6303e541ef4",
+    "location": "X5DREAM.BIN:00:FF",
+    "zh": "<00>視窗透明度<00>"
+  }
+]

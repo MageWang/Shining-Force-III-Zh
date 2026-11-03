@@ -1,9 +1,11 @@
-"""Rebuild the frozen B30-R2 release using public inputs and a local base disc."""
+"""Rebuild a frozen Scenario 1 release from public inputs and a local base disc."""
 import hashlib
 import json
 import struct
 
 from .codec import BASE, build_bank, read_words, u32
+from .disc import Disc
+from .graphics_build import compile_assets
 from .project import ROOT, reconstruct, source_records
 from .rendering import bdf, layout, patch_dialog_confirm, words_for, write_image
 
@@ -58,9 +60,33 @@ def build(source, target, config):
         if len(updated) > 65536 or read_words(updated) != records:
             raise ValueError(f'{name}: capacity or codec roundtrip failed')
         if hashlib.sha256(updated).hexdigest() != config['bank_sha256'][name]:
-            raise ValueError(f'{name}: differs from frozen R2; review changes and create a new release manifest')
+            raise ValueError(f'{name}: differs from frozen release; review changes and create a new release manifest')
         changes[name] = updated
         stats.append({'bank': name, 'bytes': len(updated), **summary})
     changes['X003.BIN'], edits = patch_dialog_confirm(engine)
+    graphics_report = []
+    if config.get('graphics'):
+        settings = config['graphics']
+        profiles = {p['file']: p for p in json.loads((ROOT / settings['profiles']).read_text(encoding='utf-8'))['resources']}
+        policy = json.loads((ROOT / settings['policy']).read_text(encoding='utf-8'))
+        originals = {}
+        disc = Disc(source)
+        try:
+            for record in disc.files:
+                if record['name'] in profiles:
+                    originals[record['name']] = disc.read(record['lba'], record['size'])
+        finally:
+            disc.fp.close()
+        compiled = compile_assets(originals, profiles, policy, glyphs)
+        if set(compiled) != set(settings['asset_sha256']):
+            raise ValueError('Unexpected graphics release scope')
+        # File order must match the frozen R3 image, not set iteration order.
+        for name in settings['asset_order']:
+            data = compiled[name]
+            digest = hashlib.sha256(data).hexdigest()
+            if digest != settings['asset_sha256'][name]:
+                raise ValueError(f'{name}: compiled graphics differ from frozen release')
+            changes[name] = data
+            graphics_report.append({'file': name, 'bytes': len(data), 'sha256': digest})
     sectors = write_image(source, target, changes)
-    return {'banks': stats, 'engine_edits': edits, 'appended_sectors': sectors}
+    return {'banks': stats, 'engine_edits': edits, 'graphics': graphics_report, 'appended_sectors': sectors}

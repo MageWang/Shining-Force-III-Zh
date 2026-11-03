@@ -1,14 +1,16 @@
-﻿# Shining Force III Scenario 1 繁體中文補丁
+# Shining Force III 正體中文補丁
 
-這是 **Shining Force III Scenario 1** 的繁體中文補丁專案。公開內容以補丁、中文翻譯資料、建置工具與文件為限；不提供遊戲映像、BIOS、模擬器或英文原始文字。
+這是 **Shining Force III** 的正體中文補丁專案。公開內容以補丁、中文翻譯資料、建置工具與文件為限；不提供遊戲映像、BIOS、模擬器或英文原始文字。
 
 ## 狀態
 
-目前標記為 **B30-R2**。這是仍在驗證中的版本，並非已完整驗證的三部曲翻譯。已知限制與工作狀態見[狀態頁](docs/STATUS.md)。
+第一部最新可玩版為 **B30-R3**，已完成本階段交接；工作重心轉至 **第三部**，第二部尚未開始。第一部尚有全流程與存檔繼承待驗證，詳見[階段交接](docs/SCENARIO1-HANDOFF.md)。
 
-後續中文化進度見[逐項紀錄](docs/PROGRESS.md)。六章圖像預覽及中文標題的模擬器驗證已完成，尚未變更可玩版；End 與程式硬編碼字先列[待確認清單](docs/PENDING-USER-REVIEW.md)。
+第三部已完成 75 個 X5 的來源盤點及 187 筆選單譯文資料，尚無中文可玩版。後續見[第三部進度](docs/SCENARIO3-PROGRESS.md)與[逐項紀錄](docs/PROGRESS.md)。End 與程式硬編碼字維持[待確認](docs/PENDING-USER-REVIEW.md)。
 
-## 使用方式
+## 第一部使用方式
+
+最新補丁：[B30-R3 BPS](patches/scenario1/SF3-Scenario1-ZH-B30-R3.bps)。本機整合包位於 `research/output/scenario1-zh-battle30-r3-integrated/`，可執行其中的 `Play-SF3-ZH-B30-R3.cmd`；映像與啟動器不隨 Git 散布。
 
 需要 Python 3.10 以上版本；工具僅使用 Python 標準函式庫。請自行取得合法可用的遊戲來源映像及音訊資料。來源映像必須是英文 v24，工具會依 SHA-256 檢查，不符合時不能套用。此專案不提供來源映像，也不表示第三方已授權其散布。
 
@@ -17,7 +19,7 @@ python tools/sf3_patch.py verify
 python tools/sf3_patch.py apply --source PATH --audio PATH --out dist/scenario1
 ```
 
-`build` 使用相同參數，可產生可重現的 R2 建置輸出：
+`build` 使用相同參數，可精確重建 R3。補丁直接套用英文 v24，不必先套 R2；舊版可加 `--release B30-R2` 套用或重建。第三部不能使用第一部補丁：
 
 ```sh
 python tools/sf3_patch.py build --source PATH --audio PATH --out dist/scenario1
