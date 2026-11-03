@@ -66,13 +66,14 @@
     },
     {
       "bank": "X5BTL399.BIN",
-      "purpose": "S3 LoadList entry 4 BTL301 battle bank, likely first battle-related follow-up scope",
-      "evidence": "table reference only; runtime ordering pending"
+      "purpose": "S3 LoadList BTL301 entry resolves this first-battle common-text bank",
+      "evidence": "Load table plus runtime RAM hash at continuation frame 35700; flagship deck battle start visually confirmed"
     }
   ],
   "opening_julian_gracia_donhort": {
-    "status": "not yet located as a runtime scene",
-    "note": "DREAM page 9 has hero-name dictionary and 3 identity/naming descriptions, but no direct script-role attribution for a Julian–Gracia/Donhort conversation was established. Track actual load/event sequence before extending the batch."
+    "status": "early flagship scene located in X5HNSNOP.BIN",
+    "evidence": "RAM bank hash and source dialogue/portraits; Gracia/Donhort use original dynamic name arguments 20/21, Julian uses 08",
+    "name_policy": "Editable player-name records remain unchanged; no Scenario 1 offsets reused."
   },
   "classification_cautions": {
     "DREAM_page_8": "shared skill text",
@@ -85,5 +86,74 @@
     "end text",
     "hard-coded program text"
   ],
-  "translation_name_policy": "Do not infer Chinese character names in this triage."
+  "translation_name_policy": "Do not infer Chinese character names in this triage.",
+  "followup_batches": [
+    {
+      "translation": "dream_extra",
+      "bank": "X5DREAM.BIN",
+      "range": "09:A0-09:CC",
+      "records": 45,
+      "status": "reviewed and compiled; includes naming, farewell and load/completion dialogue"
+    },
+    {
+      "translation": "flagship",
+      "bank": "X5HNSNOP.BIN",
+      "range": "09:66-09:CC",
+      "records": 103,
+      "status": "reviewed and compiled; full event/branch coverage pending"
+    }
+  ],
+  "runtime_route": {
+    "discovery_image_sha256": "e95b30544d7e2282dbb95ea5bf88a90f5e1c865d476e13cf74094ffdee1b390c",
+    "fresh_boot": [
+      {
+        "frame": 1200,
+        "bank": "X5DREAM.BIN"
+      },
+      {
+        "frame": 19200,
+        "bank": "X5HNSNOP.BIN"
+      }
+    ],
+    "continuation": {
+      "state_origin_frame": 20400,
+      "matches": [
+        {
+          "frame_since_continuation": 300,
+          "bank": "X5HNSNOP.BIN"
+        },
+        {
+          "frame_since_continuation": 35700,
+          "bank": "X5BTL399.BIN"
+        }
+      ]
+    },
+    "visual_scope": "Flagship deck opening dialogue and first battle start. No battle completion or post-battle route verified."
+  },
+  "latest_three_bank_validation": {
+    "target_sha256": "62eaac43201ae4b8ed3f721dae1f053a3e503ac33474c67eb9844f0f98b41d76",
+    "fresh_boot_frames": 20400,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 19200,
+        "file": "X5HNSNOP.BIN"
+      }
+    ],
+    "continuation_frames": 36000,
+    "continuation_trace": [
+      {
+        "frame": 300,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 35400,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "evidence": "data/scenario3-prototype-validation.json"
+  }
 }

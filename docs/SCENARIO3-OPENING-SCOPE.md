@@ -10,12 +10,16 @@ The first distinct dialogue block in `X5DREAM.BIN` is page 9, IDs `09:68–09:9F
 
 ## Nearby leads and limits
 
-`X5SAMPLE.BIN` is not an opening just because of its name: the S3 loading table points to it in test-map rows, and its page 9 records are shared with other banks. The checked `X5OP201.BIN` page 8 material is equipment prompt text. The S3 LoadList's BTL301 entry loads `X5BTL399.BIN`, a possible next story/battle scope after the opening, but the event route has not been confirmed.
+`X5SAMPLE.BIN` is not an opening just because of its name: the S3 loading table points to it in test-map rows, and its page 9 records are shared with other banks. The checked `X5OP201.BIN` page 8 material is equipment prompt text. The S3 LoadList's BTL301 entry loads `X5BTL399.BIN`. Subsequent RAM-hash tracing confirmed the route DREAM → HNSNOP flagship dialogue → BTL399 flagship deck battle start. BTL399 contains common battle text; the scene dialogue is in HNSNOP. The battle has not been completed or its aftermath route verified.
 
-This pass did not establish the runtime location of a Julian–Gracia/Donhort conversation. `X5DREAM.BIN` contains shared hero-name dictionary records and the three hero naming/description records, but those do not identify who speaks in a separate scene. Do not extend the batch or assign Chinese names until the event sequence is traced. End text and hard-coded program strings remain outside this scope pending user confirmation.
+The initial pass did not locate the early Julian–Gracia/Donhort scene; subsequent runtime tracing located it in HNSNOP. Its 103 records at `09:66–09:CC` have now been reviewed and compiled. Source default names and all dynamic-name arguments remain intact. End artwork and hard-coded program strings remain outside this scope pending user confirmation.
 
 ## Page boundary checks
 
 Page numbers are structural, not story labels. `X5DREAM.BIN` page 8 has shared skill text; page 9 mixes the distinct opening block with generic scene descriptions. `X5BTL304.BIN` page 9 includes shared battle messages, while page 10 has only part of the trial story. `X5OP201.BIN` page 8 contains equipment prompts. These observations are guardrails for later bank-by-bank review.
 
 Private, source-derived extraction notes are kept under ignored `build/scenario3-opening/evidence.json`; no raw English script is included.
+
+## Expanded DREAM coverage
+
+A longer opening run reached the untranslated farewell at `09:A8`, beyond the initial 56-record batch. The additional 45 records at `09:A0–09:CC` are now reviewed and compiled, covering naming confirmation, farewell, load prompts, and completion dialogue. All these branches have not been exercised. `09:CD` is a short fragment and remains unchanged pending semantic/runtime classification. The combined DREAM story/prompt selection is 101 records; shared field descriptions earlier on page 9 remain outside this batch.

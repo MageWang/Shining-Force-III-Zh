@@ -5,21 +5,25 @@
   "translation_json_canonical_sha256": {
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
+    "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
+    "translations/scenario3/flagship.json": "56a948818fb848dc6e9d570e27097e476436f73d834ad618bc8dc31c69b827ff",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "e7ea3448d60a05327c1bba38ea7e21393bd7ccce254e3d4a43e180bb96179569"
+    "data/scenario3-terminology.json": "d95eb68de9a1d01113fe29b7a18f762e7985fb88db37a450e1513b6948f89062"
   },
   "translations": [
     "ui",
-    "opening"
+    "opening",
+    "dream_extra",
+    "flagship"
   ],
   "mode": "report-only; no all-bank image created",
   "bank_count": 75,
   "all_checks_passed": true,
-  "translated_positions_if_all_banks_compiled": 15956,
+  "translated_positions_if_all_banks_compiled": 16104,
   "limit_bytes": 65536,
-  "largest_bank": "X5FUTTO.BIN",
-  "largest_bytes": 56980,
-  "minimum_remaining_bytes": 8556,
+  "largest_bank": "X5HNSNOP.BIN",
+  "largest_bytes": 61988,
+  "minimum_remaining_bytes": 3548,
   "native_high_font_stride": 24,
   "shared_ui_glyphs": 283,
   "banks": [
@@ -313,9 +317,9 @@
     },
     {
       "bank": "X5DREAM.BIN",
-      "bytes": 55040,
-      "translated_positions": 268,
-      "cjk_glyphs": 499,
+      "bytes": 57164,
+      "translated_positions": 313,
+      "cjk_glyphs": 619,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -457,9 +461,9 @@
     },
     {
       "bank": "X5HNSNOP.BIN",
-      "bytes": 52376,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 61988,
+      "translated_positions": 315,
+      "cjk_glyphs": 751,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true

@@ -12,7 +12,7 @@ The run found 256 page-00 records and 226 distinct source keys. It selected **18
 
 ## Limits
 
-The seed was subsequently compiled with 56 opening records into an internal DREAM prototype; selected opening dialogue has been visually checked in Beetle Saturn. This does not establish complete UI coverage, installation in all banks, or compatibility of Scenario 1 cached names/engine offsets with Scenario 3. See the [current assessment](SCENARIO3-ASSESSMENT.md) and [native build notes](SCENARIO3-NATIVE-BUILD.md). There is no formal Scenario 3 release yet.
+The seed was subsequently compiled with 101 DREAM records and 103 flagship records into an internal three-bank prototype (DREAM, HNSNOP, BTL399). Selected opening dialogue has been visually checked in Beetle Saturn; detailed runtime coverage is recorded separately. This does not establish complete UI coverage, installation in all banks, or compatibility of Scenario 1 cached names/engine offsets with Scenario 3. See the [current assessment](SCENARIO3-ASSESSMENT.md) and [native build notes](SCENARIO3-NATIVE-BUILD.md). There is no formal Scenario 3 release yet.
 
 Regenerate the private candidate with:
 

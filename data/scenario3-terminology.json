@@ -41,6 +41,56 @@
       "english": "Rhineside",
       "approved_zh_tw": "萊茵賽德",
       "status": "provisional"
+    },
+    {
+      "english": "Domino",
+      "approved_zh_tw": "多米諾",
+      "status": "provisional"
+    },
+    {
+      "english": "Bresby",
+      "approved_zh_tw": "布雷斯比",
+      "status": "provisional"
+    },
+    {
+      "english": "Rainbloods",
+      "approved_zh_tw": "血雨眾",
+      "status": "provisional"
+    },
+    {
+      "english": "Besem",
+      "approved_zh_tw": "貝瑟姆",
+      "status": "provisional"
+    },
+    {
+      "english": "Staff of Besem",
+      "approved_zh_tw": "貝瑟姆法杖",
+      "status": "provisional"
+    },
+    {
+      "english": "Holy Ark",
+      "approved_zh_tw": "聖方舟",
+      "status": "provisional"
+    },
+    {
+      "english": "Premium Disc",
+      "approved_zh_tw": "特典光碟",
+      "status": "provisional"
+    },
+    {
+      "english": "Walcuray",
+      "approved_zh_tw": "瓦爾庫雷",
+      "status": "inherited"
+    },
+    {
+      "english": "Thousand Year Kingdom",
+      "approved_zh_tw": "千年王國",
+      "status": "inherited"
+    },
+    {
+      "english": "Bulzome Sect",
+      "approved_zh_tw": "布爾佐姆教團",
+      "status": "project-consistency"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

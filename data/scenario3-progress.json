@@ -33,17 +33,20 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 2,
-    "unique_translation_keys": 243,
+    "files": 4,
+    "unique_translation_keys": 391,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 243,
+    "keys_matching_source_strings": 391,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 17060,
+    "matched_source_positions_across_all_banks": 17294,
     "reviewed_ui_source_positions": 212,
-    "reviewed_opening_source_positions": 56,
-    "raw_key_data_coverage_percent": 3.02,
-    "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion."
+    "reviewed_opening_source_positions": 101,
+    "raw_key_data_coverage_percent": 4.859,
+    "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
+    "dream_extra_keys": 45,
+    "flagship_keys": 103,
+    "reviewed_flagship_source_positions": 103
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -53,22 +56,26 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "native font and early opening prototype; large majority of story pending"
+    "scenario3": "opening, early flagship dialogue and first-battle bank integration; most story and complete battle localization pending"
   },
   "runtime": {
-    "status": "selected opening, menu and Synbios-name samples visually verified",
+    "status": "selected DREAM farewell, flagship discussion and first battle standby command visually verified; all three compiled banks matched in RAM",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
-    "full_game_or_save_inheritance_verified": false
+    "full_game_or_save_inheritance_verified": false,
+    "first_battle_start_verified": true,
+    "first_battle_complete_or_aftermath_verified": false
   },
   "integration": {
-    "installed_banks": 1,
+    "installed_banks": 3,
     "installed_bank_names": [
-      "X5DREAM.BIN"
+      "X5DREAM.BIN",
+      "X5HNSNOP.BIN",
+      "X5BTL399.BIN"
     ],
-    "translated_positions_in_installed_banks": 268,
+    "translated_positions_in_installed_banks": 840,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 15956,
+    "capacity_report_translated_positions": 16104,
     "formal_release": false
   }
 }
