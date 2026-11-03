@@ -148,6 +148,13 @@
       }
     ],
     "battle_message_continuation_frames": 400,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical validation of the unchanged first three banks; latest ten-bank evidence is separate."
+  },
+  "latest_ten_bank_validation": {
+    "target_sha256": "4bf6939e9d0b5ab6e05d6c1ad300261d08f2700967456608b140cf284c4329d6",
+    "fresh_boot_frames": 6000,
+    "new_seven_banks_gameplay_verified": false,
     "evidence": "data/scenario3-prototype-validation.json"
   }
 }

@@ -4,19 +4,21 @@
 
 ## 重現方式
 
-編譯目前 DREAM、旗艦劇情與首戰共用文字的三庫原型：
+編譯目前十庫內部原型（含本輪增加的 423 個 key）：
 
 ```powershell
-python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-next --translation ui --translation opening --translation dream_extra --translation flagship --translation battle_common --bank X5DREAM.BIN --bank X5HNSNOP.BIN --bank X5BTL399.BIN
+python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-next --translation ui --translation opening --translation dream_extra --translation flagship --translation battle_common --translation fleet_route --translation destonia_church --translation destonia_interiors --bank X5DREAM.BIN --bank X5HNSNOP.BIN --bank X5BTL399.BIN --bank X5FNKA01.BIN --bank X5HNEND2.BIN --bank X5HARBOR.BIN --bank X5DST_C.BIN --bank X5DST_T.BIN --bank X5DST_I.BIN --bank X5DST_J.BIN
 ```
 
 加上 `--image --audio "PATH-TO-TRACK2"` 可建立本機雙軌測試映像；不會修改來源、模擬器設定或既有存檔。只檢查全部 75 庫的編碼與容量：
 
 ```powershell
-python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-capacity-next --translation ui --translation opening --translation dream_extra --translation flagship --translation battle_common --all-banks --report-only
+python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-capacity-next --translation ui --translation opening --translation dream_extra --translation flagship --translation battle_common --translation fleet_route --translation destonia_church --translation destonia_interiors --all-banks --report-only
 ```
 
 省略 `--translation` 時只使用 `ui`。UI 依完整來源 key 套用於第 00 頁；開場譯文則綁定指定庫與位置，不以相同文字自動擴散至其他場景。玩家名稱所在的第 01 頁受保護。
+
+本輪新增三組與原有五組一併選取。相同來源 key 的譯文只保留一個代表位置，其他位置由綁定資料列出，因此單獨選取一批可能缺少其依賴的共用 key；上述完整指令已包含所需組合。
 
 `battle_common` 的 125 筆新譯文各記錄一個代表位置；[明確位置綁定](../data/scenario3-bindings.json)補上 3 個重複訊息位置及 2 個沿用 UI key 的位置，合計 130 個核對位置、127 個不同 key，故須同時選取 `ui`。未選 `battle_common` 時綁定不生效，舊建置規則保持相同；每個位置都重新核對來源雜湊與控制碼，名稱頁拒絕綁定。
 
@@ -32,6 +34,6 @@ python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out bu
 
 ## 驗證範圍
 
-目前三庫內部原型只改 `X5DREAM.BIN`、`X5HNSNOP.BIN`、`X5BTL399.BIN`。全碟 1,184 檔中，其餘 1,181 檔相同；啟動區、引擎、圖像、End、音軌與來源不變。88 個變動扇區的 EDC/ECC 已驗證。實際顯示驗證仍以逐項證據為限，不能據此推定全部選單、歷史分支、名稱輸入或存檔繼承皆正常。
+目前十庫內部原型只改十個 X5。全碟 1,184 檔中，其餘 1,174 檔相同；啟動區、引擎、圖像、End、音軌與來源不變。291 個變動扇區的 EDC/ECC 已驗證。新映像啟動抽查 6,000 幀，既有開場中文可讀；新增七庫仍未逐場遊玩驗證。
 
-容量檢查完成 75 庫，最大為 `X5HNSNOP.BIN` 的 61,988 bytes，距 65,536 尚有 3,548 bytes；這是目前少量譯文的結果，後續擴譯仍須重跑。結果見 [容量資料](../data/scenario3-capacity.json)與[原型驗證](../data/scenario3-prototype-validation.json)。
+75 庫容量檢查通過，最大 `X5DST_I.BIN` 為 65,052 bytes，距 65,536 尚有 484 bytes；24 筆覆核稿因此延期，不計進度。後續擴譯須先處理容量，詳見[本輪範圍](SCENARIO3-PLUS5.md)、[容量資料](../data/scenario3-capacity.json)及[原型驗證](../data/scenario3-prototype-validation.json)。

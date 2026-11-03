@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "source inventory, reviewed translations and selected three-bank runtime samples",
+  "status": "939 reviewed translation keys; ten-bank internal prototype; selected prior scenes runtime verified",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -33,22 +33,27 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 5,
-    "unique_translation_keys": 516,
+    "files": 8,
+    "unique_translation_keys": 939,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 516,
+    "keys_matching_source_strings": 939,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 19672,
+    "matched_source_positions_across_all_banks": 21872,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 6.412,
+    "raw_key_data_coverage_percent": 11.669,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
     "reviewed_flagship_source_positions": 103,
     "battle_common_new_keys": 125,
-    "reviewed_battle_common_positions": 130
+    "reviewed_battle_common_positions": 130,
+    "fleet_route_new_keys": 138,
+    "destonia_church_new_keys": 134,
+    "destonia_interiors_new_keys": 151,
+    "reviewed_new_scene_positions": 448,
+    "deferred_reviewed_keys_not_counted": 24
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -58,27 +63,35 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "opening, early flagship dialogue and first-battle bank integration; most story and complete battle localization pending"
+    "scenario3": "Early fleet/arrival/city story batches integrated; most script and gameplay verification remain pending"
   },
   "runtime": {
-    "status": "new image freshly booted through all three banks; Chinese no-target battle message and selected command labels visually verified",
+    "status": "previous three banks are byte-identical to validated prototype; seven newly integrated banks have not been gameplay-verified",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
     "first_battle_start_verified": true,
     "first_battle_complete_or_aftermath_verified": false,
-    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50"
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "new_scene_bank_runtime_verified_count": 0
   },
   "integration": {
-    "installed_banks": 3,
+    "installed_banks": 10,
     "installed_bank_names": [
       "X5DREAM.BIN",
       "X5HNSNOP.BIN",
-      "X5BTL399.BIN"
+      "X5BTL399.BIN",
+      "X5FNKA01.BIN",
+      "X5HNEND2.BIN",
+      "X5HARBOR.BIN",
+      "X5DST_C.BIN",
+      "X5DST_T.BIN",
+      "X5DST_I.BIN",
+      "X5DST_J.BIN"
     ],
-    "translated_positions_in_installed_banks": 970,
+    "translated_positions_in_installed_banks": 2902,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 16234,
+    "capacity_report_translated_positions": 16682,
     "formal_release": false
   }
 }

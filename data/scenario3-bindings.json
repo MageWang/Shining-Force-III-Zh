@@ -33,5 +33,150 @@
     "locations": [
       "X5BTL399.BIN:09:79"
     ]
+  },
+  {
+    "set": "fleet_route",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5FNKA01.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "fleet_route",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5FNKA01.BIN:09:B1"
+    ]
+  },
+  {
+    "set": "fleet_route",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5FNKA01.BIN:09:B2"
+    ]
+  },
+  {
+    "set": "fleet_route",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5FNKA01.BIN:09:B3"
+    ]
+  },
+  {
+    "set": "destonia_church",
+    "key": "ce8cf52fb3c0c9b7",
+    "locations": [
+      "X5DST_C.BIN:09:94"
+    ]
+  },
+  {
+    "set": "destonia_church",
+    "key": "5893d00d4b8b70f5",
+    "locations": [
+      "X5DST_C.BIN:09:95"
+    ]
+  },
+  {
+    "set": "destonia_church",
+    "key": "25d3a2c98051cdba",
+    "locations": [
+      "X5DST_C.BIN:09:96"
+    ]
+  },
+  {
+    "set": "destonia_church",
+    "key": "d28627c0689c64da",
+    "locations": [
+      "X5DST_C.BIN:09:97"
+    ]
+  },
+  {
+    "set": "destonia_church",
+    "key": "83d34e0f9a39598e",
+    "locations": [
+      "X5DST_C.BIN:09:99"
+    ]
+  },
+  {
+    "set": "destonia_church",
+    "key": "e2f99fa23ce8a79c",
+    "locations": [
+      "X5DST_C.BIN:09:9A"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "126ccd652357489f",
+    "locations": [
+      "X5DST_I.BIN:09:A6",
+      "X5DST_J.BIN:09:AA"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5DST_I.BIN:09:A7",
+      "X5DST_I.BIN:09:A9"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5DST_I.BIN:09:A8",
+      "X5DST_J.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5DST_I.BIN:09:AA",
+      "X5DST_J.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5DST_I.BIN:09:AB",
+      "X5DST_J.BIN:09:AF"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "13fdfc24ecb1f20c",
+    "locations": [
+      "X5DST_I.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "4098f823a27a6bf8",
+    "locations": [
+      "X5DST_I.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "65571916d4bc07ed",
+    "locations": [
+      "X5DST_I.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "37d950080afca7d7",
+    "locations": [
+      "X5DST_J.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "destonia_interiors",
+    "key": "e6ac300acd32f76a",
+    "locations": [
+      "X5DST_J.BIN:09:C3"
+    ]
   }
 ]

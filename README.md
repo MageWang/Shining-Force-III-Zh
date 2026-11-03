@@ -6,9 +6,9 @@
 
 第一部最新可玩版為 **B30-R3**，已完成本階段交接；工作重心轉至 **第三部**，第二部尚未開始。第一部尚有全流程與存檔繼承待驗證，詳見[階段交接](docs/SCENARIO1-HANDOFF.md)。
 
-第三部已有 516 筆去重譯文：187 筆選單、101 筆 DREAM 對話與提示、103 筆初期旗艦劇情，以及新增 125 筆首戰共用訊息。三庫內部原型已建立，75 庫完成目前譯文的容量檢查，尚未正式發佈；遊戲內驗證範圍見[第三部進度](docs/SCENARIO3-PROGRESS.md)，整體仍在早期階段。另見[整體評估](docs/SCENARIO3-ASSESSMENT.md)與[逐項紀錄](docs/PROGRESS.md)。End 與程式硬編碼字維持[待確認](docs/PENDING-USER-REVIEW.md)。
+第三部已有 **939 筆去重譯文，文字資料覆蓋約 11.7%**；本輪新增 423 筆，增加 5.26 個百分點，見[本輪整合紀錄](docs/SCENARIO3-PLUS5.md)。十庫內部原型已建立，75 庫完成目前譯文的容量檢查；新增七庫尚未逐場遊玩驗證，第三部未正式發佈。詳見[第三部進度](docs/SCENARIO3-PROGRESS.md)與[逐項紀錄](docs/PROGRESS.md)。End 與程式硬編碼字維持[待確認](docs/PENDING-USER-REVIEW.md)。
 
-三部曲文字資料覆蓋約 **27.4%**，計算方式與驗證缺口見[總進度估算](docs/TRILOGY-PROGRESS.md)。
+三部曲文字資料覆蓋約 **29.35%**，計算方式與驗證缺口見[總進度估算](docs/TRILOGY-PROGRESS.md)。
 
 ## 第一部使用方式
 

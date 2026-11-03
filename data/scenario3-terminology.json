@@ -96,6 +96,56 @@
       "english": "Mishaela",
       "approved_zh_tw": "米莎艾拉",
       "status": "provisional"
+    },
+    {
+      "english": "Father Scholar",
+      "approved_zh_tw": "學者神父",
+      "status": "provisional"
+    },
+    {
+      "english": "Steel",
+      "approved_zh_tw": "斯蒂爾",
+      "status": "provisional"
+    },
+    {
+      "english": "Melinda",
+      "approved_zh_tw": "梅琳達",
+      "status": "provisional"
+    },
+    {
+      "english": "Isabella",
+      "approved_zh_tw": "伊莎貝拉",
+      "status": "provisional"
+    },
+    {
+      "english": "Harem",
+      "approved_zh_tw": "哈雷姆",
+      "status": "provisional"
+    },
+    {
+      "english": "Guarder",
+      "approved_zh_tw": "格達",
+      "status": "provisional"
+    },
+    {
+      "english": "Barrier Fortress",
+      "approved_zh_tw": "屏障要塞",
+      "status": "provisional"
+    },
+    {
+      "english": "Ohora Hole",
+      "approved_zh_tw": "歐霍拉洞穴",
+      "status": "provisional"
+    },
+    {
+      "english": "Protect Milk",
+      "approved_zh_tw": "守護牛奶",
+      "status": "provisional"
+    },
+    {
+      "english": "Jonny",
+      "approved_zh_tw": "強尼",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"
