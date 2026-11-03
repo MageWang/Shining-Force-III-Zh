@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-03",
+  "baseline_release": "B30-R2",
+  "scope": "All six SPR files on the supported Scenario 1 disc; not all graphical assets",
+  "resources": [
+    {
+      "file": "LOGO.SPR",
+      "bytes": 143360,
+      "sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7",
+      "purpose": "title_screen",
+      "status": "confirmed_untranslated",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 320,
+          "height": 224
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false,
+      "proposed_labels_zh": [
+        "第一部",
+        "阿斯皮亞巨神"
+      ],
+      "preserve_brand_and_copyright": true
+    },
+    {
+      "file": "ENDLOGO.SPR",
+      "bytes": 143360,
+      "sha256": "71ef4ee592f8f5cc1e86a87ff58fdc11202d3a01b5340d6b315b1869301e7888",
+      "purpose": "ending_screen",
+      "status": "confirmed_untranslated",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 320,
+          "height": 224
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false,
+      "proposed_labels_zh": [
+        "終"
+      ],
+      "preserve_brand_and_copyright": true
+    },
+    {
+      "file": "NOWLOAD.SPR",
+      "bytes": 12288,
+      "sha256": "c63193deedbe57fa698c9bc629b90cea4334c5ce2973f1d9178e99aa342914cf",
+      "purpose": "english_translation_project_credit",
+      "status": "preserve_upstream_credit",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 192,
+          "height": 32
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false
+    },
+    {
+      "file": "KODERA.SPR",
+      "bytes": 3200,
+      "sha256": "676d3380337cf7cd00da256e16f581d33d16d0e806f32ae313ea8149562705ae",
+      "purpose": "character_sprite",
+      "status": "no_text_in_preview",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 40,
+          "height": 40
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false
+    },
+    {
+      "file": "TOMEGA.SPR",
+      "bytes": 401408,
+      "sha256": "f97cfbfda80856b741cbd7019ab042d2f4e99d4722439ee5381175becba90ac2",
+      "purpose": "scene_image_atlas",
+      "status": "no_text_in_preview",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 448,
+          "height": 448
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false
+    },
+    {
+      "file": "STTL1.SPR",
+      "bytes": 442368,
+      "sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20",
+      "purpose": "six_chapter_banners",
+      "status": "confirmed_untranslated",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "chapter-1",
+          "offset": 55296,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第一章",
+          "title_zh": "薩拉班德浮城的夢魘",
+          "translation_status": "reviewed_draft_not_rendered"
+        },
+        {
+          "id": "chapter-2",
+          "offset": 110592,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第二章",
+          "title_zh": "橫貫大陸鐵路",
+          "translation_status": "reviewed_draft_not_rendered"
+        },
+        {
+          "id": "chapter-3",
+          "offset": 165888,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第三章",
+          "title_zh": "目標：艾爾貝瑟姆守護神像",
+          "translation_status": "reviewed_draft_not_rendered"
+        },
+        {
+          "id": "chapter-4",
+          "offset": 221184,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第四章",
+          "title_zh": "阿斯皮尼亞共和國的叛亂",
+          "translation_status": "reviewed_draft_not_rendered"
+        },
+        {
+          "id": "chapter-5",
+          "offset": 276480,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第五章",
+          "title_zh": "瞭望塔遺跡",
+          "translation_status": "reviewed_draft_not_rendered"
+        },
+        {
+          "id": "chapter-6",
+          "offset": 331776,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第六章",
+          "title_zh": "阿斯皮亞巨神",
+          "translation_status": "reviewed_draft_not_rendered"
+        },
+        {
+          "id": "blank-banner",
+          "offset": 387072,
+          "width": 288,
+          "height": 96
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false,
+      "unresolved_prefix_bytes": 55296
+    }
+  ],
+  "limitations": [
+    "Unresolved STTL1 prefix; preview regions are confirmed by local visual inspection only.",
+    "No image writes, new patch, game runtime or save/trilogy validation in this audit.",
+    "Titles are reviewed drafts; pixel layout, engine use and width remain pending."
+  ]
+}
