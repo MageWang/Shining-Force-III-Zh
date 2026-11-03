@@ -1,16 +1,18 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "date": "2026-11-03",
   "status": "internal three-bank prototype; selected runtime samples verified; no formal release",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-  "target_sha256": "62eaac43201ae4b8ed3f721dae1f053a3e503ac33474c67eb9844f0f98b41d76",
+  "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
   "translation_json_canonical_sha256": {
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
     "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
     "translations/scenario3/flagship.json": "56a948818fb848dc6e9d570e27097e476436f73d834ad618bc8dc31c69b827ff",
+    "translations/scenario3/battle_common.json": "a44bce6eb686c94858c2102131b3be786b020ef1bfe122760d411f5c14242ba1",
+    "data/scenario3-bindings.json": "ba14d87287ffca52367d17cc9fccd8225cb76da29a9603b53adaa4fedb95449a",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "d95eb68de9a1d01113fe29b7a18f762e7985fb88db37a450e1513b6948f89062"
+    "data/scenario3-terminology.json": "c0d644f4a5ad9c82cdf23d8a71ffd85e29b9b429215e1fc714de8dbad5161685"
   },
   "image_created": true,
   "release_created": false,
@@ -686,8 +688,8 @@
     {
       "bank": "X5BTL399.BIN",
       "source_bytes": 38248,
-      "bytes": 48348,
-      "translated_positions": 212,
+      "bytes": 52796,
+      "translated_positions": 342,
       "translated_ids": [
         "00:00",
         "00:01",
@@ -900,9 +902,139 @@
         "00:FC",
         "00:FD",
         "00:FE",
-        "00:FF"
+        "00:FF",
+        "09:00",
+        "09:01",
+        "09:02",
+        "09:03",
+        "09:04",
+        "09:05",
+        "09:06",
+        "09:07",
+        "09:08",
+        "09:09",
+        "09:0A",
+        "09:0B",
+        "09:0C",
+        "09:0D",
+        "09:0E",
+        "09:0F",
+        "09:10",
+        "09:11",
+        "09:12",
+        "09:13",
+        "09:14",
+        "09:15",
+        "09:16",
+        "09:17",
+        "09:18",
+        "09:19",
+        "09:1A",
+        "09:1B",
+        "09:1C",
+        "09:1D",
+        "09:1E",
+        "09:1F",
+        "09:20",
+        "09:21",
+        "09:22",
+        "09:23",
+        "09:24",
+        "09:25",
+        "09:26",
+        "09:27",
+        "09:28",
+        "09:29",
+        "09:2A",
+        "09:2B",
+        "09:2C",
+        "09:2D",
+        "09:2E",
+        "09:2F",
+        "09:30",
+        "09:31",
+        "09:32",
+        "09:33",
+        "09:34",
+        "09:35",
+        "09:36",
+        "09:37",
+        "09:38",
+        "09:39",
+        "09:3A",
+        "09:3B",
+        "09:3C",
+        "09:3D",
+        "09:3E",
+        "09:3F",
+        "09:40",
+        "09:41",
+        "09:42",
+        "09:43",
+        "09:45",
+        "09:46",
+        "09:47",
+        "09:49",
+        "09:4A",
+        "09:4B",
+        "09:4C",
+        "09:4D",
+        "09:4E",
+        "09:4F",
+        "09:50",
+        "09:51",
+        "09:52",
+        "09:53",
+        "09:54",
+        "09:55",
+        "09:56",
+        "09:57",
+        "09:58",
+        "09:59",
+        "09:5A",
+        "09:5B",
+        "09:5C",
+        "09:5D",
+        "09:5E",
+        "09:5F",
+        "09:60",
+        "09:61",
+        "09:62",
+        "09:63",
+        "09:64",
+        "09:65",
+        "09:66",
+        "09:67",
+        "09:68",
+        "09:69",
+        "09:6A",
+        "09:6B",
+        "09:6C",
+        "09:6D",
+        "09:6E",
+        "09:6F",
+        "09:70",
+        "09:71",
+        "09:72",
+        "09:73",
+        "09:74",
+        "09:75",
+        "09:76",
+        "09:77",
+        "09:78",
+        "09:79",
+        "09:7A",
+        "09:7B",
+        "09:7C",
+        "09:7D",
+        "09:7E",
+        "09:7F",
+        "09:80",
+        "09:81",
+        "09:82",
+        "09:85"
       ],
-      "cjk_glyphs": 283,
+      "cjk_glyphs": 461,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -913,12 +1045,12 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 144
+      "max_record": 140
     }
   ],
   "integrity": {
     "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-    "target_sha256": "62eaac43201ae4b8ed3f721dae1f053a3e503ac33474c67eb9844f0f98b41d76",
+    "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
     "file_count": 1184,
     "changed_files": [
       "X5BTL399.BIN",
@@ -926,18 +1058,19 @@
       "X5HNSNOP.BIN"
     ],
     "unchanged_files": 1181,
-    "changed_sector_count": 86,
+    "changed_sector_count": 88,
     "edc_ecc_verified_for_all_changed_sectors": true,
     "boot_sectors_preserved": true,
     "name_pages_and_original_fonts_preserved": true,
     "source_unchanged": true,
     "audio_unchanged": true,
-    "only_selected_x5_banks_changed": true
+    "only_selected_x5_banks_changed": true,
+    "DREAM_and_HNSNOP_identical_to_v2": true
   },
   "runtime": {
     "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
     "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
-    "final_cue_fresh_boot_frames": 20400,
+    "final_cue_fresh_boot_frames": 56400,
     "fresh_boot_bank_trace": [
       {
         "frame": 1200,
@@ -946,112 +1079,97 @@
       {
         "frame": 19200,
         "file": "X5HNSNOP.BIN"
-      }
-    ],
-    "continuation_state_origin": "same final image at fresh-boot frame 20400",
-    "continuation_status": "completed: selected flagship dialogue visually verified; first battle started; Chinese standby command visually verified",
-    "visually_checked_samples": [
-      {
-        "private_directory": "build/scenario3-native-v2/opening-check",
-        "frame": 18000,
-        "capture_sha256": "aef1670e88fdde82ca7dbb7dbcef05fb1e45cd0c1212e0e80b8caeca7660ca1d",
-        "observation": "Previously untranslated DREAM farewell now Chinese; Julian name preserved"
       },
       {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 1000,
-        "capture_sha256": "67556246ac0628790e92be0dc69951b36dfeefa0bcf4e9f102f1b9ba0f4a390d",
-        "observation": "Chinese captain heading and Medion name in opening flagship dialogue"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 4000,
-        "capture_sha256": "f1a46e36363896a2ed64e793afacc6a5f8c0104f99630059db15dc9386d95ea4",
-        "observation": "Donhort coloured dynamic heading and Chinese body"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 10000,
-        "capture_sha256": "48cc3d4dfb6562c0b144ffc63c7199d3ae2d484b7acf04902835ce96de904b4a",
-        "observation": "Kate dialogue with inline Donhort name"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 15000,
-        "capture_sha256": "667a9484341bdd5d1ec107752516524104e561f7f347b8498dfc3d3f13d392ec",
-        "observation": "Multi-page flagship discussion, selected Chinese page"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 20000,
-        "capture_sha256": "8e88c632f246e9bbd557a4f48123ae71bf7798714e0e1766a7da00fad7091828",
-        "observation": "Gracia childhood dialogue after original source page break"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 27000,
-        "capture_sha256": "3bd2fef669470445febc8b3f273343656793307e4538de479bf080dca9eed990",
-        "observation": "Danger warning before flagship ambush"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 33000,
-        "capture_sha256": "df4269cdb168b2a43408813018fa9226960a31c436a9f0d19126ee477526a8cd",
-        "observation": "Masked monk dialogue before first battle"
-      },
-      {
-        "private_directory": "build/scenario3-native-v2/flagship-check",
-        "frame": 35999,
-        "capture_sha256": "32b8d7604157621aa9747a99789248ab8ba1fa02e5fdc61981b67bbdba148ef8",
-        "observation": "First battle reached; selected standby command appears in Chinese; no victory test"
-      }
-    ],
-    "complete_ui_verified": false,
-    "complete_opening_branches_verified": false,
-    "first_battle_complete_localization_verified": false,
-    "first_battle_victory_or_aftermath_verified": false,
-    "full_scenario_verified": false,
-    "normal_save_and_trilogy_inheritance_verified": false,
-    "existing_user_saves_used_or_modified": false,
-    "continuation_frames": 36000,
-    "continuation_bank_trace": [
-      {
-        "frame": 300,
-        "file": "X5HNSNOP.BIN"
-      },
-      {
-        "frame": 35400,
+        "frame": 55800,
         "file": "X5BTL399.BIN"
       }
     ],
+    "same_image_battle_message_continuation_frames": 400,
+    "visually_checked_samples": [
+      {
+        "private_directory": "build/scenario3-native-v3/fresh-check",
+        "frame": 18000,
+        "capture_sha256": "aef1670e88fdde82ca7dbb7dbcef05fb1e45cd0c1212e0e80b8caeca7660ca1d",
+        "observation": "DREAM farewell with original Julian dynamic name"
+      },
+      {
+        "private_directory": "build/scenario3-native-v3/fresh-check",
+        "frame": 56399,
+        "capture_sha256": "32b8d7604157621aa9747a99789248ab8ba1fa02e5fdc61981b67bbdba148ef8",
+        "observation": "First battle standby menu"
+      },
+      {
+        "private_directory": "build/scenario3-native-v3/message-check",
+        "frame": 100,
+        "capture_sha256": "dc9ef1e51bfc831323e4f841d66d10aa69e77d585d908c63ab14b1dbf25d6b4e",
+        "observation": "Attack command selected"
+      },
+      {
+        "private_directory": "build/scenario3-native-v3/message-check",
+        "frame": 200,
+        "capture_sha256": "963b96419f3b0a9c51c3e33385bd87a6eac039cedd9887792f3a5e2feaf2b8f3",
+        "observation": "Newly installed BTL399 no-target message in Chinese"
+      },
+      {
+        "private_directory": "build/scenario3-native-v3/message-check",
+        "frame": 399,
+        "capture_sha256": "e59424267814d3d84ec235b24141e1fbddf5d6e9bda77afa5544fc4b91756950",
+        "observation": "No-target message remains visible without another confirmation"
+      },
+      {
+        "private_directory": "build/scenario3-native-v3/fresh-check",
+        "frame": 21600,
+        "capture_sha256": "9737cd9c53f46e472ed759bbe8430289ed3c5cf24836a6d874ddabf80a0d731c",
+        "observation": "Kate heading and Medion dynamic name in Chinese flagship dialogue"
+      },
+      {
+        "private_directory": "build/scenario3-native-v3/fresh-check",
+        "frame": 40800,
+        "capture_sha256": "0481b5e8b10b5af05459263be3371168f809fc5d29a75b26ba82e4f243e61976",
+        "observation": "Four-line Gracia childhood/training dialogue"
+      }
+    ],
     "first_battle_start_verified": true,
-    "selected_first_battle_command_verified": "standby"
+    "selected_first_battle_command_verified": [
+      "standby",
+      "attack"
+    ],
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "complete_ui_verified": false,
+    "complete_opening_branches_verified": false,
+    "all_battle_common_messages_verified": false,
+    "first_battle_victory_or_aftermath_verified": false,
+    "full_scenario_verified": false,
+    "normal_save_and_trilogy_inheritance_verified": false,
+    "existing_user_saves_used_or_modified": false
   },
   "tests": {
-    "suite": "python -m unittest discover -s tests -v",
-    "passed": 31,
+    "suite": "python -m unittest discover -s tests -q",
+    "passed": 40,
     "scenario1_R3_verify": "passed"
   },
   "engine_modified": false,
   "end_or_graphics_modified": false,
   "name_page_modified": false,
   "limits": [
-    "Only DREAM, HNSNOP and BTL399 are installed in this image; other 72 banks have capacity/roundtrip reports only.",
-    "BTL399 contains only the selected 212 UI positions; its remaining battle messages await translation.",
-    "English editable player names remain preserved.",
-    "History branches, name editing, all UI layouts, battle completion/aftermath and save inheritance remain pending.",
-    "Screenshots, original words and images remain private and ignored."
+    "Only DREAM, HNSNOP and BTL399 are installed; the other 72 banks have capacity/roundtrip reports only.",
+    "BTL399 has 212 selected page-zero UI positions plus 130 reviewed battle/interface positions. Later strategy and ruins text remain outside this batch.",
+    "Source editable names remain preserved. Dynamic item, spell and skill names are not fully localized.",
+    "Only selected runtime samples were checked; battle victory/aftermath, all message triggers, branches and save inheritance remain unverified.",
+    "Screenshots, images and original script remain private and ignored."
   ],
   "clean_public_export": {
-    "indexed_public_file_count": 116,
-    "public_tree_issues": 0,
-    "all_three_banks_rebuilt_identically": true,
-    "bank_sha256": {
+    "indexed_public_files": 124,
+    "current_three_banks_identical": true,
+    "bank_hashes": {
       "X5DREAM.BIN": "426678f7a1333ad47d5b1e7bcb47469771b62c8392d7f8f07522199fab18f73d",
       "X5HNSNOP.BIN": "c5fabc37bf57e9a2c0fd0a5ae670291ab6cac7b64e52d9c126a9518733b44752",
-      "X5BTL399.BIN": "878c7af2432952f1350b5a2e4a93e8242de13c7fb41b7fadebe3a4b4fbb8b148"
+      "X5BTL399.BIN": "cfd9874a9dbc6bdebeed424dc5aa76f52cb011b6b5da57f34072e478d050d234"
     },
-    "source_context_or_research_tools_required_to_compile": false,
-    "workspace_tests_passed": 31
+    "compact_binding_rules_identical_to_previous_export": true,
+    "same_code_tests_passed_in_previous_clean_export": 40,
+    "previous_four_stem_build_verified_identical": true,
+    "public_tree_issues": 0
   }
 }

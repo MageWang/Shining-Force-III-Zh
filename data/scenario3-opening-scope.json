@@ -131,8 +131,8 @@
     "visual_scope": "Flagship deck opening dialogue and first battle start. No battle completion or post-battle route verified."
   },
   "latest_three_bank_validation": {
-    "target_sha256": "62eaac43201ae4b8ed3f721dae1f053a3e503ac33474c67eb9844f0f98b41d76",
-    "fresh_boot_frames": 20400,
+    "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
+    "fresh_boot_frames": 56400,
     "fresh_boot_trace": [
       {
         "frame": 1200,
@@ -141,19 +141,13 @@
       {
         "frame": 19200,
         "file": "X5HNSNOP.BIN"
-      }
-    ],
-    "continuation_frames": 36000,
-    "continuation_trace": [
-      {
-        "frame": 300,
-        "file": "X5HNSNOP.BIN"
       },
       {
-        "frame": 35400,
+        "frame": 55800,
         "file": "X5BTL399.BIN"
       }
     ],
+    "battle_message_continuation_frames": 400,
     "evidence": "data/scenario3-prototype-validation.json"
   }
 }

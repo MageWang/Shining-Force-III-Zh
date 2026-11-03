@@ -1,0 +1,37 @@
+[
+  {
+    "set": "battle_common",
+    "key": "f9e6699d99b38970",
+    "locations": [
+      "X5BTL399.BIN:09:2D"
+    ]
+  },
+  {
+    "set": "battle_common",
+    "key": "e6b21968765f6637",
+    "locations": [
+      "X5BTL399.BIN:09:69"
+    ]
+  },
+  {
+    "set": "battle_common",
+    "key": "d6cfa344c9417a63",
+    "locations": [
+      "X5BTL399.BIN:09:6A"
+    ]
+  },
+  {
+    "set": "battle_common",
+    "key": "98ce89430d97e3ad",
+    "locations": [
+      "X5BTL399.BIN:09:6F"
+    ]
+  },
+  {
+    "set": "battle_common",
+    "key": "ec414159877e8832",
+    "locations": [
+      "X5BTL399.BIN:09:79"
+    ]
+  }
+]

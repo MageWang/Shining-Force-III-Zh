@@ -35,6 +35,19 @@ def load_rules(disc, stems):
     files = {r['name']: r for r in disc.files}
     decoded = {}
     page0, sites, seen = {}, {}, set()
+    selected = {}
+
+    def source_at(location):
+        match = re.fullmatch(r'(X5[A-Z0-9_]+\.BIN):([0-9A-F]{2}:[0-9A-F]{2})', location)
+        if not match:
+            raise ValueError('Invalid translation location')
+        name, identity = match.groups()
+        if name not in decoded:
+            rec = files[name]
+            decoded[name] = {r['id']: r for r in read_words(disc.read(rec['lba'], rec['size']))}
+        source = decoded[name][identity]
+        return name, identity, source, b'\0' + bytes(source['words'])
+
     for stem in stems:
         if re.fullmatch(r'[a-z0-9_]+', stem) is None:
             raise ValueError('Invalid translation stem')
@@ -42,15 +55,9 @@ def load_rules(disc, stems):
         for row in rows:
             if set(row) != {'key', 'location', 'zh'}:
                 raise ValueError('Unexpected translation fields')
-            match = re.fullmatch(r'(X5[A-Z0-9_]+\.BIN):([0-9A-F]{2}:[0-9A-F]{2})', row['location'])
-            if not match or row['key'] in seen:
-                raise ValueError('Invalid location or duplicate translation key')
-            name, identity = match.groups()
-            if name not in decoded:
-                rec = files[name]
-                decoded[name] = {r['id']: r for r in read_words(disc.read(rec['lba'], rec['size']))}
-            source = decoded[name][identity]
-            raw = b'\0' + bytes(source['words'])
+            if row['key'] in seen:
+                raise ValueError('Duplicate translation key')
+            name, identity, source, raw = source_at(row['location'])
             if hashlib.sha256(raw).hexdigest()[:16] != row['key']:
                 raise ValueError('Translation location/key mismatch')
             validate_text(raw, row['zh'])
@@ -63,6 +70,32 @@ def load_rules(disc, stems):
             else:
                 sites[(name, identity)] = row['zh']
             seen.add(row['key'])
+            selected[row['key']] = row['zh']
+    # Additional uses of a key are explicit, and only active with their set.
+    # Identical strings elsewhere on the disc are not translated implicitly.
+    path = ROOT / 'data/scenario3-bindings.json'
+    bindings = json.loads(path.read_text(encoding='utf-8')) if path.exists() else []
+    for binding in bindings:
+        if set(binding) != {'set', 'key', 'locations'}:
+            raise ValueError('Unexpected binding fields')
+        if binding['set'] not in stems:
+            continue
+        text = selected.get(binding['key'])
+        if text is None:
+            raise ValueError('Binding requires a selected translation key')
+        locations = binding['locations']
+        if not isinstance(locations, list) or not locations or len(set(locations)) != len(locations):
+            raise ValueError('Binding locations must be nonempty and unique')
+        for location in locations:
+            name, identity, source, raw = source_at(location)
+            if source['page'] == 1:
+                raise ValueError('Name-page binding is outside this prototype')
+            if hashlib.sha256(raw).hexdigest()[:16] != binding['key']:
+                raise ValueError('Binding location/key mismatch')
+            validate_text(raw, text)
+            if sites.get((name, identity), text) != text:
+                raise ValueError('Conflicting location binding')
+            sites[(name, identity)] = text
     return page0, sites
 
 

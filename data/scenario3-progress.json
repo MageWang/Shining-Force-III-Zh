@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "source inventory plus reviewed translations and selected single-bank runtime samples",
+  "status": "source inventory, reviewed translations and selected three-bank runtime samples",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -33,20 +33,22 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 4,
-    "unique_translation_keys": 391,
+    "files": 5,
+    "unique_translation_keys": 516,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 391,
+    "keys_matching_source_strings": 516,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 17294,
+    "matched_source_positions_across_all_banks": 19672,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 4.859,
+    "raw_key_data_coverage_percent": 6.412,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
-    "reviewed_flagship_source_positions": 103
+    "reviewed_flagship_source_positions": 103,
+    "battle_common_new_keys": 125,
+    "reviewed_battle_common_positions": 130
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -59,12 +61,13 @@
     "scenario3": "opening, early flagship dialogue and first-battle bank integration; most story and complete battle localization pending"
   },
   "runtime": {
-    "status": "selected DREAM farewell, flagship discussion and first battle standby command visually verified; all three compiled banks matched in RAM",
+    "status": "new image freshly booted through all three banks; Chinese no-target battle message and selected command labels visually verified",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
     "first_battle_start_verified": true,
-    "first_battle_complete_or_aftermath_verified": false
+    "first_battle_complete_or_aftermath_verified": false,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50"
   },
   "integration": {
     "installed_banks": 3,
@@ -73,9 +76,9 @@
       "X5HNSNOP.BIN",
       "X5BTL399.BIN"
     ],
-    "translated_positions_in_installed_banks": 840,
+    "translated_positions_in_installed_banks": 970,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 16104,
+    "capacity_report_translated_positions": 16234,
     "formal_release": false
   }
 }

@@ -91,6 +91,11 @@
       "english": "Bulzome Sect",
       "approved_zh_tw": "布爾佐姆教團",
       "status": "project-consistency"
+    },
+    {
+      "english": "Mishaela",
+      "approved_zh_tw": "米莎艾拉",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"
