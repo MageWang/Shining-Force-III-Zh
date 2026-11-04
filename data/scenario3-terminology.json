@@ -236,6 +236,122 @@
       "english": "Destonia Castle",
       "approved_zh_tw": "德斯托尼亞城堡",
       "status": "provisional"
+    },
+    {
+      "english": "Maya",
+      "approved_zh_tw": "瑪雅村",
+      "status": "provisional"
+    },
+    {
+      "english": "Aural",
+      "approved_zh_tw": "奧拉爾",
+      "status": "provisional"
+    },
+    {
+      "english": "Ark Hill",
+      "approved_zh_tw": "方舟之丘",
+      "status": "provisional"
+    },
+    {
+      "english": "Oracle",
+      "approved_zh_tw": "神諭者",
+      "status": "provisional"
+    },
+    {
+      "english": "Legendary Expedition",
+      "approved_zh_tw": "傳說遠征",
+      "status": "provisional"
+    },
+    {
+      "english": "Oneanera",
+      "approved_zh_tw": "歐妮安娜",
+      "status": "provisional"
+    },
+    {
+      "english": "Bishop",
+      "approved_zh_tw": "主教",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Pawn",
+      "approved_zh_tw": "兵卒",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Rook",
+      "approved_zh_tw": "城車",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "King",
+      "approved_zh_tw": "國王",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Queen",
+      "approved_zh_tw": "皇后",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Yagyuu Shinkage",
+      "approved_zh_tw": "柳生新陰流",
+      "status": "provisional"
+    },
+    {
+      "english": "Sekishusai",
+      "approved_zh_tw": "石舟齋",
+      "status": "provisional"
+    },
+    {
+      "english": "Muneyoshi",
+      "approved_zh_tw": "宗義",
+      "status": "provisional"
+    },
+    {
+      "english": "Hyogo",
+      "approved_zh_tw": "兵庫",
+      "status": "provisional"
+    },
+    {
+      "english": "Holy River",
+      "approved_zh_tw": "聖河",
+      "status": "provisional"
+    },
+    {
+      "english": "Spirit",
+      "approved_zh_tw": "靈",
+      "status": "provisional",
+      "notes": "特有力量暫譯「靈」，與一般spirit／spirits的鬥志或靈體依上下文區分。"
+    },
+    {
+      "english": "Thousand Year War",
+      "approved_zh_tw": "千年戰爭",
+      "status": "provisional"
+    },
+    {
+      "english": "Dormant",
+      "approved_zh_tw": "多爾曼特",
+      "status": "provisional"
+    },
+    {
+      "english": "Juggernaut",
+      "approved_zh_tw": "賈格納特",
+      "status": "provisional"
+    },
+    {
+      "english": "Kudan",
+      "approved_zh_tw": "庫丹",
+      "status": "provisional"
+    },
+    {
+      "english": "Navigator",
+      "approved_zh_tw": "領航員",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

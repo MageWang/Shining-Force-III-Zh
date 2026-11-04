@@ -401,5 +401,1916 @@
     "locations": [
       "X5HOW_J.BIN:09:8F"
     ]
+  },
+  {
+    "set": "battle_route",
+    "key": "e1466be3bb733092",
+    "locations": [
+      "X5BTL311.BIN:09:B8"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "ace81869e283391d",
+    "locations": [
+      "X5BTL311.BIN:09:B9",
+      "X5BTL313.BIN:0A:27"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "6e65964ffb2e0b98",
+    "locations": [
+      "X5BTL311.BIN:09:BC",
+      "X5BTL313.BIN:0A:29"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "524f87851b19d245",
+    "locations": [
+      "X5BTL311.BIN:09:BD",
+      "X5BTL313.BIN:0A:2A"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "9715331424734464",
+    "locations": [
+      "X5BTL311.BIN:09:BE",
+      "X5BTL313.BIN:0A:2C"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "050790aacd6df554",
+    "locations": [
+      "X5BTL311.BIN:09:C2"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "43beaab60042e74f",
+    "locations": [
+      "X5BTL311.BIN:09:D2"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "71ce7ded7b267756",
+    "locations": [
+      "X5BTL311.BIN:09:D3"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "a9be5586ee413ce3",
+    "locations": [
+      "X5BTL311.BIN:09:DB"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "89f0e3f941f87e24",
+    "locations": [
+      "X5BTL311.BIN:09:E8"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "49721dcc57b3675f",
+    "locations": [
+      "X5BTL311.BIN:0A:09",
+      "X5BTL313.BIN:09:CD"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "1a41da26f69c1fa0",
+    "locations": [
+      "X5BTL313.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "5c06ab565470d30c",
+    "locations": [
+      "X5BTL313.BIN:0A:24"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "25fc9c952cb4fd25",
+    "locations": [
+      "X5BTL313.BIN:0A:25"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "9b6fc3e5bca0df7a",
+    "locations": [
+      "X5BTL313.BIN:0A:26"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "8d4c86a2e7be227a",
+    "locations": [
+      "X5BTL313.BIN:0A:2B"
+    ]
+  },
+  {
+    "set": "battle_route",
+    "key": "e69697cd4da3aea8",
+    "locations": [
+      "X5BTL313.BIN:0A:2D"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "126ccd652357489f",
+    "locations": [
+      "X5FUT_CJ.BIN:09:78",
+      "X5FUT_CJ.BIN:09:A8"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5FUT_CJ.BIN:09:79",
+      "X5FUT_CJ.BIN:09:7B"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5FUT_CJ.BIN:09:7A",
+      "X5FUT_CJ.BIN:09:AA"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5FUT_CJ.BIN:09:7C",
+      "X5FUT_CJ.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5FUT_CJ.BIN:09:7D",
+      "X5FUT_CJ.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "13fdfc24ecb1f20c",
+    "locations": [
+      "X5FUT_CJ.BIN:09:7E"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "4098f823a27a6bf8",
+    "locations": [
+      "X5FUT_CJ.BIN:09:7F"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "6c6170a0da3d17be",
+    "locations": [
+      "X5FUT_CJ.BIN:09:8F",
+      "X5FUT_CJ.BIN:09:93"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "967221901b393589",
+    "locations": [
+      "X5FUT_CJ.BIN:09:A3"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "5bea894eaa9d3564",
+    "locations": [
+      "X5FUT_CJ.BIN:09:A7"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "37d950080afca7d7",
+    "locations": [
+      "X5FUT_CJ.BIN:09:A9",
+      "X5FUT_CJ.BIN:09:AB"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "3e6a7a07d2a87c16",
+    "locations": [
+      "X5FUT_CJ.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "fbbbeb6922dce7bf",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "ae07861896f55681",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B1"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "43c95931a3bc221c",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B2"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "1ec59368c8d58217",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B3"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "fb1e3906414bac73",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B4"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "f542f4f7393f10a8",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B5"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "e7bd8880aaf43611",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B6"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "979c42babb076b27",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B7"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "9305055318fe9137",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B8"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "92f7724c26acad06",
+    "locations": [
+      "X5FUT_CJ.BIN:09:B9"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "7b36073ca6e0a665",
+    "locations": [
+      "X5FUT_CJ.BIN:09:BA"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "e6ac300acd32f76a",
+    "locations": [
+      "X5FUT_CJ.BIN:09:BB",
+      "X5FUT_CJ.BIN:09:C1"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "bc80dee1d2c9fe80",
+    "locations": [
+      "X5FUT_CJ.BIN:09:BC"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "145e53beb6b5d185",
+    "locations": [
+      "X5FUT_CJ.BIN:09:BD"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "edba9d73662644e0",
+    "locations": [
+      "X5FUT_CJ.BIN:09:BE"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "a2dad3526ba996b6",
+    "locations": [
+      "X5FUT_CJ.BIN:09:BF"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "8356991285143fdb",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C0"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "bbea796d551d7361",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C2"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "6a2bed190f6511b6",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C3"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "63cafe134777b50b",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C4"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "aa5906e996c679ab",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C5"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "f020bc98a52dad26",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C6"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "d3447f91f8a377fc",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C7"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "adfb9fe2088a238a",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C8"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "9c4f4e7db69daab1",
+    "locations": [
+      "X5FUT_CJ.BIN:09:C9"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "362752e42f63e5f1",
+    "locations": [
+      "X5FUT_CJ.BIN:09:CA"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "66b6a946c99663cd",
+    "locations": [
+      "X5FUT_CJ.BIN:09:CB"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "d5a8838c90a4b2bb",
+    "locations": [
+      "X5BEER.BIN:09:98"
+    ]
+  },
+  {
+    "set": "fortress_villages",
+    "key": "4b470462d8af24d9",
+    "locations": [
+      "X5BEER.BIN:09:99"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c09b5e2b5c2818dd",
+    "locations": [
+      "X5BEERIN.BIN:09:83",
+      "X5BEERIN.BIN:0A:1C",
+      "X5BEER_C.BIN:09:6F",
+      "X5OHRAL.BIN:0A:01",
+      "X5OHRAL.BIN:0A:31"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "126ccd652357489f",
+    "locations": [
+      "X5BEERIN.BIN:09:84",
+      "X5BEERIN.BIN:09:B9",
+      "X5BEERIN.BIN:0A:1D",
+      "X5BEER_J.BIN:09:76",
+      "X5BEER_C.BIN:09:70",
+      "X5OHRAL.BIN:09:9E",
+      "X5OHRAL.BIN:0A:02",
+      "X5OHRAL.BIN:0A:32",
+      "X5OHRA_J.BIN:09:7A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5BEERIN.BIN:09:86",
+      "X5BEERIN.BIN:09:BB",
+      "X5BEERIN.BIN:0A:1F",
+      "X5BEER_J.BIN:09:78",
+      "X5BEER_C.BIN:09:72",
+      "X5OHRAL.BIN:09:A0",
+      "X5OHRAL.BIN:0A:04",
+      "X5OHRAL.BIN:0A:34",
+      "X5OHRA_J.BIN:09:7C"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5BEERIN.BIN:09:87",
+      "X5BEERIN.BIN:09:BA",
+      "X5BEERIN.BIN:09:BC",
+      "X5BEERIN.BIN:0A:1E",
+      "X5BEERIN.BIN:0A:20",
+      "X5BEER_C.BIN:09:71",
+      "X5BEER_C.BIN:09:73",
+      "X5OHRAL.BIN:09:9F",
+      "X5OHRAL.BIN:09:A1",
+      "X5OHRAL.BIN:0A:03",
+      "X5OHRAL.BIN:0A:05",
+      "X5OHRAL.BIN:0A:35"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5BEERIN.BIN:09:88",
+      "X5BEERIN.BIN:09:BD",
+      "X5BEERIN.BIN:0A:21",
+      "X5BEER_J.BIN:09:7A",
+      "X5BEER_C.BIN:09:74",
+      "X5OHRAL.BIN:09:A2",
+      "X5OHRAL.BIN:0A:06",
+      "X5OHRAL.BIN:0A:36",
+      "X5OHRA_J.BIN:09:7E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5BEERIN.BIN:09:89",
+      "X5BEERIN.BIN:09:BE",
+      "X5BEERIN.BIN:0A:22",
+      "X5BEER_J.BIN:09:7B",
+      "X5BEER_C.BIN:09:75",
+      "X5OHRAL.BIN:09:A3",
+      "X5OHRAL.BIN:0A:07",
+      "X5OHRAL.BIN:0A:37",
+      "X5OHRA_J.BIN:09:7F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "13fdfc24ecb1f20c",
+    "locations": [
+      "X5BEERIN.BIN:09:8A",
+      "X5BEERIN.BIN:09:BF",
+      "X5BEERIN.BIN:0A:23",
+      "X5BEER_C.BIN:09:76",
+      "X5OHRAL.BIN:09:A4",
+      "X5OHRAL.BIN:0A:08"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "4098f823a27a6bf8",
+    "locations": [
+      "X5BEERIN.BIN:09:8B",
+      "X5BEERIN.BIN:09:C0",
+      "X5BEERIN.BIN:0A:24",
+      "X5BEER_C.BIN:09:77",
+      "X5OHRAL.BIN:09:A5",
+      "X5OHRAL.BIN:0A:09",
+      "X5OHRAL.BIN:0A:39"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "3856a03aaaa519d5",
+    "locations": [
+      "X5BEERIN.BIN:09:B1",
+      "X5OHRAL.BIN:0A:54",
+      "X5OHRAL.BIN:0A:60"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fc046b28f635e8e4",
+    "locations": [
+      "X5BEERIN.BIN:09:B3",
+      "X5BEER_C.BIN:09:6E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "eb6d6e7a07254a33",
+    "locations": [
+      "X5BEERIN.BIN:09:C1",
+      "X5OHRAL.BIN:09:A6"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "201ee0a25792c5da",
+    "locations": [
+      "X5BEERIN.BIN:09:C2",
+      "X5OHRAL.BIN:09:A7"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "65571916d4bc07ed",
+    "locations": [
+      "X5BEERIN.BIN:09:C3",
+      "X5BEERIN.BIN:09:F0",
+      "X5OHRAL.BIN:09:A8",
+      "X5OHRAL.BIN:09:D5"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "01a8c53a633bcb6f",
+    "locations": [
+      "X5BEERIN.BIN:09:C4",
+      "X5OHRAL.BIN:09:A9"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c5e1ac915b70de36",
+    "locations": [
+      "X5BEERIN.BIN:09:C5",
+      "X5OHRAL.BIN:09:AA"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "342144a8f80e550e",
+    "locations": [
+      "X5BEERIN.BIN:09:C6",
+      "X5OHRAL.BIN:09:AB"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7e7a30c87ea93dde",
+    "locations": [
+      "X5BEERIN.BIN:09:C7",
+      "X5OHRAL.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "9d45a0dcc56cad73",
+    "locations": [
+      "X5BEERIN.BIN:09:C8",
+      "X5OHRAL.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e985bd61c36b0e0b",
+    "locations": [
+      "X5BEERIN.BIN:09:C9",
+      "X5OHRAL.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "57080f184f35cf89",
+    "locations": [
+      "X5BEERIN.BIN:09:CA",
+      "X5OHRAL.BIN:09:AF"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "6e3cb5479b197eda",
+    "locations": [
+      "X5BEERIN.BIN:09:CB",
+      "X5OHRAL.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "904eb6232b1314a8",
+    "locations": [
+      "X5BEERIN.BIN:09:CC",
+      "X5OHRAL.BIN:09:B1"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "622e1dc82752399b",
+    "locations": [
+      "X5BEERIN.BIN:09:CD",
+      "X5OHRAL.BIN:09:B2"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "63439c8b02932ac5",
+    "locations": [
+      "X5BEERIN.BIN:09:CE",
+      "X5OHRAL.BIN:09:B3"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "9c2f06c7a8ee56b4",
+    "locations": [
+      "X5BEERIN.BIN:09:CF",
+      "X5OHRAL.BIN:09:B4"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "92d2c1962e1103ed",
+    "locations": [
+      "X5BEERIN.BIN:09:D0",
+      "X5OHRAL.BIN:09:B5"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "66105ae1a38de892",
+    "locations": [
+      "X5BEERIN.BIN:09:EC",
+      "X5OHRAL.BIN:09:BC",
+      "X5OHRAL.BIN:09:D1"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e5a08ac58a70b861",
+    "locations": [
+      "X5BEERIN.BIN:09:EE",
+      "X5OHRAL.BIN:09:D3"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7747ae18f56e1dae",
+    "locations": [
+      "X5BEERIN.BIN:09:EF",
+      "X5OHRAL.BIN:09:D4"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "84a7c6ed3c930b31",
+    "locations": [
+      "X5BEERIN.BIN:09:F1",
+      "X5OHRAL.BIN:09:D6"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c1025732227dbeee",
+    "locations": [
+      "X5BEERIN.BIN:09:F2",
+      "X5OHRAL.BIN:09:D7"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ce654f5fee149bd1",
+    "locations": [
+      "X5BEERIN.BIN:09:F3",
+      "X5OHRAL.BIN:09:D8"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "398ae2adab408f63",
+    "locations": [
+      "X5BEERIN.BIN:09:F4",
+      "X5OHRAL.BIN:09:D9"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "3383778cd6512e42",
+    "locations": [
+      "X5BEERIN.BIN:09:F5",
+      "X5OHRAL.BIN:09:DA"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d16602b9d73e8d92",
+    "locations": [
+      "X5BEERIN.BIN:09:F6",
+      "X5OHRAL.BIN:09:DB"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ccb937c08b13c627",
+    "locations": [
+      "X5BEERIN.BIN:09:F7",
+      "X5OHRAL.BIN:09:DC"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "f0f1bb1f7ca4eb68",
+    "locations": [
+      "X5BEERIN.BIN:09:F8",
+      "X5OHRAL.BIN:09:DD"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "dc5d9f0af7395842",
+    "locations": [
+      "X5BEERIN.BIN:09:F9",
+      "X5OHRAL.BIN:09:DE"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e43f5812cd5f6de0",
+    "locations": [
+      "X5BEERIN.BIN:09:FA",
+      "X5OHRAL.BIN:09:DF"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "47af2be2c8c86cab",
+    "locations": [
+      "X5BEERIN.BIN:09:FB",
+      "X5OHRAL.BIN:09:E0"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "42aa12e7edabce6e",
+    "locations": [
+      "X5BEERIN.BIN:09:FC",
+      "X5OHRAL.BIN:09:E1"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "b8b16cdfbcf21114",
+    "locations": [
+      "X5BEERIN.BIN:09:FD",
+      "X5OHRAL.BIN:09:E2"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "29462c6b75bb0ccc",
+    "locations": [
+      "X5BEERIN.BIN:09:FE",
+      "X5OHRAL.BIN:09:E3"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "29792f2e9ca8af8c",
+    "locations": [
+      "X5BEERIN.BIN:09:FF",
+      "X5OHRAL.BIN:09:E4"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "4d1ffbe9c44b81d0",
+    "locations": [
+      "X5BEERIN.BIN:0A:00",
+      "X5OHRAL.BIN:09:E5"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "5bc20681ebbf76ba",
+    "locations": [
+      "X5BEERIN.BIN:0A:02",
+      "X5OHRAL.BIN:09:E7"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ee2061c5d75f8415",
+    "locations": [
+      "X5BEERIN.BIN:0A:03",
+      "X5OHRAL.BIN:09:E8"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "3c3907d51d1411ba",
+    "locations": [
+      "X5BEERIN.BIN:0A:04",
+      "X5OHRAL.BIN:09:E9"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "2e7966f8e10bba7a",
+    "locations": [
+      "X5BEERIN.BIN:0A:05",
+      "X5OHRAL.BIN:09:EA"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fd479added163bd4",
+    "locations": [
+      "X5BEERIN.BIN:0A:06",
+      "X5OHRAL.BIN:09:EB"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "436ec00750e2fe32",
+    "locations": [
+      "X5BEERIN.BIN:0A:07",
+      "X5OHRAL.BIN:09:EC"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7fe0e911f0addec9",
+    "locations": [
+      "X5BEERIN.BIN:0A:25",
+      "X5BEER_C.BIN:09:78",
+      "X5OHRAL.BIN:0A:0A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "b22acb6561b7b49b",
+    "locations": [
+      "X5BEERIN.BIN:0A:26",
+      "X5BEER_C.BIN:09:79",
+      "X5OHRAL.BIN:0A:0B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "b6278730ee27ab00",
+    "locations": [
+      "X5BEERIN.BIN:0A:27",
+      "X5BEER_C.BIN:09:7A",
+      "X5OHRAL.BIN:0A:0C"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "25e343247611441d",
+    "locations": [
+      "X5BEERIN.BIN:0A:28",
+      "X5BEER_C.BIN:09:7B",
+      "X5OHRAL.BIN:0A:0D"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fec7f6862ba9bc6c",
+    "locations": [
+      "X5BEERIN.BIN:0A:29",
+      "X5BEER_C.BIN:09:7C",
+      "X5OHRAL.BIN:0A:0E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d14b989d365d15a7",
+    "locations": [
+      "X5BEERIN.BIN:0A:2A",
+      "X5BEER_C.BIN:09:7D",
+      "X5OHRAL.BIN:0A:0F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "738efc6bdb2fc86d",
+    "locations": [
+      "X5BEERIN.BIN:0A:2B",
+      "X5BEER_C.BIN:09:7E",
+      "X5OHRAL.BIN:0A:10"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "513d31151f79273f",
+    "locations": [
+      "X5BEERIN.BIN:0A:2C",
+      "X5BEER_C.BIN:09:7F",
+      "X5OHRAL.BIN:0A:11"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e8e043f356fef153",
+    "locations": [
+      "X5BEERIN.BIN:0A:2D",
+      "X5BEER_C.BIN:09:80",
+      "X5OHRAL.BIN:0A:12"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "2993a5612fe3e483",
+    "locations": [
+      "X5BEERIN.BIN:0A:2E",
+      "X5BEER_C.BIN:09:81",
+      "X5OHRAL.BIN:0A:13"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "dc0e78810b6ad474",
+    "locations": [
+      "X5BEERIN.BIN:0A:2F",
+      "X5BEER_C.BIN:09:82",
+      "X5OHRAL.BIN:0A:14"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "6c6170a0da3d17be",
+    "locations": [
+      "X5BEERIN.BIN:0A:30",
+      "X5BEERIN.BIN:0A:34",
+      "X5BEERIN.BIN:0A:38",
+      "X5BEER_C.BIN:09:83",
+      "X5BEER_C.BIN:09:87",
+      "X5BEER_C.BIN:09:8B",
+      "X5OHRAL.BIN:0A:15",
+      "X5OHRAL.BIN:0A:19",
+      "X5OHRAL.BIN:0A:1D"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "dbd23970421e23c5",
+    "locations": [
+      "X5BEERIN.BIN:0A:31",
+      "X5BEER_C.BIN:09:84",
+      "X5OHRAL.BIN:0A:16"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "06b240ca68a3b9e0",
+    "locations": [
+      "X5BEERIN.BIN:0A:32",
+      "X5BEER_C.BIN:09:85",
+      "X5OHRAL.BIN:0A:17"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "8de6d8caf95ec753",
+    "locations": [
+      "X5BEERIN.BIN:0A:33",
+      "X5BEER_C.BIN:09:86",
+      "X5OHRAL.BIN:0A:18"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "49a77e3e99ddb19a",
+    "locations": [
+      "X5BEERIN.BIN:0A:35",
+      "X5BEER_C.BIN:09:88",
+      "X5OHRAL.BIN:0A:1A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d88bba8c4bb64a92",
+    "locations": [
+      "X5BEERIN.BIN:0A:36",
+      "X5BEER_C.BIN:09:89",
+      "X5OHRAL.BIN:0A:1B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "5c2b61496ecf8756",
+    "locations": [
+      "X5BEERIN.BIN:0A:37",
+      "X5BEER_C.BIN:09:8A",
+      "X5OHRAL.BIN:0A:1C"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ea0fc6c5e0ed4c8f",
+    "locations": [
+      "X5BEERIN.BIN:0A:39",
+      "X5BEER_C.BIN:09:8C",
+      "X5OHRAL.BIN:0A:1E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "820d27ad1232c896",
+    "locations": [
+      "X5BEERIN.BIN:0A:3A",
+      "X5BEER_C.BIN:09:8D",
+      "X5OHRAL.BIN:0A:1F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e9e1de8e3904cbbd",
+    "locations": [
+      "X5BEERIN.BIN:0A:3B",
+      "X5BEER_C.BIN:09:8E",
+      "X5OHRAL.BIN:0A:20"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "24debec85fa2514d",
+    "locations": [
+      "X5BEERIN.BIN:0A:3C",
+      "X5BEER_C.BIN:09:8F",
+      "X5OHRAL.BIN:0A:21"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "80ade0f04f29808f",
+    "locations": [
+      "X5BEERIN.BIN:0A:3D",
+      "X5BEER_C.BIN:09:90",
+      "X5OHRAL.BIN:0A:22"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d032072acb3a48a5",
+    "locations": [
+      "X5BEERIN.BIN:0A:3E",
+      "X5BEER_C.BIN:09:91",
+      "X5OHRAL.BIN:0A:23"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "845bab961380a49e",
+    "locations": [
+      "X5BEERIN.BIN:0A:3F",
+      "X5BEER_C.BIN:09:92",
+      "X5OHRAL.BIN:0A:24"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "a3b1f2bd1fb1d1a5",
+    "locations": [
+      "X5BEERIN.BIN:0A:40",
+      "X5BEER_C.BIN:09:93",
+      "X5OHRAL.BIN:0A:25"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c55576bd75f66148",
+    "locations": [
+      "X5BEERIN.BIN:0A:41",
+      "X5BEER_C.BIN:09:94",
+      "X5OHRAL.BIN:0A:26"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "af837317521b52a0",
+    "locations": [
+      "X5BEERIN.BIN:0A:42",
+      "X5BEER_C.BIN:09:95",
+      "X5OHRAL.BIN:0A:27"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "446083464d935045",
+    "locations": [
+      "X5BEERIN.BIN:0A:43",
+      "X5BEER_C.BIN:09:96",
+      "X5OHRAL.BIN:0A:28"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ed682e772d9b387c",
+    "locations": [
+      "X5BEERIN.BIN:0A:44",
+      "X5BEER_C.BIN:09:97",
+      "X5OHRAL.BIN:0A:29"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "204e48fd0f9df060",
+    "locations": [
+      "X5BEERIN.BIN:0A:45",
+      "X5BEER_C.BIN:09:98",
+      "X5OHRAL.BIN:0A:2A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "eeb7418f0b587537",
+    "locations": [
+      "X5BEERIN.BIN:0A:46",
+      "X5BEER_C.BIN:09:99",
+      "X5OHRAL.BIN:0A:2B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "967221901b393589",
+    "locations": [
+      "X5BEERIN.BIN:0A:47",
+      "X5BEERIN.BIN:0A:48",
+      "X5BEER_C.BIN:09:9A",
+      "X5BEER_C.BIN:09:9B",
+      "X5OHRAL.BIN:0A:2C",
+      "X5OHRAL.BIN:0A:2D"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "de1405ddb276a2c6",
+    "locations": [
+      "X5BEERIN.BIN:0A:49",
+      "X5BEER_C.BIN:09:9C",
+      "X5OHRAL.BIN:0A:2E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "1a3da79ad29c2b63",
+    "locations": [
+      "X5BEERIN.BIN:0A:4A",
+      "X5BEER_C.BIN:09:9D",
+      "X5OHRAL.BIN:0A:2F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "8a5b52f54028d6a1",
+    "locations": [
+      "X5BEERIN.BIN:0A:4B",
+      "X5BEER_C.BIN:09:9E",
+      "X5OHRAL.BIN:0A:30"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "5bea894eaa9d3564",
+    "locations": [
+      "X5BEER_J.BIN:09:75",
+      "X5OHRA_J.BIN:09:79"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "37d950080afca7d7",
+    "locations": [
+      "X5BEER_J.BIN:09:77",
+      "X5BEER_J.BIN:09:79",
+      "X5OHRA_J.BIN:09:7B",
+      "X5OHRA_J.BIN:09:7D"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "3e6a7a07d2a87c16",
+    "locations": [
+      "X5BEER_J.BIN:09:7C",
+      "X5OHRA_J.BIN:09:80"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fbbbeb6922dce7bf",
+    "locations": [
+      "X5BEER_J.BIN:09:7E",
+      "X5OHRA_J.BIN:09:82"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ae07861896f55681",
+    "locations": [
+      "X5BEER_J.BIN:09:7F",
+      "X5OHRA_J.BIN:09:83"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "43c95931a3bc221c",
+    "locations": [
+      "X5BEER_J.BIN:09:80",
+      "X5OHRA_J.BIN:09:84"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "1ec59368c8d58217",
+    "locations": [
+      "X5BEER_J.BIN:09:81",
+      "X5OHRA_J.BIN:09:85"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fb1e3906414bac73",
+    "locations": [
+      "X5BEER_J.BIN:09:82",
+      "X5OHRA_J.BIN:09:86"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "f542f4f7393f10a8",
+    "locations": [
+      "X5BEER_J.BIN:09:83",
+      "X5OHRA_J.BIN:09:87"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e7bd8880aaf43611",
+    "locations": [
+      "X5BEER_J.BIN:09:84",
+      "X5OHRA_J.BIN:09:88"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "979c42babb076b27",
+    "locations": [
+      "X5BEER_J.BIN:09:85",
+      "X5OHRA_J.BIN:09:89"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "9305055318fe9137",
+    "locations": [
+      "X5BEER_J.BIN:09:86",
+      "X5OHRA_J.BIN:09:8A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "92f7724c26acad06",
+    "locations": [
+      "X5BEER_J.BIN:09:87",
+      "X5OHRA_J.BIN:09:8B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7b36073ca6e0a665",
+    "locations": [
+      "X5BEER_J.BIN:09:88",
+      "X5OHRA_J.BIN:09:8C"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e6ac300acd32f76a",
+    "locations": [
+      "X5BEER_J.BIN:09:89",
+      "X5BEER_J.BIN:09:8F",
+      "X5OHRA_J.BIN:09:8D",
+      "X5OHRA_J.BIN:09:93"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "bc80dee1d2c9fe80",
+    "locations": [
+      "X5BEER_J.BIN:09:8A",
+      "X5OHRA_J.BIN:09:8E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "145e53beb6b5d185",
+    "locations": [
+      "X5BEER_J.BIN:09:8B",
+      "X5OHRA_J.BIN:09:8F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "edba9d73662644e0",
+    "locations": [
+      "X5BEER_J.BIN:09:8C",
+      "X5OHRA_J.BIN:09:90"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "a2dad3526ba996b6",
+    "locations": [
+      "X5BEER_J.BIN:09:8D",
+      "X5OHRA_J.BIN:09:91"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "8356991285143fdb",
+    "locations": [
+      "X5BEER_J.BIN:09:8E",
+      "X5OHRA_J.BIN:09:92"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "bbea796d551d7361",
+    "locations": [
+      "X5BEER_J.BIN:09:90",
+      "X5OHRA_J.BIN:09:94"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "6a2bed190f6511b6",
+    "locations": [
+      "X5BEER_J.BIN:09:91",
+      "X5OHRA_J.BIN:09:95"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "63cafe134777b50b",
+    "locations": [
+      "X5BEER_J.BIN:09:92",
+      "X5OHRA_J.BIN:09:96"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "aa5906e996c679ab",
+    "locations": [
+      "X5BEER_J.BIN:09:93",
+      "X5OHRA_J.BIN:09:97"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "f020bc98a52dad26",
+    "locations": [
+      "X5BEER_J.BIN:09:94",
+      "X5OHRA_J.BIN:09:98"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d3447f91f8a377fc",
+    "locations": [
+      "X5BEER_J.BIN:09:95",
+      "X5OHRA_J.BIN:09:99"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "adfb9fe2088a238a",
+    "locations": [
+      "X5BEER_J.BIN:09:96",
+      "X5OHRA_J.BIN:09:9A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "9c4f4e7db69daab1",
+    "locations": [
+      "X5BEER_J.BIN:09:97",
+      "X5OHRA_J.BIN:09:9B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "362752e42f63e5f1",
+    "locations": [
+      "X5BEER_J.BIN:09:98",
+      "X5OHRA_J.BIN:09:9C"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "66b6a946c99663cd",
+    "locations": [
+      "X5BEER_J.BIN:09:99",
+      "X5OHRA_J.BIN:09:9D"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "aa021f1e20e115a3",
+    "locations": [
+      "X5BEER_J.BIN:09:9A",
+      "X5OHRA_J.BIN:09:9E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e302f4e2fef2f755",
+    "locations": [
+      "X5BEER_J.BIN:09:9B",
+      "X5OHRA_J.BIN:09:9F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "de1af23853f1f1a9",
+    "locations": [
+      "X5BEER_J.BIN:09:9C",
+      "X5OHRA_J.BIN:09:A0"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "877945b9dcda0217",
+    "locations": [
+      "X5BEER_J.BIN:09:9D",
+      "X5OHRA_J.BIN:09:A1"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "ab773a98850f01d8",
+    "locations": [
+      "X5BEER_J.BIN:09:9E",
+      "X5OHRA_J.BIN:09:A2"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d5a8838c90a4b2bb",
+    "locations": [
+      "X5OHRAL.BIN:09:6A"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "4b470462d8af24d9",
+    "locations": [
+      "X5OHRAL.BIN:09:6D"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "329a27c9024b7a0d",
+    "locations": [
+      "X5OHRAL.BIN:09:6E"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "47fa61036eb201af",
+    "locations": [
+      "X5OHRAL.BIN:09:B6"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "29b0c78b621fd5b5",
+    "locations": [
+      "X5OHRAL.BIN:09:B7"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "48295b0cc9c6f760",
+    "locations": [
+      "X5OHRAL.BIN:09:B8"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "cbd48d429dc62d95",
+    "locations": [
+      "X5OHRAL.BIN:09:B9"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c38387f6875f79ea",
+    "locations": [
+      "X5OHRAL.BIN:09:BA"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "6ace0f26efedab07",
+    "locations": [
+      "X5OHRAL.BIN:09:BB"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d699c62d9e66ec23",
+    "locations": [
+      "X5OHRAL.BIN:09:BD"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "78be91ba1f3c34e1",
+    "locations": [
+      "X5OHRAL.BIN:09:BE"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d88f83e124c1d7b8",
+    "locations": [
+      "X5OHRAL.BIN:09:BF"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "77a21e528d1a13a4",
+    "locations": [
+      "X5OHRAL.BIN:09:C0"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "b59bf0bd6e67c6f1",
+    "locations": [
+      "X5OHRAL.BIN:09:C1"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "4378be3ad8ea9486",
+    "locations": [
+      "X5OHRAL.BIN:09:C2"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "2e50f90e598dea51",
+    "locations": [
+      "X5OHRAL.BIN:09:C3"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7b9cfa49dd2df9e2",
+    "locations": [
+      "X5OHRAL.BIN:09:C4"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "66a761881b4d2eba",
+    "locations": [
+      "X5OHRAL.BIN:09:C5"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e847a1042376d669",
+    "locations": [
+      "X5OHRAL.BIN:09:C6"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "0f953a232da35ebc",
+    "locations": [
+      "X5OHRAL.BIN:09:C7"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "781c37354ee99855",
+    "locations": [
+      "X5OHRAL.BIN:09:C8"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "a8f758de51f4be1b",
+    "locations": [
+      "X5OHRAL.BIN:09:C9"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "0d1c7233b1629554",
+    "locations": [
+      "X5OHRAL.BIN:09:CA"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e21990c2a4a0d75c",
+    "locations": [
+      "X5OHRAL.BIN:09:CB"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "88e8921079d52df4",
+    "locations": [
+      "X5OHRAL.BIN:09:CC"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "faa661ec8de78d97",
+    "locations": [
+      "X5OHRAL.BIN:09:CD"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fc9332b915a98769",
+    "locations": [
+      "X5OHRAL.BIN:09:CE"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d898d081b8bcf8d7",
+    "locations": [
+      "X5OHRAL.BIN:09:CF"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c46b4a2be4dc0faa",
+    "locations": [
+      "X5OHRAL.BIN:09:D0"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "2e1c35a08241060b",
+    "locations": [
+      "X5OHRAL.BIN:09:D2"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "1577f2d12dec8299",
+    "locations": [
+      "X5OHRAL.BIN:09:E6"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "01f2a1054b95d4c9",
+    "locations": [
+      "X5OHRAL.BIN:09:ED"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c83b87763f0a92db",
+    "locations": [
+      "X5OHRAL.BIN:09:EE"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fff8694804f0c3c0",
+    "locations": [
+      "X5OHRAL.BIN:09:EF"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "c872a7cab41e43f0",
+    "locations": [
+      "X5OHRAL.BIN:09:F0"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "d1f69cfb0d4cfda6",
+    "locations": [
+      "X5OHRAL.BIN:09:F1"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "feef579cfa64493e",
+    "locations": [
+      "X5OHRAL.BIN:09:F2"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "bd345575df3b4a99",
+    "locations": [
+      "X5OHRAL.BIN:09:F3"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "5874ad06c67082b7",
+    "locations": [
+      "X5OHRAL.BIN:09:F4"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "01dae100b2347d0a",
+    "locations": [
+      "X5OHRAL.BIN:09:F5"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "e81c0ff8f617e24e",
+    "locations": [
+      "X5OHRAL.BIN:09:F6"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "a144ca9be2514d8f",
+    "locations": [
+      "X5OHRAL.BIN:09:F7"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7bb539a00e0cbbf0",
+    "locations": [
+      "X5OHRAL.BIN:09:F8"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fc8937ebe8d279dc",
+    "locations": [
+      "X5OHRAL.BIN:09:F9"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "df69f3f68bf13190",
+    "locations": [
+      "X5OHRAL.BIN:09:FA"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "4b7aa705da09ca34",
+    "locations": [
+      "X5OHRAL.BIN:09:FB"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "cc5c3f60acc07a9b",
+    "locations": [
+      "X5OHRAL.BIN:09:FC"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "caf64b7b98eb43ad",
+    "locations": [
+      "X5OHRAL.BIN:09:FD"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "4946aa86b57f374a",
+    "locations": [
+      "X5OHRAL.BIN:09:FE"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "3f6e048db430eed5",
+    "locations": [
+      "X5OHRAL.BIN:0A:00"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "9b3aea43be040b99",
+    "locations": [
+      "X5OHRAL.BIN:0A:33"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "5ec092983a54958f",
+    "locations": [
+      "X5OHRAL.BIN:0A:3B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "7d27957631a3018f",
+    "locations": [
+      "X5OHRAL.BIN:0A:3C"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "48b3707b5e9ef209",
+    "locations": [
+      "X5OHRAL.BIN:0A:44"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "6abeb290b6429ec8",
+    "locations": [
+      "X5OHRAL.BIN:0A:4F"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "b76b97579ad16016",
+    "locations": [
+      "X5OHRAL.BIN:0A:50"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "3de48fcc2212d3d4",
+    "locations": [
+      "X5OHRAL.BIN:0A:52"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "fde0d8469db44952",
+    "locations": [
+      "X5OHRAL.BIN:0A:5B"
+    ]
+  },
+  {
+    "set": "republic_services",
+    "key": "12acf2d9116b90a0",
+    "locations": [
+      "X5OHRAL.BIN:0A:5F"
+    ]
   }
 ]
