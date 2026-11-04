@@ -352,6 +352,91 @@
       "english": "Navigator",
       "approved_zh_tw": "領航員",
       "status": "provisional"
+    },
+    {
+      "english": "Creator",
+      "approved_zh_tw": "創造者",
+      "status": "provisional"
+    },
+    {
+      "english": "Etsuko",
+      "approved_zh_tw": "悅子",
+      "status": "provisional"
+    },
+    {
+      "english": "Yogi",
+      "approved_zh_tw": "優吉",
+      "status": "provisional"
+    },
+    {
+      "english": "Arthur",
+      "approved_zh_tw": "亞瑟",
+      "status": "provisional"
+    },
+    {
+      "english": "Rodi",
+      "approved_zh_tw": "羅迪",
+      "status": "provisional"
+    },
+    {
+      "english": "Melody",
+      "approved_zh_tw": "梅樂蒂",
+      "status": "provisional"
+    },
+    {
+      "english": "Spirit Bearer",
+      "approved_zh_tw": "靈之承載者",
+      "status": "provisional"
+    },
+    {
+      "english": "True Innovator",
+      "approved_zh_tw": "真正的創新者",
+      "status": "provisional"
+    },
+    {
+      "english": "clay doll",
+      "approved_zh_tw": "泥偶",
+      "status": "provisional"
+    },
+    {
+      "english": "spores of light",
+      "approved_zh_tw": "光之孢子",
+      "status": "provisional"
+    },
+    {
+      "english": "Orga",
+      "approved_zh_tw": "奧爾加",
+      "status": "provisional"
+    },
+    {
+      "english": "Frozen Sea",
+      "approved_zh_tw": "冰封海",
+      "status": "provisional"
+    },
+    {
+      "english": "Dormant Volcano",
+      "approved_zh_tw": "多爾曼特火山",
+      "status": "provisional"
+    },
+    {
+      "english": "Knight",
+      "approved_zh_tw": "騎士",
+      "status": "provisional"
+    },
+    {
+      "english": "High Priestess",
+      "approved_zh_tw": "高階女祭司",
+      "status": "provisional"
+    },
+    {
+      "english": "Shaman",
+      "approved_zh_tw": "薩滿",
+      "status": "provisional"
+    },
+    {
+      "english": "Monument of Evolution",
+      "approved_zh_tw": "進化紀念碑",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

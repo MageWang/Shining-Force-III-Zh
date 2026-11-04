@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "2287 reviewed translation keys; 27-bank internal prototype; new scenes not gameplay verified",
+  "status": "3092 reviewed translation keys; 39-bank internal prototype; new scenes not gameplay verified",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -33,16 +33,16 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 14,
-    "unique_translation_keys": 2287,
+    "files": 18,
+    "unique_translation_keys": 3092,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 2287,
+    "keys_matching_source_strings": 3092,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 25050,
+    "matched_source_positions_across_all_banks": 25867,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 28.421,
+    "raw_key_data_coverage_percent": 38.424,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
@@ -61,7 +61,12 @@
     "reviewed_plus10_source_positions": 1358,
     "battle_route_new_keys": 318,
     "fortress_villages_new_keys": 316,
-    "republic_services_new_keys": 247
+    "republic_services_new_keys": 247,
+    "reviewed_plus10b_source_positions": 1250,
+    "reserve_battles_new_keys": 174,
+    "maya_heritage_new_keys": 242,
+    "northern_route_new_keys": 260,
+    "dormant_towns_new_keys": 129
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -71,10 +76,10 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Snow/dragon graveyard/Ancient Road battles, fortress and republic town/service batches integrated; most script and gameplay verification remain pending"
+    "scenario3": "Maya heritage, evolution and northern routes to Dormant integrated; most script and gameplay verification remain pending"
   },
   "runtime": {
-    "status": "Previous sixteen bank bytes unchanged; 11 newly integrated banks and thirteen prior scene banks await gameplay verification",
+    "status": "Previous twenty-seven bank bytes unchanged; 12 newly integrated banks and twenty-four prior scene banks await gameplay verification",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
@@ -82,10 +87,10 @@
     "first_battle_complete_or_aftermath_verified": false,
     "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
     "new_scene_bank_runtime_verified_count": 0,
-    "integrated_scene_banks_awaiting_gameplay_verification": 24
+    "integrated_scene_banks_awaiting_gameplay_verification": 36
   },
   "integration": {
-    "installed_banks": 27,
+    "installed_banks": 39,
     "installed_bank_names": [
       "X5DREAM.BIN",
       "X5HNSNOP.BIN",
@@ -113,11 +118,23 @@
       "X5BTL314.BIN",
       "X5FUT_CJ.BIN",
       "X5OHRAL.BIN",
-      "X5OHRA_J.BIN"
+      "X5OHRA_J.BIN",
+      "X5BTL317.BIN",
+      "X5BTL318.BIN",
+      "X5BTL320.BIN",
+      "X5BTL324.BIN",
+      "X5BTL325.BIN",
+      "X5DLMAIN.BIN",
+      "X5DLMANT.BIN",
+      "X5DLMA_C.BIN",
+      "X5DLMA_J.BIN",
+      "X5MAYA.BIN",
+      "X5MAYAIN.BIN",
+      "X5MAYA_J.BIN"
     ],
-    "translated_positions_in_installed_banks": 8368,
+    "translated_positions_in_installed_banks": 12162,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 18544,
+    "capacity_report_translated_positions": 19794,
     "formal_release": false
   }
 }

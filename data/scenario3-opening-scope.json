@@ -168,12 +168,22 @@
     "scope": "Historical sixteen-bank prototype; latest integrated image evidence is separate."
   },
   "latest_integrated_validation": {
+    "bank_count": 39,
+    "target_sha256": "4337d6e2f4ba0b0cc02381e2a537d926df7cf20a5edcde52195e2df8f4269b69",
+    "fresh_boot_frames": 6000,
+    "previous_twenty_seven_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_twenty_four_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json"
+  },
+  "previous_twenty_seven_bank_validation": {
     "bank_count": 27,
     "target_sha256": "8a60877b7c246a01d36efe4d12d90a2c5b3fa27e1a25a5298f70c49a665927a7",
     "fresh_boot_frames": 6000,
     "previous_sixteen_bank_bytes_identical": true,
     "new_scene_banks_gameplay_verified": false,
     "previous_thirteen_scene_banks_gameplay_verified": false,
-    "evidence": "data/scenario3-prototype-validation.json"
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical 27-bank prototype; latest integrated image evidence is separate."
   }
 }
