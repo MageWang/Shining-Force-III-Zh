@@ -462,6 +462,58 @@
       "english": "Art of Trinity",
       "approved_zh_tw": "三位一體之術",
       "status": "provisional"
+    },
+    {
+      "english": "Keeper",
+      "approved_zh_tw": "守護者",
+      "status": "provisional",
+      "notes": "雷莫提斯特迎接遠征隊的NPC專稱；與Guarder人格達區分，名稱頁保持原樣。"
+    },
+    {
+      "english": "Shining Force",
+      "approved_zh_tw": "光明軍團",
+      "status": "provisional"
+    },
+    {
+      "english": "Force of Light",
+      "approved_zh_tw": "光之勇士",
+      "status": "provisional",
+      "notes": "角色晉升語境；一般光明力量依上下文譯為光之力。"
+    },
+    {
+      "english": "Sacred Stone",
+      "approved_zh_tw": "聖石",
+      "status": "provisional"
+    },
+    {
+      "english": "Dark Priest",
+      "approved_zh_tw": "黑暗祭司",
+      "status": "provisional"
+    },
+    {
+      "english": "Ruin of the Wise",
+      "approved_zh_tw": "智者遺跡",
+      "status": "provisional"
+    },
+    {
+      "english": "Godspeak",
+      "approved_zh_tw": "神諭峰",
+      "status": "provisional"
+    },
+    {
+      "english": "Baba",
+      "approved_zh_tw": "芭芭",
+      "status": "provisional"
+    },
+    {
+      "english": "Grandma Baba",
+      "approved_zh_tw": "芭芭奶奶",
+      "status": "provisional"
+    },
+    {
+      "english": "Dragon from the Empire",
+      "approved_zh_tw": "帝國之龍",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

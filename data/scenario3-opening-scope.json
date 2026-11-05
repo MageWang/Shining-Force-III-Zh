@@ -168,12 +168,12 @@
     "scope": "Historical sixteen-bank prototype; latest integrated image evidence is separate."
   },
   "latest_integrated_validation": {
-    "bank_count": 50,
-    "target_sha256": "f1a94ea9ec4c6b7760141e204320e0782ecb5083c71c68359c0036d519914a5d",
+    "bank_count": 61,
+    "target_sha256": "630cc2d3579c1e6cfe6a39ea4aa6fdad3a7f24b3cc49cb87f9da8c0df263088c",
     "fresh_boot_frames": 6000,
-    "previous_thirty_nine_bank_bytes_identical": true,
+    "previous_fifty_bank_bytes_identical": true,
     "new_scene_banks_gameplay_verified": false,
-    "previous_thirty_six_scene_banks_gameplay_verified": false,
+    "previous_forty_seven_scene_banks_gameplay_verified": false,
     "evidence": "data/scenario3-prototype-validation.json"
   },
   "previous_twenty_seven_bank_validation": {
@@ -195,5 +195,15 @@
     "previous_twenty_four_scene_banks_gameplay_verified": false,
     "evidence": "data/scenario3-prototype-validation.json",
     "scope": "Historical 39-bank prototype; latest integrated image evidence is separate."
+  },
+  "previous_fifty_bank_validation": {
+    "bank_count": 50,
+    "target_sha256": "f1a94ea9ec4c6b7760141e204320e0782ecb5083c71c68359c0036d519914a5d",
+    "fresh_boot_frames": 6000,
+    "previous_thirty_nine_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_thirty_six_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical 50-bank prototype; latest integrated image evidence is separate."
   }
 }

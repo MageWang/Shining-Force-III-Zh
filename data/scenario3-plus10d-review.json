@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-05",
+  "baseline_unique_translations": 3924,
+  "denominator_unique_source_keys": 8047,
+  "requested_percentage_points": 10,
+  "required_new_unique_keys": 805,
+  "new_unique_keys": 887,
+  "total_unique_translations": 4811,
+  "coverage_percent": 59.78625574748353,
+  "increase_percentage_points": 11.022741394308438,
+  "selected_positions": 1653,
+  "groups": [
+    {
+      "set": "temple_battles",
+      "selected_positions": 352,
+      "new_unique_keys": 330,
+      "banks": [
+        "X5LEMON.BIN",
+        "X5NISI.BIN"
+      ]
+    },
+    {
+      "set": "remotest_pre",
+      "selected_positions": 488,
+      "new_unique_keys": 185,
+      "banks": [
+        "X5LEMO1C.BIN",
+        "X5LEMOIN.BIN",
+        "X5LEMO_C.BIN"
+      ]
+    },
+    {
+      "set": "remotest_after",
+      "selected_positions": 341,
+      "new_unique_keys": 143,
+      "banks": [
+        "X5FEDEND.BIN",
+        "X5LEMIN2.BIN",
+        "X5LEMO2C.BIN"
+      ]
+    },
+    {
+      "set": "remotest_inns",
+      "selected_positions": 472,
+      "new_unique_keys": 229,
+      "banks": [
+        "X5LEMO2J.BIN",
+        "X5LEMO3J.BIN",
+        "X5LEMO_J.BIN"
+      ]
+    }
+  ],
+  "source_key_errors": 0,
+  "control_or_glyph_errors": 0,
+  "static_default_name_width_flags": 0,
+  "static_width_budget_px": 204,
+  "custom_names_and_dynamic_fields_runtime_verified": false,
+  "new_banks_runtime_verified": false,
+  "new_deferred_positions": 0,
+  "previous_deferred_positions_not_counted": 24,
+  "scope": "Translation-data coverage only; not story, gameplay or delivery completion.",
+  "encoding_or_placeholder_errors": 0,
+  "unexpected_roman_words": 0,
+  "semantic_reviewed_new_keys": 887,
+  "misaligned_draft_tail_records_retranslated_and_cross_reviewed": 49
+}
