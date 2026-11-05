@@ -437,6 +437,31 @@
       "english": "Monument of Evolution",
       "approved_zh_tw": "進化紀念碑",
       "status": "provisional"
+    },
+    {
+      "english": "Cyos",
+      "approved_zh_tw": "西奧斯",
+      "status": "provisional"
+    },
+    {
+      "english": "Swampland",
+      "approved_zh_tw": "沼澤地",
+      "status": "provisional"
+    },
+    {
+      "english": "Justice Sword",
+      "approved_zh_tw": "正義之劍",
+      "status": "provisional"
+    },
+    {
+      "english": "Queen Worm",
+      "approved_zh_tw": "蠕蟲女王",
+      "status": "provisional"
+    },
+    {
+      "english": "Art of Trinity",
+      "approved_zh_tw": "三位一體之術",
+      "status": "provisional"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

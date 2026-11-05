@@ -1,8 +1,11 @@
 {
   "schema_version": 1,
-  "date": "2026-11-04",
+  "date": "2026-11-05",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "translation_json_canonical_sha256": {
+    "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
+    "translations/scenario3/aspia_city.json": "6a9c76f280511ce69ed5e5fb4ecc66b8061dee5cf03351cb114267e154c8710e",
+    "translations/scenario3/aspia_council.json": "bf82060b5cdea737bef09846cdf4eee46789437e813b6c59f3ba753439295813",
     "translations/scenario3/battle_common.json": "a44bce6eb686c94858c2102131b3be786b020ef1bfe122760d411f5c14242ba1",
     "translations/scenario3/battle_route.json": "07d154a106cba3a23480c46cf82913c1cb8f2664dff2fc59812e7c4e33aa4d1d",
     "translations/scenario3/border_snow_villages.json": "a64c3498a88cc24aab5f76c3fe7bdb857edd116301bf44568cd8fd6bf2ef96b6",
@@ -15,17 +18,21 @@
     "translations/scenario3/flagship.json": "56a948818fb848dc6e9d570e27097e476436f73d834ad618bc8dc31c69b827ff",
     "translations/scenario3/fleet_route.json": "2f5d27fad7603cc1086dab7a9a724a0feca0eb1c1d2a5569c7fcdbfb777d6e13",
     "translations/scenario3/fortress_villages.json": "6ff9882029bb248df0d8b452d4f7d10279a0a3d4556dee7f7787a864d68dec5a",
+    "translations/scenario3/guarder_fleet.json": "a64aaf71d26e7d7119fe6687db5bf07c9beeaa99784105d640361be3d78702f0",
     "translations/scenario3/maya_heritage.json": "d6df4fe760de57acf0365b192dc39519c754930ba69a0c356bb47b146c34eb81",
     "translations/scenario3/northern_route.json": "a6993908f1e68d80acf702fbe3edeae578d8e631cbf3034321d47e04414fe409",
     "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
     "translations/scenario3/republic_services.json": "5c14dadd1dc6e12b24d627adb527207cf4bd9ad5a18bc5613623cb870bf25d74",
     "translations/scenario3/reserve_battles.json": "d9281d5c5aaee49d20752f140c1b445eab3db3d2c5bc9cf3c13b7eae3ba1747b",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
-    "data/scenario3-bindings.json": "a03887e401024758ddf364ec7b8a40cc256acb796dd3ddbf7bf8678cd5eed84f",
+    "data/scenario3-bindings.json": "ae243b1ada0b9d658d56530ffab8c1ee029b0b0af65116a400c1aa5dc6584ff6",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "79fc0265591c79eceb7d74890754871e15e46ccd16dc54d8fc792f9e70200c11"
+    "data/scenario3-terminology.json": "275da34bd29e88a035cf412c8ecdbb7fc86f261de97d397d396ea85855e44e7c"
   },
   "translations": [
+    "ark_trials",
+    "aspia_city",
+    "aspia_council",
     "battle_common",
     "battle_route",
     "border_snow_villages",
@@ -38,6 +45,7 @@
     "flagship",
     "fleet_route",
     "fortress_villages",
+    "guarder_fleet",
     "maya_heritage",
     "northern_route",
     "opening",
@@ -48,37 +56,37 @@
   "mode": "report-only; no all-bank image created",
   "bank_count": 75,
   "all_checks_passed": true,
-  "translated_positions_if_all_banks_compiled": 19794,
+  "translated_positions_if_all_banks_compiled": 21269,
   "limit_bytes": 65536,
-  "largest_bank": "X5BARRIE.BIN",
-  "largest_bytes": 65324,
-  "minimum_remaining_bytes": 212,
+  "largest_bank": "X5ASBRK3.BIN",
+  "largest_bytes": 65476,
+  "minimum_remaining_bytes": 60,
   "native_high_font_stride": 24,
   "shared_ui_glyphs": 283,
   "banks": [
     {
       "bank": "X5ASBRK3.BIN",
-      "bytes": 56412,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 65476,
+      "translated_positions": 427,
+      "cjk_glyphs": 793,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5ASCASL.BIN",
-      "bytes": 53176,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 63100,
+      "translated_positions": 310,
+      "cjk_glyphs": 781,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5ASPI_H.BIN",
-      "bytes": 49752,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 56936,
+      "translated_positions": 315,
+      "cjk_glyphs": 613,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -292,18 +300,18 @@
     },
     {
       "bank": "X5BTLAHL.BIN",
-      "bytes": 56240,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 65204,
+      "translated_positions": 421,
+      "cjk_glyphs": 754,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5BUBBLE.BIN",
-      "bytes": 48860,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 55036,
+      "translated_positions": 259,
+      "cjk_glyphs": 561,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -418,9 +426,9 @@
     },
     {
       "bank": "X5FNKA6.BIN",
-      "bytes": 54744,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 62472,
+      "translated_positions": 437,
+      "cjk_glyphs": 713,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -445,27 +453,27 @@
     },
     {
       "bank": "X5GL_C.BIN",
-      "bytes": 49240,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 55828,
+      "translated_positions": 304,
+      "cjk_glyphs": 577,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5GL_J.BIN",
-      "bytes": 50976,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 58744,
+      "translated_positions": 311,
+      "cjk_glyphs": 657,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5GUILD.BIN",
-      "bytes": 54908,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 62448,
+      "translated_positions": 398,
+      "cjk_glyphs": 721,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -517,9 +525,9 @@
     },
     {
       "bank": "X5IWAOKA.BIN",
-      "bytes": 46004,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 50016,
+      "translated_positions": 233,
+      "cjk_glyphs": 426,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -724,13 +732,13 @@
     },
     {
       "bank": "X5Z_AS.BIN",
-      "bytes": 56252,
-      "translated_positions": 212,
-      "cjk_glyphs": 283,
+      "bytes": 65440,
+      "translated_positions": 392,
+      "cjk_glyphs": 791,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     }
   ],
-  "limitation": "Current small translation set only; repeat after additions. Capacity does not prove layout or runtime coverage."
+  "limitation": "Current selected translation set only; repeat after additions. Capacity does not prove layout or runtime coverage."
 }

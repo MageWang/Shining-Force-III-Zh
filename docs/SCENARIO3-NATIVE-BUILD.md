@@ -4,21 +4,21 @@
 
 ## 重現方式
 
-編譯目前39庫內部原型（本輪增加805個key）：
+編譯目前50庫內部原型（本輪增加832個key）：
 
 ```powershell
-python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-next --translation battle_common --translation battle_route --translation border_snow_villages --translation castle_assault --translation coastal_pursuit --translation destonia_church --translation destonia_interiors --translation dormant_towns --translation dream_extra --translation flagship --translation fleet_route --translation fortress_villages --translation maya_heritage --translation northern_route --translation opening --translation republic_services --translation reserve_battles --translation ui --bank X5DREAM.BIN --bank X5HNSNOP.BIN --bank X5BTL399.BIN --bank X5FNKA01.BIN --bank X5HNEND2.BIN --bank X5HARBOR.BIN --bank X5DST_C.BIN --bank X5DST_T.BIN --bank X5DST_I.BIN --bank X5DST_J.BIN --bank X5BTL304.BIN --bank X5BTL305.BIN --bank X5BTL309.BIN --bank X5FUTTO.BIN --bank X5HOWLET.BIN --bank X5HOW_J.BIN --bank X5BARRIE.BIN --bank X5BEER.BIN --bank X5BEERIN.BIN --bank X5BEER_C.BIN --bank X5BEER_J.BIN --bank X5BTL311.BIN --bank X5BTL313.BIN --bank X5BTL314.BIN --bank X5FUT_CJ.BIN --bank X5OHRAL.BIN --bank X5OHRA_J.BIN --bank X5BTL317.BIN --bank X5BTL318.BIN --bank X5BTL320.BIN --bank X5BTL324.BIN --bank X5BTL325.BIN --bank X5DLMAIN.BIN --bank X5DLMANT.BIN --bank X5DLMA_C.BIN --bank X5DLMA_J.BIN --bank X5MAYA.BIN --bank X5MAYAIN.BIN --bank X5MAYA_J.BIN
+python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-next --translation ark_trials --translation aspia_city --translation aspia_council --translation battle_common --translation battle_route --translation border_snow_villages --translation castle_assault --translation coastal_pursuit --translation destonia_church --translation destonia_interiors --translation dormant_towns --translation dream_extra --translation flagship --translation fleet_route --translation fortress_villages --translation guarder_fleet --translation maya_heritage --translation northern_route --translation opening --translation republic_services --translation reserve_battles --translation ui --bank X5ASBRK3.BIN --bank X5ASCASL.BIN --bank X5ASPI_H.BIN --bank X5BARRIE.BIN --bank X5BEER.BIN --bank X5BEERIN.BIN --bank X5BEER_C.BIN --bank X5BEER_J.BIN --bank X5BTL304.BIN --bank X5BTL305.BIN --bank X5BTL309.BIN --bank X5BTL311.BIN --bank X5BTL313.BIN --bank X5BTL314.BIN --bank X5BTL317.BIN --bank X5BTL318.BIN --bank X5BTL320.BIN --bank X5BTL324.BIN --bank X5BTL325.BIN --bank X5BTL399.BIN --bank X5BTLAHL.BIN --bank X5BUBBLE.BIN --bank X5DLMAIN.BIN --bank X5DLMANT.BIN --bank X5DLMA_C.BIN --bank X5DLMA_J.BIN --bank X5DREAM.BIN --bank X5DST_C.BIN --bank X5DST_I.BIN --bank X5DST_J.BIN --bank X5DST_T.BIN --bank X5FNKA01.BIN --bank X5FNKA6.BIN --bank X5FUTTO.BIN --bank X5FUT_CJ.BIN --bank X5GL_C.BIN --bank X5GL_J.BIN --bank X5GUILD.BIN --bank X5HARBOR.BIN --bank X5HNEND2.BIN --bank X5HNSNOP.BIN --bank X5HOWLET.BIN --bank X5HOW_J.BIN --bank X5IWAOKA.BIN --bank X5MAYA.BIN --bank X5MAYAIN.BIN --bank X5MAYA_J.BIN --bank X5OHRAL.BIN --bank X5OHRA_J.BIN --bank X5Z_AS.BIN
 ```
 
 加上 `--image --audio "PATH-TO-TRACK2"` 可建立本機雙軌測試映像；不會修改來源、模擬器設定或既有存檔。只檢查全部 75 庫的編碼與容量：
 
 ```powershell
-python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-capacity-next --translation battle_common --translation battle_route --translation border_snow_villages --translation castle_assault --translation coastal_pursuit --translation destonia_church --translation destonia_interiors --translation dormant_towns --translation dream_extra --translation flagship --translation fleet_route --translation fortress_villages --translation maya_heritage --translation northern_route --translation opening --translation republic_services --translation reserve_battles --translation ui --all-banks --report-only
+python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-capacity-next --translation ark_trials --translation aspia_city --translation aspia_council --translation battle_common --translation battle_route --translation border_snow_villages --translation castle_assault --translation coastal_pursuit --translation destonia_church --translation destonia_interiors --translation dormant_towns --translation dream_extra --translation flagship --translation fleet_route --translation fortress_villages --translation guarder_fleet --translation maya_heritage --translation northern_route --translation opening --translation republic_services --translation reserve_battles --translation ui --all-banks --report-only
 ```
 
 省略 `--translation` 時只使用 `ui`。UI 依完整來源 key 套用於第 00 頁；開場譯文則綁定指定庫與位置，不以相同文字自動擴散至其他場景。玩家名稱所在的第 01 頁受保護。
 
-本輪新增四組與原有十四組一併選取。相同來源 key 的譯文只保留一個代表位置，其他位置由綁定資料列出，因此單獨選取一批可能缺少其依賴的共用 key；上述完整指令已包含所需組合。
+本輪新增四組與原有十八組一併選取。相同來源 key 的譯文只保留一個代表位置，其他位置由綁定資料列出，因此單獨選取一批可能缺少其依賴的共用 key；上述完整指令已包含所需組合。
 
 `battle_common` 的 125 筆新譯文各記錄一個代表位置；[明確位置綁定](../data/scenario3-bindings.json)補上 3 個重複訊息位置及 2 個沿用 UI key 的位置，合計 130 個核對位置、127 個不同 key，故須同時選取 `ui`。未選 `battle_common` 時綁定不生效，舊建置規則保持相同；每個位置都重新核對來源雜湊與控制碼，名稱頁拒絕綁定。
 
@@ -34,6 +34,6 @@ python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out bu
 
 ## 驗證範圍
 
-目前39庫內部原型只改39個X5；全碟1,184檔中，其餘1,145檔相同。原字型、名稱頁、啟動區、引擎、圖像、End、音軌與來源不變；1137個變動扇區的EDC/ECC正確，前輪27庫位元組相同。最終CUE全新啟動6,000幀，開場中文可讀；本輪新增庫與前輪場景共36庫仍待逐場遊玩驗證。
+目前50庫內部原型只改50個X5；全碟1,184檔中，其餘1,134檔相同。原字型、名稱頁、啟動區、引擎、圖像、End、音軌與來源不變；1463個變動扇區EDC/ECC正確，前輪39庫位元組相同。最終CUE全新啟動6,000幀，開場中文可讀；新增庫及前輪場景共47庫仍待逐場遊玩驗證。
 
-75庫容量與重新解碼檢查通過；最大`X5BARRIE.BIN`為65,324bytes，距65,536尚有212bytes。舊DST_I的24筆延期稿仍不計進度，本輪新增延期位置為0。詳細範圍見[本輪紀錄](SCENARIO3-PLUS10B.md)、[容量資料](../data/scenario3-capacity.json)及[原型驗證](../data/scenario3-prototype-validation.json)。
+75庫容量與重新解碼檢查通過；最大`X5ASBRK3.BIN`為65,476bytes，距65,536尚有60bytes。舊DST_I的24筆延期稿仍不計進度，本輪新增延期位置為0。詳細範圍見[本輪紀錄](SCENARIO3-PLUS10C.md)、[容量資料](../data/scenario3-capacity.json)及[原型驗證](../data/scenario3-prototype-validation.json)。

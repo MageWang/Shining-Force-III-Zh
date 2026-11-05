@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-05",
+  "baseline_unique_translations": 3092,
+  "denominator_unique_source_keys": 8047,
+  "requested_percentage_points": 10,
+  "required_new_unique_keys": 805,
+  "new_unique_keys": 832,
+  "total_unique_translations": 3924,
+  "coverage_percent": 48.7635143531751,
+  "increase_percentage_points": 10.339256865912763,
+  "selected_positions": 1475,
+  "groups": [
+    {
+      "set": "aspia_council",
+      "selected_positions": 278,
+      "new_unique_keys": 278,
+      "banks": [
+        "X5ASCASL.BIN",
+        "X5Z_AS.BIN"
+      ]
+    },
+    {
+      "set": "aspia_city",
+      "selected_positions": 365,
+      "new_unique_keys": 154,
+      "banks": [
+        "X5ASBRK3.BIN",
+        "X5ASPI_H.BIN",
+        "X5BUBBLE.BIN"
+      ]
+    },
+    {
+      "set": "ark_trials",
+      "selected_positions": 209,
+      "new_unique_keys": 205,
+      "banks": [
+        "X5BTLAHL.BIN"
+      ]
+    },
+    {
+      "set": "guarder_fleet",
+      "selected_positions": 623,
+      "new_unique_keys": 195,
+      "banks": [
+        "X5FNKA6.BIN",
+        "X5GL_C.BIN",
+        "X5GL_J.BIN",
+        "X5GUILD.BIN",
+        "X5IWAOKA.BIN"
+      ]
+    }
+  ],
+  "source_key_errors": 0,
+  "control_or_glyph_errors": 0,
+  "static_default_name_width_flags": 0,
+  "static_width_budget_px": 204,
+  "custom_names_and_dynamic_fields_runtime_verified": false,
+  "new_banks_runtime_verified": false,
+  "new_deferred_positions": 0,
+  "previous_deferred_positions_not_counted": 24,
+  "scope": "Translation-data coverage only; not story, gameplay or delivery completion.",
+  "encoding_or_placeholder_errors": 0,
+  "unexpected_roman_words": 0,
+  "semantic_reviewed_new_keys": 832
+}

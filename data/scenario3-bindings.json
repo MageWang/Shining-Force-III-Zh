@@ -5157,5 +5157,2958 @@
     "locations": [
       "X5DLMA_C.BIN:09:9E"
     ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "126ccd652357489f",
+    "locations": [
+      "X5ASBRK3.BIN:09:AE",
+      "X5ASBRK3.BIN:0A:12",
+      "X5ASPI_H.BIN:09:77"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5ASBRK3.BIN:09:AF",
+      "X5ASBRK3.BIN:09:B1",
+      "X5ASBRK3.BIN:0A:13",
+      "X5ASBRK3.BIN:0A:15"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5ASBRK3.BIN:09:B0",
+      "X5ASBRK3.BIN:0A:14",
+      "X5ASPI_H.BIN:09:79"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5ASBRK3.BIN:09:B2",
+      "X5ASBRK3.BIN:0A:16",
+      "X5ASPI_H.BIN:09:7B"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5ASBRK3.BIN:09:B3",
+      "X5ASBRK3.BIN:0A:17",
+      "X5ASPI_H.BIN:09:7C"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "13fdfc24ecb1f20c",
+    "locations": [
+      "X5ASBRK3.BIN:09:B4",
+      "X5ASBRK3.BIN:0A:18"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "4098f823a27a6bf8",
+    "locations": [
+      "X5ASBRK3.BIN:09:B5",
+      "X5ASBRK3.BIN:0A:19"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "eb6d6e7a07254a33",
+    "locations": [
+      "X5ASBRK3.BIN:09:B6"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "201ee0a25792c5da",
+    "locations": [
+      "X5ASBRK3.BIN:09:B7"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "65571916d4bc07ed",
+    "locations": [
+      "X5ASBRK3.BIN:09:B8",
+      "X5ASBRK3.BIN:09:E5"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "01a8c53a633bcb6f",
+    "locations": [
+      "X5ASBRK3.BIN:09:B9"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c5e1ac915b70de36",
+    "locations": [
+      "X5ASBRK3.BIN:09:BA"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "342144a8f80e550e",
+    "locations": [
+      "X5ASBRK3.BIN:09:BB"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "7e7a30c87ea93dde",
+    "locations": [
+      "X5ASBRK3.BIN:09:BC"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "9d45a0dcc56cad73",
+    "locations": [
+      "X5ASBRK3.BIN:09:BD"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e985bd61c36b0e0b",
+    "locations": [
+      "X5ASBRK3.BIN:09:BE"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "57080f184f35cf89",
+    "locations": [
+      "X5ASBRK3.BIN:09:BF"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "6e3cb5479b197eda",
+    "locations": [
+      "X5ASBRK3.BIN:09:C0"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "904eb6232b1314a8",
+    "locations": [
+      "X5ASBRK3.BIN:09:C1"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "622e1dc82752399b",
+    "locations": [
+      "X5ASBRK3.BIN:09:C2"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "63439c8b02932ac5",
+    "locations": [
+      "X5ASBRK3.BIN:09:C3"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "9c2f06c7a8ee56b4",
+    "locations": [
+      "X5ASBRK3.BIN:09:C4"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "92d2c1962e1103ed",
+    "locations": [
+      "X5ASBRK3.BIN:09:C5"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "47fa61036eb201af",
+    "locations": [
+      "X5ASBRK3.BIN:09:C6"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "29b0c78b621fd5b5",
+    "locations": [
+      "X5ASBRK3.BIN:09:C7"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "48295b0cc9c6f760",
+    "locations": [
+      "X5ASBRK3.BIN:09:C8"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "cbd48d429dc62d95",
+    "locations": [
+      "X5ASBRK3.BIN:09:C9"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c38387f6875f79ea",
+    "locations": [
+      "X5ASBRK3.BIN:09:CA"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "6ace0f26efedab07",
+    "locations": [
+      "X5ASBRK3.BIN:09:CB"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "66105ae1a38de892",
+    "locations": [
+      "X5ASBRK3.BIN:09:CC",
+      "X5ASBRK3.BIN:09:E1"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d699c62d9e66ec23",
+    "locations": [
+      "X5ASBRK3.BIN:09:CD"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "78be91ba1f3c34e1",
+    "locations": [
+      "X5ASBRK3.BIN:09:CE"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d88f83e124c1d7b8",
+    "locations": [
+      "X5ASBRK3.BIN:09:CF"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "77a21e528d1a13a4",
+    "locations": [
+      "X5ASBRK3.BIN:09:D0"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "b59bf0bd6e67c6f1",
+    "locations": [
+      "X5ASBRK3.BIN:09:D1"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "4378be3ad8ea9486",
+    "locations": [
+      "X5ASBRK3.BIN:09:D2"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "2e50f90e598dea51",
+    "locations": [
+      "X5ASBRK3.BIN:09:D3"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "7b9cfa49dd2df9e2",
+    "locations": [
+      "X5ASBRK3.BIN:09:D4"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "66a761881b4d2eba",
+    "locations": [
+      "X5ASBRK3.BIN:09:D5"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e847a1042376d669",
+    "locations": [
+      "X5ASBRK3.BIN:09:D6"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "0f953a232da35ebc",
+    "locations": [
+      "X5ASBRK3.BIN:09:D7"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "781c37354ee99855",
+    "locations": [
+      "X5ASBRK3.BIN:09:D8"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "a8f758de51f4be1b",
+    "locations": [
+      "X5ASBRK3.BIN:09:D9"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "0d1c7233b1629554",
+    "locations": [
+      "X5ASBRK3.BIN:09:DA"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e21990c2a4a0d75c",
+    "locations": [
+      "X5ASBRK3.BIN:09:DB"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "88e8921079d52df4",
+    "locations": [
+      "X5ASBRK3.BIN:09:DC"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "faa661ec8de78d97",
+    "locations": [
+      "X5ASBRK3.BIN:09:DD"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fc9332b915a98769",
+    "locations": [
+      "X5ASBRK3.BIN:09:DE"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d898d081b8bcf8d7",
+    "locations": [
+      "X5ASBRK3.BIN:09:DF"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c46b4a2be4dc0faa",
+    "locations": [
+      "X5ASBRK3.BIN:09:E0"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "2e1c35a08241060b",
+    "locations": [
+      "X5ASBRK3.BIN:09:E2"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e5a08ac58a70b861",
+    "locations": [
+      "X5ASBRK3.BIN:09:E3"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "7747ae18f56e1dae",
+    "locations": [
+      "X5ASBRK3.BIN:09:E4"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "84a7c6ed3c930b31",
+    "locations": [
+      "X5ASBRK3.BIN:09:E6"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c1025732227dbeee",
+    "locations": [
+      "X5ASBRK3.BIN:09:E7"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ce654f5fee149bd1",
+    "locations": [
+      "X5ASBRK3.BIN:09:E8"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "398ae2adab408f63",
+    "locations": [
+      "X5ASBRK3.BIN:09:E9"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "3383778cd6512e42",
+    "locations": [
+      "X5ASBRK3.BIN:09:EA"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d16602b9d73e8d92",
+    "locations": [
+      "X5ASBRK3.BIN:09:EB"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ccb937c08b13c627",
+    "locations": [
+      "X5ASBRK3.BIN:09:EC"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "f0f1bb1f7ca4eb68",
+    "locations": [
+      "X5ASBRK3.BIN:09:ED"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "dc5d9f0af7395842",
+    "locations": [
+      "X5ASBRK3.BIN:09:EE"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e43f5812cd5f6de0",
+    "locations": [
+      "X5ASBRK3.BIN:09:EF"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "47af2be2c8c86cab",
+    "locations": [
+      "X5ASBRK3.BIN:09:F0"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "42aa12e7edabce6e",
+    "locations": [
+      "X5ASBRK3.BIN:09:F1"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "b8b16cdfbcf21114",
+    "locations": [
+      "X5ASBRK3.BIN:09:F2"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "29462c6b75bb0ccc",
+    "locations": [
+      "X5ASBRK3.BIN:09:F3"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "29792f2e9ca8af8c",
+    "locations": [
+      "X5ASBRK3.BIN:09:F4"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "4d1ffbe9c44b81d0",
+    "locations": [
+      "X5ASBRK3.BIN:09:F5"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "1577f2d12dec8299",
+    "locations": [
+      "X5ASBRK3.BIN:09:F6"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "5bc20681ebbf76ba",
+    "locations": [
+      "X5ASBRK3.BIN:09:F7"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ee2061c5d75f8415",
+    "locations": [
+      "X5ASBRK3.BIN:09:F8"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "3c3907d51d1411ba",
+    "locations": [
+      "X5ASBRK3.BIN:09:F9"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "2e7966f8e10bba7a",
+    "locations": [
+      "X5ASBRK3.BIN:09:FA"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fd479added163bd4",
+    "locations": [
+      "X5ASBRK3.BIN:09:FB"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "436ec00750e2fe32",
+    "locations": [
+      "X5ASBRK3.BIN:09:FC"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "01f2a1054b95d4c9",
+    "locations": [
+      "X5ASBRK3.BIN:09:FD"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c83b87763f0a92db",
+    "locations": [
+      "X5ASBRK3.BIN:09:FE"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fff8694804f0c3c0",
+    "locations": [
+      "X5ASBRK3.BIN:09:FF"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c872a7cab41e43f0",
+    "locations": [
+      "X5ASBRK3.BIN:0A:00"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d1f69cfb0d4cfda6",
+    "locations": [
+      "X5ASBRK3.BIN:0A:01"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "feef579cfa64493e",
+    "locations": [
+      "X5ASBRK3.BIN:0A:02"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "bd345575df3b4a99",
+    "locations": [
+      "X5ASBRK3.BIN:0A:03"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "5874ad06c67082b7",
+    "locations": [
+      "X5ASBRK3.BIN:0A:04"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "01dae100b2347d0a",
+    "locations": [
+      "X5ASBRK3.BIN:0A:05"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e81c0ff8f617e24e",
+    "locations": [
+      "X5ASBRK3.BIN:0A:06"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "a144ca9be2514d8f",
+    "locations": [
+      "X5ASBRK3.BIN:0A:07"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "7bb539a00e0cbbf0",
+    "locations": [
+      "X5ASBRK3.BIN:0A:08"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fc8937ebe8d279dc",
+    "locations": [
+      "X5ASBRK3.BIN:0A:09"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "df69f3f68bf13190",
+    "locations": [
+      "X5ASBRK3.BIN:0A:0A"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "4b7aa705da09ca34",
+    "locations": [
+      "X5ASBRK3.BIN:0A:0B"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "cc5c3f60acc07a9b",
+    "locations": [
+      "X5ASBRK3.BIN:0A:0C"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "caf64b7b98eb43ad",
+    "locations": [
+      "X5ASBRK3.BIN:0A:0D"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "4946aa86b57f374a",
+    "locations": [
+      "X5ASBRK3.BIN:0A:0E"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "1b671bd62fd10054",
+    "locations": [
+      "X5ASBRK3.BIN:0A:0F"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "3f6e048db430eed5",
+    "locations": [
+      "X5ASBRK3.BIN:0A:10"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c09b5e2b5c2818dd",
+    "locations": [
+      "X5ASBRK3.BIN:0A:11"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "7fe0e911f0addec9",
+    "locations": [
+      "X5ASBRK3.BIN:0A:1A"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "b22acb6561b7b49b",
+    "locations": [
+      "X5ASBRK3.BIN:0A:1B"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "b6278730ee27ab00",
+    "locations": [
+      "X5ASBRK3.BIN:0A:1C"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "25e343247611441d",
+    "locations": [
+      "X5ASBRK3.BIN:0A:1D"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fec7f6862ba9bc6c",
+    "locations": [
+      "X5ASBRK3.BIN:0A:1E"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d14b989d365d15a7",
+    "locations": [
+      "X5ASBRK3.BIN:0A:1F"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "738efc6bdb2fc86d",
+    "locations": [
+      "X5ASBRK3.BIN:0A:20"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "513d31151f79273f",
+    "locations": [
+      "X5ASBRK3.BIN:0A:21"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e8e043f356fef153",
+    "locations": [
+      "X5ASBRK3.BIN:0A:22"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "2993a5612fe3e483",
+    "locations": [
+      "X5ASBRK3.BIN:0A:23"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "dc0e78810b6ad474",
+    "locations": [
+      "X5ASBRK3.BIN:0A:24"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "6c6170a0da3d17be",
+    "locations": [
+      "X5ASBRK3.BIN:0A:25",
+      "X5ASBRK3.BIN:0A:29",
+      "X5ASBRK3.BIN:0A:2D"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "dbd23970421e23c5",
+    "locations": [
+      "X5ASBRK3.BIN:0A:26"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "06b240ca68a3b9e0",
+    "locations": [
+      "X5ASBRK3.BIN:0A:27"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "8de6d8caf95ec753",
+    "locations": [
+      "X5ASBRK3.BIN:0A:28"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "49a77e3e99ddb19a",
+    "locations": [
+      "X5ASBRK3.BIN:0A:2A"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d88bba8c4bb64a92",
+    "locations": [
+      "X5ASBRK3.BIN:0A:2B"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "5c2b61496ecf8756",
+    "locations": [
+      "X5ASBRK3.BIN:0A:2C"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ea0fc6c5e0ed4c8f",
+    "locations": [
+      "X5ASBRK3.BIN:0A:2E"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "820d27ad1232c896",
+    "locations": [
+      "X5ASBRK3.BIN:0A:2F"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e9e1de8e3904cbbd",
+    "locations": [
+      "X5ASBRK3.BIN:0A:30"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "24debec85fa2514d",
+    "locations": [
+      "X5ASBRK3.BIN:0A:31"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "80ade0f04f29808f",
+    "locations": [
+      "X5ASBRK3.BIN:0A:32"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d032072acb3a48a5",
+    "locations": [
+      "X5ASBRK3.BIN:0A:33"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "845bab961380a49e",
+    "locations": [
+      "X5ASBRK3.BIN:0A:34"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "a3b1f2bd1fb1d1a5",
+    "locations": [
+      "X5ASBRK3.BIN:0A:35"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "c55576bd75f66148",
+    "locations": [
+      "X5ASBRK3.BIN:0A:36"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "af837317521b52a0",
+    "locations": [
+      "X5ASBRK3.BIN:0A:37"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "446083464d935045",
+    "locations": [
+      "X5ASBRK3.BIN:0A:38"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ed682e772d9b387c",
+    "locations": [
+      "X5ASBRK3.BIN:0A:39"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "204e48fd0f9df060",
+    "locations": [
+      "X5ASBRK3.BIN:0A:3A"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "eeb7418f0b587537",
+    "locations": [
+      "X5ASBRK3.BIN:0A:3B"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "967221901b393589",
+    "locations": [
+      "X5ASBRK3.BIN:0A:3C",
+      "X5ASBRK3.BIN:0A:3D"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "de1405ddb276a2c6",
+    "locations": [
+      "X5ASBRK3.BIN:0A:3E"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "1a3da79ad29c2b63",
+    "locations": [
+      "X5ASBRK3.BIN:0A:3F"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "8a5b52f54028d6a1",
+    "locations": [
+      "X5ASBRK3.BIN:0A:40"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "5bea894eaa9d3564",
+    "locations": [
+      "X5ASPI_H.BIN:09:76"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "37d950080afca7d7",
+    "locations": [
+      "X5ASPI_H.BIN:09:78",
+      "X5ASPI_H.BIN:09:7A"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "3e6a7a07d2a87c16",
+    "locations": [
+      "X5ASPI_H.BIN:09:7D"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fbbbeb6922dce7bf",
+    "locations": [
+      "X5ASPI_H.BIN:09:7F",
+      "X5ASPI_H.BIN:09:94"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ae07861896f55681",
+    "locations": [
+      "X5ASPI_H.BIN:09:80",
+      "X5ASPI_H.BIN:09:95"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "43c95931a3bc221c",
+    "locations": [
+      "X5ASPI_H.BIN:09:81",
+      "X5ASPI_H.BIN:09:96"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "1ec59368c8d58217",
+    "locations": [
+      "X5ASPI_H.BIN:09:82",
+      "X5ASPI_H.BIN:09:97"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "fb1e3906414bac73",
+    "locations": [
+      "X5ASPI_H.BIN:09:83",
+      "X5ASPI_H.BIN:09:98"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "f542f4f7393f10a8",
+    "locations": [
+      "X5ASPI_H.BIN:09:84",
+      "X5ASPI_H.BIN:09:99"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e7bd8880aaf43611",
+    "locations": [
+      "X5ASPI_H.BIN:09:85",
+      "X5ASPI_H.BIN:09:9A"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "979c42babb076b27",
+    "locations": [
+      "X5ASPI_H.BIN:09:86",
+      "X5ASPI_H.BIN:09:9B"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "9305055318fe9137",
+    "locations": [
+      "X5ASPI_H.BIN:09:87",
+      "X5ASPI_H.BIN:09:9C"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "92f7724c26acad06",
+    "locations": [
+      "X5ASPI_H.BIN:09:88",
+      "X5ASPI_H.BIN:09:9D"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "7b36073ca6e0a665",
+    "locations": [
+      "X5ASPI_H.BIN:09:89",
+      "X5ASPI_H.BIN:09:9E"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e6ac300acd32f76a",
+    "locations": [
+      "X5ASPI_H.BIN:09:8A",
+      "X5ASPI_H.BIN:09:90",
+      "X5ASPI_H.BIN:09:9F",
+      "X5ASPI_H.BIN:09:A5"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "bc80dee1d2c9fe80",
+    "locations": [
+      "X5ASPI_H.BIN:09:8B",
+      "X5ASPI_H.BIN:09:A0"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "145e53beb6b5d185",
+    "locations": [
+      "X5ASPI_H.BIN:09:8C",
+      "X5ASPI_H.BIN:09:A1"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "edba9d73662644e0",
+    "locations": [
+      "X5ASPI_H.BIN:09:8D",
+      "X5ASPI_H.BIN:09:A2"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "a2dad3526ba996b6",
+    "locations": [
+      "X5ASPI_H.BIN:09:8E",
+      "X5ASPI_H.BIN:09:A3"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "8356991285143fdb",
+    "locations": [
+      "X5ASPI_H.BIN:09:8F",
+      "X5ASPI_H.BIN:09:A4"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "bbea796d551d7361",
+    "locations": [
+      "X5ASPI_H.BIN:09:91",
+      "X5ASPI_H.BIN:09:A6"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "6a2bed190f6511b6",
+    "locations": [
+      "X5ASPI_H.BIN:09:92",
+      "X5ASPI_H.BIN:09:A7"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "63cafe134777b50b",
+    "locations": [
+      "X5ASPI_H.BIN:09:93",
+      "X5ASPI_H.BIN:09:A8"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "aa5906e996c679ab",
+    "locations": [
+      "X5ASPI_H.BIN:09:A9"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "f020bc98a52dad26",
+    "locations": [
+      "X5ASPI_H.BIN:09:AA"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "d3447f91f8a377fc",
+    "locations": [
+      "X5ASPI_H.BIN:09:AB"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "adfb9fe2088a238a",
+    "locations": [
+      "X5ASPI_H.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "9c4f4e7db69daab1",
+    "locations": [
+      "X5ASPI_H.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "362752e42f63e5f1",
+    "locations": [
+      "X5ASPI_H.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "66b6a946c99663cd",
+    "locations": [
+      "X5ASPI_H.BIN:09:AF",
+      "X5ASPI_H.BIN:09:B5"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "aa021f1e20e115a3",
+    "locations": [
+      "X5ASPI_H.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "e302f4e2fef2f755",
+    "locations": [
+      "X5ASPI_H.BIN:09:B1"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "de1af23853f1f1a9",
+    "locations": [
+      "X5ASPI_H.BIN:09:B2"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "877945b9dcda0217",
+    "locations": [
+      "X5ASPI_H.BIN:09:B3"
+    ]
+  },
+  {
+    "set": "aspia_city",
+    "key": "ab773a98850f01d8",
+    "locations": [
+      "X5ASPI_H.BIN:09:B4",
+      "X5ASPI_H.BIN:09:BA"
+    ]
+  },
+  {
+    "set": "ark_trials",
+    "key": "633f9b389e683726",
+    "locations": [
+      "X5BTLAHL.BIN:09:C8"
+    ]
+  },
+  {
+    "set": "ark_trials",
+    "key": "9987d2d9fd29462c",
+    "locations": [
+      "X5BTLAHL.BIN:09:C9"
+    ]
+  },
+  {
+    "set": "ark_trials",
+    "key": "683e469611ad5695",
+    "locations": [
+      "X5BTLAHL.BIN:09:CD"
+    ]
+  },
+  {
+    "set": "ark_trials",
+    "key": "6f6acaba52b2b249",
+    "locations": [
+      "X5BTLAHL.BIN:0A:47"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c09b5e2b5c2818dd",
+    "locations": [
+      "X5GUILD.BIN:09:84",
+      "X5GL_C.BIN:09:93",
+      "X5FNKA6.BIN:0A:19"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "126ccd652357489f",
+    "locations": [
+      "X5GUILD.BIN:09:85",
+      "X5GUILD.BIN:09:BE",
+      "X5GL_C.BIN:09:94",
+      "X5GL_J.BIN:09:A1",
+      "X5FNKA6.BIN:09:8C",
+      "X5FNKA6.BIN:09:F0",
+      "X5FNKA6.BIN:0A:1A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "9b3aea43be040b99",
+    "locations": [
+      "X5GUILD.BIN:09:86"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "5981a044eb8c8cbe",
+    "locations": [
+      "X5GUILD.BIN:09:87",
+      "X5GUILD.BIN:09:C0",
+      "X5GL_C.BIN:09:96",
+      "X5GL_J.BIN:09:A3",
+      "X5FNKA6.BIN:09:8E",
+      "X5FNKA6.BIN:09:F2",
+      "X5FNKA6.BIN:0A:1C"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "987a4576a960d81c",
+    "locations": [
+      "X5GUILD.BIN:09:88",
+      "X5GUILD.BIN:09:BF",
+      "X5GUILD.BIN:09:C1",
+      "X5GL_C.BIN:09:95",
+      "X5GL_C.BIN:09:97",
+      "X5FNKA6.BIN:09:8D",
+      "X5FNKA6.BIN:09:8F",
+      "X5FNKA6.BIN:0A:1B",
+      "X5FNKA6.BIN:0A:1D"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b475973a67146b3d",
+    "locations": [
+      "X5GUILD.BIN:09:89",
+      "X5GUILD.BIN:09:C2",
+      "X5GL_C.BIN:09:98",
+      "X5GL_J.BIN:09:A5",
+      "X5FNKA6.BIN:09:90",
+      "X5FNKA6.BIN:09:F4",
+      "X5FNKA6.BIN:0A:1E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "369a2ed361ec3c8d",
+    "locations": [
+      "X5GUILD.BIN:09:8A",
+      "X5GUILD.BIN:09:C3",
+      "X5GL_C.BIN:09:99",
+      "X5GL_J.BIN:09:A6",
+      "X5FNKA6.BIN:09:91",
+      "X5FNKA6.BIN:09:F5",
+      "X5FNKA6.BIN:0A:1F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "13fdfc24ecb1f20c",
+    "locations": [
+      "X5GUILD.BIN:09:8B",
+      "X5GUILD.BIN:09:C4",
+      "X5GL_C.BIN:09:9A",
+      "X5FNKA6.BIN:09:92",
+      "X5FNKA6.BIN:0A:20"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "4098f823a27a6bf8",
+    "locations": [
+      "X5GUILD.BIN:09:8C",
+      "X5GUILD.BIN:09:C5",
+      "X5GL_C.BIN:09:9B",
+      "X5FNKA6.BIN:09:93",
+      "X5FNKA6.BIN:0A:21"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a21b4b89f2496781",
+    "locations": [
+      "X5GUILD.BIN:09:8D"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "5ec092983a54958f",
+    "locations": [
+      "X5GUILD.BIN:09:8E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7d27957631a3018f",
+    "locations": [
+      "X5GUILD.BIN:09:8F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a81c334a7a514d5d",
+    "locations": [
+      "X5GUILD.BIN:09:90"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "63551c71c5a52f9b",
+    "locations": [
+      "X5GUILD.BIN:09:91"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "98d7dc7e9fec42cf",
+    "locations": [
+      "X5GUILD.BIN:09:92"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b780ca39ecd448e9",
+    "locations": [
+      "X5GUILD.BIN:09:93"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b661d56b887afd95",
+    "locations": [
+      "X5GUILD.BIN:09:94"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "55d98f531a089cbd",
+    "locations": [
+      "X5GUILD.BIN:09:95"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "23e97e5157260b34",
+    "locations": [
+      "X5GUILD.BIN:09:96"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "48b3707b5e9ef209",
+    "locations": [
+      "X5GUILD.BIN:09:97"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "52b5b385d1fe40e7",
+    "locations": [
+      "X5GUILD.BIN:09:98"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "97245735050a29c9",
+    "locations": [
+      "X5GUILD.BIN:09:99"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e34208939dcaeb9e",
+    "locations": [
+      "X5GUILD.BIN:09:9A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "68338e9f519f55f6",
+    "locations": [
+      "X5GUILD.BIN:09:9B"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "37644939000406cc",
+    "locations": [
+      "X5GUILD.BIN:09:9C"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b7820b4781ae1320",
+    "locations": [
+      "X5GUILD.BIN:09:9D"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "cd484e86c4655ae5",
+    "locations": [
+      "X5GUILD.BIN:09:9E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "93f00beaf4b693ff",
+    "locations": [
+      "X5GUILD.BIN:09:9F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fd42a53c8a6b779a",
+    "locations": [
+      "X5GUILD.BIN:09:A0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ed056fda5e8bf480",
+    "locations": [
+      "X5GUILD.BIN:09:A1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "6abeb290b6429ec8",
+    "locations": [
+      "X5GUILD.BIN:09:A2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b76b97579ad16016",
+    "locations": [
+      "X5GUILD.BIN:09:A3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "14c1f5ccbc512188",
+    "locations": [
+      "X5GUILD.BIN:09:A4"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "3de48fcc2212d3d4",
+    "locations": [
+      "X5GUILD.BIN:09:A5"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "90c8a97f89eb94ff",
+    "locations": [
+      "X5GUILD.BIN:09:A6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "3856a03aaaa519d5",
+    "locations": [
+      "X5GUILD.BIN:09:A7",
+      "X5GUILD.BIN:09:B2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "256becce61dc62ba",
+    "locations": [
+      "X5GUILD.BIN:09:A8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "1463ed87d6bc7936",
+    "locations": [
+      "X5GUILD.BIN:09:A9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ade07a637a1519f5",
+    "locations": [
+      "X5GUILD.BIN:09:AA"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a3b44df0a4ae25a3",
+    "locations": [
+      "X5GUILD.BIN:09:AB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "cf03c64961e78edc",
+    "locations": [
+      "X5GUILD.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fde0d8469db44952",
+    "locations": [
+      "X5GUILD.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "90f685b960db76bf",
+    "locations": [
+      "X5GUILD.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "f90099596b5d8bae",
+    "locations": [
+      "X5GUILD.BIN:09:AF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d7873b17adf0429b",
+    "locations": [
+      "X5GUILD.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "12acf2d9116b90a0",
+    "locations": [
+      "X5GUILD.BIN:09:B1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "1381a7b4ed411547",
+    "locations": [
+      "X5GUILD.BIN:09:B3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "4b470462d8af24d9",
+    "locations": [
+      "X5GUILD.BIN:09:B6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "6566bd3c7270f9d4",
+    "locations": [
+      "X5GUILD.BIN:09:B8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "eb6d6e7a07254a33",
+    "locations": [
+      "X5GUILD.BIN:09:C6",
+      "X5FNKA6.BIN:09:94"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "201ee0a25792c5da",
+    "locations": [
+      "X5GUILD.BIN:09:C7",
+      "X5FNKA6.BIN:09:95"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "65571916d4bc07ed",
+    "locations": [
+      "X5GUILD.BIN:09:C8",
+      "X5GUILD.BIN:09:F5",
+      "X5FNKA6.BIN:09:96",
+      "X5FNKA6.BIN:09:C3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "01a8c53a633bcb6f",
+    "locations": [
+      "X5GUILD.BIN:09:C9",
+      "X5FNKA6.BIN:09:97"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c5e1ac915b70de36",
+    "locations": [
+      "X5GUILD.BIN:09:CA",
+      "X5FNKA6.BIN:09:98"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "342144a8f80e550e",
+    "locations": [
+      "X5GUILD.BIN:09:CB",
+      "X5FNKA6.BIN:09:99"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7e7a30c87ea93dde",
+    "locations": [
+      "X5GUILD.BIN:09:CC",
+      "X5FNKA6.BIN:09:9A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "9d45a0dcc56cad73",
+    "locations": [
+      "X5GUILD.BIN:09:CD",
+      "X5FNKA6.BIN:09:9B"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e985bd61c36b0e0b",
+    "locations": [
+      "X5GUILD.BIN:09:CE",
+      "X5FNKA6.BIN:09:9C"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "57080f184f35cf89",
+    "locations": [
+      "X5GUILD.BIN:09:CF",
+      "X5FNKA6.BIN:09:9D"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "6e3cb5479b197eda",
+    "locations": [
+      "X5GUILD.BIN:09:D0",
+      "X5FNKA6.BIN:09:9E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "904eb6232b1314a8",
+    "locations": [
+      "X5GUILD.BIN:09:D1",
+      "X5FNKA6.BIN:09:9F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "622e1dc82752399b",
+    "locations": [
+      "X5GUILD.BIN:09:D2",
+      "X5FNKA6.BIN:09:A0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "63439c8b02932ac5",
+    "locations": [
+      "X5GUILD.BIN:09:D3",
+      "X5FNKA6.BIN:09:A1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "9c2f06c7a8ee56b4",
+    "locations": [
+      "X5GUILD.BIN:09:D4",
+      "X5FNKA6.BIN:09:A2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "92d2c1962e1103ed",
+    "locations": [
+      "X5GUILD.BIN:09:D5",
+      "X5FNKA6.BIN:09:A3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "47fa61036eb201af",
+    "locations": [
+      "X5GUILD.BIN:09:D6",
+      "X5FNKA6.BIN:09:A4"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "29b0c78b621fd5b5",
+    "locations": [
+      "X5GUILD.BIN:09:D7",
+      "X5FNKA6.BIN:09:A5"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "48295b0cc9c6f760",
+    "locations": [
+      "X5GUILD.BIN:09:D8",
+      "X5FNKA6.BIN:09:A6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "cbd48d429dc62d95",
+    "locations": [
+      "X5GUILD.BIN:09:D9",
+      "X5FNKA6.BIN:09:A7"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c38387f6875f79ea",
+    "locations": [
+      "X5GUILD.BIN:09:DA",
+      "X5FNKA6.BIN:09:A8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "6ace0f26efedab07",
+    "locations": [
+      "X5GUILD.BIN:09:DB",
+      "X5FNKA6.BIN:09:A9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "66105ae1a38de892",
+    "locations": [
+      "X5GUILD.BIN:09:DC",
+      "X5GUILD.BIN:09:F1",
+      "X5FNKA6.BIN:09:AA",
+      "X5FNKA6.BIN:09:BF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d699c62d9e66ec23",
+    "locations": [
+      "X5GUILD.BIN:09:DD",
+      "X5FNKA6.BIN:09:AB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "78be91ba1f3c34e1",
+    "locations": [
+      "X5GUILD.BIN:09:DE",
+      "X5FNKA6.BIN:09:AC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d88f83e124c1d7b8",
+    "locations": [
+      "X5GUILD.BIN:09:DF",
+      "X5FNKA6.BIN:09:AD"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "77a21e528d1a13a4",
+    "locations": [
+      "X5GUILD.BIN:09:E0",
+      "X5FNKA6.BIN:09:AE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b59bf0bd6e67c6f1",
+    "locations": [
+      "X5GUILD.BIN:09:E1",
+      "X5FNKA6.BIN:09:AF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "4378be3ad8ea9486",
+    "locations": [
+      "X5GUILD.BIN:09:E2",
+      "X5FNKA6.BIN:09:B0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "2e50f90e598dea51",
+    "locations": [
+      "X5GUILD.BIN:09:E3",
+      "X5FNKA6.BIN:09:B1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7b9cfa49dd2df9e2",
+    "locations": [
+      "X5GUILD.BIN:09:E4",
+      "X5FNKA6.BIN:09:B2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "66a761881b4d2eba",
+    "locations": [
+      "X5GUILD.BIN:09:E5",
+      "X5FNKA6.BIN:09:B3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e847a1042376d669",
+    "locations": [
+      "X5GUILD.BIN:09:E6",
+      "X5FNKA6.BIN:09:B4"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "0f953a232da35ebc",
+    "locations": [
+      "X5GUILD.BIN:09:E7",
+      "X5FNKA6.BIN:09:B5"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "781c37354ee99855",
+    "locations": [
+      "X5GUILD.BIN:09:E8",
+      "X5FNKA6.BIN:09:B6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a8f758de51f4be1b",
+    "locations": [
+      "X5GUILD.BIN:09:E9",
+      "X5FNKA6.BIN:09:B7"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "0d1c7233b1629554",
+    "locations": [
+      "X5GUILD.BIN:09:EA",
+      "X5FNKA6.BIN:09:B8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e21990c2a4a0d75c",
+    "locations": [
+      "X5GUILD.BIN:09:EB",
+      "X5FNKA6.BIN:09:B9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "88e8921079d52df4",
+    "locations": [
+      "X5GUILD.BIN:09:EC",
+      "X5FNKA6.BIN:09:BA"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "faa661ec8de78d97",
+    "locations": [
+      "X5GUILD.BIN:09:ED",
+      "X5FNKA6.BIN:09:BB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fc9332b915a98769",
+    "locations": [
+      "X5GUILD.BIN:09:EE",
+      "X5FNKA6.BIN:09:BC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d898d081b8bcf8d7",
+    "locations": [
+      "X5GUILD.BIN:09:EF",
+      "X5FNKA6.BIN:09:BD"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c46b4a2be4dc0faa",
+    "locations": [
+      "X5GUILD.BIN:09:F0",
+      "X5FNKA6.BIN:09:BE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "2e1c35a08241060b",
+    "locations": [
+      "X5GUILD.BIN:09:F2",
+      "X5FNKA6.BIN:09:C0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e5a08ac58a70b861",
+    "locations": [
+      "X5GUILD.BIN:09:F3",
+      "X5FNKA6.BIN:09:C1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7747ae18f56e1dae",
+    "locations": [
+      "X5GUILD.BIN:09:F4",
+      "X5FNKA6.BIN:09:C2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "84a7c6ed3c930b31",
+    "locations": [
+      "X5GUILD.BIN:09:F6",
+      "X5FNKA6.BIN:09:C4"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c1025732227dbeee",
+    "locations": [
+      "X5GUILD.BIN:09:F7",
+      "X5FNKA6.BIN:09:C5"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ce654f5fee149bd1",
+    "locations": [
+      "X5GUILD.BIN:09:F8",
+      "X5FNKA6.BIN:09:C6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "398ae2adab408f63",
+    "locations": [
+      "X5GUILD.BIN:09:F9",
+      "X5FNKA6.BIN:09:C7"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "3383778cd6512e42",
+    "locations": [
+      "X5GUILD.BIN:09:FA",
+      "X5FNKA6.BIN:09:C8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d16602b9d73e8d92",
+    "locations": [
+      "X5GUILD.BIN:09:FB",
+      "X5FNKA6.BIN:09:C9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ccb937c08b13c627",
+    "locations": [
+      "X5GUILD.BIN:09:FC",
+      "X5FNKA6.BIN:09:CA"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "f0f1bb1f7ca4eb68",
+    "locations": [
+      "X5GUILD.BIN:09:FD",
+      "X5FNKA6.BIN:09:CB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "dc5d9f0af7395842",
+    "locations": [
+      "X5GUILD.BIN:09:FE",
+      "X5FNKA6.BIN:09:CC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e43f5812cd5f6de0",
+    "locations": [
+      "X5GUILD.BIN:09:FF",
+      "X5FNKA6.BIN:09:CD"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "47af2be2c8c86cab",
+    "locations": [
+      "X5GUILD.BIN:0A:00",
+      "X5FNKA6.BIN:09:CE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "42aa12e7edabce6e",
+    "locations": [
+      "X5GUILD.BIN:0A:01",
+      "X5FNKA6.BIN:09:CF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b8b16cdfbcf21114",
+    "locations": [
+      "X5GUILD.BIN:0A:02",
+      "X5FNKA6.BIN:09:D0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "29462c6b75bb0ccc",
+    "locations": [
+      "X5GUILD.BIN:0A:03",
+      "X5FNKA6.BIN:09:D1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "29792f2e9ca8af8c",
+    "locations": [
+      "X5GUILD.BIN:0A:04",
+      "X5FNKA6.BIN:09:D2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "4d1ffbe9c44b81d0",
+    "locations": [
+      "X5GUILD.BIN:0A:05",
+      "X5FNKA6.BIN:09:D3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a537eb72af7f6de3",
+    "locations": [
+      "X5GUILD.BIN:0A:06"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "5bc20681ebbf76ba",
+    "locations": [
+      "X5GUILD.BIN:0A:07",
+      "X5FNKA6.BIN:09:D5"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ee2061c5d75f8415",
+    "locations": [
+      "X5GUILD.BIN:0A:08",
+      "X5FNKA6.BIN:09:D6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "3c3907d51d1411ba",
+    "locations": [
+      "X5GUILD.BIN:0A:09",
+      "X5FNKA6.BIN:09:D7"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "2e7966f8e10bba7a",
+    "locations": [
+      "X5GUILD.BIN:0A:0A",
+      "X5FNKA6.BIN:09:D8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fd479added163bd4",
+    "locations": [
+      "X5GUILD.BIN:0A:0B",
+      "X5FNKA6.BIN:09:D9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "436ec00750e2fe32",
+    "locations": [
+      "X5GUILD.BIN:0A:0C",
+      "X5FNKA6.BIN:09:DA"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "01f2a1054b95d4c9",
+    "locations": [
+      "X5GUILD.BIN:0A:0D",
+      "X5FNKA6.BIN:09:DB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c83b87763f0a92db",
+    "locations": [
+      "X5GUILD.BIN:0A:0E",
+      "X5FNKA6.BIN:09:DC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fff8694804f0c3c0",
+    "locations": [
+      "X5GUILD.BIN:0A:0F",
+      "X5FNKA6.BIN:09:DD"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c872a7cab41e43f0",
+    "locations": [
+      "X5GUILD.BIN:0A:10",
+      "X5FNKA6.BIN:09:DE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d1f69cfb0d4cfda6",
+    "locations": [
+      "X5GUILD.BIN:0A:11",
+      "X5FNKA6.BIN:09:DF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "feef579cfa64493e",
+    "locations": [
+      "X5GUILD.BIN:0A:12",
+      "X5FNKA6.BIN:09:E0"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "bd345575df3b4a99",
+    "locations": [
+      "X5GUILD.BIN:0A:13",
+      "X5FNKA6.BIN:09:E1"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "5874ad06c67082b7",
+    "locations": [
+      "X5GUILD.BIN:0A:14",
+      "X5FNKA6.BIN:09:E2"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "01dae100b2347d0a",
+    "locations": [
+      "X5GUILD.BIN:0A:15",
+      "X5FNKA6.BIN:09:E3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e81c0ff8f617e24e",
+    "locations": [
+      "X5GUILD.BIN:0A:16",
+      "X5FNKA6.BIN:09:E4"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a144ca9be2514d8f",
+    "locations": [
+      "X5GUILD.BIN:0A:17",
+      "X5FNKA6.BIN:09:E5"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7bb539a00e0cbbf0",
+    "locations": [
+      "X5GUILD.BIN:0A:18",
+      "X5FNKA6.BIN:09:E6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fc8937ebe8d279dc",
+    "locations": [
+      "X5GUILD.BIN:0A:19",
+      "X5FNKA6.BIN:09:E7"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "df69f3f68bf13190",
+    "locations": [
+      "X5GUILD.BIN:0A:1A",
+      "X5FNKA6.BIN:09:E8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "4b7aa705da09ca34",
+    "locations": [
+      "X5GUILD.BIN:0A:1B",
+      "X5FNKA6.BIN:09:E9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "cc5c3f60acc07a9b",
+    "locations": [
+      "X5GUILD.BIN:0A:1C",
+      "X5FNKA6.BIN:09:EA"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "caf64b7b98eb43ad",
+    "locations": [
+      "X5GUILD.BIN:0A:1D",
+      "X5FNKA6.BIN:09:EB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "4946aa86b57f374a",
+    "locations": [
+      "X5GUILD.BIN:0A:1E",
+      "X5FNKA6.BIN:09:EC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "1b671bd62fd10054",
+    "locations": [
+      "X5GUILD.BIN:0A:1F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "3f6e048db430eed5",
+    "locations": [
+      "X5GUILD.BIN:0A:20",
+      "X5FNKA6.BIN:09:EE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7fe0e911f0addec9",
+    "locations": [
+      "X5GL_C.BIN:09:9C",
+      "X5FNKA6.BIN:0A:22"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b22acb6561b7b49b",
+    "locations": [
+      "X5GL_C.BIN:09:9D",
+      "X5FNKA6.BIN:0A:23"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "b6278730ee27ab00",
+    "locations": [
+      "X5GL_C.BIN:09:9E",
+      "X5FNKA6.BIN:0A:24"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "25e343247611441d",
+    "locations": [
+      "X5GL_C.BIN:09:9F",
+      "X5FNKA6.BIN:0A:25"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fec7f6862ba9bc6c",
+    "locations": [
+      "X5GL_C.BIN:09:A0",
+      "X5FNKA6.BIN:0A:26"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d14b989d365d15a7",
+    "locations": [
+      "X5GL_C.BIN:09:A1",
+      "X5FNKA6.BIN:0A:27"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "738efc6bdb2fc86d",
+    "locations": [
+      "X5GL_C.BIN:09:A2",
+      "X5FNKA6.BIN:0A:28"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "513d31151f79273f",
+    "locations": [
+      "X5GL_C.BIN:09:A3",
+      "X5FNKA6.BIN:0A:29"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e8e043f356fef153",
+    "locations": [
+      "X5GL_C.BIN:09:A4",
+      "X5FNKA6.BIN:0A:2A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "2993a5612fe3e483",
+    "locations": [
+      "X5GL_C.BIN:09:A5",
+      "X5FNKA6.BIN:0A:2B"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "dc0e78810b6ad474",
+    "locations": [
+      "X5GL_C.BIN:09:A6",
+      "X5FNKA6.BIN:0A:2C"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "6c6170a0da3d17be",
+    "locations": [
+      "X5GL_C.BIN:09:A7",
+      "X5GL_C.BIN:09:AB",
+      "X5GL_C.BIN:09:AF",
+      "X5FNKA6.BIN:0A:2D",
+      "X5FNKA6.BIN:0A:31",
+      "X5FNKA6.BIN:0A:35"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "dbd23970421e23c5",
+    "locations": [
+      "X5GL_C.BIN:09:A8",
+      "X5FNKA6.BIN:0A:2E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "06b240ca68a3b9e0",
+    "locations": [
+      "X5GL_C.BIN:09:A9",
+      "X5FNKA6.BIN:0A:2F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "8de6d8caf95ec753",
+    "locations": [
+      "X5GL_C.BIN:09:AA",
+      "X5FNKA6.BIN:0A:30"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "49a77e3e99ddb19a",
+    "locations": [
+      "X5GL_C.BIN:09:AC",
+      "X5FNKA6.BIN:0A:32"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d88bba8c4bb64a92",
+    "locations": [
+      "X5GL_C.BIN:09:AD",
+      "X5FNKA6.BIN:0A:33"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "5c2b61496ecf8756",
+    "locations": [
+      "X5GL_C.BIN:09:AE",
+      "X5FNKA6.BIN:0A:34"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ea0fc6c5e0ed4c8f",
+    "locations": [
+      "X5GL_C.BIN:09:B0",
+      "X5FNKA6.BIN:0A:36"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "820d27ad1232c896",
+    "locations": [
+      "X5GL_C.BIN:09:B1",
+      "X5FNKA6.BIN:0A:37"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e9e1de8e3904cbbd",
+    "locations": [
+      "X5GL_C.BIN:09:B2",
+      "X5FNKA6.BIN:0A:38"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "24debec85fa2514d",
+    "locations": [
+      "X5GL_C.BIN:09:B3",
+      "X5FNKA6.BIN:0A:39"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "80ade0f04f29808f",
+    "locations": [
+      "X5GL_C.BIN:09:B4",
+      "X5FNKA6.BIN:0A:3A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d032072acb3a48a5",
+    "locations": [
+      "X5GL_C.BIN:09:B5",
+      "X5FNKA6.BIN:0A:3B"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "845bab961380a49e",
+    "locations": [
+      "X5GL_C.BIN:09:B6",
+      "X5FNKA6.BIN:0A:3C"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a3b1f2bd1fb1d1a5",
+    "locations": [
+      "X5GL_C.BIN:09:B7",
+      "X5FNKA6.BIN:0A:3D"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "c55576bd75f66148",
+    "locations": [
+      "X5GL_C.BIN:09:B8",
+      "X5FNKA6.BIN:0A:3E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "af837317521b52a0",
+    "locations": [
+      "X5GL_C.BIN:09:B9",
+      "X5FNKA6.BIN:0A:3F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "446083464d935045",
+    "locations": [
+      "X5GL_C.BIN:09:BA",
+      "X5FNKA6.BIN:0A:40"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ed682e772d9b387c",
+    "locations": [
+      "X5GL_C.BIN:09:BB",
+      "X5FNKA6.BIN:0A:41"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "204e48fd0f9df060",
+    "locations": [
+      "X5GL_C.BIN:09:BC",
+      "X5FNKA6.BIN:0A:42"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "eeb7418f0b587537",
+    "locations": [
+      "X5GL_C.BIN:09:BD",
+      "X5FNKA6.BIN:0A:43"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "967221901b393589",
+    "locations": [
+      "X5GL_C.BIN:09:BE",
+      "X5GL_C.BIN:09:BF",
+      "X5FNKA6.BIN:0A:44",
+      "X5FNKA6.BIN:0A:45"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "de1405ddb276a2c6",
+    "locations": [
+      "X5GL_C.BIN:09:C0",
+      "X5FNKA6.BIN:0A:46"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "1a3da79ad29c2b63",
+    "locations": [
+      "X5GL_C.BIN:09:C1",
+      "X5FNKA6.BIN:0A:47"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "8a5b52f54028d6a1",
+    "locations": [
+      "X5GL_C.BIN:09:C2",
+      "X5FNKA6.BIN:0A:48"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "5bea894eaa9d3564",
+    "locations": [
+      "X5GL_J.BIN:09:A0",
+      "X5FNKA6.BIN:09:EF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "37d950080afca7d7",
+    "locations": [
+      "X5GL_J.BIN:09:A2",
+      "X5GL_J.BIN:09:A4",
+      "X5FNKA6.BIN:09:F1",
+      "X5FNKA6.BIN:09:F3"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "3e6a7a07d2a87c16",
+    "locations": [
+      "X5GL_J.BIN:09:A7",
+      "X5FNKA6.BIN:09:F6"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fbbbeb6922dce7bf",
+    "locations": [
+      "X5GL_J.BIN:09:A9",
+      "X5FNKA6.BIN:09:F8"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ae07861896f55681",
+    "locations": [
+      "X5GL_J.BIN:09:AA",
+      "X5FNKA6.BIN:09:F9"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "43c95931a3bc221c",
+    "locations": [
+      "X5GL_J.BIN:09:AB",
+      "X5FNKA6.BIN:09:FA"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "1ec59368c8d58217",
+    "locations": [
+      "X5GL_J.BIN:09:AC",
+      "X5FNKA6.BIN:09:FB"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fb1e3906414bac73",
+    "locations": [
+      "X5GL_J.BIN:09:AD",
+      "X5FNKA6.BIN:09:FC"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "f542f4f7393f10a8",
+    "locations": [
+      "X5GL_J.BIN:09:AE",
+      "X5FNKA6.BIN:09:FD"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e7bd8880aaf43611",
+    "locations": [
+      "X5GL_J.BIN:09:AF",
+      "X5FNKA6.BIN:09:FE"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "979c42babb076b27",
+    "locations": [
+      "X5GL_J.BIN:09:B0",
+      "X5FNKA6.BIN:09:FF"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "9305055318fe9137",
+    "locations": [
+      "X5GL_J.BIN:09:B1",
+      "X5FNKA6.BIN:0A:00"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "92f7724c26acad06",
+    "locations": [
+      "X5GL_J.BIN:09:B2",
+      "X5FNKA6.BIN:0A:01"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "7b36073ca6e0a665",
+    "locations": [
+      "X5GL_J.BIN:09:B3",
+      "X5FNKA6.BIN:0A:02"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e6ac300acd32f76a",
+    "locations": [
+      "X5GL_J.BIN:09:B4",
+      "X5GL_J.BIN:09:BA",
+      "X5FNKA6.BIN:0A:03",
+      "X5FNKA6.BIN:0A:09"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "bc80dee1d2c9fe80",
+    "locations": [
+      "X5GL_J.BIN:09:B5",
+      "X5FNKA6.BIN:0A:04"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "145e53beb6b5d185",
+    "locations": [
+      "X5GL_J.BIN:09:B6",
+      "X5FNKA6.BIN:0A:05"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "edba9d73662644e0",
+    "locations": [
+      "X5GL_J.BIN:09:B7",
+      "X5FNKA6.BIN:0A:06"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "a2dad3526ba996b6",
+    "locations": [
+      "X5GL_J.BIN:09:B8",
+      "X5FNKA6.BIN:0A:07"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "8356991285143fdb",
+    "locations": [
+      "X5GL_J.BIN:09:B9",
+      "X5FNKA6.BIN:0A:08"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "bbea796d551d7361",
+    "locations": [
+      "X5GL_J.BIN:09:BB",
+      "X5FNKA6.BIN:0A:0A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "6a2bed190f6511b6",
+    "locations": [
+      "X5GL_J.BIN:09:BC",
+      "X5FNKA6.BIN:0A:0B"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "63cafe134777b50b",
+    "locations": [
+      "X5GL_J.BIN:09:BD",
+      "X5FNKA6.BIN:0A:0C"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "aa5906e996c679ab",
+    "locations": [
+      "X5GL_J.BIN:09:BE",
+      "X5FNKA6.BIN:0A:0D"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "f020bc98a52dad26",
+    "locations": [
+      "X5GL_J.BIN:09:BF",
+      "X5FNKA6.BIN:0A:0E"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "d3447f91f8a377fc",
+    "locations": [
+      "X5GL_J.BIN:09:C0",
+      "X5FNKA6.BIN:0A:0F"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "adfb9fe2088a238a",
+    "locations": [
+      "X5GL_J.BIN:09:C1",
+      "X5FNKA6.BIN:0A:10"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "9c4f4e7db69daab1",
+    "locations": [
+      "X5GL_J.BIN:09:C2",
+      "X5FNKA6.BIN:0A:11"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "362752e42f63e5f1",
+    "locations": [
+      "X5GL_J.BIN:09:C3",
+      "X5FNKA6.BIN:0A:12"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "66b6a946c99663cd",
+    "locations": [
+      "X5GL_J.BIN:09:C4",
+      "X5FNKA6.BIN:0A:13"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "aa021f1e20e115a3",
+    "locations": [
+      "X5GL_J.BIN:09:C5",
+      "X5FNKA6.BIN:0A:14"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "e302f4e2fef2f755",
+    "locations": [
+      "X5GL_J.BIN:09:C6",
+      "X5FNKA6.BIN:0A:15"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "de1af23853f1f1a9",
+    "locations": [
+      "X5GL_J.BIN:09:C7",
+      "X5FNKA6.BIN:0A:16"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "877945b9dcda0217",
+    "locations": [
+      "X5GL_J.BIN:09:C8",
+      "X5FNKA6.BIN:0A:17"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "ab773a98850f01d8",
+    "locations": [
+      "X5GL_J.BIN:09:C9",
+      "X5FNKA6.BIN:0A:18"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "fd8fb0dcc087343e",
+    "locations": [
+      "X5FNKA6.BIN:09:89"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "42479e0933747440",
+    "locations": [
+      "X5FNKA6.BIN:09:8A"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "1577f2d12dec8299",
+    "locations": [
+      "X5FNKA6.BIN:09:D4"
+    ]
+  },
+  {
+    "set": "guarder_fleet",
+    "key": "0fcf686e6c12f91e",
+    "locations": [
+      "X5FNKA6.BIN:09:ED"
+    ]
   }
 ]
