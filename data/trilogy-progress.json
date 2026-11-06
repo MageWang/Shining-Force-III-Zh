@@ -53,9 +53,9 @@
       "unique_raw_keys": 8047,
       "unique_keys_with_letters": 7938,
       "unkeyable_records": 0,
-      "translation_files": 26,
-      "zh_unique_keys_excluding_preserve": 4811,
-      "zh_keys_matching_source": 4811,
+      "translation_files": 31,
+      "zh_unique_keys_excluding_preserve": 5712,
+      "zh_keys_matching_source": 5712,
       "zh_keys_not_in_source": 0,
       "zh_key_source_match_rate": 1.0,
       "preserve_unique_keys": 0,
@@ -68,8 +68,8 @@
     }
   },
   "trilogy_denominator_unique_raw_keys_sum_no_cross_scenario_dedup": 21344,
-  "trilogy_matching_zh_keys_sum": 10136,
-  "trilogy_source_key_data_coverage_ratio": 0.47488755622188905,
+  "trilogy_matching_zh_keys_sum": 11037,
+  "trilogy_source_key_data_coverage_ratio": 0.5171008245877061,
   "trilogy_unique_preserve_keys_sum_separate": 210,
   "source_hash_validation": {
     "scenario1": "matches data/scenario1.json pinned SHA-256",
@@ -82,6 +82,6 @@
     "Letter detection is mechanical after canonical control-token removal; UI, story, names, and code are not classified separately.",
     "Preserve keys are listed separately and are excluded from zh-key counts."
   ],
-  "date": "2026-11-05",
+  "date": "2026-11-06",
   "interpretation_zh_tw": "各部去重原始 key 加權的翻譯資料覆蓋，非遊玩驗收完成率。"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "4811 reviewed translation keys; 61-bank internal prototype; new scenes not gameplay verified",
+  "status": "5712 reviewed translation keys; 67-bank internal prototype; new scenes not gameplay verified",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -33,16 +33,16 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 26,
-    "unique_translation_keys": 4811,
+    "files": 31,
+    "unique_translation_keys": 5712,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 4811,
+    "keys_matching_source_strings": 5712,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 27809,
+    "matched_source_positions_across_all_banks": 51822,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 59.786,
+    "raw_key_data_coverage_percent": 70.983,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
@@ -76,7 +76,13 @@
     "temple_battles_new_keys": 330,
     "remotest_pre_new_keys": 185,
     "remotest_after_new_keys": 143,
-    "remotest_inns_new_keys": 229
+    "remotest_inns_new_keys": 229,
+    "reviewed_plus10e_source_positions": 1265,
+    "bridge_routes_new_keys": 341,
+    "volcano_ending_new_keys": 149,
+    "route_closures_new_keys": 104,
+    "field_interactions_new_keys": 83,
+    "item_names_new_keys": 224
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -86,10 +92,10 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Remotest town, cathedral, temple battles and aftermath branches integrated; remaining scripts and gameplay verification pending"
+    "scenario3": "Additional route and alternate script banks integrated; new-bank investigation text and item names explicitly bound; earlier-bank rollout and runtime verification pending"
   },
   "runtime": {
-    "status": "Previous fifty bank bytes unchanged; 11 newly integrated banks and forty-seven prior scene banks await gameplay verification",
+    "status": "Previous sixty-one bank bytes unchanged; 6 newly integrated banks and fifty-eight prior scene banks await gameplay verification",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
@@ -97,10 +103,11 @@
     "first_battle_complete_or_aftermath_verified": false,
     "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
     "new_scene_bank_runtime_verified_count": 0,
-    "integrated_scene_banks_awaiting_gameplay_verification": 58
+    "integrated_scene_banks_awaiting_gameplay_verification": 64,
+    "item_name_menus_and_cross_bank_cache_verified": false
   },
   "integration": {
-    "installed_banks": 61,
+    "installed_banks": 67,
     "installed_bank_names": [
       "X5ASBRK3.BIN",
       "X5ASCASL.BIN",
@@ -122,6 +129,10 @@
       "X5BTL324.BIN",
       "X5BTL325.BIN",
       "X5BTL399.BIN",
+      "X5BTL91.BIN",
+      "X5BTL92.BIN",
+      "X5BTLA3.BIN",
+      "X5BTLA5.BIN",
       "X5BTLAHL.BIN",
       "X5BUBBLE.BIN",
       "X5DLMAIN.BIN",
@@ -133,6 +144,7 @@
       "X5DST_I.BIN",
       "X5DST_J.BIN",
       "X5DST_T.BIN",
+      "X5FED89.BIN",
       "X5FEDEND.BIN",
       "X5FNKA01.BIN",
       "X5FNKA6.BIN",
@@ -154,6 +166,7 @@
       "X5LEMO3J.BIN",
       "X5LEMOIN.BIN",
       "X5LEMON.BIN",
+      "X5LEMONC.BIN",
       "X5LEMO_C.BIN",
       "X5LEMO_J.BIN",
       "X5MAYA.BIN",
@@ -164,9 +177,14 @@
       "X5OHRA_J.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 19954,
+    "translated_positions_in_installed_banks": 22491,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 22922,
-    "formal_release": false
+    "capacity_report_translated_positions": 24187,
+    "formal_release": false,
+    "new_interaction_and_item_name_bank_names": [
+      "X5BTLA3.BIN",
+      "X5LEMONC.BIN"
+    ],
+    "new_common_text_rolled_out_to_previous_banks": false
   }
 }

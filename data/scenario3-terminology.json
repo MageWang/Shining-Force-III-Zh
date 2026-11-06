@@ -514,6 +514,55 @@
       "english": "Dragon from the Empire",
       "approved_zh_tw": "帝國之龍",
       "status": "provisional"
+    },
+    {
+      "english": "Chaos Ring",
+      "approved_zh_tw": "混沌戒指",
+      "status": "provisional"
+    },
+    {
+      "english": "Final Rapier",
+      "approved_zh_tw": "最終細劍",
+      "status": "provisional"
+    },
+    {
+      "english": "Cold Blood",
+      "approved_zh_tw": "冷血",
+      "status": "provisional"
+    },
+    {
+      "english": "Light Quarrel",
+      "approved_zh_tw": "輕型弩箭",
+      "status": "provisional",
+      "notes": "依同組Middle／Heavy弩箭對照，暫採重量級別，不作光屬性解讀。"
+    },
+    {
+      "english": "Light Anchor",
+      "approved_zh_tw": "輕型錨",
+      "status": "provisional",
+      "notes": "依同組Heavy Anchor對照，暫採重量級別，不作光屬性解讀。"
+    },
+    {
+      "english": "Sacred Stones of Light",
+      "approved_zh_tw": "光之聖石",
+      "status": "provisional"
+    },
+    {
+      "english": "Lesser Vandals",
+      "approved_zh_tw": "下級凡達爾",
+      "status": "provisional"
+    },
+    {
+      "english": "Lookover Tower",
+      "approved_zh_tw": "瞭望城塔",
+      "status": "provisional",
+      "notes": "沿用既有Lookover瞭望城的地名。"
+    },
+    {
+      "english": "River of a Thousand Miles",
+      "approved_zh_tw": "千里河",
+      "status": "provisional",
+      "notes": "本輪劇情使用的河川別稱；Holy River仍沿用聖河。"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

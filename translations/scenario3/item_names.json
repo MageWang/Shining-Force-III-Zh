@@ -1,0 +1,1122 @@
+[
+  {
+    "key": "1a9026b293600d85",
+    "location": "X5BTLA3.BIN:05:20",
+    "zh": "<00>鋼劍<00>"
+  },
+  {
+    "key": "669b2b2f40aeb653",
+    "location": "X5BTLA3.BIN:05:21",
+    "zh": "<00>寬刃劍<00>"
+  },
+  {
+    "key": "768663d9f10a115d",
+    "location": "X5BTLA3.BIN:05:22",
+    "zh": "<00>重型劍<00>"
+  },
+  {
+    "key": "4509cfcb0e087fe4",
+    "location": "X5BTLA3.BIN:05:23",
+    "zh": "<00>巨型劍<00>"
+  },
+  {
+    "key": "2c7e1defd21f79fb",
+    "location": "X5BTLA3.BIN:05:24",
+    "zh": "<00>重刺劍<00>"
+  },
+  {
+    "key": "fe5e3b102f480b5e",
+    "location": "X5BTLA3.BIN:05:25",
+    "zh": "<00>花劍<00>"
+  },
+  {
+    "key": "cf2421bcdad915c1",
+    "location": "X5BTLA3.BIN:05:26",
+    "zh": "<00>細劍<00>"
+  },
+  {
+    "key": "eaf3def09a7bf78d",
+    "location": "X5BTLA3.BIN:05:27",
+    "zh": "<00>鐵刀刃<00>"
+  },
+  {
+    "key": "fc85b31ff326fb07",
+    "location": "X5BTLA3.BIN:05:28",
+    "zh": "<00>戰鬥刀刃<00>"
+  },
+  {
+    "key": "7d9ec3246247c32e",
+    "location": "X5BTLA3.BIN:05:29",
+    "zh": "<00>鋼刀刃<00>"
+  },
+  {
+    "key": "0544aed1ee6928bf",
+    "location": "X5BTLA3.BIN:05:2A",
+    "zh": "<00>小型太刀<00>"
+  },
+  {
+    "key": "f768b4ce07b5eb35",
+    "location": "X5BTLA3.BIN:05:2B",
+    "zh": "<00>忍者太刀<00>"
+  },
+  {
+    "key": "ff5feca1f67a23d3",
+    "location": "X5BTLA3.BIN:05:2C",
+    "zh": "<00>鋼忍刀<00>"
+  },
+  {
+    "key": "5886ab1c29489bcd",
+    "location": "X5BTLA3.BIN:05:2D",
+    "zh": "<00>青銅長槍<00>"
+  },
+  {
+    "key": "365e835aaf53db18",
+    "location": "X5BTLA3.BIN:05:2E",
+    "zh": "<00>鐵長槍<00>"
+  },
+  {
+    "key": "c1fe43831e4885cd",
+    "location": "X5BTLA3.BIN:05:2F",
+    "zh": "<00>重型長槍<00>"
+  },
+  {
+    "key": "ce2792bbe50bd00d",
+    "location": "X5BTLA3.BIN:05:30",
+    "zh": "<00>鋼長槍<00>"
+  },
+  {
+    "key": "ad9d40fc88b79e97",
+    "location": "X5BTLA3.BIN:05:31",
+    "zh": "<00>長矛<00>"
+  },
+  {
+    "key": "b3fb6cee8fa0a44d",
+    "location": "X5BTLA3.BIN:05:32",
+    "zh": "<00>力量長矛<00>"
+  },
+  {
+    "key": "3435e4afdddaf2ea",
+    "location": "X5BTLA3.BIN:05:33",
+    "zh": "<00>戰鬥長矛<00>"
+  },
+  {
+    "key": "6868dd55e6448471",
+    "location": "X5BTLA3.BIN:05:34",
+    "zh": "<00>戟<00>"
+  },
+  {
+    "key": "e1a6d7202942ec9c",
+    "location": "X5BTLA3.BIN:05:35",
+    "zh": "<00>重型戟<00>"
+  },
+  {
+    "key": "3c2bdb6b23f8ca85",
+    "location": "X5BTLA3.BIN:05:36",
+    "zh": "<00>長柄斧<00>"
+  },
+  {
+    "key": "13258a605480ebea",
+    "location": "X5BTLA3.BIN:05:37",
+    "zh": "<00>小型斧<00>"
+  },
+  {
+    "key": "f2847eea534f509c",
+    "location": "X5BTLA3.BIN:05:38",
+    "zh": "<00>力量斧<00>"
+  },
+  {
+    "key": "b8fc40ef3b2f5f11",
+    "location": "X5BTLA3.BIN:05:39",
+    "zh": "<00>戰鬥斧<00>"
+  },
+  {
+    "key": "8e19711b95277761",
+    "location": "X5BTLA3.BIN:05:3A",
+    "zh": "<00>巨型斧<00>"
+  },
+  {
+    "key": "c0dba9f0053cdd40",
+    "location": "X5BTLA3.BIN:05:3B",
+    "zh": "<00>戰斧<00>"
+  },
+  {
+    "key": "d5c023443943d3b3",
+    "location": "X5BTLA3.BIN:05:3C",
+    "zh": "<00>力量手斧<00>"
+  },
+  {
+    "key": "d844ebdece3c1df5",
+    "location": "X5BTLA3.BIN:05:3D",
+    "zh": "<00>戰鬥手斧<00>"
+  },
+  {
+    "key": "b5ee3520a05c7471",
+    "location": "X5BTLA3.BIN:05:3E",
+    "zh": "<00>錘<00>"
+  },
+  {
+    "key": "62e6c5216478907d",
+    "location": "X5BTLA3.BIN:05:3F",
+    "zh": "<00>連枷<00>"
+  },
+  {
+    "key": "ce2ea262f4400da6",
+    "location": "X5BTLA3.BIN:05:40",
+    "zh": "<00>戰鬥錘<00>"
+  },
+  {
+    "key": "5472059ea8bd64e8",
+    "location": "X5BTLA3.BIN:05:41",
+    "zh": "<00>青銅爪<00>"
+  },
+  {
+    "key": "b462c77d91da5809",
+    "location": "X5BTLA3.BIN:05:42",
+    "zh": "<00>鐵爪<00>"
+  },
+  {
+    "key": "163ea7cef75154bd",
+    "location": "X5BTLA3.BIN:05:43",
+    "zh": "<00>鋼爪<00>"
+  },
+  {
+    "key": "00346587907ff1f3",
+    "location": "X5BTLA3.BIN:05:44",
+    "zh": "<00>戰鬥爪<00>"
+  },
+  {
+    "key": "abd40bd0d583643d",
+    "location": "X5BTLA3.BIN:05:45",
+    "zh": "<00>皮革手套<00>"
+  },
+  {
+    "key": "771ad4dfe0a2f85f",
+    "location": "X5BTLA3.BIN:05:46",
+    "zh": "<00>鐵手套<00>"
+  },
+  {
+    "key": "5919315451c7befc",
+    "location": "X5BTLA3.BIN:05:47",
+    "zh": "<00>鋼手套<00>"
+  },
+  {
+    "key": "b5218ae9c99f9a04",
+    "location": "X5BTLA3.BIN:05:48",
+    "zh": "<00>拳套<00>"
+  },
+  {
+    "key": "6219e27845d9aa4f",
+    "location": "X5BTLA3.BIN:05:49",
+    "zh": "<00>鐵拳套<00>"
+  },
+  {
+    "key": "fef41bac75727529",
+    "location": "X5BTLA3.BIN:05:4A",
+    "zh": "<00>鋼拳套<00>"
+  },
+  {
+    "key": "fdb5060ebd08b297",
+    "location": "X5BTLA3.BIN:05:4B",
+    "zh": "<00>木製法杖<00>"
+  },
+  {
+    "key": "d72b935934e294ba",
+    "location": "X5BTLA3.BIN:05:4C",
+    "zh": "<00>青銅法杖<00>"
+  },
+  {
+    "key": "fca306e6b116551e",
+    "location": "X5BTLA3.BIN:05:4D",
+    "zh": "<00>護符法杖<00>"
+  },
+  {
+    "key": "858a27da935b2193",
+    "location": "X5BTLA3.BIN:05:4E",
+    "zh": "<00>小型魔杖<00>"
+  },
+  {
+    "key": "6d844dd2983e1c21",
+    "location": "X5BTLA3.BIN:05:4F",
+    "zh": "<00>魔法魔杖<00>"
+  },
+  {
+    "key": "a9c24b84869f260c",
+    "location": "X5BTLA3.BIN:05:50",
+    "zh": "<00>憤怒魔杖<00>"
+  },
+  {
+    "key": "144bca4a4ef82e90",
+    "location": "X5BTLA3.BIN:05:51",
+    "zh": "<00>力量安卡<00>"
+  },
+  {
+    "key": "88fec397e30b6068",
+    "location": "X5BTLA3.BIN:05:52",
+    "zh": "<00>聖者安卡<00>"
+  },
+  {
+    "key": "21f01950606cac7e",
+    "location": "X5BTLA3.BIN:05:53",
+    "zh": "<00>神秘安卡<00>"
+  },
+  {
+    "key": "16244ef0182a3298",
+    "location": "X5BTLA3.BIN:05:54",
+    "zh": "<00>木製箭<00>"
+  },
+  {
+    "key": "b5f81def4b72edd5",
+    "location": "X5BTLA3.BIN:05:55",
+    "zh": "<00>鋼箭<00>"
+  },
+  {
+    "key": "f2f1f419f8a13f15",
+    "location": "X5BTLA3.BIN:05:56",
+    "zh": "<00>知更鳥箭<00>"
+  },
+  {
+    "key": "daed56e3c791996b",
+    "location": "X5BTLA3.BIN:05:57",
+    "zh": "<00>王者箭<00>"
+  },
+  {
+    "key": "e75244bafc210d2f",
+    "location": "X5BTLA3.BIN:05:58",
+    "zh": "<00>輕型弩箭<00>"
+  },
+  {
+    "key": "2519cece4fe6f752",
+    "location": "X5BTLA3.BIN:05:59",
+    "zh": "<00>中型弩箭<00>"
+  },
+  {
+    "key": "2df92698257f038f",
+    "location": "X5BTLA3.BIN:05:5A",
+    "zh": "<00>重型弩箭<00>"
+  },
+  {
+    "key": "c51d6a63276296f7",
+    "location": "X5BTLA3.BIN:05:5B",
+    "zh": "<00>突擊砲彈<00>"
+  },
+  {
+    "key": "7e14fd811b50d5c1",
+    "location": "X5BTLA3.BIN:05:5C",
+    "zh": "<00>巨型砲彈<00>"
+  },
+  {
+    "key": "e50c6094d604dd6b",
+    "location": "X5BTLA3.BIN:05:5D",
+    "zh": "<00>破壞砲<00>"
+  },
+  {
+    "key": "e33518297ab7ce24",
+    "location": "X5BTLA3.BIN:05:5E",
+    "zh": "<00>彎刀<00>"
+  },
+  {
+    "key": "25474244c5e324ac",
+    "location": "X5BTLA3.BIN:05:5F",
+    "zh": "<00>混沌戒指<00>"
+  },
+  {
+    "key": "c798244579703fbd",
+    "location": "X5BTLA3.BIN:05:60",
+    "zh": "<00>力量戒指<00>"
+  },
+  {
+    "key": "e50be68ff043d20d",
+    "location": "X5BTLA3.BIN:05:61",
+    "zh": "<00>守護戒指<00>"
+  },
+  {
+    "key": "9f51d89cd6447cfa",
+    "location": "X5BTLA3.BIN:05:62",
+    "zh": "<00>魔法戒指<00>"
+  },
+  {
+    "key": "b87142f3db0d9159",
+    "location": "X5BTLA3.BIN:05:63",
+    "zh": "<00>疾風戒指<00>"
+  },
+  {
+    "key": "062658b4e87fe4c2",
+    "location": "X5BTLA3.BIN:05:64",
+    "zh": "<00>攻擊戒指<00>"
+  },
+  {
+    "key": "75d94dbf78f570d6",
+    "location": "X5BTLA3.BIN:05:65",
+    "zh": "<00>大師戒指<00>"
+  },
+  {
+    "key": "123bf7c2512e3e40",
+    "location": "X5BTLA3.BIN:05:66",
+    "zh": "<00>白銀戒指<00>"
+  },
+  {
+    "key": "23c1d25a86e952f8",
+    "location": "X5BTLA3.BIN:05:67",
+    "zh": "<00>生命戒指<00>"
+  },
+  {
+    "key": "574c712768dc82a1",
+    "location": "X5BTLA3.BIN:05:68",
+    "zh": "<00>疾行戒指<00>"
+  },
+  {
+    "key": "af8eebc1586e9ec2",
+    "location": "X5BTLA3.BIN:05:69",
+    "zh": "<00>白戒指<00>"
+  },
+  {
+    "key": "e3b810fc433a13c5",
+    "location": "X5BTLA3.BIN:05:6A",
+    "zh": "<00>黑戒指<00>"
+  },
+  {
+    "key": "87e244ac4a7d3428",
+    "location": "X5BTLA3.BIN:05:6B",
+    "zh": "<00>邪惡戒指<00>"
+  },
+  {
+    "key": "a2c3f74a749ffcf7",
+    "location": "X5BTLA3.BIN:05:6C",
+    "zh": "<00>阿提米絲胸針<00>"
+  },
+  {
+    "key": "9a81b22d4b853ae6",
+    "location": "X5BTLA3.BIN:05:6D",
+    "zh": "<00>阿波羅胸針<00>"
+  },
+  {
+    "key": "a8ba9f0d24838cd5",
+    "location": "X5BTLA3.BIN:05:6E",
+    "zh": "<00>戰鬥護腕<00>"
+  },
+  {
+    "key": "96d67b1a21eb5b89",
+    "location": "X5BTLA3.BIN:05:6F",
+    "zh": "<00>守護護腕<00>"
+  },
+  {
+    "key": "2bc4d85fc6080b5c",
+    "location": "X5BTLA3.BIN:05:70",
+    "zh": "<00>藥用草藥<00>"
+  },
+  {
+    "key": "46a065fd0bca9c5c",
+    "location": "X5BTLA3.BIN:05:71",
+    "zh": "<00>治癒露滴<00>"
+  },
+  {
+    "key": "335778b12570bad6",
+    "location": "X5BTLA3.BIN:05:72",
+    "zh": "<00>藥水<00>"
+  },
+  {
+    "key": "950f0eb0cdc11a7f",
+    "location": "X5BTLA3.BIN:05:73",
+    "zh": "<00>治癒甘霖<00>"
+  },
+  {
+    "key": "2b4d0ed7b6a0d5c2",
+    "location": "X5BTLA3.BIN:05:74",
+    "zh": "<00>女神之淚<00>"
+  },
+  {
+    "key": "c86ac81e72b68a9d",
+    "location": "X5BTLA3.BIN:05:75",
+    "zh": "<00>希望之光<00>"
+  },
+  {
+    "key": "5e3134a1c2f616f6",
+    "location": "X5BTLA3.BIN:05:76",
+    "zh": "<00>解毒草藥<00>"
+  },
+  {
+    "key": "59b9d2b3dd97f316",
+    "location": "X5BTLA3.BIN:05:77",
+    "zh": "<00>妖精粉末<00>"
+  },
+  {
+    "key": "fa2db5b28f09389d",
+    "location": "X5BTLA3.BIN:05:78",
+    "zh": "<00>天使翼<00>"
+  },
+  {
+    "key": "72c517e5ef290535",
+    "location": "X5BTLA3.BIN:05:79",
+    "zh": "<00>力量酒<00>"
+  },
+  {
+    "key": "563fff4d6a13bfbc",
+    "location": "X5BTLA3.BIN:05:7A",
+    "zh": "<00>守護牛奶<00>"
+  },
+  {
+    "key": "e085252c4bc7687f",
+    "location": "X5BTLA3.BIN:05:7B",
+    "zh": "<00>敏捷雞<00>"
+  },
+  {
+    "key": "0a8afdf3ddba39da",
+    "location": "X5BTLA3.BIN:05:7C",
+    "zh": "<00>疾行胡椒<00>"
+  },
+  {
+    "key": "ddcec98c958076ef",
+    "location": "X5BTLA3.BIN:05:7D",
+    "zh": "<00>幸運餅乾<00>"
+  },
+  {
+    "key": "cfbaa1843882e5af",
+    "location": "X5BTLA3.BIN:05:7E",
+    "zh": "<00>活力麵包<00>"
+  },
+  {
+    "key": "fd26531fb0a822fb",
+    "location": "X5BTLA3.BIN:05:7F",
+    "zh": "<00>光亮蜂蜜<00>"
+  },
+  {
+    "key": "bca3c90cc038af22",
+    "location": "X5BTLA3.BIN:05:80",
+    "zh": "<00>勇氣蘋果<00>"
+  },
+  {
+    "key": "9a2ad2b02dfcf346",
+    "location": "X5BTLA3.BIN:05:81",
+    "zh": "<00>大型秘銀<00>"
+  },
+  {
+    "key": "2ddc8dbf75ac3b36",
+    "location": "X5BTLA3.BIN:05:82",
+    "zh": "<00>小型秘銀<00>"
+  },
+  {
+    "key": "4fa8688117bf8d48",
+    "location": "X5BTLA3.BIN:05:83",
+    "zh": "<00>暗物質<00>"
+  },
+  {
+    "key": "6f7a19bf7febb50e",
+    "location": "X5BTLA3.BIN:05:84",
+    "zh": "<00>白金頭環<00>"
+  },
+  {
+    "key": "7fef2e02bb453c00",
+    "location": "X5BTLA3.BIN:05:85",
+    "zh": "<00>鋼頭冠<00>"
+  },
+  {
+    "key": "07102933faa002bd",
+    "location": "X5BTLA3.BIN:05:86",
+    "zh": "<00>迅捷靴<00>"
+  },
+  {
+    "key": "a1f33e84f31e611d",
+    "location": "X5BTLA3.BIN:05:87",
+    "zh": "<00>暗影頭盔<00>"
+  },
+  {
+    "key": "67f033495f37cb99",
+    "location": "X5BTLA3.BIN:05:88",
+    "zh": "<00>暗頭盔<00>"
+  },
+  {
+    "key": "8479d3c06b9aac83",
+    "location": "X5BTLA3.BIN:05:89",
+    "zh": "<00>兜襠布<00>"
+  },
+  {
+    "key": "bd9e8a6e0ef391d3",
+    "location": "X5BTLA3.BIN:05:8A",
+    "zh": "<00>力量內褲<00>"
+  },
+  {
+    "key": "026a3e991058e570",
+    "location": "X5BTLA3.BIN:05:8B",
+    "zh": "<00>秘銀匕首<00>"
+  },
+  {
+    "key": "6e67ba9e7826c283",
+    "location": "X5BTLA3.BIN:05:8C",
+    "zh": "<00>蝴蝶短刀<00>"
+  },
+  {
+    "key": "242f718c16b67b29",
+    "location": "X5BTLA3.BIN:05:8D",
+    "zh": "<00>刺客短刀<00>"
+  },
+  {
+    "key": "666c7d8c5e152816",
+    "location": "X5BTLA3.BIN:05:8E",
+    "zh": "<00>盜賊短刀<00>"
+  },
+  {
+    "key": "307c49097ecf8c02",
+    "location": "X5BTLA3.BIN:05:8F",
+    "zh": "<00>小丑短刀<00>"
+  },
+  {
+    "key": "6c716f1cb6ea0f16",
+    "location": "X5BTLA3.BIN:05:90",
+    "zh": "<00>反擊劍<00>"
+  },
+  {
+    "key": "2bdc54513a28ea09",
+    "location": "X5BTLA3.BIN:05:91",
+    "zh": "<00>濕婆劍<00>"
+  },
+  {
+    "key": "9e58e563b07aedf7",
+    "location": "X5BTLA3.BIN:05:92",
+    "zh": "<00>利維坦<00>"
+  },
+  {
+    "key": "cd86b00c1a301e4a",
+    "location": "X5BTLA3.BIN:05:93",
+    "zh": "<00>暗劍<00>"
+  },
+  {
+    "key": "003f0347cd33f18d",
+    "location": "X5BTLA3.BIN:05:94",
+    "zh": "<00>鳳凰劍<00>"
+  },
+  {
+    "key": "20c91251e2cad928",
+    "location": "X5BTLA3.BIN:05:95",
+    "zh": "<00>正義之劍<00>"
+  },
+  {
+    "key": "2886aaacc2be42c7",
+    "location": "X5BTLA3.BIN:05:96",
+    "zh": "<00>薄霧細劍<00>"
+  },
+  {
+    "key": "00214a60657f63eb",
+    "location": "X5BTLA3.BIN:05:97",
+    "zh": "<00>魔法細劍<00>"
+  },
+  {
+    "key": "537997d33e581425",
+    "location": "X5BTLA3.BIN:05:98",
+    "zh": "<00>閃耀細劍<00>"
+  },
+  {
+    "key": "e2cf45f44b0649d9",
+    "location": "X5BTLA3.BIN:05:99",
+    "zh": "<00>最終細劍<00>"
+  },
+  {
+    "key": "62acd0a0e80f9c62",
+    "location": "X5BTLA3.BIN:05:9A",
+    "zh": "<00>光輝刀刃<00>"
+  },
+  {
+    "key": "315b9f39b146cbb2",
+    "location": "X5BTLA3.BIN:05:9B",
+    "zh": "<00>符文刀刃<00>"
+  },
+  {
+    "key": "7ac0af33ba373289",
+    "location": "X5BTLA3.BIN:05:9C",
+    "zh": "<00>光子刀刃<00>"
+  },
+  {
+    "key": "801ff7d534d2c74f",
+    "location": "X5BTLA3.BIN:05:9D",
+    "zh": "<00>劇毒刀刃<00>"
+  },
+  {
+    "key": "56240d4db8832115",
+    "location": "X5BTLA3.BIN:05:9E",
+    "zh": "<00>力量刀刃<00>"
+  },
+  {
+    "key": "c1908b729497d6aa",
+    "location": "X5BTLA3.BIN:05:9F",
+    "zh": "<00>疾風長槍<00>"
+  },
+  {
+    "key": "b97e92b88e19df6b",
+    "location": "X5BTLA3.BIN:05:A0",
+    "zh": "<00>神聖長槍<00>"
+  },
+  {
+    "key": "8e9a50c5ebeca69a",
+    "location": "X5BTLA3.BIN:05:A1",
+    "zh": "<00>龍長槍<00>"
+  },
+  {
+    "key": "96ff78d5fca004a0",
+    "location": "X5BTLA3.BIN:05:A2",
+    "zh": "<00>岡格尼爾<00>"
+  },
+  {
+    "key": "e62f42fb2c926254",
+    "location": "X5BTLA3.BIN:05:A3",
+    "zh": "<00>白銀長矛<00>"
+  },
+  {
+    "key": "cb696592cdadbc5e",
+    "location": "X5BTLA3.BIN:05:A4",
+    "zh": "<00>反擊長矛<00>"
+  },
+  {
+    "key": "a35dc6222efeed1b",
+    "location": "X5BTLA3.BIN:05:A5",
+    "zh": "<00>符文長矛<00>"
+  },
+  {
+    "key": "2134125cff05b567",
+    "location": "X5BTLA3.BIN:05:A6",
+    "zh": "<00>野獸長矛<00>"
+  },
+  {
+    "key": "c6d12103a93cf99c",
+    "location": "X5BTLA3.BIN:05:A7",
+    "zh": "<00>彗星長矛<00>"
+  },
+  {
+    "key": "fb118808d35f38c0",
+    "location": "X5BTLA3.BIN:05:A8",
+    "zh": "<00>神聖戟<00>"
+  },
+  {
+    "key": "43bb2dda5c35b7c9",
+    "location": "X5BTLA3.BIN:05:A9",
+    "zh": "<00>領主戟<00>"
+  },
+  {
+    "key": "e65d4fd238aceaf4",
+    "location": "X5BTLA3.BIN:05:AA",
+    "zh": "<00>方舟戟<00>"
+  },
+  {
+    "key": "6326782f71396a37",
+    "location": "X5BTLA3.BIN:05:AB",
+    "zh": "<00>暗戟<00>"
+  },
+  {
+    "key": "75a8b42a4c9338bb",
+    "location": "X5BTLA3.BIN:05:AC",
+    "zh": "<00>熾熱斧<00>"
+  },
+  {
+    "key": "a4cd8361327f2162",
+    "location": "X5BTLA3.BIN:05:AD",
+    "zh": "<00>巨人斧<00>"
+  },
+  {
+    "key": "d267e2fbe1688cb8",
+    "location": "X5BTLA3.BIN:05:AE",
+    "zh": "<00>龍斧<00>"
+  },
+  {
+    "key": "7860efbdd4fdd5fb",
+    "location": "X5BTLA3.BIN:05:AF",
+    "zh": "<00>蓋亞斧<00>"
+  },
+  {
+    "key": "e3ece8a66718e3e8",
+    "location": "X5BTLA3.BIN:05:B0",
+    "zh": "<00>邪惡斧<00>"
+  },
+  {
+    "key": "1e76c55b3ffa8e16",
+    "location": "X5BTLA3.BIN:05:B1",
+    "zh": "<00>符文戰斧<00>"
+  },
+  {
+    "key": "514845cb2a0d3361",
+    "location": "X5BTLA3.BIN:05:B2",
+    "zh": "<00>殺手手斧<00>"
+  },
+  {
+    "key": "c68b2803057cc74e",
+    "location": "X5BTLA3.BIN:05:B3",
+    "zh": "<00>天空戰斧<00>"
+  },
+  {
+    "key": "8fb935832355ff8f",
+    "location": "X5BTLA3.BIN:05:B4",
+    "zh": "<00>究極戰斧<00>"
+  },
+  {
+    "key": "6fd28ff975f5ae35",
+    "location": "X5BTLA3.BIN:05:B5",
+    "zh": "<00>聖者錘<00>"
+  },
+  {
+    "key": "3d2b68a0a7c94fa7",
+    "location": "X5BTLA3.BIN:05:B6",
+    "zh": "<00>復仇錘<00>"
+  },
+  {
+    "key": "6330c94ade52440d",
+    "location": "X5BTLA3.BIN:05:B7",
+    "zh": "<00>索爾錘<00>"
+  },
+  {
+    "key": "ab74000e286ab8ae",
+    "location": "X5BTLA3.BIN:05:B8",
+    "zh": "<00>強力錘<00>"
+  },
+  {
+    "key": "9f7b9b38cb5f7bce",
+    "location": "X5BTLA3.BIN:05:B9",
+    "zh": "<00>秘銀爪<00>"
+  },
+  {
+    "key": "0757867269f9afa2",
+    "location": "X5BTLA3.BIN:05:BA",
+    "zh": "<00>猛虎爪<00>"
+  },
+  {
+    "key": "be1c0fac386f9b99",
+    "location": "X5BTLA3.BIN:05:BB",
+    "zh": "<00>狂暴爪<00>"
+  },
+  {
+    "key": "920434d9b005280f",
+    "location": "X5BTLA3.BIN:05:BC",
+    "zh": "<00>毛地黃爪<00>"
+  },
+  {
+    "key": "b7737d788fe1611b",
+    "location": "X5BTLA3.BIN:05:BD",
+    "zh": "<00>尖刺手套<00>"
+  },
+  {
+    "key": "0289c123976fee41",
+    "location": "X5BTLA3.BIN:05:BE",
+    "zh": "<00>肌肉手套<00>"
+  },
+  {
+    "key": "d2f9699317027268",
+    "location": "X5BTLA3.BIN:05:BF",
+    "zh": "<00>雷電手套<00>"
+  },
+  {
+    "key": "24f362542b0c0b36",
+    "location": "X5BTLA3.BIN:05:C0",
+    "zh": "<00>強力手套<00>"
+  },
+  {
+    "key": "6cbf32885d758ec5",
+    "location": "X5BTLA3.BIN:05:C1",
+    "zh": "<00>可愛手套<00>"
+  },
+  {
+    "key": "db9f2fc9ce7c0af7",
+    "location": "X5BTLA3.BIN:05:C2",
+    "zh": "<00>巨人拳套<00>"
+  },
+  {
+    "key": "e65fe3fa95f39950",
+    "location": "X5BTLA3.BIN:05:C3",
+    "zh": "<00>薄霧拳套<00>"
+  },
+  {
+    "key": "39c5ccc459d7db69",
+    "location": "X5BTLA3.BIN:05:C4",
+    "zh": "<00>鋼絲拳套<00>"
+  },
+  {
+    "key": "2b223f0ba4fc705d",
+    "location": "X5BTLA3.BIN:05:C5",
+    "zh": "<00>龍拳套<00>"
+  },
+  {
+    "key": "fc87cb8273304578",
+    "location": "X5BTLA3.BIN:05:C6",
+    "zh": "<00>酷刑法杖<00>"
+  },
+  {
+    "key": "0cdbe9684a302114",
+    "location": "X5BTLA3.BIN:05:C7",
+    "zh": "<00>睡意法杖<00>"
+  },
+  {
+    "key": "506ee7f67efdcf69",
+    "location": "X5BTLA3.BIN:05:C8",
+    "zh": "<00>鍊金法杖<00>"
+  },
+  {
+    "key": "e040a27ddce29b4a",
+    "location": "X5BTLA3.BIN:05:C9",
+    "zh": "<00>水晶法杖<00>"
+  },
+  {
+    "key": "208a3da11e229e19",
+    "location": "X5BTLA3.BIN:05:CA",
+    "zh": "<00>惡魔法杖<00>"
+  },
+  {
+    "key": "c9437d1d29d9e7a6",
+    "location": "X5BTLA3.BIN:05:CB",
+    "zh": "<00>弄臣魔杖<00>"
+  },
+  {
+    "key": "2a4058b83beb2473",
+    "location": "X5BTLA3.BIN:05:CC",
+    "zh": "<00>魅惑魔杖<00>"
+  },
+  {
+    "key": "ae9cd99df5a216f6",
+    "location": "X5BTLA3.BIN:05:CD",
+    "zh": "<00>女巫魔杖<00>"
+  },
+  {
+    "key": "a4e1939739efd3fa",
+    "location": "X5BTLA3.BIN:05:CE",
+    "zh": "<00>派拉魔杖<00>"
+  },
+  {
+    "key": "9c46d129ef364044",
+    "location": "X5BTLA3.BIN:05:CF",
+    "zh": "<00>溫蒂戈魔杖<00>"
+  },
+  {
+    "key": "d2bbe19d20e431b6",
+    "location": "X5BTLA3.BIN:05:D0",
+    "zh": "<00>德魯伊安卡<00>"
+  },
+  {
+    "key": "9c25b22ed327875e",
+    "location": "X5BTLA3.BIN:05:D1",
+    "zh": "<00>沉默安卡<00>"
+  },
+  {
+    "key": "b9330b6dcc915b53",
+    "location": "X5BTLA3.BIN:05:D2",
+    "zh": "<00>祝福安卡<00>"
+  },
+  {
+    "key": "4fe170c841bc2d23",
+    "location": "X5BTLA3.BIN:05:D3",
+    "zh": "<00>神聖安卡<00>"
+  },
+  {
+    "key": "58819e5ec46d3848",
+    "location": "X5BTLA3.BIN:05:D4",
+    "zh": "<00>月光箭<00>"
+  },
+  {
+    "key": "5e83af3ae07dc80a",
+    "location": "X5BTLA3.BIN:05:D5",
+    "zh": "<00>龍箭<00>"
+  },
+  {
+    "key": "9cedcad655f84183",
+    "location": "X5BTLA3.BIN:05:D6",
+    "zh": "<00>破壞箭<00>"
+  },
+  {
+    "key": "de3af38b0e749191",
+    "location": "X5BTLA3.BIN:05:D7",
+    "zh": "<00>坎特蕾拉<00>"
+  },
+  {
+    "key": "a516271b286ac3bd",
+    "location": "X5BTLA3.BIN:05:D8",
+    "zh": "<00>穆吉箭<00>"
+  },
+  {
+    "key": "b7079b3a0ef89496",
+    "location": "X5BTLA3.BIN:05:D9",
+    "zh": "<00>秘銀弩箭<00>"
+  },
+  {
+    "key": "a72b2e8dc9bca2c3",
+    "location": "X5BTLA3.BIN:05:DA",
+    "zh": "<00>火焰弩箭<00>"
+  },
+  {
+    "key": "2ca3dcf819bca65e",
+    "location": "X5BTLA3.BIN:05:DB",
+    "zh": "<00>音速弩箭<00>"
+  },
+  {
+    "key": "aa2f75e1e90c183f",
+    "location": "X5BTLA3.BIN:05:DC",
+    "zh": "<00>針刺弩箭<00>"
+  },
+  {
+    "key": "3be35d569c55fe23",
+    "location": "X5BTLA3.BIN:05:DD",
+    "zh": "<00>巨威砲彈<00>"
+  },
+  {
+    "key": "5d708c2c61f60247",
+    "location": "X5BTLA3.BIN:05:DE",
+    "zh": "<00>風暴砲<00>"
+  },
+  {
+    "key": "0eb0cf7845997414",
+    "location": "X5BTLA3.BIN:05:DF",
+    "zh": "<00>流星砲<00>"
+  },
+  {
+    "key": "2d5dc25f91cb2b53",
+    "location": "X5BTLA3.BIN:05:E0",
+    "zh": "<00>冷血<00>"
+  },
+  {
+    "key": "97fddc5cefb63529",
+    "location": "X5BTLA3.BIN:05:E1",
+    "zh": "<00>斬風<00>"
+  },
+  {
+    "key": "5239d345b65ae49f",
+    "location": "X5BTLA3.BIN:05:E2",
+    "zh": "<00>噬骨<00>"
+  },
+  {
+    "key": "4d9b599038d9e80f",
+    "location": "X5BTLA3.BIN:05:E3",
+    "zh": "<00>怒海<00>"
+  },
+  {
+    "key": "34633f46c0658c7b",
+    "location": "X5BTLA3.BIN:05:E4",
+    "zh": "<00>草薙<00>"
+  },
+  {
+    "key": "25f7c072adaafc6a",
+    "location": "X5BTLA3.BIN:05:E5",
+    "zh": "<00>村正<00>"
+  },
+  {
+    "key": "3b8c72036a62c617",
+    "location": "X5BTLA3.BIN:05:E6",
+    "zh": "<00>十字手裏劍<00>"
+  },
+  {
+    "key": "2731dd073fdf274c",
+    "location": "X5BTLA3.BIN:05:E7",
+    "zh": "<00>狐手裏劍<00>"
+  },
+  {
+    "key": "09d4e774d1f3660e",
+    "location": "X5BTLA3.BIN:05:E8",
+    "zh": "<00>車劍<00>"
+  },
+  {
+    "key": "63ccd78fb48b2291",
+    "location": "X5BTLA3.BIN:05:E9",
+    "zh": "<00>雷電手裏劍<00>"
+  },
+  {
+    "key": "8ac46397534c1972",
+    "location": "X5BTLA3.BIN:05:EA",
+    "zh": "<00>八角星<00>"
+  },
+  {
+    "key": "7e0e91127a63512b",
+    "location": "X5BTLA3.BIN:05:EB",
+    "zh": "<00>風手裏劍<00>"
+  },
+  {
+    "key": "0833c968e11bf387",
+    "location": "X5BTLA3.BIN:05:EC",
+    "zh": "<00>金屬翼<00>"
+  },
+  {
+    "key": "4de95d5726c2c97e",
+    "location": "X5BTLA3.BIN:05:ED",
+    "zh": "<00>白銀翼<00>"
+  },
+  {
+    "key": "474ef95fee9b4da0",
+    "location": "X5BTLA3.BIN:05:EE",
+    "zh": "<00>戰鬥翼<00>"
+  },
+  {
+    "key": "b7461abe02c3c703",
+    "location": "X5BTLA3.BIN:05:EF",
+    "zh": "<00>風精靈翼<00>"
+  },
+  {
+    "key": "24c16a8ad100f681",
+    "location": "X5BTLA3.BIN:05:F0",
+    "zh": "<00>音速翼<00>"
+  },
+  {
+    "key": "69e0dbf872d79106",
+    "location": "X5BTLA3.BIN:05:F1",
+    "zh": "<00>宇宙翼<00>"
+  },
+  {
+    "key": "6b55efff1808b1e5",
+    "location": "X5BTLA3.BIN:05:F2",
+    "zh": "<00>零式翼<00>"
+  },
+  {
+    "key": "e20674bb615b7634",
+    "location": "X5BTLA3.BIN:05:F3",
+    "zh": "<00>隱形翼<00>"
+  },
+  {
+    "key": "a4b518a9efa900af",
+    "location": "X5BTLA3.BIN:05:F4",
+    "zh": "<00>輕型錨<00>"
+  },
+  {
+    "key": "15663dbb7dd34c7f",
+    "location": "X5BTLA3.BIN:05:F5",
+    "zh": "<00>重型錨<00>"
+  },
+  {
+    "key": "03243745a3270f97",
+    "location": "X5BTLA3.BIN:05:F6",
+    "zh": "<00>力量錨<00>"
+  },
+  {
+    "key": "79212e531aaace4c",
+    "location": "X5BTLA3.BIN:05:F7",
+    "zh": "<00>旋轉錨<00>"
+  },
+  {
+    "key": "0ae7215b12437a3c",
+    "location": "X5BTLA3.BIN:05:F8",
+    "zh": "<00>粉碎錨<00>"
+  },
+  {
+    "key": "06a97ff683b080de",
+    "location": "X5BTLA3.BIN:05:F9",
+    "zh": "<00>重力錨<00>"
+  },
+  {
+    "key": "dbd5c4ae14f7075b",
+    "location": "X5BTLA3.BIN:05:FA",
+    "zh": "<00>鮮花<00>"
+  },
+  {
+    "key": "62a45d9c4f1c0d20",
+    "location": "X5BTLA3.BIN:05:FB",
+    "zh": "<00>雞飼料<00>"
+  },
+  {
+    "key": "b8450f83377b0bcf",
+    "location": "X5BTLA3.BIN:05:FC",
+    "zh": "<00>沃爾卡農魔杖<00>"
+  },
+  {
+    "key": "0e6b83b6ec9a3f4b",
+    "location": "X5BTLA3.BIN:05:FD",
+    "zh": "<00>大蛋<00>"
+  },
+  {
+    "key": "d6f8ffc2558a51ea",
+    "location": "X5BTLA3.BIN:05:FE",
+    "zh": "<00>船鑰匙<00>"
+  },
+  {
+    "key": "53387c832019e04a",
+    "location": "X5BTLA3.BIN:05:FF",
+    "zh": "<00>神像寶石<00>"
+  }
+]
