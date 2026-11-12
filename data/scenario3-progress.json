@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "5712 reviewed translation keys; 67-bank internal prototype; new scenes not gameplay verified",
+  "status": "6536 reviewed translation keys; 67-bank internal prototype; expanded common text and scenes not gameplay verified",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -33,16 +33,16 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 31,
-    "unique_translation_keys": 5712,
+    "files": 35,
+    "unique_translation_keys": 6536,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 5712,
+    "keys_matching_source_strings": 6536,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 51822,
+    "matched_source_positions_across_all_banks": 125448,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 70.983,
+    "raw_key_data_coverage_percent": 81.223,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
@@ -82,7 +82,12 @@
     "volcano_ending_new_keys": 149,
     "route_closures_new_keys": 104,
     "field_interactions_new_keys": 83,
-    "item_names_new_keys": 224
+    "item_names_new_keys": 224,
+    "reviewed_plus10f_source_positions": 1940,
+    "equipment_effects_new_keys": 299,
+    "advanced_items_new_keys": 69,
+    "enemy_names_new_keys": 175,
+    "special_moves_new_keys": 281
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -92,10 +97,10 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Additional route and alternate script banks integrated; new-bank investigation text and item names explicitly bound; earlier-bank rollout and runtime verification pending"
+    "scenario3": "Equipment effects, advanced item names, enemies and special moves explicitly bound in existing BTLA3/LEMONC; rollout to other banks and runtime verification pending"
   },
   "runtime": {
-    "status": "Previous sixty-one bank bytes unchanged; 6 newly integrated banks and fifty-eight prior scene banks await gameplay verification",
+    "status": "Two existing banks expanded; other sixty-five previous banks unchanged; sixty-four scene banks still await gameplay verification",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
@@ -104,7 +109,8 @@
     "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
     "new_scene_bank_runtime_verified_count": 0,
     "integrated_scene_banks_awaiting_gameplay_verification": 64,
-    "item_name_menus_and_cross_bank_cache_verified": false
+    "item_name_menus_and_cross_bank_cache_verified": false,
+    "expanded_common_text_menus_and_rendering_verified": false
   },
   "integration": {
     "installed_banks": 67,
@@ -177,14 +183,18 @@
       "X5OHRA_J.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 22491,
+    "translated_positions_in_installed_banks": 24431,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 24187,
+    "capacity_report_translated_positions": 26127,
     "formal_release": false,
     "new_interaction_and_item_name_bank_names": [
       "X5BTLA3.BIN",
       "X5LEMONC.BIN"
     ],
-    "new_common_text_rolled_out_to_previous_banks": false
+    "explicit_common_text_bank_names": [
+      "X5BTLA3.BIN",
+      "X5LEMONC.BIN"
+    ],
+    "new_common_text_rolled_out_to_other_banks": false
   }
 }

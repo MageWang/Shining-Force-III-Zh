@@ -1,0 +1,877 @@
+[
+  {
+    "key": "5b0925f8cf712ee5",
+    "location": "X5BTLA3.BIN:06:44",
+    "zh": "<00>美味肉<00>"
+  },
+  {
+    "key": "dfc8526bb06fc40c",
+    "location": "X5BTLA3.BIN:06:45",
+    "zh": "<00>混沌莫比烏斯<00>"
+  },
+  {
+    "key": "7613669df37ea64d",
+    "location": "X5BTLA3.BIN:06:49",
+    "zh": "<00>薩拉班德衛兵<00>"
+  },
+  {
+    "key": "ef21d424927877ba",
+    "location": "X5BTLA3.BIN:06:4A",
+    "zh": "<00>傭兵<00>"
+  },
+  {
+    "key": "e0b6f00638b0e9cb",
+    "location": "X5BTLA3.BIN:06:4B",
+    "zh": "<00>惡魔騎士<00>"
+  },
+  {
+    "key": "1364ec271b962168",
+    "location": "X5BTLA3.BIN:06:4C",
+    "zh": "<00>帝國騎士<00>"
+  },
+  {
+    "key": "b730edeb4b05f9bf",
+    "location": "X5BTLA3.BIN:06:4D",
+    "zh": "<00>白銀騎士<00>"
+  },
+  {
+    "key": "ee242f9437a8150d",
+    "location": "X5BTLA3.BIN:06:4E",
+    "zh": "<00>天馬騎士<00>"
+  },
+  {
+    "key": "7b058b181322c531",
+    "location": "X5BTLA3.BIN:06:4F",
+    "zh": "<00>弓騎士<00>"
+  },
+  {
+    "key": "ab52f15965998810",
+    "location": "X5BTLA3.BIN:06:50",
+    "zh": "<00>下級惡魔<00>"
+  },
+  {
+    "key": "174a47caf9196d73",
+    "location": "X5BTLA3.BIN:06:51",
+    "zh": "<00>凱撒守衛<00>"
+  },
+  {
+    "key": "17446bb8043e43d8",
+    "location": "X5BTLA3.BIN:06:52",
+    "zh": "<00>黑騎士<00>"
+  },
+  {
+    "key": "5f3d1cb596414d0c",
+    "location": "X5BTLA3.BIN:06:53",
+    "zh": "<00>白騎士<00>"
+  },
+  {
+    "key": "700b7f8334efd86c",
+    "location": "X5BTLA3.BIN:06:54",
+    "zh": "<00>凱撒騎士<00>"
+  },
+  {
+    "key": "8475e5c63963a1ee",
+    "location": "X5BTLA3.BIN:06:55",
+    "zh": "<00>巨人裝甲<00>"
+  },
+  {
+    "key": "1839e5812a8e00d4",
+    "location": "X5BTLA3.BIN:06:56",
+    "zh": "<00>山丘巨人<00>"
+  },
+  {
+    "key": "4321424f518c65db",
+    "location": "X5BTLA3.BIN:06:57",
+    "zh": "<00>蜥蜴人<00>"
+  },
+  {
+    "key": "cc05b30839fbe30b",
+    "location": "X5BTLA3.BIN:06:58",
+    "zh": "<00>龍人<00>"
+  },
+  {
+    "key": "7922b483491df8eb",
+    "location": "X5BTLA3.BIN:06:59",
+    "zh": "<00>地獄犬<00>"
+  },
+  {
+    "key": "dbef19e638ad1767",
+    "location": "X5BTLA3.BIN:06:5A",
+    "zh": "<00>刻耳柏洛斯<00>"
+  },
+  {
+    "key": "8b8e89b176369799",
+    "location": "X5BTLA3.BIN:06:5B",
+    "zh": "<00>食腐獸<00>"
+  },
+  {
+    "key": "5740cca52209c3a2",
+    "location": "X5BTLA3.BIN:06:5C",
+    "zh": "<00>矮人<00>"
+  },
+  {
+    "key": "d6d3bfce808d52cd",
+    "location": "X5BTLA3.BIN:06:5D",
+    "zh": "<00>哥布林<00>"
+  },
+  {
+    "key": "5e320ad58afeb297",
+    "location": "X5BTLA3.BIN:06:5E",
+    "zh": "<00>骷髏<00>"
+  },
+  {
+    "key": "9f21bb81af18dda8",
+    "location": "X5BTLA3.BIN:06:5F",
+    "zh": "<00>殭屍<00>"
+  },
+  {
+    "key": "279b23fb70f1ebde",
+    "location": "X5BTLA3.BIN:06:60",
+    "zh": "<00>狼男爵<00>"
+  },
+  {
+    "key": "3a8c42d07680e28e",
+    "location": "X5BTLA3.BIN:06:61",
+    "zh": "<00>黏土魔像<00>"
+  },
+  {
+    "key": "70a0febb50eb8bc5",
+    "location": "X5BTLA3.BIN:06:62",
+    "zh": "<00>蠕蟲<00>"
+  },
+  {
+    "key": "a14a4f2056959645",
+    "location": "X5BTLA3.BIN:06:63",
+    "zh": "<00>杜拉漢<00>"
+  },
+  {
+    "key": "60763f4eb9a6904e",
+    "location": "X5BTLA3.BIN:06:64",
+    "zh": "<00>刺客<00>"
+  },
+  {
+    "key": "69fb1bb6b8420d3c",
+    "location": "X5BTLA3.BIN:06:65",
+    "zh": "<00>九頭蛇<00>"
+  },
+  {
+    "key": "e9531c12bec00c32",
+    "location": "X5BTLA3.BIN:06:66",
+    "zh": "<00>牛頭人<00>"
+  },
+  {
+    "key": "0cea9583f6195894",
+    "location": "X5BTLA3.BIN:06:67",
+    "zh": "<00>血腥騎士<00>"
+  },
+  {
+    "key": "153c706e0da745eb",
+    "location": "X5BTLA3.BIN:06:68",
+    "zh": "<00>冰魔像<00>"
+  },
+  {
+    "key": "0a38447cc6bb1b99",
+    "location": "X5BTLA3.BIN:06:69",
+    "zh": "<00>巨型破壞者<00>"
+  },
+  {
+    "key": "e867606548b828e3",
+    "location": "X5BTLA3.BIN:06:6A",
+    "zh": "<00>塔羅斯<00>"
+  },
+  {
+    "key": "88e5d3627f0d26db",
+    "location": "X5BTLA3.BIN:06:6B",
+    "zh": "<00>巨蟻<00>"
+  },
+  {
+    "key": "f914e99b935a51e6",
+    "location": "X5BTLA3.BIN:06:6C",
+    "zh": "<00>巨像<00>"
+  },
+  {
+    "key": "049aae14e204cda6",
+    "location": "X5BTLA3.BIN:06:6D",
+    "zh": "<00>蝙蝠<00>"
+  },
+  {
+    "key": "eb749adfce4fe71a",
+    "location": "X5BTLA3.BIN:06:6E",
+    "zh": "<00>裂斬蝙蝠<00>"
+  },
+  {
+    "key": "4fa8e352bd30073a",
+    "location": "X5BTLA3.BIN:06:6F",
+    "zh": "<00>鳥人<00>"
+  },
+  {
+    "key": "05bda86536cdfb4c",
+    "location": "X5BTLA3.BIN:06:70",
+    "zh": "<00>翼騎士<00>"
+  },
+  {
+    "key": "55c1920f2f82ac02",
+    "location": "X5BTLA3.BIN:06:71",
+    "zh": "<00>綠龍<00>"
+  },
+  {
+    "key": "990db9222abaeaef",
+    "location": "X5BTLA3.BIN:06:72",
+    "zh": "<00>骷髏戰士<00>"
+  },
+  {
+    "key": "0f099d7d173ff522",
+    "location": "X5BTLA3.BIN:06:73",
+    "zh": "<00>火蜥蜴<00>"
+  },
+  {
+    "key": "1d459eb971929a23",
+    "location": "X5BTLA3.BIN:06:74",
+    "zh": "<00>飛龍<00>"
+  },
+  {
+    "key": "6d4b6566d7faee3f",
+    "location": "X5BTLA3.BIN:06:75",
+    "zh": "<00>哈比<00>"
+  },
+  {
+    "key": "cb59773e76cf3816",
+    "location": "X5BTLA3.BIN:06:76",
+    "zh": "<00>獅鷲<00>"
+  },
+  {
+    "key": "cc72fe862c934756",
+    "location": "X5BTLA3.BIN:06:77",
+    "zh": "<00>地獄魅魔<00>"
+  },
+  {
+    "key": "bcc3dd9782ed0280",
+    "location": "X5BTLA3.BIN:06:78",
+    "zh": "<00>魅魔<00>"
+  },
+  {
+    "key": "57c905cbf3b789b1",
+    "location": "X5BTLA3.BIN:06:79",
+    "zh": "<00>狙擊手<00>"
+  },
+  {
+    "key": "6dd4ff214f7bcd05",
+    "location": "X5BTLA3.BIN:06:7A",
+    "zh": "<00>布爾佐姆精靈<00>"
+  },
+  {
+    "key": "9c31d50a04485d2f",
+    "location": "X5BTLA3.BIN:06:7B",
+    "zh": "<00>地獄狙擊手<00>"
+  },
+  {
+    "key": "1d562cc153f0407d",
+    "location": "X5BTLA3.BIN:06:7C",
+    "zh": "<00>巨型裝載兵<00>"
+  },
+  {
+    "key": "6b89d0df9de37553",
+    "location": "X5BTLA3.BIN:06:7D",
+    "zh": "<00>金屬槍手<00>"
+  },
+  {
+    "key": "aa8122cdfd3d809b",
+    "location": "X5BTLA3.BIN:06:7E",
+    "zh": "<00>熊地精<00>"
+  },
+  {
+    "key": "1889f6163c2f3c05",
+    "location": "X5BTLA3.BIN:06:7F",
+    "zh": "<00>帝國法師<00>"
+  },
+  {
+    "key": "fdb23a1c19306404",
+    "location": "X5BTLA3.BIN:06:80",
+    "zh": "<00>大法師<00>"
+  },
+  {
+    "key": "355e612dc9d2d159",
+    "location": "X5BTLA3.BIN:06:81",
+    "zh": "<00>骷髏法師<00>"
+  },
+  {
+    "key": "2655ce29753c5adb",
+    "location": "X5BTLA3.BIN:06:82",
+    "zh": "<00>死靈法師<00>"
+  },
+  {
+    "key": "f5d5ff69924bffa1",
+    "location": "X5BTLA3.BIN:06:83",
+    "zh": "<00>大惡魔<00>"
+  },
+  {
+    "key": "020f155d1f8b841d",
+    "location": "X5BTLA3.BIN:06:84",
+    "zh": "<00>咒術師<00>"
+  },
+  {
+    "key": "d6ce86bfacb42cc3",
+    "location": "X5BTLA3.BIN:06:85",
+    "zh": "<00>祭司<00>"
+  },
+  {
+    "key": "5264922eb3b8ab73",
+    "location": "X5BTLA3.BIN:06:86",
+    "zh": "<00>高階祭司<00>"
+  },
+  {
+    "key": "f248d5fe0b79ea3f",
+    "location": "X5BTLA3.BIN:06:87",
+    "zh": "<00>蓋爾姆<00>"
+  },
+  {
+    "key": "278e4ff2be8d6580",
+    "location": "X5BTLA3.BIN:06:88",
+    "zh": "<00>巫妖<00>"
+  },
+  {
+    "key": "a86233f8daf14919",
+    "location": "X5BTLA3.BIN:06:89",
+    "zh": "<00>藍袍祭司<00>"
+  },
+  {
+    "key": "f654f7e9664edd5a",
+    "location": "X5BTLA3.BIN:06:8A",
+    "zh": "<00>德斯托尼亞士兵<00>"
+  },
+  {
+    "key": "c04aa31d09e35627",
+    "location": "X5BTLA3.BIN:06:8B",
+    "zh": "<00>阿斯皮尼亞法師<00>"
+  },
+  {
+    "key": "394c6456bb4e439c",
+    "location": "X5BTLA3.BIN:06:8C",
+    "zh": "<00>薩拉班德騎士<00>"
+  },
+  {
+    "key": "cdb7f08e2a667e9e",
+    "location": "X5BTLA3.BIN:06:8D",
+    "zh": "<00>阿斯皮尼亞騎士<00>"
+  },
+  {
+    "key": "dbdbbb7f26ca9e46",
+    "location": "X5BTLA3.BIN:06:8E",
+    "zh": "<00>殭屍<00>"
+  },
+  {
+    "key": "d2c4dcdae7c25505",
+    "location": "X5BTLA3.BIN:06:8F",
+    "zh": "<00>盜賊<00>"
+  },
+  {
+    "key": "f1db748a48cdcea5",
+    "location": "X5BTLA3.BIN:06:90",
+    "zh": "<00>吸血蝙蝠<00>"
+  },
+  {
+    "key": "f207d5618d62bd04",
+    "location": "X5BTLA3.BIN:06:91",
+    "zh": "<00>村民<00>"
+  },
+  {
+    "key": "42056d21f32d681a",
+    "location": "X5BTLA3.BIN:06:97",
+    "zh": "<00>黑暗法師<00>"
+  },
+  {
+    "key": "6f9e0f4a9a6f551a",
+    "location": "X5BTLA3.BIN:06:98",
+    "zh": "<00>蒙面僧侶<00>"
+  },
+  {
+    "key": "8d9a5c9de1ee2c6a",
+    "location": "X5BTLA3.BIN:06:9B",
+    "zh": "<00>蒙面祭司<00>"
+  },
+  {
+    "key": "0efb5a2b31024f61",
+    "location": "X5BTLA3.BIN:06:9C",
+    "zh": "<00>斯皮莉爾<00>"
+  },
+  {
+    "key": "cd75baf009245c71",
+    "location": "X5BTLA3.BIN:06:9E",
+    "zh": "<00>守護石柱<00>"
+  },
+  {
+    "key": "5e33c9b448914634",
+    "location": "X5BTLA3.BIN:06:9F",
+    "zh": "<00>瓦爾庫雷<00>"
+  },
+  {
+    "key": "1ac33b3fdddf561d",
+    "location": "X5BTLA3.BIN:06:A0",
+    "zh": "<00>食屍鬼<00>"
+  },
+  {
+    "key": "8a6360a2b15d2354",
+    "location": "X5BTLA3.BIN:06:A1",
+    "zh": "<00>多馬里克<00>"
+  },
+  {
+    "key": "e08e435b03345ec1",
+    "location": "X5BTLA3.BIN:06:A2",
+    "zh": "<00>雪人<00>"
+  },
+  {
+    "key": "ec53eee3cd0297f3",
+    "location": "X5BTLA3.BIN:06:A4",
+    "zh": "<00>殺人魚<00>"
+  },
+  {
+    "key": "7c3ca2d4e6bcbe29",
+    "location": "X5BTLA3.BIN:06:A5",
+    "zh": "<00>骷髏魚<00>"
+  },
+  {
+    "key": "d854de2bb3701d13",
+    "location": "X5BTLA3.BIN:06:A6",
+    "zh": "<00>布爾佐姆騎士<00>"
+  },
+  {
+    "key": "cc13ae60d144c78f",
+    "location": "X5BTLA3.BIN:06:A7",
+    "zh": "<00>木桶<00>"
+  },
+  {
+    "key": "14e9b993a33a058c",
+    "location": "X5BTLA3.BIN:06:A8",
+    "zh": "<00>蒙面法師<00>"
+  },
+  {
+    "key": "3983e29f18c873a3",
+    "location": "X5BTLA3.BIN:06:A9",
+    "zh": "<00>憲兵指揮官<00>"
+  },
+  {
+    "key": "8b024331ea5482ac",
+    "location": "X5BTLA3.BIN:06:AA",
+    "zh": "<00>蠻兵<00>"
+  },
+  {
+    "key": "0f9376665fe62d37",
+    "location": "X5BTLA3.BIN:06:AB",
+    "zh": "<00>希拉夫<00>"
+  },
+  {
+    "key": "46787f11d514fe06",
+    "location": "X5BTLA3.BIN:06:AC",
+    "zh": "<00>弗蘭茲<00>"
+  },
+  {
+    "key": "e64acb3b1161e2bc",
+    "location": "X5BTLA3.BIN:06:AD",
+    "zh": "<00>加澤爾<00>"
+  },
+  {
+    "key": "ac5bcaa0ae0ec6e8",
+    "location": "X5BTLA3.BIN:06:AE",
+    "zh": "<00>黑暗槍手<00>"
+  },
+  {
+    "key": "e70bdb9eb4753867",
+    "location": "X5BTLA3.BIN:06:AF",
+    "zh": "<00>毒刺蠕蟲<00>"
+  },
+  {
+    "key": "f22f53b4f6eefcf7",
+    "location": "X5BTLA3.BIN:06:B0",
+    "zh": "<00>蠕蟲女王<00>"
+  },
+  {
+    "key": "a428611c7b192ada",
+    "location": "X5BTLA3.BIN:06:B1",
+    "zh": "<00>白色領主<00>"
+  },
+  {
+    "key": "9efe2fa3a4bad2a8",
+    "location": "X5BTLA3.BIN:06:B2",
+    "zh": "<00>巨神<00>"
+  },
+  {
+    "key": "8732d328c7169e30",
+    "location": "X5BTLA3.BIN:06:B3",
+    "zh": "<00>法夫哈德<00>"
+  },
+  {
+    "key": "4ba63216b2cb92c7",
+    "location": "X5BTLA3.BIN:06:B4",
+    "zh": "<00>菲亞雷<00>"
+  },
+  {
+    "key": "aaf82e17365a9ff7",
+    "location": "X5BTLA3.BIN:06:B5",
+    "zh": "<00>奇美拉<00>"
+  },
+  {
+    "key": "a0eab15ac25efc8f",
+    "location": "X5BTLA3.BIN:06:B6",
+    "zh": "<00>威爾默<00>"
+  },
+  {
+    "key": "ea7d35d38cff06a1",
+    "location": "X5BTLA3.BIN:06:B7",
+    "zh": "<00>庫丹<00>"
+  },
+  {
+    "key": "c36c9e3cda5f53d6",
+    "location": "X5BTLA3.BIN:06:B8",
+    "zh": "<00>白龍<00>"
+  },
+  {
+    "key": "5826555ffe329c01",
+    "location": "X5BTLA3.BIN:06:B9",
+    "zh": "<00>藍龍<00>"
+  },
+  {
+    "key": "4e40690f2ed2e622",
+    "location": "X5BTLA3.BIN:06:BA",
+    "zh": "<00>血族<00>"
+  },
+  {
+    "key": "ae6d00b985384aad",
+    "location": "X5BTLA3.BIN:06:BB",
+    "zh": "<00>迪芬達<00>"
+  },
+  {
+    "key": "bb4bc59772a0c7b5",
+    "location": "X5BTLA3.BIN:06:BC",
+    "zh": "<00>布拉夫<00>"
+  },
+  {
+    "key": "b5110a44b97ee390",
+    "location": "X5BTLA3.BIN:06:BD",
+    "zh": "<00>巴桑達<00>"
+  },
+  {
+    "key": "4b061212a41a9ada",
+    "location": "X5BTLA3.BIN:06:BE",
+    "zh": "<00>梅琳達<00>"
+  },
+  {
+    "key": "e8648329cfe0d570",
+    "location": "X5BTLA3.BIN:06:BF",
+    "zh": "<00>布爾佐姆魔像<00>"
+  },
+  {
+    "key": "cee2d2e50991514e",
+    "location": "X5BTLA3.BIN:06:C0",
+    "zh": "<00>凜忍者<00>"
+  },
+  {
+    "key": "08631d258c0b006a",
+    "location": "X5BTLA3.BIN:06:C1",
+    "zh": "<00>齋忍者<00>"
+  },
+  {
+    "key": "3a59ace7381345ea",
+    "location": "X5BTLA3.BIN:06:C2",
+    "zh": "<00>阿朗特<00>"
+  },
+  {
+    "key": "fca256da91577cbc",
+    "location": "X5BTLA3.BIN:06:C8",
+    "zh": "<00>艾德蒙<00>"
+  },
+  {
+    "key": "e075140ad18961eb",
+    "location": "X5BTLA3.BIN:06:C9",
+    "zh": "<00>陣忍者<00>"
+  },
+  {
+    "key": "eb5c95c02cd46147",
+    "location": "X5BTLA3.BIN:06:CA",
+    "zh": "<00>赤龍<00>"
+  },
+  {
+    "key": "21986628686c2750",
+    "location": "X5BTLA3.BIN:06:CB",
+    "zh": "<00>地龍<00>"
+  },
+  {
+    "key": "473ddab7b4f8e5f1",
+    "location": "X5BTLA3.BIN:06:CC",
+    "zh": "<00>大法師<00>"
+  },
+  {
+    "key": "51f266c967997dc1",
+    "location": "X5BTLA3.BIN:06:CD",
+    "zh": "<00>帕爾西斯<00>"
+  },
+  {
+    "key": "43e2f19438bd2541",
+    "location": "X5BTLA3.BIN:06:CE",
+    "zh": "<00>黑龍<00>"
+  },
+  {
+    "key": "5c23dadac3fe3426",
+    "location": "X5BTLA3.BIN:06:D4",
+    "zh": "<00>沙蟲<00>"
+  },
+  {
+    "key": "fabc056c2add33b2",
+    "location": "X5BTLA3.BIN:06:D5",
+    "zh": "<00>黑暗祭司<00>"
+  },
+  {
+    "key": "177ddca7e8c51f85",
+    "location": "X5BTLA3.BIN:06:D8",
+    "zh": "<00>珍恩<00>"
+  },
+  {
+    "key": "e5c990417566d5a1",
+    "location": "X5BTLA3.BIN:06:D9",
+    "zh": "<00>布爾佐姆<00>"
+  },
+  {
+    "key": "a0cee81186dea302",
+    "location": "X5BTLA3.BIN:06:DA",
+    "zh": "<00>戈利亞特<00>"
+  },
+  {
+    "key": "d04faf019ca4f621",
+    "location": "X5BTLA3.BIN:06:DB",
+    "zh": "<00>拜爾索爾士兵<00>"
+  },
+  {
+    "key": "690b5852c396334b",
+    "location": "X5BTLA3.BIN:06:DE",
+    "zh": "<00>石像鬼<00>"
+  },
+  {
+    "key": "a1dd425caf9d7d87",
+    "location": "X5BTLA3.BIN:06:E1",
+    "zh": "<00>德謝倫<00>"
+  },
+  {
+    "key": "9abf1ae59eb93104",
+    "location": "X5BTLA3.BIN:06:E2",
+    "zh": "<00>瓦蘭特<00>"
+  },
+  {
+    "key": "f442e10a2343c336",
+    "location": "X5BTLA3.BIN:06:E3",
+    "zh": "<00>史黛拉<00>"
+  },
+  {
+    "key": "888d95fec9008e15",
+    "location": "X5BTLA3.BIN:06:E4",
+    "zh": "<00>馬奇<00>"
+  },
+  {
+    "key": "c255c11b8e673155",
+    "location": "X5BTLA3.BIN:06:E5",
+    "zh": "<00>夜叉<00>"
+  },
+  {
+    "key": "7ed33cf2f58ba048",
+    "location": "X5BTLA3.BIN:06:E6",
+    "zh": "<00>古代壁畫<00>"
+  },
+  {
+    "key": "5e50de4862ffea99",
+    "location": "X5BTLA3.BIN:06:EA",
+    "zh": "<00>冰柱<00>"
+  },
+  {
+    "key": "174f88ceb682c9ad",
+    "location": "X5BTLA3.BIN:06:EB",
+    "zh": "<00>泥偶<00>"
+  },
+  {
+    "key": "38c241cf35fcb560",
+    "location": "X5BTLA3.BIN:06:EC",
+    "zh": "<00>黑暗海怪<00>"
+  },
+  {
+    "key": "9b9301f2d4cb6407",
+    "location": "X5BTLA3.BIN:06:EF",
+    "zh": "<00>普羅登<00>"
+  },
+  {
+    "key": "50fd8d5b58a834c4",
+    "location": "X5BTLA3.BIN:06:F0",
+    "zh": "<00>蒙面天馬騎士<00>"
+  },
+  {
+    "key": "94b24e5283fb50bf",
+    "location": "X5BTLA3.BIN:06:F1",
+    "zh": "<00>泰伯特<00>"
+  },
+  {
+    "key": "1eed569c949d0c1a",
+    "location": "X5BTLA3.BIN:06:F2",
+    "zh": "<00>克魯沃特<00>"
+  },
+  {
+    "key": "f9770c0a6006468f",
+    "location": "X5BTLA3.BIN:06:F3",
+    "zh": "<00>寄居蟹<00>"
+  },
+  {
+    "key": "453d3db16901aec4",
+    "location": "X5BTLA3.BIN:06:F4",
+    "zh": "<00>血雨眾主教<00>"
+  },
+  {
+    "key": "a6753c764d3924d3",
+    "location": "X5BTLA3.BIN:06:F5",
+    "zh": "<00>血雨眾皇后<00>"
+  },
+  {
+    "key": "97e3df237b466871",
+    "location": "X5BTLA3.BIN:06:F6",
+    "zh": "<00>血雨眾國王<00>"
+  },
+  {
+    "key": "35f6634d002db230",
+    "location": "X5BTLA3.BIN:06:F7",
+    "zh": "<00>血雨眾士兵<00>"
+  },
+  {
+    "key": "61b236c55c4f522f",
+    "location": "X5BTLA3.BIN:06:F8",
+    "zh": "<00>血雨眾騎士<00>"
+  },
+  {
+    "key": "def59cc443622d2b",
+    "location": "X5BTLA3.BIN:06:F9",
+    "zh": "<00>血雨眾城車<00>"
+  },
+  {
+    "key": "bce8bbfca463e9d2",
+    "location": "X5BTLA3.BIN:06:FA",
+    "zh": "<00>羅根<00>"
+  },
+  {
+    "key": "bd2050411c904453",
+    "location": "X5BTLA3.BIN:06:FB",
+    "zh": "<00>西奧斯<00>"
+  },
+  {
+    "key": "fe46b5bbd76d3359",
+    "location": "X5BTLA3.BIN:06:FC",
+    "zh": "<00>達卡<00>"
+  },
+  {
+    "key": "90e7761650837e9e",
+    "location": "X5BTLA3.BIN:06:FD",
+    "zh": "<00>大砲<00>"
+  },
+  {
+    "key": "6c6205ae69fdd590",
+    "location": "X5BTLA3.BIN:06:FE",
+    "zh": "<00>瘋狂加爾文<00>"
+  },
+  {
+    "key": "f70ce609b18702e2",
+    "location": "X5BTLA3.BIN:06:FF",
+    "zh": "<00>盟友之龍<00>"
+  },
+  {
+    "key": "1c9b108b9f6cd105",
+    "location": "X5BTLA3.BIN:07:01",
+    "zh": "<00>要塞大門<00>"
+  },
+  {
+    "key": "ac645856d3ca0f91",
+    "location": "X5BTLA3.BIN:07:02",
+    "zh": "<00>加爾文<00>"
+  },
+  {
+    "key": "fac9c5a42b90164e",
+    "location": "X5BTLA3.BIN:07:03",
+    "zh": "<00>暗之法杖<00>"
+  },
+  {
+    "key": "e4e2b6640059431d",
+    "location": "X5BTLA3.BIN:07:04",
+    "zh": "<00>怪物<00>"
+  },
+  {
+    "key": "98537ed7331c3c33",
+    "location": "X5BTLA3.BIN:07:05",
+    "zh": "<00>高階忍者<00>"
+  },
+  {
+    "key": "6704592a0d60ffb8",
+    "location": "X5BTLA3.BIN:07:06",
+    "zh": "<00>鳳凰<00>"
+  },
+  {
+    "key": "af0f91eb91098fc7",
+    "location": "X5BTLA3.BIN:07:07",
+    "zh": "<00>溫蒂戈<00>"
+  },
+  {
+    "key": "3ebd3c86bde749c2",
+    "location": "X5BTLA3.BIN:07:08",
+    "zh": "<00>提亞馬特<00>"
+  },
+  {
+    "key": "eae15f8b91fe74a6",
+    "location": "X5BTLA3.BIN:07:09",
+    "zh": "<00>塔納托斯<00>"
+  },
+  {
+    "key": "0524e5205978f25e",
+    "location": "X5BTLA3.BIN:07:0A",
+    "zh": "<00>索爾<00>"
+  },
+  {
+    "key": "daee6473498151b5",
+    "location": "X5BTLA3.BIN:07:0B",
+    "zh": "<00>傑菲羅斯<00>"
+  },
+  {
+    "key": "94170353fa10d1e7",
+    "location": "X5BTLA3.BIN:07:0C",
+    "zh": "<00>魔像<00>"
+  },
+  {
+    "key": "59ce31b50e2f95ac",
+    "location": "X5BTLA3.BIN:07:0D",
+    "zh": "<00>高等龍<00>"
+  },
+  {
+    "key": "fc867fb9347d811d",
+    "location": "X5BTLA3.BIN:07:0E",
+    "zh": "<00>幼龍<00>"
+  },
+  {
+    "key": "75b08f88ab28f3e0",
+    "location": "X5BTLA3.BIN:07:0F",
+    "zh": "<00>魔王<00>"
+  },
+  {
+    "key": "58eb494a1c65fc9e",
+    "location": "X5BTLA3.BIN:07:10",
+    "zh": "<00>普羅瑟彼娜<00>"
+  },
+  {
+    "key": "8e00a30659e46e36",
+    "location": "X5BTLA3.BIN:07:11",
+    "zh": "<00>處女<00>"
+  },
+  {
+    "key": "d887e41deb82c331",
+    "location": "X5BTLA3.BIN:07:12",
+    "zh": "<00>觸手臂<00>"
+  },
+  {
+    "key": "71b04823f016236e",
+    "location": "X5BTLA3.BIN:07:13",
+    "zh": "<00>觸手腿<00>"
+  },
+  {
+    "key": "c8c4506032fd4b45",
+    "location": "X5BTLA3.BIN:07:14",
+    "zh": "<00>剪刀蟹<00>"
+  }
+]

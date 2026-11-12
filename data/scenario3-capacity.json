@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-11-06",
+  "date": "2026-11-12",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "translation_json_canonical_sha256": {
+    "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
     "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
     "translations/scenario3/aspia_city.json": "6a9c76f280511ce69ed5e5fb4ecc66b8061dee5cf03351cb114267e154c8710e",
     "translations/scenario3/aspia_council.json": "bf82060b5cdea737bef09846cdf4eee46789437e813b6c59f3ba753439295813",
@@ -16,6 +17,8 @@
     "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
     "translations/scenario3/dormant_towns.json": "1ce47d7965d9464277e6bcc798b0c89581808ee773b9c764e39b65f2234df576",
     "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
+    "translations/scenario3/enemy_names.json": "d485fdb184384fd82aeeda9f3158546efa7568657ea28fba87a04c94c01ecb3f",
+    "translations/scenario3/equipment_effects.json": "30cecb58c9b4069cd2a6844a08a8562657fc30fc24c00dfc27cd07c84883de5f",
     "translations/scenario3/field_interactions.json": "ac26ea2367c8bf26ef932b70a26a51a5fc77aa4ca6a37e49abbf96aa6659743e",
     "translations/scenario3/flagship.json": "56a948818fb848dc6e9d570e27097e476436f73d834ad618bc8dc31c69b827ff",
     "translations/scenario3/fleet_route.json": "2f5d27fad7603cc1086dab7a9a724a0feca0eb1c1d2a5569c7fcdbfb777d6e13",
@@ -31,14 +34,16 @@
     "translations/scenario3/republic_services.json": "5c14dadd1dc6e12b24d627adb527207cf4bd9ad5a18bc5613623cb870bf25d74",
     "translations/scenario3/reserve_battles.json": "d9281d5c5aaee49d20752f140c1b445eab3db3d2c5bc9cf3c13b7eae3ba1747b",
     "translations/scenario3/route_closures.json": "597177bf4514d51fa7561910c718661346562a763a89ee4d490e865557ba424c",
+    "translations/scenario3/special_moves.json": "361f96d52f146e509cf48685da9230fe53ee187065abac2572c901c1678cb88a",
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "84df8b6be07c50a9800d25022cb4ed6f3bc599d527a140fe67104d2ee555a462",
+    "data/scenario3-bindings.json": "37830a7c4f255e99267155700297b0a473df7747371270df6de8cf8326acf7b0",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "23e1dcc517258694e4b3891ca8a5d8dad5d70cb82920a8b8f9e6e2ccf3a46be8"
+    "data/scenario3-terminology.json": "5e5ca47f826dbe9a04716b3b0b0d929b18a7fa9c8ba4279e725f4ecea952b842"
   },
   "translations": [
+    "advanced_items",
     "ark_trials",
     "aspia_city",
     "aspia_council",
@@ -52,6 +57,8 @@
     "destonia_interiors",
     "dormant_towns",
     "dream_extra",
+    "enemy_names",
+    "equipment_effects",
     "field_interactions",
     "flagship",
     "fleet_route",
@@ -67,6 +74,7 @@
     "republic_services",
     "reserve_battles",
     "route_closures",
+    "special_moves",
     "temple_battles",
     "ui",
     "volcano_ending"
@@ -74,7 +82,7 @@
   "mode": "report-only; no all-bank image created",
   "bank_count": 75,
   "all_checks_passed": true,
-  "translated_positions_if_all_banks_compiled": 24187,
+  "translated_positions_if_all_banks_compiled": 26127,
   "limit_bytes": 65536,
   "largest_bank": "X5ASBRK3.BIN",
   "largest_bytes": 65476,
@@ -300,9 +308,9 @@
     },
     {
       "bank": "X5BTLA3.BIN",
-      "bytes": 56056,
-      "translated_positions": 557,
-      "cjk_glyphs": 724,
+      "bytes": 60016,
+      "translated_positions": 1527,
+      "cjk_glyphs": 1113,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -633,9 +641,9 @@
     },
     {
       "bank": "X5LEMONC.BIN",
-      "bytes": 58940,
-      "translated_positions": 566,
-      "cjk_glyphs": 802,
+      "bytes": 62324,
+      "translated_positions": 1536,
+      "cjk_glyphs": 1165,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true

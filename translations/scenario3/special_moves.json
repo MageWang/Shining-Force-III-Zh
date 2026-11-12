@@ -1,0 +1,1407 @@
+[
+  {
+    "key": "a4778a27ca721499",
+    "location": "X5BTLA3.BIN:04:D3",
+    "zh": "<00>烈焰<00>"
+  },
+  {
+    "key": "dc6e41e9cb726ad9",
+    "location": "X5BTLA3.BIN:04:D4",
+    "zh": "<00>冰凍<00>"
+  },
+  {
+    "key": "9f57b1b744e68445",
+    "location": "X5BTLA3.BIN:04:D5",
+    "zh": "<00>雷電<00>"
+  },
+  {
+    "key": "ed37ebb92256cca0",
+    "location": "X5BTLA3.BIN:04:D6",
+    "zh": "<00>龍捲風<00>"
+  },
+  {
+    "key": "66e39ee39ef14aa0",
+    "location": "X5BTLA3.BIN:04:D7",
+    "zh": "<00>奪魂<00>"
+  },
+  {
+    "key": "7620428ee58ea135",
+    "location": "X5BTLA3.BIN:04:D8",
+    "zh": "<00>煉獄<00>"
+  },
+  {
+    "key": "ebbc97d880ec243b",
+    "location": "X5BTLA3.BIN:04:D9",
+    "zh": "<00>支援<00>"
+  },
+  {
+    "key": "cf5e78e527b4de4e",
+    "location": "X5BTLA3.BIN:04:DA",
+    "zh": "<00>緩速<00>"
+  },
+  {
+    "key": "5c1ce21d8211aeaf",
+    "location": "X5BTLA3.BIN:04:DB",
+    "zh": "<00>閃耀<00>"
+  },
+  {
+    "key": "c22ee90c434b5dba",
+    "location": "X5BTLA3.BIN:04:DC",
+    "zh": "<00>抗性<00>"
+  },
+  {
+    "key": "960f568336d892eb",
+    "location": "X5BTLA3.BIN:04:DD",
+    "zh": "<00>攻擊<00>"
+  },
+  {
+    "key": "16cf165b142dcb01",
+    "location": "X5BTLA3.BIN:04:DE",
+    "zh": "<00>驅散<00>"
+  },
+  {
+    "key": "59ae9a87d20cde9d",
+    "location": "X5BTLA3.BIN:04:DF",
+    "zh": "<00>混亂<00>"
+  },
+  {
+    "key": "1f5fb173811d914c",
+    "location": "X5BTLA3.BIN:04:E0",
+    "zh": "<00>睡眠<00>"
+  },
+  {
+    "key": "bfc4be5e3ab48998",
+    "location": "X5BTLA3.BIN:04:E1",
+    "zh": "<00>魅惑<00>"
+  },
+  {
+    "key": "5fd85219cd051c07",
+    "location": "X5BTLA3.BIN:04:E2",
+    "zh": "<00>汲取<00>"
+  },
+  {
+    "key": "4f68312289ac7f2c",
+    "location": "X5BTLA3.BIN:04:E3",
+    "zh": "<00>治癒<00>"
+  },
+  {
+    "key": "f34eb2dd52870973",
+    "location": "X5BTLA3.BIN:04:E4",
+    "zh": "<00>靈氣<00>"
+  },
+  {
+    "key": "ce0fc076fd719fef",
+    "location": "X5BTLA3.BIN:04:E5",
+    "zh": "<00>吟唱<00>"
+  },
+  {
+    "key": "428cbfb5010ef656",
+    "location": "X5BTLA3.BIN:04:E6",
+    "zh": "<00>解毒<00>"
+  },
+  {
+    "key": "4ab41d3556372eef",
+    "location": "X5BTLA3.BIN:04:E7",
+    "zh": "<00>撤退<00>"
+  },
+  {
+    "key": "f714e77d5591def8",
+    "location": "X5BTLA3.BIN:04:E9",
+    "zh": "<00>*恢復<00>"
+  },
+  {
+    "key": "31be75b66d0fa59a",
+    "location": "X5BTLA3.BIN:04:F0",
+    "zh": "<00>火焰吐息<00>"
+  },
+  {
+    "key": "fff13e52b7f69134",
+    "location": "X5BTLA3.BIN:04:F1",
+    "zh": "<00>暴風雪吐息<00>"
+  },
+  {
+    "key": "e3eeff02d2174822",
+    "location": "X5BTLA3.BIN:04:F2",
+    "zh": "<00>雷電吐息<00>"
+  },
+  {
+    "key": "1388359e6b0d00e8",
+    "location": "X5BTLA3.BIN:04:F3",
+    "zh": "<00>負能閃光<00>"
+  },
+  {
+    "key": "bee91cef469b4309",
+    "location": "X5BTLA3.BIN:04:F4",
+    "zh": "<00>惡魔吐息<00>"
+  },
+  {
+    "key": "5f9eaed8b74e5537",
+    "location": "X5BTLA3.BIN:04:F5",
+    "zh": "<00>泡沫吐息<00>"
+  },
+  {
+    "key": "d512c6ac5af4b207",
+    "location": "X5BTLA3.BIN:04:F6",
+    "zh": "<00>酸液吐息<00>"
+  },
+  {
+    "key": "b400c23568406b54",
+    "location": "X5BTLA3.BIN:04:F7",
+    "zh": "<00>混沌<00>"
+  },
+  {
+    "key": "026684f691544870",
+    "location": "X5BTLA3.BIN:04:FC",
+    "zh": "<00>狂暴<00>"
+  },
+  {
+    "key": "838f12c5a32aad27",
+    "location": "X5BTLA3.BIN:04:FF",
+    "zh": "<00>*X 雷射<00>"
+  },
+  {
+    "key": "2a23eb08de382581",
+    "location": "X5BTLA3.BIN:05:00",
+    "zh": "<00>*戰錘<00>"
+  },
+  {
+    "key": "1ce42c688c6808c3",
+    "location": "X5BTLA3.BIN:05:01",
+    "zh": "<00>*迴力鏢<00>"
+  },
+  {
+    "key": "a9f1b50fce48f7c1",
+    "location": "X5BTLA3.BIN:05:02",
+    "zh": "<00>恐慌<00>"
+  },
+  {
+    "key": "851aefdedd90ecf2",
+    "location": "X5BTLA3.BIN:05:03",
+    "zh": "<00>地震<00>"
+  },
+  {
+    "key": "64ad5bbc35637859",
+    "location": "X5BTLA3.BIN:05:04",
+    "zh": "<00>落石<00>"
+  },
+  {
+    "key": "bb83e29df4ac95a3",
+    "location": "X5BTLA3.BIN:05:05",
+    "zh": "<00>鮮血手杖<00>"
+  },
+  {
+    "key": "611dae4b7dab4097",
+    "location": "X5BTLA3.BIN:05:09",
+    "zh": "<00>地獄龍<00>"
+  },
+  {
+    "key": "70745d13f7900eb8",
+    "location": "X5BTLA3.BIN:05:0B",
+    "zh": "<00>黑暗吐息<00>"
+  },
+  {
+    "key": "d60e206d27600df5",
+    "location": "X5BTLA3.BIN:05:0C",
+    "zh": "<00>鞭縛<00>"
+  },
+  {
+    "key": "ee8b8d52d7744014",
+    "location": "X5BTLA3.BIN:05:0D",
+    "zh": "<00>假魅惑<00>"
+  },
+  {
+    "key": "7bb46cc9188ac5f2",
+    "location": "X5BTLA3.BIN:05:0E",
+    "zh": "<00>電擊<00>"
+  },
+  {
+    "key": "e4e5a84b2960f71f",
+    "location": "X5BTLA3.BIN:05:0F",
+    "zh": "<00>負能電擊<00>"
+  },
+  {
+    "key": "ef6db97d078f3814",
+    "location": "X5BTLA3.BIN:05:12",
+    "zh": "<00>潘可<00>"
+  },
+  {
+    "key": "a8d5baa410ad0479",
+    "location": "X5BTLA3.BIN:05:13",
+    "zh": "<00>潘恩<00>"
+  },
+  {
+    "key": "3217296aa443589a",
+    "location": "X5BTLA3.BIN:05:14",
+    "zh": "<00>轟炸<00>"
+  },
+  {
+    "key": "c14685508209dead",
+    "location": "X5BTLA3.BIN:05:15",
+    "zh": "<00>風暴<00>"
+  },
+  {
+    "key": "96ef0b4271b77113",
+    "location": "X5BTLA3.BIN:05:16",
+    "zh": "<00>冰結道<00>"
+  },
+  {
+    "key": "0a5cee8f1b5b0f3c",
+    "location": "X5BTLA3.BIN:05:17",
+    "zh": "<00>暴風雪<00>"
+  },
+  {
+    "key": "07b8f297cf77e4fb",
+    "location": "X5BTLA3.BIN:05:18",
+    "zh": "<00>祝福<00>"
+  },
+  {
+    "key": "8c4613f73f6c4dc6",
+    "location": "X5BTLA3.BIN:05:19",
+    "zh": "<00>混沌之門<00>"
+  },
+  {
+    "key": "fb8d00293be7a2a0",
+    "location": "X5BTLA3.BIN:07:1C",
+    "zh": "<00>必殺一擊<00>"
+  },
+  {
+    "key": "6a7fdb21a986824b",
+    "location": "X5BTLA3.BIN:07:1D",
+    "zh": "<00>反擊<00>"
+  },
+  {
+    "key": "bb4c94e59e511b0b",
+    "location": "X5BTLA3.BIN:07:21",
+    "zh": "<00>幻象<00>"
+  },
+  {
+    "key": "73ff07efcd2ce6fe",
+    "location": "X5BTLA3.BIN:07:23",
+    "zh": "<00>麻痺<00>"
+  },
+  {
+    "key": "447c141cdc16ec16",
+    "location": "X5BTLA3.BIN:07:24",
+    "zh": "<00>中毒<00>"
+  },
+  {
+    "key": "bad4a3bb61548ee2",
+    "location": "X5BTLA3.BIN:07:27",
+    "zh": "<00>寒冷<00>"
+  },
+  {
+    "key": "6e250991e17b3b20",
+    "location": "X5BTLA3.BIN:07:29",
+    "zh": "<00>穿透裝甲<00>"
+  },
+  {
+    "key": "5f9e753ea1a6cce3",
+    "location": "X5BTLA3.BIN:07:2B",
+    "zh": "<00>吸血<00>"
+  },
+  {
+    "key": "ae3bfd3ea4b8ecbc",
+    "location": "X5BTLA3.BIN:07:2C",
+    "zh": "<00>悔恨一擊<00>"
+  },
+  {
+    "key": "02dd7fb48b80efb7",
+    "location": "X5BTLA3.BIN:07:2F",
+    "zh": "<00>暗影之刃<00>"
+  },
+  {
+    "key": "f821b73e1f4edb6e",
+    "location": "X5BTLA3.BIN:07:30",
+    "zh": "<00>雙重斬<00>"
+  },
+  {
+    "key": "2ba5839c4bcd4271",
+    "location": "X5BTLA3.BIN:07:31",
+    "zh": "<00>雷射之刃<00>"
+  },
+  {
+    "key": "7c475b4530eb1e1d",
+    "location": "X5BTLA3.BIN:07:32",
+    "zh": "<00>彩虹之刃<00>"
+  },
+  {
+    "key": "4afb182b1495f62f",
+    "location": "X5BTLA3.BIN:07:33",
+    "zh": "<00>閃光斬殺<00>"
+  },
+  {
+    "key": "25ef11c5ff6c81d9",
+    "location": "X5BTLA3.BIN:07:34",
+    "zh": "<00>音速波<00>"
+  },
+  {
+    "key": "f6b3bde56a59a6fa",
+    "location": "X5BTLA3.BIN:07:35",
+    "zh": "<00>雙重波<00>"
+  },
+  {
+    "key": "f5fc3a7f2405b9da",
+    "location": "X5BTLA3.BIN:07:36",
+    "zh": "<00>幻影之舞<00>"
+  },
+  {
+    "key": "a84fcfa8474bf12b",
+    "location": "X5BTLA3.BIN:07:37",
+    "zh": "<00>雷霆衝擊<00>"
+  },
+  {
+    "key": "fc0b97e5eba7c884",
+    "location": "X5BTLA3.BIN:07:38",
+    "zh": "<00>熱浪<00>"
+  },
+  {
+    "key": "0d4f6c17641e34cb",
+    "location": "X5BTLA3.BIN:07:39",
+    "zh": "<00>噬魂<00>"
+  },
+  {
+    "key": "971bf3e845784b7f",
+    "location": "X5BTLA3.BIN:07:3A",
+    "zh": "<00>炫目之刃<00>"
+  },
+  {
+    "key": "91bbecbe911bdc1e",
+    "location": "X5BTLA3.BIN:07:3B",
+    "zh": "<00>三角攻擊<00>"
+  },
+  {
+    "key": "2c810e07e1f34f99",
+    "location": "X5BTLA3.BIN:07:3C",
+    "zh": "<00>五芒星<00>"
+  },
+  {
+    "key": "195b590f4c5d48e0",
+    "location": "X5BTLA3.BIN:07:3D",
+    "zh": "<00>百夫長<00>"
+  },
+  {
+    "key": "c876ca2fabcdbd40",
+    "location": "X5BTLA3.BIN:07:3E",
+    "zh": "<00>霧影佯攻<00>"
+  },
+  {
+    "key": "29de28f5319638b8",
+    "location": "X5BTLA3.BIN:07:3F",
+    "zh": "<00>符文魔法<00>"
+  },
+  {
+    "key": "deeb5b729c0f8d99",
+    "location": "X5BTLA3.BIN:07:40",
+    "zh": "<00>鍊金<00>"
+  },
+  {
+    "key": "e9b9a83e23c42639",
+    "location": "X5BTLA3.BIN:07:41",
+    "zh": "<00>終焉<00>"
+  },
+  {
+    "key": "c0e10cb934a51167",
+    "location": "X5BTLA3.BIN:07:42",
+    "zh": "<00>後燃器<00>"
+  },
+  {
+    "key": "50db504af3fb0ac8",
+    "location": "X5BTLA3.BIN:07:43",
+    "zh": "<00>破冰者<00>"
+  },
+  {
+    "key": "4aa14d15f656c3ee",
+    "location": "X5BTLA3.BIN:07:44",
+    "zh": "<00>次元<00>"
+  },
+  {
+    "key": "57eaf8e2fa28b5ae",
+    "location": "X5BTLA3.BIN:07:45",
+    "zh": "<00>熔甲<00>"
+  },
+  {
+    "key": "877829b5f280fa2f",
+    "location": "X5BTLA3.BIN:07:46",
+    "zh": "<00>光之十字<00>"
+  },
+  {
+    "key": "74882ef5be20c9d9",
+    "location": "X5BTLA3.BIN:07:47",
+    "zh": "<00>光球<00>"
+  },
+  {
+    "key": "9835b1c572d9b68c",
+    "location": "X5BTLA3.BIN:07:48",
+    "zh": "<00>毒刃<00>"
+  },
+  {
+    "key": "53af16b2bfe187bb",
+    "location": "X5BTLA3.BIN:07:49",
+    "zh": "<00>力量之刃<00>"
+  },
+  {
+    "key": "dade668202265edf",
+    "location": "X5BTLA3.BIN:07:4A",
+    "zh": "<00>長槍衝鋒<00>"
+  },
+  {
+    "key": "dca57fc5ab471658",
+    "location": "X5BTLA3.BIN:07:4B",
+    "zh": "<00>超級衝鋒<00>"
+  },
+  {
+    "key": "f3aaf648edbcca04",
+    "location": "X5BTLA3.BIN:07:4C",
+    "zh": "<00>巨型衝鋒<00>"
+  },
+  {
+    "key": "7b1b64aebfb3246c",
+    "location": "X5BTLA3.BIN:07:4D",
+    "zh": "<00>龍吐息<00>"
+  },
+  {
+    "key": "5ec8d339cccede2e",
+    "location": "X5BTLA3.BIN:07:4E",
+    "zh": "<00>死亡衝鋒<00>"
+  },
+  {
+    "key": "729bcfe0301894da",
+    "location": "X5BTLA3.BIN:07:4F",
+    "zh": "<00>側風蛇擊<00>"
+  },
+  {
+    "key": "d8871dc89406c84d",
+    "location": "X5BTLA3.BIN:07:50",
+    "zh": "<00>能量墜落<00>"
+  },
+  {
+    "key": "f69212003ad9e5e5",
+    "location": "X5BTLA3.BIN:07:51",
+    "zh": "<00>雷霆墜擊<00>"
+  },
+  {
+    "key": "d339a58e05d81caf",
+    "location": "X5BTLA3.BIN:07:52",
+    "zh": "<00>閃光凝視<00>"
+  },
+  {
+    "key": "c561357a2a503f1f",
+    "location": "X5BTLA3.BIN:07:53",
+    "zh": "<00>隕石<00>"
+  },
+  {
+    "key": "76273cdb6b639135",
+    "location": "X5BTLA3.BIN:07:55",
+    "zh": "<00>十字破擊<00>"
+  },
+  {
+    "key": "f8ea90f1db65a9a7",
+    "location": "X5BTLA3.BIN:07:56",
+    "zh": "<00>空中之舞<00>"
+  },
+  {
+    "key": "4992202c69af4095",
+    "location": "X5BTLA3.BIN:07:57",
+    "zh": "<00>領主突擊<00>"
+  },
+  {
+    "key": "92a3b579a55ffe8a",
+    "location": "X5BTLA3.BIN:07:58",
+    "zh": "<00>閃電<00>"
+  },
+  {
+    "key": "52248581bbec036a",
+    "location": "X5BTLA3.BIN:07:59",
+    "zh": "<00>死亡之門<00>"
+  },
+  {
+    "key": "249198c5aca4858a",
+    "location": "X5BTLA3.BIN:07:5A",
+    "zh": "<00>全力揮擊<00>"
+  },
+  {
+    "key": "82bcc672c599cb3c",
+    "location": "X5BTLA3.BIN:07:5B",
+    "zh": "<00>強力迴旋<00>"
+  },
+  {
+    "key": "929cdbb8136fdf17",
+    "location": "X5BTLA3.BIN:07:5C",
+    "zh": "<00>超級迴旋<00>"
+  },
+  {
+    "key": "443f2c252cbb0bf8",
+    "location": "X5BTLA3.BIN:07:5D",
+    "zh": "<00>諸神黃昏<00>"
+  },
+  {
+    "key": "60fe3bd87a286512",
+    "location": "X5BTLA3.BIN:07:5E",
+    "zh": "<00>極限迴旋<00>"
+  },
+  {
+    "key": "f9a8603f4b778cdc",
+    "location": "X5BTLA3.BIN:07:5F",
+    "zh": "<00>死亡迴旋<00>"
+  },
+  {
+    "key": "f847e9adcb65ae0f",
+    "location": "X5BTLA3.BIN:07:60",
+    "zh": "<00>強力投擲<00>"
+  },
+  {
+    "key": "6244b5c2fda93984",
+    "location": "X5BTLA3.BIN:07:61",
+    "zh": "<00>迴力鏢<00>"
+  },
+  {
+    "key": "292df20f121c37a6",
+    "location": "X5BTLA3.BIN:07:62",
+    "zh": "<00>漩渦<00>"
+  },
+  {
+    "key": "f7bc5e3dfc5678a2",
+    "location": "X5BTLA3.BIN:07:63",
+    "zh": "<00>致命一擊<00>"
+  },
+  {
+    "key": "2d449f96c39db1f3",
+    "location": "X5BTLA3.BIN:07:64",
+    "zh": "<00>薄霧風暴<00>"
+  },
+  {
+    "key": "d819751f2e42e64c",
+    "location": "X5BTLA3.BIN:07:65",
+    "zh": "<00>強力衝撞<00>"
+  },
+  {
+    "key": "55184ad29f91e90e",
+    "location": "X5BTLA3.BIN:07:66",
+    "zh": "<00>震撼彈<00>"
+  },
+  {
+    "key": "95ab98e3c0583735",
+    "location": "X5BTLA3.BIN:07:67",
+    "zh": "<00>地震<00>"
+  },
+  {
+    "key": "0a2b3f10bf8aca10",
+    "location": "X5BTLA3.BIN:07:68",
+    "zh": "<00>雷電風暴<00>"
+  },
+  {
+    "key": "3f4425235f7dfb71",
+    "location": "X5BTLA3.BIN:07:69",
+    "zh": "<00>壓力炸彈<00>"
+  },
+  {
+    "key": "2a61d0243f210a31",
+    "location": "X5BTLA3.BIN:07:6A",
+    "zh": "<00>龍爪<00>"
+  },
+  {
+    "key": "e2f5ee83a3822019",
+    "location": "X5BTLA3.BIN:07:6B",
+    "zh": "<00>天空之爪<00>"
+  },
+  {
+    "key": "4a49e0eb70674134",
+    "location": "X5BTLA3.BIN:07:6C",
+    "zh": "<00>天空龍<00>"
+  },
+  {
+    "key": "1bc1a1c11702e29c",
+    "location": "X5BTLA3.BIN:07:6D",
+    "zh": "<00>風暴之牙<00>"
+  },
+  {
+    "key": "0c8a31db571ee7d4",
+    "location": "X5BTLA3.BIN:07:6E",
+    "zh": "<00>劇毒之牙<00>"
+  },
+  {
+    "key": "2f04bff16b1cbcca",
+    "location": "X5BTLA3.BIN:07:6F",
+    "zh": "<00>殘暴衝擊<00>"
+  },
+  {
+    "key": "ad9898d4660d5235",
+    "location": "X5BTLA3.BIN:07:70",
+    "zh": "<00>彈丸踵擊<00>"
+  },
+  {
+    "key": "ab653d00bedd0dc7",
+    "location": "X5BTLA3.BIN:07:71",
+    "zh": "<00>漩渦踢<00>"
+  },
+  {
+    "key": "965eddff7b0f3654",
+    "location": "X5BTLA3.BIN:07:72",
+    "zh": "<00>天舞<00>"
+  },
+  {
+    "key": "66443d566a3156c3",
+    "location": "X5BTLA3.BIN:07:73",
+    "zh": "<00>天火<00>"
+  },
+  {
+    "key": "63548a17f7cbdf84",
+    "location": "X5BTLA3.BIN:07:74",
+    "zh": "<00>寶石掌<00>"
+  },
+  {
+    "key": "c96d2641b5a55821",
+    "location": "X5BTLA3.BIN:07:75",
+    "zh": "<00>狂怒拳<00>"
+  },
+  {
+    "key": "b6b96ff6167ca264",
+    "location": "X5BTLA3.BIN:07:76",
+    "zh": "<00>雷霆落擊<00>"
+  },
+  {
+    "key": "bfdab87e7ac1eb98",
+    "location": "X5BTLA3.BIN:07:77",
+    "zh": "<00>征服王<00>"
+  },
+  {
+    "key": "f56eb4c4127ee581",
+    "location": "X5BTLA3.BIN:07:78",
+    "zh": "<00>幻影拳<00>"
+  },
+  {
+    "key": "bb992d55b20c5883",
+    "location": "X5BTLA3.BIN:07:79",
+    "zh": "<00>後撤拳<00>"
+  },
+  {
+    "key": "f7ead667265aba6e",
+    "location": "X5BTLA3.BIN:07:7A",
+    "zh": "<00>雙掌擊<00>"
+  },
+  {
+    "key": "fee9e3f5a51f9b3c",
+    "location": "X5BTLA3.BIN:07:7B",
+    "zh": "<00>麻痺掌<00>"
+  },
+  {
+    "key": "1f03235762aaed16",
+    "location": "X5BTLA3.BIN:07:7C",
+    "zh": "<00>恐慌掌<00>"
+  },
+  {
+    "key": "94a8c646fca17c67",
+    "location": "X5BTLA3.BIN:07:7D",
+    "zh": "<00>第九道門<00>"
+  },
+  {
+    "key": "1b99fe21b2552efe",
+    "location": "X5BTLA3.BIN:07:7E",
+    "zh": "<00>超越夢境<00>"
+  },
+  {
+    "key": "60ce410b607227d2",
+    "location": "X5BTLA3.BIN:07:7F",
+    "zh": "<00>邁達斯一擊<00>"
+  },
+  {
+    "key": "d558611dee5d1c92",
+    "location": "X5BTLA3.BIN:07:81",
+    "zh": "<00>靈魂射擊<00>"
+  },
+  {
+    "key": "0f03e7659c3cb88a",
+    "location": "X5BTLA3.BIN:07:82",
+    "zh": "<00>妖精之魂<00>"
+  },
+  {
+    "key": "b80fd8f16bb122ff",
+    "location": "X5BTLA3.BIN:07:83",
+    "zh": "<00>靈魂爆破<00>"
+  },
+  {
+    "key": "2613c0a0b029fb40",
+    "location": "X5BTLA3.BIN:07:84",
+    "zh": "<00>海市蜃樓<00>"
+  },
+  {
+    "key": "622397e5a31a9c52",
+    "location": "X5BTLA3.BIN:07:85",
+    "zh": "<00>妖精之愛<00>"
+  },
+  {
+    "key": "06b00ab543589219",
+    "location": "X5BTLA3.BIN:07:86",
+    "zh": "<00>石環<00>"
+  },
+  {
+    "key": "ef0393e392cdd498",
+    "location": "X5BTLA3.BIN:07:87",
+    "zh": "<00>罪之封印<00>"
+  },
+  {
+    "key": "60fbcd3ba06dc9cd",
+    "location": "X5BTLA3.BIN:07:88",
+    "zh": "<00>審判<00>"
+  },
+  {
+    "key": "addb003fe30d4032",
+    "location": "X5BTLA3.BIN:07:89",
+    "zh": "<00>啟示錄<00>"
+  },
+  {
+    "key": "b464f627ff5b699c",
+    "location": "X5BTLA3.BIN:07:8A",
+    "zh": "<00>愚者祈禱<00>"
+  },
+  {
+    "key": "5a400eeb12040f89",
+    "location": "X5BTLA3.BIN:07:8B",
+    "zh": "<00>神聖沉默<00>"
+  },
+  {
+    "key": "7ccd86d32fd5f180",
+    "location": "X5BTLA3.BIN:07:8C",
+    "zh": "<00>使徒降臨<00>"
+  },
+  {
+    "key": "922e64a387340349",
+    "location": "X5BTLA3.BIN:07:8D",
+    "zh": "<00>冰箭<00>"
+  },
+  {
+    "key": "5736150fdd3b98f8",
+    "location": "X5BTLA3.BIN:07:8E",
+    "zh": "<00>催眠箭<00>"
+  },
+  {
+    "key": "01f1db2870590a7a",
+    "location": "X5BTLA3.BIN:07:8F",
+    "zh": "<00>吸取之箭<00>"
+  },
+  {
+    "key": "4929fe6a05cc997f",
+    "location": "X5BTLA3.BIN:07:90",
+    "zh": "<00>瘋狂<00>"
+  },
+  {
+    "key": "61970d094f1cc0bb",
+    "location": "X5BTLA3.BIN:07:91",
+    "zh": "<00>龍狙擊<00>"
+  },
+  {
+    "key": "3bfc10fd5b296ed8",
+    "location": "X5BTLA3.BIN:07:92",
+    "zh": "<00>咒文病毒<00>"
+  },
+  {
+    "key": "ee0dc6c0b4cb1ef6",
+    "location": "X5BTLA3.BIN:07:93",
+    "zh": "<00>中毒箭<00>"
+  },
+  {
+    "key": "5eba4ab05333f4f9",
+    "location": "X5BTLA3.BIN:07:94",
+    "zh": "<00>女神魅惑<00>"
+  },
+  {
+    "key": "95b8466894e74f5f",
+    "location": "X5BTLA3.BIN:07:95",
+    "zh": "<00>雙重弩箭<00>"
+  },
+  {
+    "key": "3db9cd19999d514f",
+    "location": "X5BTLA3.BIN:07:96",
+    "zh": "<00>狙擊弩箭<00>"
+  },
+  {
+    "key": "26af7c9919fbf91c",
+    "location": "X5BTLA3.BIN:07:97",
+    "zh": "<00>火神弩箭<00>"
+  },
+  {
+    "key": "78e0f824279c19f4",
+    "location": "X5BTLA3.BIN:07:98",
+    "zh": "<00>聖焰<00>"
+  },
+  {
+    "key": "7d234478ecb5aec0",
+    "location": "X5BTLA3.BIN:07:99",
+    "zh": "<00>地獄之風<00>"
+  },
+  {
+    "key": "4d8caa2ef25d8f88",
+    "location": "X5BTLA3.BIN:07:9A",
+    "zh": "<00>麻痺針<00>"
+  },
+  {
+    "key": "39b92e96a07fb2c0",
+    "location": "X5BTLA3.BIN:07:9B",
+    "zh": "<00>眩目射擊<00>"
+  },
+  {
+    "key": "e0297160ec3c0b3e",
+    "location": "X5BTLA3.BIN:07:9C",
+    "zh": "<00>裝甲射擊<00>"
+  },
+  {
+    "key": "81f8b30958df980b",
+    "location": "X5BTLA3.BIN:07:9D",
+    "zh": "<00>爆炸<00>"
+  },
+  {
+    "key": "b960a9437ff6d96a",
+    "location": "X5BTLA3.BIN:07:9E",
+    "zh": "<00>沙漠風暴<00>"
+  },
+  {
+    "key": "a7ef193a324572ca",
+    "location": "X5BTLA3.BIN:07:9F",
+    "zh": "<00>行星之舞<00>"
+  },
+  {
+    "key": "1b4fda538d570474",
+    "location": "X5BTLA3.BIN:07:A0",
+    "zh": "<00>施瓦茨希爾特<00>"
+  },
+  {
+    "key": "0f60c0708099131c",
+    "location": "X5BTLA3.BIN:07:A1",
+    "zh": "<00>蝴蝶之舞<00>"
+  },
+  {
+    "key": "126de397ca20a8f2",
+    "location": "X5BTLA3.BIN:07:A2",
+    "zh": "<00>飯綱落<00>"
+  },
+  {
+    "key": "42ff715f09aadb26",
+    "location": "X5BTLA3.BIN:07:A3",
+    "zh": "<00>薄霧<00>"
+  },
+  {
+    "key": "33b42ce77ae3c2cb",
+    "location": "X5BTLA3.BIN:07:A4",
+    "zh": "<00>鎌鼬<00>"
+  },
+  {
+    "key": "c5a6a156649d0522",
+    "location": "X5BTLA3.BIN:07:A5",
+    "zh": "<00>鬼百足<00>"
+  },
+  {
+    "key": "e7062864786aedb3",
+    "location": "X5BTLA3.BIN:07:A6",
+    "zh": "<00>海座頭<00>"
+  },
+  {
+    "key": "95c5c478f5b44124",
+    "location": "X5BTLA3.BIN:07:A7",
+    "zh": "<00>毀滅<00>"
+  },
+  {
+    "key": "8355336d61f538bb",
+    "location": "X5BTLA3.BIN:07:A8",
+    "zh": "<00>哈迪斯之路<00>"
+  },
+  {
+    "key": "946afc3579756dc0",
+    "location": "X5BTLA3.BIN:07:A9",
+    "zh": "<00>暗影織網<00>"
+  },
+  {
+    "key": "cad2c1ffe57650d4",
+    "location": "X5BTLA3.BIN:07:AA",
+    "zh": "<00>暗黑渡鴉<00>"
+  },
+  {
+    "key": "cb38a6586086555a",
+    "location": "X5BTLA3.BIN:07:AB",
+    "zh": "<00>惡魔圓陣<00>"
+  },
+  {
+    "key": "98c14fa8eed08b80",
+    "location": "X5BTLA3.BIN:07:AC",
+    "zh": "<00>雷霆陣<00>"
+  },
+  {
+    "key": "93addecc4995ed34",
+    "location": "X5BTLA3.BIN:07:AD",
+    "zh": "<00>混沌大釜<00>"
+  },
+  {
+    "key": "63be3313f9ca3874",
+    "location": "X5BTLA3.BIN:07:AE",
+    "zh": "<00>邪惡風<00>"
+  },
+  {
+    "key": "be9a3ee88c088d23",
+    "location": "X5BTLA3.BIN:07:AF",
+    "zh": "<00>龍捲風<00>"
+  },
+  {
+    "key": "e069d5500f01ff99",
+    "location": "X5BTLA3.BIN:07:B0",
+    "zh": "<00>十字斬<00>"
+  },
+  {
+    "key": "c307d53231edd45f",
+    "location": "X5BTLA3.BIN:07:B1",
+    "zh": "<00>血腥旋轉<00>"
+  },
+  {
+    "key": "58c1401fa5d72838",
+    "location": "X5BTLA3.BIN:07:B2",
+    "zh": "<00>超級爆破<00>"
+  },
+  {
+    "key": "054d49d66f846d2f",
+    "location": "X5BTLA3.BIN:07:B3",
+    "zh": "<00>地獄俯衝<00>"
+  },
+  {
+    "key": "2eca3c34b9f94a60",
+    "location": "X5BTLA3.BIN:07:B4",
+    "zh": "<00>倒數歸零<00>"
+  },
+  {
+    "key": "a7c5cf0adddf8759",
+    "location": "X5BTLA3.BIN:07:B5",
+    "zh": "<00>火箭拳<00>"
+  },
+  {
+    "key": "caa8a9bdcf3b3ff7",
+    "location": "X5BTLA3.BIN:07:B6",
+    "zh": "<00>增幅拳<00>"
+  },
+  {
+    "key": "c57d1cbb2b442e7a",
+    "location": "X5BTLA3.BIN:07:B7",
+    "zh": "<00>新星射擊<00>"
+  },
+  {
+    "key": "7f751b3aa5bbe22f",
+    "location": "X5BTLA3.BIN:07:B8",
+    "zh": "<00>鑽頭粉碎<00>"
+  },
+  {
+    "key": "79a66da71575b5e6",
+    "location": "X5BTLA3.BIN:07:B9",
+    "zh": "<00>鐵鎚投擲<00>"
+  },
+  {
+    "key": "c8002a104fe16ad2",
+    "location": "X5BTLA3.BIN:07:BA",
+    "zh": "<00>格式塔<00>"
+  },
+  {
+    "key": "20b90a46b4060666",
+    "location": "X5BTLA3.BIN:07:BB",
+    "zh": "<00>企鵝踢<00>"
+  },
+  {
+    "key": "f3d8615ced5b4613",
+    "location": "X5BTLA3.BIN:07:BC",
+    "zh": "<00>企鵝臀擊<00>"
+  },
+  {
+    "key": "1c51f92d279070db",
+    "location": "X5BTLA3.BIN:07:BD",
+    "zh": "<00>火山<00>"
+  },
+  {
+    "key": "5b2ba470c77cbc2a",
+    "location": "X5BTLA3.BIN:07:BE",
+    "zh": "<00>強力斬<00>"
+  },
+  {
+    "key": "4f409fde2045b71b",
+    "location": "X5BTLA3.BIN:07:BF",
+    "zh": "<00>衝上雲霄<00>"
+  },
+  {
+    "key": "9bb9f6289e438c66",
+    "location": "X5BTLA3.BIN:07:C0",
+    "zh": "<00>鷹擊<00>"
+  },
+  {
+    "key": "77be6578d38c9a39",
+    "location": "X5BTLA3.BIN:07:C1",
+    "zh": "<00>強力假動作<00>"
+  },
+  {
+    "key": "ad0f854f2ce17222",
+    "location": "X5BTLA3.BIN:07:C2",
+    "zh": "<00>二重假動作<00>"
+  },
+  {
+    "key": "1e26a66b0120e223",
+    "location": "X5BTLA3.BIN:07:C3",
+    "zh": "<00>死亡之舞<00>"
+  },
+  {
+    "key": "7077c83cb736feb0",
+    "location": "X5BTLA3.BIN:07:C4",
+    "zh": "<00>狼牙<00>"
+  },
+  {
+    "key": "f9ebb5981cdb44a9",
+    "location": "X5BTLA3.BIN:07:C5",
+    "zh": "<00>狼突擊<00>"
+  },
+  {
+    "key": "aad10f50e19e48a5",
+    "location": "X5BTLA3.BIN:07:C6",
+    "zh": "<00>螺旋鑽擊<00>"
+  },
+  {
+    "key": "5927671449a5eec0",
+    "location": "X5BTLA3.BIN:07:C7",
+    "zh": "<00>狂野重擊<00>"
+  },
+  {
+    "key": "d1d4881470fa0609",
+    "location": "X5BTLA3.BIN:07:C8",
+    "zh": "<00>靈魂雷電<00>"
+  },
+  {
+    "key": "03761b8db67c4b50",
+    "location": "X5BTLA3.BIN:07:C9",
+    "zh": "<00>死亡驅動<00>"
+  },
+  {
+    "key": "a8f490dcc5da80c9",
+    "location": "X5BTLA3.BIN:07:CB",
+    "zh": "<00>星爆<00>"
+  },
+  {
+    "key": "894f599c7cbf1e08",
+    "location": "X5BTLA3.BIN:07:CC",
+    "zh": "<00>疾路衝鋒<00>"
+  },
+  {
+    "key": "a68d48ca6ded4e43",
+    "location": "X5BTLA3.BIN:07:CD",
+    "zh": "<00>烈焰之尾<00>"
+  },
+  {
+    "key": "8ac714d6c85b63e9",
+    "location": "X5BTLA3.BIN:07:CF",
+    "zh": "<00>支配光束<00>"
+  },
+  {
+    "key": "b04358a87ec50dde",
+    "location": "X5BTLA3.BIN:07:D0",
+    "zh": "<00>雷霆重擊<00>"
+  },
+  {
+    "key": "295dfdfb8028be04",
+    "location": "X5BTLA3.BIN:07:D1",
+    "zh": "<00>光子狂怒<00>"
+  },
+  {
+    "key": "1ee3245f6767812e",
+    "location": "X5BTLA3.BIN:07:D3",
+    "zh": "<00>空牙<00>"
+  },
+  {
+    "key": "730afa7a176111b1",
+    "location": "X5BTLA3.BIN:07:D4",
+    "zh": "<00>狂野突擊<00>"
+  },
+  {
+    "key": "514c53f77bd7bda6",
+    "location": "X5BTLA3.BIN:07:D5",
+    "zh": "<00>靈魂粉碎<00>"
+  },
+  {
+    "key": "a13ed0acd3e3b476",
+    "location": "X5BTLA3.BIN:07:D6",
+    "zh": "<00>靈魂之槍<00>"
+  },
+  {
+    "key": "bdd060f77f4ca9a7",
+    "location": "X5BTLA3.BIN:07:D7",
+    "zh": "<00>狂熱節拍<00>"
+  },
+  {
+    "key": "d34b020a5838b447",
+    "location": "X5BTLA3.BIN:07:D8",
+    "zh": "<00>瘋狂旋轉<00>"
+  },
+  {
+    "key": "1b27c4d13f796c63",
+    "location": "X5BTLA3.BIN:07:D9",
+    "zh": "<00>旋轉木馬<00>"
+  },
+  {
+    "key": "f6925cf5e1388454",
+    "location": "X5BTLA3.BIN:07:DA",
+    "zh": "<00>奴隸之舞<00>"
+  },
+  {
+    "key": "4ad03a3e8e1286e6",
+    "location": "X5BTLA3.BIN:07:DB",
+    "zh": "<00>氣球炸彈<00>"
+  },
+  {
+    "key": "eeabdbcd08591265",
+    "location": "X5BTLA3.BIN:07:DC",
+    "zh": "<00>企鵝閃光<00>"
+  },
+  {
+    "key": "1b65f9e1fac201e0",
+    "location": "X5BTLA3.BIN:07:DD",
+    "zh": "<00>潘可嘉年華<00>"
+  },
+  {
+    "key": "b7519f45b2fd7885",
+    "location": "X5BTLA3.BIN:07:DE",
+    "zh": "<00>電漿外殼<00>"
+  },
+  {
+    "key": "203fbbcf28f8101f",
+    "location": "X5BTLA3.BIN:07:DF",
+    "zh": "<00>尾巴炸彈<00>"
+  },
+  {
+    "key": "9823e1a82cc5afc0",
+    "location": "X5BTLA3.BIN:07:E0",
+    "zh": "<00>吐息噴泉<00>"
+  },
+  {
+    "key": "e480cefd2e352489",
+    "location": "X5BTLA3.BIN:07:E4",
+    "zh": "<00>蜂刺<00>"
+  },
+  {
+    "key": "1117dfebdcac139e",
+    "location": "X5BTLA3.BIN:07:E5",
+    "zh": "<00>蜂后<00>"
+  },
+  {
+    "key": "860627d86cc605c8",
+    "location": "X5BTLA3.BIN:07:E8",
+    "zh": "<00>十億噸重壓<00>"
+  },
+  {
+    "key": "2ac126790980c471",
+    "location": "X5BTLA3.BIN:07:E9",
+    "zh": "<00>獨角獸踐踏<00>"
+  },
+  {
+    "key": "ee1a8f793a2705c4",
+    "location": "X5BTLA3.BIN:07:EA",
+    "zh": "<00>獨角光束<00>"
+  },
+  {
+    "key": "b532a4ed40cd8c27",
+    "location": "X5BTLA3.BIN:07:EB",
+    "zh": "<00>獸群衝鋒<00>"
+  },
+  {
+    "key": "c2d976c4efecbd75",
+    "location": "X5BTLA3.BIN:07:EC",
+    "zh": "<00>新月<00>"
+  },
+  {
+    "key": "25e153a97d750ca5",
+    "location": "X5BTLA3.BIN:07:ED",
+    "zh": "<00>滿月刀<00>"
+  },
+  {
+    "key": "422f3af549e5e09a",
+    "location": "X5BTLA3.BIN:07:EE",
+    "zh": "<00>即死斬<00>"
+  },
+  {
+    "key": "6730b359754b3ef7",
+    "location": "X5BTLA3.BIN:07:EF",
+    "zh": "<00>妖精砲<00>"
+  },
+  {
+    "key": "b8962594ccecce65",
+    "location": "X5BTLA3.BIN:07:F0",
+    "zh": "<00>龍牙<00>"
+  },
+  {
+    "key": "0a0ab0e10c620b90",
+    "location": "X5BTLA3.BIN:07:F1",
+    "zh": "<00>龍之突進<00>"
+  },
+  {
+    "key": "b44309c5f2082910",
+    "location": "X5BTLA3.BIN:07:F2",
+    "zh": "<00>龍魂<00>"
+  },
+  {
+    "key": "2c896912194ac767",
+    "location": "X5BTLA3.BIN:07:F3",
+    "zh": "<00>真空波<00>"
+  },
+  {
+    "key": "f3899c2307e2e8d8",
+    "location": "X5BTLA3.BIN:07:F4",
+    "zh": "<00>潘多爾夫真空波<00>"
+  },
+  {
+    "key": "d963f055a255e082",
+    "location": "X5BTLA3.BIN:07:F5",
+    "zh": "<00>火箭錨<00>"
+  },
+  {
+    "key": "8896c245e3b62ff9",
+    "location": "X5BTLA3.BIN:07:F6",
+    "zh": "<00>爆裂錨<00>"
+  },
+  {
+    "key": "73ed8e246ca3efd7",
+    "location": "X5BTLA3.BIN:07:F7",
+    "zh": "<00>神爪<00>"
+  },
+  {
+    "key": "7791791f3214990e",
+    "location": "X5BTLA3.BIN:07:F8",
+    "zh": "<00>爪波<00>"
+  },
+  {
+    "key": "c24feeee3edf8d91",
+    "location": "X5BTLA3.BIN:07:F9",
+    "zh": "<00>天界之光<00>"
+  },
+  {
+    "key": "63b5ff80bf0d93f0",
+    "location": "X5BTLA3.BIN:07:FB",
+    "zh": "<00>室女座<00>"
+  },
+  {
+    "key": "6397b138582d4a16",
+    "location": "X5BTLA3.BIN:07:FD",
+    "zh": "<00>淘金熱<00>"
+  },
+  {
+    "key": "0ff93c0fe3f84963",
+    "location": "X5BTLA3.BIN:07:FE",
+    "zh": "<00>螺旋迴轉<00>"
+  },
+  {
+    "key": "3b27db7ea6dee15b",
+    "location": "X5BTLA3.BIN:07:FF",
+    "zh": "<00>元素爆焰<00>"
+  },
+  {
+    "key": "68784bf27610823f",
+    "location": "X5BTLA3.BIN:08:00",
+    "zh": "<00>冰霜刃<00>"
+  },
+  {
+    "key": "b1064fe70aeba9c3",
+    "location": "X5BTLA3.BIN:08:01",
+    "zh": "<00>金屬外衣<00>"
+  },
+  {
+    "key": "1eb6f46978d7338e",
+    "location": "X5BTLA3.BIN:08:02",
+    "zh": "<00>巨型收割者<00>"
+  },
+  {
+    "key": "1081c2f93c9fbcce",
+    "location": "X5BTLA3.BIN:08:04",
+    "zh": "<00>蛇妖破壞者<00>"
+  },
+  {
+    "key": "2ce66169b7329b04",
+    "location": "X5BTLA3.BIN:08:05",
+    "zh": "<00>日冕之輪<00>"
+  },
+  {
+    "key": "2c4c65c021b77131",
+    "location": "X5BTLA3.BIN:08:06",
+    "zh": "<00>熱能氣旋<00>"
+  },
+  {
+    "key": "3245728081905faf",
+    "location": "X5BTLA3.BIN:08:07",
+    "zh": "<00>大地電光<00>"
+  },
+  {
+    "key": "912a5d9d4f9090af",
+    "location": "X5BTLA3.BIN:08:08",
+    "zh": "<00>奪魂擒拿<00>"
+  },
+  {
+    "key": "81c7f52aab2da296",
+    "location": "X5BTLA3.BIN:08:09",
+    "zh": "<00>轉世<00>"
+  },
+  {
+    "key": "705ae08a77623c8a",
+    "location": "X5BTLA3.BIN:08:0A",
+    "zh": "<00>相位反轉<00>"
+  },
+  {
+    "key": "ecfe4659b5770ef7",
+    "location": "X5BTLA3.BIN:08:0B",
+    "zh": "<00>龍波<00>"
+  },
+  {
+    "key": "0a8e4ec90778eade",
+    "location": "X5BTLA3.BIN:08:0C",
+    "zh": "<00>天之律令<00>"
+  },
+  {
+    "key": "7644479b91564fbd",
+    "location": "X5BTLA3.BIN:08:0D",
+    "zh": "<00>超光速射擊<00>"
+  },
+  {
+    "key": "c45c47e0cc5720a3",
+    "location": "X5BTLA3.BIN:08:0E",
+    "zh": "<00>荊棘冠冕<00>"
+  },
+  {
+    "key": "9d9a2ad3e54345f7",
+    "location": "X5BTLA3.BIN:08:0F",
+    "zh": "<00>星塵<00>"
+  },
+  {
+    "key": "91a2ea7a8426e99e",
+    "location": "X5BTLA3.BIN:08:10",
+    "zh": "<00>稜鏡光線<00>"
+  },
+  {
+    "key": "4518cea359e8fa81",
+    "location": "X5BTLA3.BIN:08:11",
+    "zh": "<00>槍口爆炎<00>"
+  },
+  {
+    "key": "04ec0d0409a9c34f",
+    "location": "X5BTLA3.BIN:08:12",
+    "zh": "<00>黑暗惡魔<00>"
+  },
+  {
+    "key": "b034957efc697bef",
+    "location": "X5BTLA3.BIN:08:13",
+    "zh": "<00>擴張者<00>"
+  },
+  {
+    "key": "6caddcbe29db73ab",
+    "location": "X5BTLA3.BIN:08:14",
+    "zh": "<00>猛獸猛擊<00>"
+  },
+  {
+    "key": "ec1294401f0c7092",
+    "location": "X5BTLA3.BIN:08:15",
+    "zh": "<00>幻影彈<00>"
+  },
+  {
+    "key": "d1bbd5557464738f",
+    "location": "X5BTLA3.BIN:08:16",
+    "zh": "<00>絕對零度<00>"
+  },
+  {
+    "key": "c974cff4ff9c83a5",
+    "location": "X5BTLA3.BIN:08:18",
+    "zh": "<00>地獄凝固汽油彈<00>"
+  }
+]

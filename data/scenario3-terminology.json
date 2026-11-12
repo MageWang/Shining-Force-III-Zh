@@ -563,6 +563,102 @@
       "approved_zh_tw": "千里河",
       "status": "provisional",
       "notes": "本輪劇情使用的河川別稱；Holy River仍沿用聖河。"
+    },
+    {
+      "english": "Penko",
+      "approved_zh_tw": "潘可",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Thor",
+      "approved_zh_tw": "索爾",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Zephyrus",
+      "approved_zh_tw": "傑菲羅斯",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Wendigo",
+      "approved_zh_tw": "溫蒂戈",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Proserpina",
+      "approved_zh_tw": "普羅瑟彼娜",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Shining",
+      "approved_zh_tw": "閃耀",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Chaos Gate",
+      "approved_zh_tw": "混沌之門",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Slow",
+      "approved_zh_tw": "緩速",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Blaze",
+      "approved_zh_tw": "烈焰",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Freeze",
+      "approved_zh_tw": "冰凍",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Spark",
+      "approved_zh_tw": "雷電",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Blessing",
+      "approved_zh_tw": "祝福",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Hot Rod Shell",
+      "approved_zh_tw": "霍特羅德砲彈",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Halberod",
+      "approved_zh_tw": "魔法戟杖",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Keppyoudo",
+      "approved_zh_tw": "冰結道",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "MP Commander",
+      "approved_zh_tw": "憲兵指揮官",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

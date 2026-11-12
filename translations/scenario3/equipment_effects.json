@@ -1,0 +1,1497 @@
+[
+  {
+    "key": "6a9ed0cbf5a8dcd5",
+    "location": "X5BTLA3.BIN:03:5D",
+    "zh": "<00>以火焰灼燒<00>"
+  },
+  {
+    "key": "812b7d0ed1228aad",
+    "location": "X5BTLA3.BIN:03:5E",
+    "zh": "<00>以冰凍結<00>"
+  },
+  {
+    "key": "0e7adc71f3aeace6",
+    "location": "X5BTLA3.BIN:03:5F",
+    "zh": "<00>以雷電轟擊<00>"
+  },
+  {
+    "key": "8ea7437e02edad71",
+    "location": "X5BTLA3.BIN:03:60",
+    "zh": "<00>以狂風擊打<00>"
+  },
+  {
+    "key": "687a2657939db18b",
+    "location": "X5BTLA3.BIN:03:61",
+    "zh": "<00>以黑暗吸取生命<00>"
+  },
+  {
+    "key": "5849ae5353b91272",
+    "location": "X5BTLA3.BIN:03:62",
+    "zh": "<00>以熾熱熔岩與火雨焚燒<00>"
+  },
+  {
+    "key": "b0ca1894ca4eb274",
+    "location": "X5BTLA3.BIN:03:63",
+    "zh": "<00>提升防禦與敏<00>"
+  },
+  {
+    "key": "2432c9caa42b6f4d",
+    "location": "X5BTLA3.BIN:03:64",
+    "zh": "<00>降低防禦與敏<00>"
+  },
+  {
+    "key": "c0d4f9584e9bb205",
+    "location": "X5BTLA3.BIN:03:65",
+    "zh": "<00>聖光，耗盡魔力<00>"
+  },
+  {
+    "key": "565f646b2c72099a",
+    "location": "X5BTLA3.BIN:03:66",
+    "zh": "<00>提升魔防<00>"
+  },
+  {
+    "key": "f1aeb1a94d64cdee",
+    "location": "X5BTLA3.BIN:03:67",
+    "zh": "<00>提升攻<00>"
+  },
+  {
+    "key": "30e991d964a66ef9",
+    "location": "X5BTLA3.BIN:03:68",
+    "zh": "<00>使敵人沉默，無法施放咒文<00>"
+  },
+  {
+    "key": "98c6c1f75db7dcbf",
+    "location": "X5BTLA3.BIN:03:69",
+    "zh": "<00>造成幻象，2級會造成混亂<00>"
+  },
+  {
+    "key": "c7478391f3eb9d3d",
+    "location": "X5BTLA3.BIN:03:6A",
+    "zh": "<00>使敵人陷入睡眠<00>"
+  },
+  {
+    "key": "ddf892ba27944282",
+    "location": "X5BTLA3.BIN:03:6B",
+    "zh": "<00>使敵人愛上施法者<00>"
+  },
+  {
+    "key": "127028ae15ceb71e",
+    "location": "X5BTLA3.BIN:03:6C",
+    "zh": "<00>吸取敵生命，2級吸魔力<00>"
+  },
+  {
+    "key": "4fd331c268e2b149",
+    "location": "X5BTLA3.BIN:03:6D",
+    "zh": "<00>恢復血<00>"
+  },
+  {
+    "key": "80410f08a540e70b",
+    "location": "X5BTLA3.BIN:03:6E",
+    "zh": "<00>恢復多名同伴的血<00>"
+  },
+  {
+    "key": "2cf9b65e6196f28f",
+    "location": "X5BTLA3.BIN:03:6F",
+    "zh": "<00>持續4回合恢復血<00>"
+  },
+  {
+    "key": "3df5540bd4aeaf22",
+    "location": "X5BTLA3.BIN:03:70",
+    "zh": "<00>解毒及麻痺，2級治多數異常<00>"
+  },
+  {
+    "key": "5a295ec6ca595e44",
+    "location": "X5BTLA3.BIN:03:71",
+    "zh": "<00>返回最近造訪的教會<00>"
+  },
+  {
+    "key": "d3ae2322b0abc7e5",
+    "location": "X5BTLA3.BIN:03:72",
+    "zh": "<00>*治癒<00>"
+  },
+  {
+    "key": "1379128701b5f6b3",
+    "location": "X5BTLA3.BIN:03:73",
+    "zh": "<00>*恢復<00>"
+  },
+  {
+    "key": "6c9a28dd5d94ef42",
+    "location": "X5BTLA3.BIN:03:74",
+    "zh": "<00>*治癒<00>"
+  },
+  {
+    "key": "8e85686d408315e3",
+    "location": "X5BTLA3.BIN:03:75",
+    "zh": "<00>*撤退<00>"
+  },
+  {
+    "key": "bf5e645e1cbe8b21",
+    "location": "X5BTLA3.BIN:03:76",
+    "zh": "<00>*復活1<00>"
+  },
+  {
+    "key": "2c584d9fa6cbac1e",
+    "location": "X5BTLA3.BIN:03:77",
+    "zh": "<00>*復活2<00>"
+  },
+  {
+    "key": "06e6adb2a08b5851",
+    "location": "X5BTLA3.BIN:03:78",
+    "zh": "<00>*復活3<00>"
+  },
+  {
+    "key": "fb3d5423d6dd585b",
+    "location": "X5BTLA3.BIN:03:79",
+    "zh": "<00>*等級<00>"
+  },
+  {
+    "key": "dcdaefd1225f6372",
+    "location": "X5BTLA3.BIN:03:7A",
+    "zh": "<00>火焰吐息<00>"
+  },
+  {
+    "key": "014d9bb69cfbbc23",
+    "location": "X5BTLA3.BIN:03:7B",
+    "zh": "<00>冰凍吐息<00>"
+  },
+  {
+    "key": "915ac74ffb5c55be",
+    "location": "X5BTLA3.BIN:03:7C",
+    "zh": "<00>雷電吐息<00>"
+  },
+  {
+    "key": "958e671ee2a6c35c",
+    "location": "X5BTLA3.BIN:03:7D",
+    "zh": "<00>多目標雷射<00>"
+  },
+  {
+    "key": "df4b899553973265",
+    "location": "X5BTLA3.BIN:03:7E",
+    "zh": "<00>惡魔吐息<00>"
+  },
+  {
+    "key": "fae0b8f621bfdcc8",
+    "location": "X5BTLA3.BIN:03:7F",
+    "zh": "<00>水之吐息<00>"
+  },
+  {
+    "key": "68616af7c394f8f4",
+    "location": "X5BTLA3.BIN:03:80",
+    "zh": "<00>酸液吐息<00>"
+  },
+  {
+    "key": "208b6a0dd393c679",
+    "location": "X5BTLA3.BIN:03:81",
+    "zh": "<00>召喚混沌<00>"
+  },
+  {
+    "key": "ee6feef1080bf6c9",
+    "location": "X5BTLA3.BIN:03:82",
+    "zh": "<00>召喚鳳凰<00>"
+  },
+  {
+    "key": "7a7dae7e9531ca80",
+    "location": "X5BTLA3.BIN:03:83",
+    "zh": "<00>召喚溫蒂戈<00>"
+  },
+  {
+    "key": "a96c65b0863758b8",
+    "location": "X5BTLA3.BIN:03:84",
+    "zh": "<00>召喚提亞馬特<00>"
+  },
+  {
+    "key": "c525b70754d68e37",
+    "location": "X5BTLA3.BIN:03:85",
+    "zh": "<00>召喚塔納托斯<00>"
+  },
+  {
+    "key": "f436c02f3d675818",
+    "location": "X5BTLA3.BIN:03:86",
+    "zh": "<00>狂怒：攻提升，但會失去控制<00>"
+  },
+  {
+    "key": "811953dd35fe4229",
+    "location": "X5BTLA3.BIN:03:87",
+    "zh": "<00>*肉<00>"
+  },
+  {
+    "key": "0deae645820f5279",
+    "location": "X5BTLA3.BIN:03:88",
+    "zh": "<00>*寶珠<00>"
+  },
+  {
+    "key": "fb040cdefa722794",
+    "location": "X5BTLA3.BIN:03:89",
+    "zh": "<00>*巨神雷射<00>"
+  },
+  {
+    "key": "35c73a1d6e7add82",
+    "location": "X5BTLA3.BIN:03:8A",
+    "zh": "<00>*巨神拳擊<00>"
+  },
+  {
+    "key": "8b517213b15ae180",
+    "location": "X5BTLA3.BIN:03:8B",
+    "zh": "<00>*巨神攻擊<00>"
+  },
+  {
+    "key": "46829b477e7616cb",
+    "location": "X5BTLA3.BIN:03:8C",
+    "zh": "<00>造成恐慌與混亂<00>"
+  },
+  {
+    "key": "110eae2497a78206",
+    "location": "X5BTLA3.BIN:03:8D",
+    "zh": "<00>猛烈震動地面<00>"
+  },
+  {
+    "key": "97739682295eb171",
+    "location": "X5BTLA3.BIN:03:8E",
+    "zh": "<00>巨石碾碎沿途一切<00>"
+  },
+  {
+    "key": "8b75c4072ebb87ee",
+    "location": "X5BTLA3.BIN:03:8F",
+    "zh": "<00>治療所有人<00>"
+  },
+  {
+    "key": "a451469145c5486d",
+    "location": "X5BTLA3.BIN:03:90",
+    "zh": "<00>召喚索爾<00>"
+  },
+  {
+    "key": "1e577c1fd402b0db",
+    "location": "X5BTLA3.BIN:03:91",
+    "zh": "<00>召喚傑菲羅斯<00>"
+  },
+  {
+    "key": "0ac4c859f28317f1",
+    "location": "X5BTLA3.BIN:03:92",
+    "zh": "<00>召喚魔像<00>"
+  },
+  {
+    "key": "3d8f089bdf1ec4e5",
+    "location": "X5BTLA3.BIN:03:93",
+    "zh": "<00>召喚地獄龍<00>"
+  },
+  {
+    "key": "a7f5b8038728e300",
+    "location": "X5BTLA3.BIN:03:94",
+    "zh": "<00>泡沫吐息<00>"
+  },
+  {
+    "key": "2219f8e02e098162",
+    "location": "X5BTLA3.BIN:03:95",
+    "zh": "<00>噴墨攻擊，造成幻象<00>"
+  },
+  {
+    "key": "38e25982de9aaf7b",
+    "location": "X5BTLA3.BIN:03:96",
+    "zh": "<00>馴服目標<00>"
+  },
+  {
+    "key": "8fba58290a7fc939",
+    "location": "X5BTLA3.BIN:03:97",
+    "zh": "<00>假裝魅惑，獲得經驗<00>"
+  },
+  {
+    "key": "0a7daed3976486fc",
+    "location": "X5BTLA3.BIN:03:98",
+    "zh": "<00>核心魔法<00>"
+  },
+  {
+    "key": "78799b92e89af688",
+    "location": "X5BTLA3.BIN:03:99",
+    "zh": "<00>*瓦爾庫雷攻擊<00>"
+  },
+  {
+    "key": "dfe0058b8b06c1f2",
+    "location": "X5BTLA3.BIN:03:9A",
+    "zh": "<00>召喚普羅瑟彼娜<00>"
+  },
+  {
+    "key": "31e369b5affcf533",
+    "location": "X5BTLA3.BIN:03:9B",
+    "zh": "<00>召喚魔王<00>"
+  },
+  {
+    "key": "b1c77aaefef2d35d",
+    "location": "X5BTLA3.BIN:03:9C",
+    "zh": "<00>召喚光之潘可<00>"
+  },
+  {
+    "key": "9ce6c438beae8d82",
+    "location": "X5BTLA3.BIN:03:9D",
+    "zh": "<00>召喚火之潘恩<00>"
+  },
+  {
+    "key": "f6b4aeefd94c40e6",
+    "location": "X5BTLA3.BIN:03:9E",
+    "zh": "<00>*大砲<00>"
+  },
+  {
+    "key": "ecb3d0101fc0c7e3",
+    "location": "X5BTLA3.BIN:03:9F",
+    "zh": "<00>以風之力重擊<00>"
+  },
+  {
+    "key": "fbacbd9c3bb5799f",
+    "location": "X5BTLA3.BIN:03:A0",
+    "zh": "<00>以冰之力凍結<00>"
+  },
+  {
+    "key": "c7edae03eb6ab7db",
+    "location": "X5BTLA3.BIN:03:A1",
+    "zh": "<00>致命冰風暴，凍結並重擊<00>"
+  },
+  {
+    "key": "bad51e342330591f",
+    "location": "X5BTLA3.BIN:03:A2",
+    "zh": "<00>恢復同伴生命，傷害敵人<00>"
+  },
+  {
+    "key": "99cc2d159a39c398",
+    "location": "X5BTLA3.BIN:03:A3",
+    "zh": "<00>召喚混沌漩渦<00>"
+  },
+  {
+    "key": "20a1193a638f95fd",
+    "location": "X5BTLA3.BIN:03:A4",
+    "zh": "<00>瓦爾庫雷雷射<00>"
+  },
+  {
+    "key": "5de251990c155fdd",
+    "location": "X5BTLA3.BIN:03:A5",
+    "zh": "<00>恢復生命或傷害敵人<00>"
+  },
+  {
+    "key": "b742f03179a56962",
+    "location": "X5BTLA3.BIN:03:A7",
+    "zh": "<00>短刀<00>"
+  },
+  {
+    "key": "92c635b029dc0ae9",
+    "location": "X5BTLA3.BIN:03:AA",
+    "zh": "<00>劍<00>"
+  },
+  {
+    "key": "e17fe9908a04ceb4",
+    "location": "X5BTLA3.BIN:03:AE",
+    "zh": "<00>細劍：必+4<00>"
+  },
+  {
+    "key": "a649a5f29a1045ea",
+    "location": "X5BTLA3.BIN:03:AF",
+    "zh": "<00>細劍：必+5<00>"
+  },
+  {
+    "key": "3534f69e7ee18486",
+    "location": "X5BTLA3.BIN:03:B0",
+    "zh": "<00>細劍：必+5,反+3<00>"
+  },
+  {
+    "key": "7ccf3a47c6024564",
+    "location": "X5BTLA3.BIN:03:B1",
+    "zh": "<00>刀刃<00>"
+  },
+  {
+    "key": "3b81ae6f5564e775",
+    "location": "X5BTLA3.BIN:03:B4",
+    "zh": "<00>太刀<00>"
+  },
+  {
+    "key": "469ee9235e354b77",
+    "location": "X5BTLA3.BIN:03:B7",
+    "zh": "<00>長槍<00>"
+  },
+  {
+    "key": "5201af5326a6da07",
+    "location": "X5BTLA3.BIN:03:C1",
+    "zh": "<00>斧<00>"
+  },
+  {
+    "key": "a96f460c0eeac089",
+    "location": "X5BTLA3.BIN:03:CB",
+    "zh": "<00>爪：反+4<00>"
+  },
+  {
+    "key": "a647c6cbac9e5d80",
+    "location": "X5BTLA3.BIN:03:CC",
+    "zh": "<00>爪：反+5<00>"
+  },
+  {
+    "key": "9ba231281971ba9b",
+    "location": "X5BTLA3.BIN:03:CF",
+    "zh": "<00>手套：必+4,反+4<00>"
+  },
+  {
+    "key": "0f342a4d75a9fadf",
+    "location": "X5BTLA3.BIN:03:D0",
+    "zh": "<00>手套：必+5,反+5<00>"
+  },
+  {
+    "key": "e4f6b889d8f68845",
+    "location": "X5BTLA3.BIN:03:D2",
+    "zh": "<00>拳套：必+4<00>"
+  },
+  {
+    "key": "4899429d2e927658",
+    "location": "X5BTLA3.BIN:03:D3",
+    "zh": "<00>拳套：必+5<00>"
+  },
+  {
+    "key": "488e04e951f97dc9",
+    "location": "X5BTLA3.BIN:03:D5",
+    "zh": "<00>法杖<00>"
+  },
+  {
+    "key": "7f9d1ac51bca3cbe",
+    "location": "X5BTLA3.BIN:03:D6",
+    "zh": "<00>法杖：驅散1<00>"
+  },
+  {
+    "key": "f02caf126ce2ff84",
+    "location": "X5BTLA3.BIN:03:D7",
+    "zh": "<00>法杖：冰凍3<00>"
+  },
+  {
+    "key": "9cdf8e2d72c41488",
+    "location": "X5BTLA3.BIN:03:D8",
+    "zh": "<00>魔杖<00>"
+  },
+  {
+    "key": "eec673ba25c80059",
+    "location": "X5BTLA3.BIN:03:D9",
+    "zh": "<00>魔杖：睡眠1<00>"
+  },
+  {
+    "key": "8641ed71dd099aad",
+    "location": "X5BTLA3.BIN:03:DA",
+    "zh": "<00>魔杖：烈焰3<00>"
+  },
+  {
+    "key": "18df797755b07e9b",
+    "location": "X5BTLA3.BIN:03:DB",
+    "zh": "<00>安卡：龍捲風3<00>"
+  },
+  {
+    "key": "c7b17e8adfb30757",
+    "location": "X5BTLA3.BIN:03:DC",
+    "zh": "<00>安卡：支援2<00>"
+  },
+  {
+    "key": "d58e6256107d3828",
+    "location": "X5BTLA3.BIN:03:DD",
+    "zh": "<00>安卡：抗性2<00>"
+  },
+  {
+    "key": "a5e3c1864c2a51a0",
+    "location": "X5BTLA3.BIN:03:DE",
+    "zh": "<00>箭<00>"
+  },
+  {
+    "key": "f9c1d3f1d5eb42d9",
+    "location": "X5BTLA3.BIN:03:E0",
+    "zh": "<00>箭：必+3<00>"
+  },
+  {
+    "key": "169fff8b38abfb88",
+    "location": "X5BTLA3.BIN:03:E2",
+    "zh": "<00>弩箭：必+4<00>"
+  },
+  {
+    "key": "13e4c4cabc882001",
+    "location": "X5BTLA3.BIN:03:E3",
+    "zh": "<00>弩箭：必+5<00>"
+  },
+  {
+    "key": "a0a4913948d430da",
+    "location": "X5BTLA3.BIN:03:E5",
+    "zh": "<00>砲彈<00>"
+  },
+  {
+    "key": "8cb789334ab7da8a",
+    "location": "X5BTLA3.BIN:03:E9",
+    "zh": "<00>戒指暗抗-30，消除詛咒效果<00>"
+  },
+  {
+    "key": "63c7c37bf2f1f940",
+    "location": "X5BTLA3.BIN:03:EA",
+    "zh": "<00>戒指：攻+5，防+5<00>"
+  },
+  {
+    "key": "e54f65ceb68122a0",
+    "location": "X5BTLA3.BIN:03:EB",
+    "zh": "<00>戒指：防+5，用治癒2<00>"
+  },
+  {
+    "key": "5309a11846aa28db",
+    "location": "X5BTLA3.BIN:03:EC",
+    "zh": "<00>戒指 4屬抗+5，用回魔10<00>"
+  },
+  {
+    "key": "9b46e80422e16acd",
+    "location": "X5BTLA3.BIN:03:ED",
+    "zh": "<00>戒指：防+5，敏+5<00>"
+  },
+  {
+    "key": "1e24fe2601008164",
+    "location": "X5BTLA3.BIN:03:EE",
+    "zh": "<00>戒指：攻+5，用攻擊1<00>"
+  },
+  {
+    "key": "32f847cbccb8ff12",
+    "location": "X5BTLA3.BIN:03:EF",
+    "zh": "<00>戒指：必+10，反+10<00>"
+  },
+  {
+    "key": "1cff845281ddd3f1",
+    "location": "X5BTLA3.BIN:03:F0",
+    "zh": "<00>戒指：防+2，運+1<00>"
+  },
+  {
+    "key": "a33a1d4675dffc07",
+    "location": "X5BTLA3.BIN:03:F1",
+    "zh": "<00>戒指：防+4，每回2血<00>"
+  },
+  {
+    "key": "53cc9372c3efc24b",
+    "location": "X5BTLA3.BIN:03:F2",
+    "zh": "<00>戒指：移動+2<00>"
+  },
+  {
+    "key": "0c8829103674c352",
+    "location": "X5BTLA3.BIN:03:F3",
+    "zh": "<00>戒指：防+10<00>"
+  },
+  {
+    "key": "46aeeb40b0755eae",
+    "location": "X5BTLA3.BIN:03:F4",
+    "zh": "<00>戒指攻10必10用烈焰2詛咒<00>"
+  },
+  {
+    "key": "79d76c4c9947e013",
+    "location": "X5BTLA3.BIN:03:F5",
+    "zh": "<00>戒指：攻+15，用雷電2，詛咒<00>"
+  },
+  {
+    "key": "c8d664475106492f",
+    "location": "X5BTLA3.BIN:03:F6",
+    "zh": "<00>飾物：防+5，反+5，運+2<00>"
+  },
+  {
+    "key": "55165d3cc602aecc",
+    "location": "X5BTLA3.BIN:03:F7",
+    "zh": "<00>飾物：攻+5，必+5，運+2<00>"
+  },
+  {
+    "key": "6ed2bbfade84c3ab",
+    "location": "X5BTLA3.BIN:03:F8",
+    "zh": "<00>護腕：攻+2<00>"
+  },
+  {
+    "key": "ee9b5ffe5e27e60b",
+    "location": "X5BTLA3.BIN:03:F9",
+    "zh": "<00>護腕：防+3<00>"
+  },
+  {
+    "key": "f93395544c841012",
+    "location": "X5BTLA3.BIN:03:FA",
+    "zh": "<00>恢復約10血<00>"
+  },
+  {
+    "key": "0ee5cc6d3b1be933",
+    "location": "X5BTLA3.BIN:03:FB",
+    "zh": "<00>恢復約30血<00>"
+  },
+  {
+    "key": "f15634cab35d5a6a",
+    "location": "X5BTLA3.BIN:03:FC",
+    "zh": "<00>完全恢復血<00>"
+  },
+  {
+    "key": "1d3671a85687a322",
+    "location": "X5BTLA3.BIN:03:FD",
+    "zh": "<00>完全恢復所有人的血<00>"
+  },
+  {
+    "key": "acb123ba0c1877e5",
+    "location": "X5BTLA3.BIN:03:FE",
+    "zh": "<00>恢復約20魔<00>"
+  },
+  {
+    "key": "0a67f56af8e3a1e6",
+    "location": "X5BTLA3.BIN:03:FF",
+    "zh": "<00>完全恢復所有人的魔<00>"
+  },
+  {
+    "key": "e47d8d342119bfdf",
+    "location": "X5BTLA3.BIN:04:00",
+    "zh": "<00>治療中毒與麻痺<00>"
+  },
+  {
+    "key": "e69635cff4ba36e2",
+    "location": "X5BTLA3.BIN:04:01",
+    "zh": "<00>治療大多數異常狀態<00>"
+  },
+  {
+    "key": "c9367636cdcc6e95",
+    "location": "X5BTLA3.BIN:04:03",
+    "zh": "<00>永久提升攻<00>"
+  },
+  {
+    "key": "7404e9fa66fd96b0",
+    "location": "X5BTLA3.BIN:04:04",
+    "zh": "<00>永久提升防<00>"
+  },
+  {
+    "key": "e348943415df504e",
+    "location": "X5BTLA3.BIN:04:05",
+    "zh": "<00>永久提升敏<00>"
+  },
+  {
+    "key": "95e9221ba00a39d3",
+    "location": "X5BTLA3.BIN:04:06",
+    "zh": "<00>永久提升移動<00>"
+  },
+  {
+    "key": "66f26801096fbd0b",
+    "location": "X5BTLA3.BIN:04:07",
+    "zh": "<00>永久提升運<00>"
+  },
+  {
+    "key": "790f9e370899c931",
+    "location": "X5BTLA3.BIN:04:08",
+    "zh": "<00>永久提升最大生命<00>"
+  },
+  {
+    "key": "ab819eadcd61d918",
+    "location": "X5BTLA3.BIN:04:09",
+    "zh": "<00>永久提升最大魔力<00>"
+  },
+  {
+    "key": "b8eae1058b0d385f",
+    "location": "X5BTLA3.BIN:04:0A",
+    "zh": "<00>立即提升等級<00>"
+  },
+  {
+    "key": "d23326a49821f1b7",
+    "location": "X5BTLA3.BIN:04:0B",
+    "zh": "<00>可請鐵匠鍛造<00>"
+  },
+  {
+    "key": "8ee4de6fe401cf14",
+    "location": "X5BTLA3.BIN:04:0E",
+    "zh": "<00>頭環：防+4<00>"
+  },
+  {
+    "key": "c092fe0578a30eda",
+    "location": "X5BTLA3.BIN:04:0F",
+    "zh": "<00>頭環：防+7，運+2，每回2魔<00>"
+  },
+  {
+    "key": "7298db75e9666f19",
+    "location": "X5BTLA3.BIN:04:10",
+    "zh": "<00>服飾：敏+5，用支援1<00>"
+  },
+  {
+    "key": "98690aa26f717d38",
+    "location": "X5BTLA3.BIN:04:11",
+    "zh": "<00>忍者頭盔：防+3<00>"
+  },
+  {
+    "key": "629c6565e625049f",
+    "location": "X5BTLA3.BIN:04:12",
+    "zh": "<00>忍者頭盔：防+5，必+10<00>"
+  },
+  {
+    "key": "07f17fedaa12e80a",
+    "location": "X5BTLA3.BIN:04:13",
+    "zh": "<00>服飾：必+12<00>"
+  },
+  {
+    "key": "bfad26ad62b1e824",
+    "location": "X5BTLA3.BIN:04:14",
+    "zh": "<00>服飾：反+12<00>"
+  },
+  {
+    "key": "498556e6235c7582",
+    "location": "X5BTLA3.BIN:04:15",
+    "zh": "<00>短刀：必+10<00>"
+  },
+  {
+    "key": "bec7d704e467c2ff",
+    "location": "X5BTLA3.BIN:04:16",
+    "zh": "<00>短刀：特技<00>"
+  },
+  {
+    "key": "d1e345a0ca2349df",
+    "location": "X5BTLA3.BIN:04:1A",
+    "zh": "<00>劍：反+20<00>"
+  },
+  {
+    "key": "89f4ef7b40f45bef",
+    "location": "X5BTLA3.BIN:04:1B",
+    "zh": "<00>劍：雷抗+30，特技<00>"
+  },
+  {
+    "key": "9f77563204e06d64",
+    "location": "X5BTLA3.BIN:04:1C",
+    "zh": "<00>劍：火抗+30，特技<00>"
+  },
+  {
+    "key": "a26b98a6de1eac93",
+    "location": "X5BTLA3.BIN:04:1D",
+    "zh": "<00>劍：光抗+20，特技，詛咒<00>"
+  },
+  {
+    "key": "0cfaa5a1f9e4b6f0",
+    "location": "X5BTLA3.BIN:04:1E",
+    "zh": "<00>劍：火、雷與風抗+30，用鳳凰2<00>"
+  },
+  {
+    "key": "8d743f6e8bf4d4d0",
+    "location": "X5BTLA3.BIN:04:1F",
+    "zh": "<00>劍：光與暗抗+20，特技<00>"
+  },
+  {
+    "key": "aa50861ad7d58ebc",
+    "location": "X5BTLA3.BIN:04:20",
+    "zh": "<00>細劍：必+5，特技<00>"
+  },
+  {
+    "key": "c6befc706999de4d",
+    "location": "X5BTLA3.BIN:04:21",
+    "zh": "<00>細劍：必+5，特技，每回2魔<00>"
+  },
+  {
+    "key": "e912b0b9862b6ef7",
+    "location": "X5BTLA3.BIN:04:22",
+    "zh": "<00>細劍：必+5，特技，每回3血<00>"
+  },
+  {
+    "key": "54e96d7ab3797eb9",
+    "location": "X5BTLA3.BIN:04:24",
+    "zh": "<00>刀刃：特技<00>"
+  },
+  {
+    "key": "712b6f0e9e945197",
+    "location": "X5BTLA3.BIN:04:27",
+    "zh": "<00>刀刃：暗抗+20，特技<00>"
+  },
+  {
+    "key": "e252e9c7a5b82c03",
+    "location": "X5BTLA3.BIN:04:28",
+    "zh": "<00>刀刃：光與暗抗+30，特技<00>"
+  },
+  {
+    "key": "4d7f4eb923b5e6c5",
+    "location": "X5BTLA3.BIN:04:29",
+    "zh": "<00>長槍：用支援2<00>"
+  },
+  {
+    "key": "46f3a0974bb3f01f",
+    "location": "X5BTLA3.BIN:04:2A",
+    "zh": "<00>長槍：每回3血<00>"
+  },
+  {
+    "key": "0a358656c16e1a1f",
+    "location": "X5BTLA3.BIN:04:2B",
+    "zh": "<00>長槍：特技<00>"
+  },
+  {
+    "key": "e5b85fc65c6a9518",
+    "location": "X5BTLA3.BIN:04:2D",
+    "zh": "<00>長矛：必+10<00>"
+  },
+  {
+    "key": "8f821520360c0489",
+    "location": "X5BTLA3.BIN:04:2E",
+    "zh": "<00>長矛：反+20<00>"
+  },
+  {
+    "key": "28f10e561c90eaa0",
+    "location": "X5BTLA3.BIN:04:2F",
+    "zh": "<00>長矛：光抗+25，特技<00>"
+  },
+  {
+    "key": "452200e01c842c73",
+    "location": "X5BTLA3.BIN:04:31",
+    "zh": "<00>長矛：特技<00>"
+  },
+  {
+    "key": "936eda0623715b08",
+    "location": "X5BTLA3.BIN:04:32",
+    "zh": "<00>戟：每回2血<00>"
+  },
+  {
+    "key": "79116218334ef25c",
+    "location": "X5BTLA3.BIN:04:33",
+    "zh": "<00>戟：反+10，特技<00>"
+  },
+  {
+    "key": "f4ae05cc8d6f65a3",
+    "location": "X5BTLA3.BIN:04:34",
+    "zh": "<00>戟：特技，用雷電3<00>"
+  },
+  {
+    "key": "4fad31a7e41d9092",
+    "location": "X5BTLA3.BIN:04:35",
+    "zh": "<00>戟：特技，詛咒<00>"
+  },
+  {
+    "key": "c2f2c467e61d1dfb",
+    "location": "X5BTLA3.BIN:04:36",
+    "zh": "<00>斧：火抗+10，用烈焰2<00>"
+  },
+  {
+    "key": "3e9cd99e217aeb5a",
+    "location": "X5BTLA3.BIN:04:37",
+    "zh": "<00>斧：特技<00>"
+  },
+  {
+    "key": "66973b61de911605",
+    "location": "X5BTLA3.BIN:04:38",
+    "zh": "<00>斧：必+5，火與冰抗+20<00>"
+  },
+  {
+    "key": "f8d0196996026fd8",
+    "location": "X5BTLA3.BIN:04:39",
+    "zh": "<00>斧：特技，用靈氣1，每回2血<00>"
+  },
+  {
+    "key": "ba1504e171863b55",
+    "location": "X5BTLA3.BIN:04:3A",
+    "zh": "<00>斧：暗抗+20，特技，詛咒<00>"
+  },
+  {
+    "key": "800eeec0adb773a3",
+    "location": "X5BTLA3.BIN:04:3B",
+    "zh": "<00>戰斧：必+10<00>"
+  },
+  {
+    "key": "2411ee6fc0954eb7",
+    "location": "X5BTLA3.BIN:04:3C",
+    "zh": "<00>戰斧：特技<00>"
+  },
+  {
+    "key": "6afd74099be5d9c3",
+    "location": "X5BTLA3.BIN:04:3D",
+    "zh": "<00>戰斧：射程1–3<00>"
+  },
+  {
+    "key": "3686c42529e7e8a4",
+    "location": "X5BTLA3.BIN:04:3F",
+    "zh": "<00>錘：每回3血<00>"
+  },
+  {
+    "key": "0b24a64cda19a521",
+    "location": "X5BTLA3.BIN:04:40",
+    "zh": "<00>錘：反+20<00>"
+  },
+  {
+    "key": "e08669fe806eeaf0",
+    "location": "X5BTLA3.BIN:04:41",
+    "zh": "<00>錘：反+5，特技<00>"
+  },
+  {
+    "key": "1c338cf5745a3e19",
+    "location": "X5BTLA3.BIN:04:42",
+    "zh": "<00>錘：特技<00>"
+  },
+  {
+    "key": "b83a0174e476c44c",
+    "location": "X5BTLA3.BIN:04:43",
+    "zh": "<00>爪：必+10，反+5<00>"
+  },
+  {
+    "key": "06fdd356abbaa3fe",
+    "location": "X5BTLA3.BIN:04:44",
+    "zh": "<00>爪：必+5，反+5，特技<00>"
+  },
+  {
+    "key": "cfa86b33aae0cfaf",
+    "location": "X5BTLA3.BIN:04:45",
+    "zh": "<00>爪：反+20，用狂暴1<00>"
+  },
+  {
+    "key": "48e9b3b7002f9d61",
+    "location": "X5BTLA3.BIN:04:46",
+    "zh": "<00>爪：反+5，特技，詛咒<00>"
+  },
+  {
+    "key": "a3c56772f43047d8",
+    "location": "X5BTLA3.BIN:04:47",
+    "zh": "<00>手套：必+20，反+5<00>"
+  },
+  {
+    "key": "6bdd94c4b853bd27",
+    "location": "X5BTLA3.BIN:04:48",
+    "zh": "<00>手套必5反5特技用攻擊1<00>"
+  },
+  {
+    "key": "da6ff02362112281",
+    "location": "X5BTLA3.BIN:04:49",
+    "zh": "<00>手套必5反5雷抗40用雷電2<00>"
+  },
+  {
+    "key": "48d202a0f980987f",
+    "location": "X5BTLA3.BIN:04:4A",
+    "zh": "<00>手套：必+10，反+5，特技<00>"
+  },
+  {
+    "key": "1828b5d5f364be58",
+    "location": "X5BTLA3.BIN:04:4B",
+    "zh": "<00>手套：必+5，反+5，特技<00>"
+  },
+  {
+    "key": "4dc06b1c7594c181",
+    "location": "X5BTLA3.BIN:04:4C",
+    "zh": "<00>拳套：必+15<00>"
+  },
+  {
+    "key": "585e1cf5759573ed",
+    "location": "X5BTLA3.BIN:04:4D",
+    "zh": "<00>拳套：必+5，特技<00>"
+  },
+  {
+    "key": "cee4c656cafd08a4",
+    "location": "X5BTLA3.BIN:04:4E",
+    "zh": "<00>拳套：必+5，反+15，特技<00>"
+  },
+  {
+    "key": "b744cecca9ac27b4",
+    "location": "X5BTLA3.BIN:04:4F",
+    "zh": "<00>拳套：每回4血<00>"
+  },
+  {
+    "key": "10628774edaf7db5",
+    "location": "X5BTLA3.BIN:04:50",
+    "zh": "<00>法杖：特技，混亂2<00>"
+  },
+  {
+    "key": "91b68257d4569358",
+    "location": "X5BTLA3.BIN:04:51",
+    "zh": "<00>法杖：特技，睡眠1，每回2魔<00>"
+  },
+  {
+    "key": "4bed7d5bbd62ede7",
+    "location": "X5BTLA3.BIN:04:52",
+    "zh": "<00>法杖：特技，用奪魂2，每回3血<00>"
+  },
+  {
+    "key": "3cc8424db903c711",
+    "location": "X5BTLA3.BIN:04:53",
+    "zh": "<00>法杖：提亞馬特2<00>"
+  },
+  {
+    "key": "9738e098f2c257a4",
+    "location": "X5BTLA3.BIN:04:54",
+    "zh": "<00>法杖：特技，詛咒<00>"
+  },
+  {
+    "key": "92a1e6db4098c537",
+    "location": "X5BTLA3.BIN:04:55",
+    "zh": "<00>魔杖：特技，緩速2<00>"
+  },
+  {
+    "key": "92cc50901ae0b002",
+    "location": "X5BTLA3.BIN:04:56",
+    "zh": "<00>魔杖：特技<00>"
+  },
+  {
+    "key": "2e2f1c84d9a4ed82",
+    "location": "X5BTLA3.BIN:04:57",
+    "zh": "<00>魔杖：攻擊2<00>"
+  },
+  {
+    "key": "cf14b58eaf1e58da",
+    "location": "X5BTLA3.BIN:04:58",
+    "zh": "<00>魔杖：特技，雷電3<00>"
+  },
+  {
+    "key": "7c2015719bd57edb",
+    "location": "X5BTLA3.BIN:04:59",
+    "zh": "<00>魔杖：溫蒂戈2<00>"
+  },
+  {
+    "key": "58bc0d39b3846d7d",
+    "location": "X5BTLA3.BIN:04:5A",
+    "zh": "<00>安卡：反+20，特技，龍捲風4<00>"
+  },
+  {
+    "key": "78823fb043f5909d",
+    "location": "X5BTLA3.BIN:04:5B",
+    "zh": "<00>安卡：特技，驅散1<00>"
+  },
+  {
+    "key": "bfe652090f7ef84a",
+    "location": "X5BTLA3.BIN:04:5C",
+    "zh": "<00>安卡：必+15，特技，支援2<00>"
+  },
+  {
+    "key": "b5d35c471daded76",
+    "location": "X5BTLA3.BIN:04:5D",
+    "zh": "<00>安卡：靈氣2，每回4血<00>"
+  },
+  {
+    "key": "3b634a467905e1fa",
+    "location": "X5BTLA3.BIN:04:5E",
+    "zh": "<00>箭：特技，用狂暴1，每回3血<00>"
+  },
+  {
+    "key": "332e3ec544ad96e9",
+    "location": "X5BTLA3.BIN:04:5F",
+    "zh": "<00>箭：特技<00>"
+  },
+  {
+    "key": "144130b3857d957b",
+    "location": "X5BTLA3.BIN:04:61",
+    "zh": "<00>箭：特技，詛咒<00>"
+  },
+  {
+    "key": "c4449c0f407d5229",
+    "location": "X5BTLA3.BIN:04:62",
+    "zh": "<00>箭女神魅惑攻擊<00>"
+  },
+  {
+    "key": "de0cea4e26e1388e",
+    "location": "X5BTLA3.BIN:04:63",
+    "zh": "<00>弩箭：必+15<00>"
+  },
+  {
+    "key": "37e6558f3c96aaf1",
+    "location": "X5BTLA3.BIN:04:64",
+    "zh": "<00>弩箭必+5火光抗+30特技<00>"
+  },
+  {
+    "key": "e8e33cf3b60975b5",
+    "location": "X5BTLA3.BIN:04:65",
+    "zh": "<00>弩箭必+5風暗抗+30特技<00>"
+  },
+  {
+    "key": "828cef741b1ce706",
+    "location": "X5BTLA3.BIN:04:66",
+    "zh": "<00>弩箭：特技<00>"
+  },
+  {
+    "key": "21bafa283036e6b4",
+    "location": "X5BTLA3.BIN:04:67",
+    "zh": "<00>砲彈：必+10<00>"
+  },
+  {
+    "key": "1ad778b0a1835cf8",
+    "location": "X5BTLA3.BIN:04:68",
+    "zh": "<00>砲彈：特技<00>"
+  },
+  {
+    "key": "b6b8f0db933385d7",
+    "location": "X5BTLA3.BIN:04:6A",
+    "zh": "<00>飾品使血液冷卻<00>"
+  },
+  {
+    "key": "62f905a2e531ddd3",
+    "location": "X5BTLA3.BIN:04:6B",
+    "zh": "<00>太刀：特技，用龍捲風2<00>"
+  },
+  {
+    "key": "054c4659061fd268",
+    "location": "X5BTLA3.BIN:04:6C",
+    "zh": "<00>太刀：特技<00>"
+  },
+  {
+    "key": "1009ed0806400982",
+    "location": "X5BTLA3.BIN:04:6E",
+    "zh": "<00>太刀：特技，詛咒<00>"
+  },
+  {
+    "key": "3a16fc8fe8e277aa",
+    "location": "X5BTLA3.BIN:04:70",
+    "zh": "<00>手裏劍<00>"
+  },
+  {
+    "key": "9c70bcbe6e2bd1e8",
+    "location": "X5BTLA3.BIN:04:73",
+    "zh": "<00>手裏劍：雷抗+30，特技<00>"
+  },
+  {
+    "key": "1716a3a21de70358",
+    "location": "X5BTLA3.BIN:04:74",
+    "zh": "<00>手裏劍：特技<00>"
+  },
+  {
+    "key": "b329d4f83409af33",
+    "location": "X5BTLA3.BIN:04:76",
+    "zh": "<00>翼：反+4<00>"
+  },
+  {
+    "key": "5b85fe130f85f832",
+    "location": "X5BTLA3.BIN:04:77",
+    "zh": "<00>翼：反+5<00>"
+  },
+  {
+    "key": "bd50f336586d06a2",
+    "location": "X5BTLA3.BIN:04:79",
+    "zh": "<00>翼：反+5，每回3血<00>"
+  },
+  {
+    "key": "65387e281f473ada",
+    "location": "X5BTLA3.BIN:04:7A",
+    "zh": "<00>翼：反+5，特技<00>"
+  },
+  {
+    "key": "71fabcd9eb52189c",
+    "location": "X5BTLA3.BIN:04:7D",
+    "zh": "<00>翼：用混亂1<00>"
+  },
+  {
+    "key": "54a7aba393495182",
+    "location": "X5BTLA3.BIN:04:7E",
+    "zh": "<00>錨<00>"
+  },
+  {
+    "key": "cdb2939da638fe19",
+    "location": "X5BTLA3.BIN:04:81",
+    "zh": "<00>錨：反+15，特技<00>"
+  },
+  {
+    "key": "0b83bfd657043792",
+    "location": "X5BTLA3.BIN:04:82",
+    "zh": "<00>錨：必+10，特技<00>"
+  },
+  {
+    "key": "061f0ca9ee385941",
+    "location": "X5BTLA3.BIN:04:83",
+    "zh": "<00>錨：特技<00>"
+  },
+  {
+    "key": "a12af23b029b8cb7",
+    "location": "X5BTLA3.BIN:04:84",
+    "zh": "<00>美麗的花朵，不能食用<00>"
+  },
+  {
+    "key": "c6f4658f4f2545e1",
+    "location": "X5BTLA3.BIN:04:85",
+    "zh": "<00>很好吃，雞最愛了！<00>"
+  },
+  {
+    "key": "236f645a1b92343b",
+    "location": "X5BTLA3.BIN:04:86",
+    "zh": "<00>魔杖：火抗+30，鳳凰2<00>"
+  },
+  {
+    "key": "fc15cdaa330cbd65",
+    "location": "X5BTLA3.BIN:04:87",
+    "zh": "<00>蛋：和它說話會發出啾啾聲。<00>"
+  },
+  {
+    "key": "2a6f00676efdf519",
+    "location": "X5BTLA3.BIN:04:88",
+    "zh": "<00>一把刻有船錨的鑰匙……？<00>"
+  },
+  {
+    "key": "fdee91a53901cf96",
+    "location": "X5BTLA3.BIN:04:89",
+    "zh": "<00>從阿斯皮亞雕像取下的寶石<00>"
+  },
+  {
+    "key": "37d77ffa787f4d37",
+    "location": "X5BTLA3.BIN:04:8A",
+    "zh": "<00>安卡光暗抗20/10用塔納托斯2<00>"
+  },
+  {
+    "key": "03585d2803c8ec90",
+    "location": "X5BTLA3.BIN:04:8B",
+    "zh": "<00>帶有薩拉班德標誌的鑰匙<00>"
+  },
+  {
+    "key": "309bdb1425b712a6",
+    "location": "X5BTLA3.BIN:04:8C",
+    "zh": "<00>長杖用復活<00>"
+  },
+  {
+    "key": "ec6cc9902bfea8e0",
+    "location": "X5BTLA3.BIN:04:8D",
+    "zh": "<00>長杖<00>"
+  },
+  {
+    "key": "d8a0f86880a4d20a",
+    "location": "X5BTLA3.BIN:04:8E",
+    "zh": "<00>喙：必+5，反+5<00>"
+  },
+  {
+    "key": "90344c5bdcb9e720",
+    "location": "X5BTLA3.BIN:04:8F",
+    "zh": "<00>遺跡圖德斯托尼亞城入口<00>"
+  },
+  {
+    "key": "4557d672de6741c7",
+    "location": "X5BTLA3.BIN:04:90",
+    "zh": "<00>遺跡圖山麓洞穴<00>"
+  },
+  {
+    "key": "8f795a9121f6e904",
+    "location": "X5BTLA3.BIN:04:91",
+    "zh": "<00>遺跡圖拜爾索爾北方<00>"
+  },
+  {
+    "key": "51367a80389050be",
+    "location": "X5BTLA3.BIN:04:92",
+    "zh": "<00>遺跡圖奧拉爾北方<00>"
+  },
+  {
+    "key": "58349d26a2bb0130",
+    "location": "X5BTLA3.BIN:04:93",
+    "zh": "<00>遺跡圖方舟之丘南方煤礦<00>"
+  },
+  {
+    "key": "cae0394e1918297f",
+    "location": "X5BTLA3.BIN:04:94",
+    "zh": "<00>遺跡圖多爾曼特北方砲庫<00>"
+  },
+  {
+    "key": "883712bc94453768",
+    "location": "X5BTLA3.BIN:04:95",
+    "zh": "<00>暗抗+5，使用釋放神聖力量<00>"
+  },
+  {
+    "key": "eaf99beca47c1a98",
+    "location": "X5BTLA3.BIN:04:96",
+    "zh": "<00>帶有巴蘭德標誌的鑰匙<00>"
+  },
+  {
+    "key": "b2b76882d079e485",
+    "location": "X5BTLA3.BIN:04:97",
+    "zh": "<00>奇怪的機械零件<00>"
+  },
+  {
+    "key": "0e5a0c5650d97775",
+    "location": "X5BTLA3.BIN:04:98",
+    "zh": "<00>克魯沃特掉落的鑰匙<00>"
+  },
+  {
+    "key": "94b5bc4e9ede1532",
+    "location": "X5BTLA3.BIN:04:99",
+    "zh": "<00>冰凍2級，限用一次<00>"
+  },
+  {
+    "key": "840f4012db62b14b",
+    "location": "X5BTLA3.BIN:04:9A",
+    "zh": "<00>細劍光與暗抗+20，塔納托斯2<00>"
+  },
+  {
+    "key": "2ecff4909b8c7f29",
+    "location": "X5BTLA3.BIN:04:9B",
+    "zh": "<00>魔杖雷抗+40，索爾2<00>"
+  },
+  {
+    "key": "2cbe47d7c72b4e6f",
+    "location": "X5BTLA3.BIN:04:9C",
+    "zh": "<00>法杖火抗+40，地獄龍2<00>"
+  },
+  {
+    "key": "c677dd4beac67f78",
+    "location": "X5BTLA3.BIN:04:9D",
+    "zh": "<00>法杖魔像2<00>"
+  },
+  {
+    "key": "cccc9d00f3de8b7c",
+    "location": "X5BTLA3.BIN:04:9E",
+    "zh": "<00>鞭<00>"
+  },
+  {
+    "key": "2cc6e9cee38cf532",
+    "location": "X5BTLA3.BIN:04:9F",
+    "zh": "<00>鞭特技<00>"
+  },
+  {
+    "key": "f328b6176bf83341",
+    "location": "X5BTLA3.BIN:04:A0",
+    "zh": "<00>鞭每回2血，用攻擊支援減血<00>"
+  },
+  {
+    "key": "db12e89400ad92c8",
+    "location": "X5BTLA3.BIN:04:A2",
+    "zh": "<00>喙光抗+10暗抗+20特技<00>"
+  },
+  {
+    "key": "c52e4b7186385f93",
+    "location": "X5BTLA3.BIN:04:A3",
+    "zh": "<00>喙必+5反+5用隨機召喚<00>"
+  },
+  {
+    "key": "c033fc44eded05e7",
+    "location": "X5BTLA3.BIN:04:A5",
+    "zh": "<00>卸下已裝備道具！<00>"
+  },
+  {
+    "key": "40a55225f4661bf1",
+    "location": "X5BTLA3.BIN:04:A6",
+    "zh": "<00>長杖光暗抗+30，閃耀2<00>"
+  },
+  {
+    "key": "98f914b4b7af8fcd",
+    "location": "X5BTLA3.BIN:04:A7",
+    "zh": "<00>角<00>"
+  },
+  {
+    "key": "8c92687213af1175",
+    "location": "X5BTLA3.BIN:04:A8",
+    "zh": "<00>角特技<00>"
+  },
+  {
+    "key": "59427e094c3e86cc",
+    "location": "X5BTLA3.BIN:04:A9",
+    "zh": "<00>利爪<00>"
+  },
+  {
+    "key": "bec8c4c633d97658",
+    "location": "X5BTLA3.BIN:04:AA",
+    "zh": "<00>利爪特技<00>"
+  },
+  {
+    "key": "29313aad5bb7eddf",
+    "location": "X5BTLA3.BIN:04:AB",
+    "zh": "<00>短刀暗抗+10，特技<00>"
+  },
+  {
+    "key": "c86b9045930bb08c",
+    "location": "X5BTLA3.BIN:04:AC",
+    "zh": "<00>劍冰抗+20，特技<00>"
+  },
+  {
+    "key": "ef8b3e29a3bece89",
+    "location": "X5BTLA3.BIN:04:AE",
+    "zh": "<00>刀刃雷抗+20，特技<00>"
+  },
+  {
+    "key": "2aaa5b6dc24f6887",
+    "location": "X5BTLA3.BIN:04:B0",
+    "zh": "<00>翼反+5，暗抗+20，特技<00>"
+  },
+  {
+    "key": "8a761ca4ec755c78",
+    "location": "X5BTLA3.BIN:04:B2",
+    "zh": "<00>長矛火抗+20，特技<00>"
+  },
+  {
+    "key": "684732a36f7ed063",
+    "location": "X5BTLA3.BIN:04:B3",
+    "zh": "<00>戟特技<00>"
+  },
+  {
+    "key": "a58613bdbaad7307",
+    "location": "X5BTLA3.BIN:04:B4",
+    "zh": "<00>斧火抗+30，特技<00>"
+  },
+  {
+    "key": "cfb23c1268eb776a",
+    "location": "X5BTLA3.BIN:04:B5",
+    "zh": "<00>戰斧火抗+20，特技<00>"
+  },
+  {
+    "key": "1914f13a8fe117e5",
+    "location": "X5BTLA3.BIN:04:B8",
+    "zh": "<00>爪反+5，火抗+20，特技<00>"
+  },
+  {
+    "key": "d0e2b2b6590350fe",
+    "location": "X5BTLA3.BIN:04:B9",
+    "zh": "<00>手套必+5反+5冰抗+30特技<00>"
+  },
+  {
+    "key": "d99413fff296c11f",
+    "location": "X5BTLA3.BIN:04:BA",
+    "zh": "<00>拳套必+5風抗30光抗20特技<00>"
+  },
+  {
+    "key": "047ef9c66a4fc343",
+    "location": "X5BTLA3.BIN:04:BB",
+    "zh": "<00>法杖特技，烈焰4<00>"
+  },
+  {
+    "key": "1c02a3d977d97bb4",
+    "location": "X5BTLA3.BIN:04:BC",
+    "zh": "<00>魔杖特技雷電4每回2魔<00>"
+  },
+  {
+    "key": "d76feb53888699ff",
+    "location": "X5BTLA3.BIN:04:BD",
+    "zh": "<00>安卡特技，抗性2，每回5血<00>"
+  },
+  {
+    "key": "dcbaa1fb8c275f91",
+    "location": "X5BTLA3.BIN:04:BF",
+    "zh": "<00>弩箭光與暗抗+20，特技<00>"
+  },
+  {
+    "key": "60f4f23e6a6d9ca8",
+    "location": "X5BTLA3.BIN:04:C1",
+    "zh": "<00>手裏劍暗抗+30，特技<00>"
+  },
+  {
+    "key": "2ee7e8076179169e",
+    "location": "X5BTLA3.BIN:04:C2",
+    "zh": "<00>喙特技<00>"
+  },
+  {
+    "key": "d83eef2c93260a3d",
+    "location": "X5BTLA3.BIN:04:C5",
+    "zh": "<00>劍光與暗抗+30，特技<00>"
+  },
+  {
+    "key": "9cab9b96f9021b54",
+    "location": "X5BTLA3.BIN:04:C6",
+    "zh": "<00>細劍必+5，特技，每回3魔<00>"
+  },
+  {
+    "key": "a09bd81aa82cc4d6",
+    "location": "X5BTLA3.BIN:04:C7",
+    "zh": "<00>爪必+10，反+5，特技<00>"
+  },
+  {
+    "key": "d34799abcb66b740",
+    "location": "X5BTLA3.BIN:04:C8",
+    "zh": "<00>刀暗20光-20抗混沌之門詛咒<00>"
+  },
+  {
+    "key": "44da2ed3845c93e8",
+    "location": "X5BTLA3.BIN:04:C9",
+    "zh": "<00>安卡風抗+40，傑菲羅斯2<00>"
+  },
+  {
+    "key": "89219fb66aef41f4",
+    "location": "X5BTLA3.BIN:04:CA",
+    "zh": "<00>魔杖冰抗+40，普羅瑟彼娜2<00>"
+  },
+  {
+    "key": "48021d1abfd6a69a",
+    "location": "X5BTLA3.BIN:04:CB",
+    "zh": "<00>太刀魔王2，詛咒<00>"
+  },
+  {
+    "key": "0c15b1da13321226",
+    "location": "X5BTLA3.BIN:04:CC",
+    "zh": "<00>風之力量的源頭，特技<00>"
+  },
+  {
+    "key": "ced81c9a05a667ac",
+    "location": "X5BTLA3.BIN:04:CD",
+    "zh": "<00>魔法戟杖<00>"
+  },
+  {
+    "key": "537ee8c772a77ed5",
+    "location": "X5BTLA3.BIN:04:CE",
+    "zh": "<00>恢復5生命，食人魔最愛！<00>"
+  },
+  {
+    "key": "56a0b3f8aa6ee67b",
+    "location": "X5BTLA3.BIN:04:CF",
+    "zh": "<00>神聖武器<00>"
+  },
+  {
+    "key": "68a5e728a91e47ce",
+    "location": "X5BTLA3.BIN:04:D0",
+    "zh": "<00>長杖光與暗抗+30，祝福2<00>"
+  }
+]

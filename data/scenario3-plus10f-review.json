@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-12",
+  "baseline_unique_translations": 5712,
+  "denominator_unique_source_keys": 8047,
+  "requested_percentage_points": 10,
+  "required_new_unique_keys": 805,
+  "new_unique_keys": 824,
+  "total_unique_translations": 6536,
+  "coverage_percent": 81.222815956257,
+  "increase_percentage_points": 10.239840934509756,
+  "selected_positions": 1940,
+  "groups": [
+    {
+      "set": "equipment_effects",
+      "selected_positions": 742,
+      "new_unique_keys": 299,
+      "banks": [
+        "X5BTLA3.BIN",
+        "X5LEMONC.BIN"
+      ]
+    },
+    {
+      "set": "advanced_items",
+      "selected_positions": 142,
+      "new_unique_keys": 69,
+      "banks": [
+        "X5BTLA3.BIN",
+        "X5LEMONC.BIN"
+      ]
+    },
+    {
+      "set": "enemy_names",
+      "selected_positions": 412,
+      "new_unique_keys": 175,
+      "banks": [
+        "X5BTLA3.BIN",
+        "X5LEMONC.BIN"
+      ]
+    },
+    {
+      "set": "special_moves",
+      "selected_positions": 644,
+      "new_unique_keys": 281,
+      "banks": [
+        "X5BTLA3.BIN",
+        "X5LEMONC.BIN"
+      ]
+    }
+  ],
+  "source_key_errors": 0,
+  "control_or_glyph_errors": 0,
+  "encoding_or_placeholder_errors": 0,
+  "static_default_name_width_flags": 0,
+  "static_width_budget_px": 204,
+  "semantic_reviewed_new_keys": 824,
+  "s1_reuse_candidates_reviewed": 513,
+  "custom_names_and_dynamic_fields_runtime_verified": false,
+  "affected_existing_banks_runtime_verified": false,
+  "new_deferred_positions": 0,
+  "previous_deferred_positions_not_counted": 24,
+  "explicit_common_text_bank_names": [
+    "X5BTLA3.BIN",
+    "X5LEMONC.BIN"
+  ],
+  "other_banks_rollout_verified": false,
+  "menus_name_cache_and_special_move_rendering_runtime_verified": false,
+  "new_scene_banks_added": 0,
+  "scope": "Translation-data coverage only. Existing BTLA3/LEMONC common text expanded; new translations are not automatically applied across all matching source positions. Not gameplay or delivery completion."
+}

@@ -14106,5 +14106,6209 @@
     "locations": [
       "X5LEMONC.BIN:05:FF"
     ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "6a9ed0cbf5a8dcd5",
+    "locations": [
+      "X5LEMONC.BIN:03:5D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "812b7d0ed1228aad",
+    "locations": [
+      "X5LEMONC.BIN:03:5E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0e7adc71f3aeace6",
+    "locations": [
+      "X5LEMONC.BIN:03:5F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8ea7437e02edad71",
+    "locations": [
+      "X5LEMONC.BIN:03:60"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "687a2657939db18b",
+    "locations": [
+      "X5LEMONC.BIN:03:61"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "5849ae5353b91272",
+    "locations": [
+      "X5LEMONC.BIN:03:62"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b0ca1894ca4eb274",
+    "locations": [
+      "X5LEMONC.BIN:03:63"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2432c9caa42b6f4d",
+    "locations": [
+      "X5LEMONC.BIN:03:64"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c0d4f9584e9bb205",
+    "locations": [
+      "X5LEMONC.BIN:03:65"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "565f646b2c72099a",
+    "locations": [
+      "X5LEMONC.BIN:03:66"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f1aeb1a94d64cdee",
+    "locations": [
+      "X5LEMONC.BIN:03:67"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "30e991d964a66ef9",
+    "locations": [
+      "X5LEMONC.BIN:03:68"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "98c6c1f75db7dcbf",
+    "locations": [
+      "X5LEMONC.BIN:03:69"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c7478391f3eb9d3d",
+    "locations": [
+      "X5LEMONC.BIN:03:6A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ddf892ba27944282",
+    "locations": [
+      "X5LEMONC.BIN:03:6B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "127028ae15ceb71e",
+    "locations": [
+      "X5LEMONC.BIN:03:6C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4fd331c268e2b149",
+    "locations": [
+      "X5LEMONC.BIN:03:6D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "80410f08a540e70b",
+    "locations": [
+      "X5LEMONC.BIN:03:6E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2cf9b65e6196f28f",
+    "locations": [
+      "X5LEMONC.BIN:03:6F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3df5540bd4aeaf22",
+    "locations": [
+      "X5LEMONC.BIN:03:70"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "5a295ec6ca595e44",
+    "locations": [
+      "X5LEMONC.BIN:03:71",
+      "X5BTLA3.BIN:04:02",
+      "X5LEMONC.BIN:04:02"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d3ae2322b0abc7e5",
+    "locations": [
+      "X5LEMONC.BIN:03:72"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1379128701b5f6b3",
+    "locations": [
+      "X5LEMONC.BIN:03:73"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "6c9a28dd5d94ef42",
+    "locations": [
+      "X5LEMONC.BIN:03:74"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8e85686d408315e3",
+    "locations": [
+      "X5LEMONC.BIN:03:75"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bf5e645e1cbe8b21",
+    "locations": [
+      "X5LEMONC.BIN:03:76"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2c584d9fa6cbac1e",
+    "locations": [
+      "X5LEMONC.BIN:03:77"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "06e6adb2a08b5851",
+    "locations": [
+      "X5LEMONC.BIN:03:78"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "fb3d5423d6dd585b",
+    "locations": [
+      "X5LEMONC.BIN:03:79"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "dcdaefd1225f6372",
+    "locations": [
+      "X5LEMONC.BIN:03:7A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "014d9bb69cfbbc23",
+    "locations": [
+      "X5LEMONC.BIN:03:7B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "915ac74ffb5c55be",
+    "locations": [
+      "X5LEMONC.BIN:03:7C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "958e671ee2a6c35c",
+    "locations": [
+      "X5LEMONC.BIN:03:7D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "df4b899553973265",
+    "locations": [
+      "X5LEMONC.BIN:03:7E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "fae0b8f621bfdcc8",
+    "locations": [
+      "X5LEMONC.BIN:03:7F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "68616af7c394f8f4",
+    "locations": [
+      "X5LEMONC.BIN:03:80"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "208b6a0dd393c679",
+    "locations": [
+      "X5LEMONC.BIN:03:81"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ee6feef1080bf6c9",
+    "locations": [
+      "X5LEMONC.BIN:03:82"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "7a7dae7e9531ca80",
+    "locations": [
+      "X5LEMONC.BIN:03:83"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a96c65b0863758b8",
+    "locations": [
+      "X5LEMONC.BIN:03:84"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c525b70754d68e37",
+    "locations": [
+      "X5LEMONC.BIN:03:85"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f436c02f3d675818",
+    "locations": [
+      "X5LEMONC.BIN:03:86"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "811953dd35fe4229",
+    "locations": [
+      "X5LEMONC.BIN:03:87"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0deae645820f5279",
+    "locations": [
+      "X5LEMONC.BIN:03:88"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "fb040cdefa722794",
+    "locations": [
+      "X5LEMONC.BIN:03:89"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "35c73a1d6e7add82",
+    "locations": [
+      "X5LEMONC.BIN:03:8A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8b517213b15ae180",
+    "locations": [
+      "X5LEMONC.BIN:03:8B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "46829b477e7616cb",
+    "locations": [
+      "X5LEMONC.BIN:03:8C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "110eae2497a78206",
+    "locations": [
+      "X5LEMONC.BIN:03:8D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "97739682295eb171",
+    "locations": [
+      "X5LEMONC.BIN:03:8E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8b75c4072ebb87ee",
+    "locations": [
+      "X5LEMONC.BIN:03:8F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a451469145c5486d",
+    "locations": [
+      "X5LEMONC.BIN:03:90"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1e577c1fd402b0db",
+    "locations": [
+      "X5LEMONC.BIN:03:91"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0ac4c859f28317f1",
+    "locations": [
+      "X5LEMONC.BIN:03:92"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3d8f089bdf1ec4e5",
+    "locations": [
+      "X5LEMONC.BIN:03:93"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a7f5b8038728e300",
+    "locations": [
+      "X5LEMONC.BIN:03:94"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2219f8e02e098162",
+    "locations": [
+      "X5LEMONC.BIN:03:95"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "38e25982de9aaf7b",
+    "locations": [
+      "X5LEMONC.BIN:03:96"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8fba58290a7fc939",
+    "locations": [
+      "X5LEMONC.BIN:03:97"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0a7daed3976486fc",
+    "locations": [
+      "X5LEMONC.BIN:03:98"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "78799b92e89af688",
+    "locations": [
+      "X5LEMONC.BIN:03:99"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "dfe0058b8b06c1f2",
+    "locations": [
+      "X5LEMONC.BIN:03:9A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "31e369b5affcf533",
+    "locations": [
+      "X5LEMONC.BIN:03:9B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b1c77aaefef2d35d",
+    "locations": [
+      "X5LEMONC.BIN:03:9C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9ce6c438beae8d82",
+    "locations": [
+      "X5LEMONC.BIN:03:9D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f6b4aeefd94c40e6",
+    "locations": [
+      "X5LEMONC.BIN:03:9E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ecb3d0101fc0c7e3",
+    "locations": [
+      "X5LEMONC.BIN:03:9F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "fbacbd9c3bb5799f",
+    "locations": [
+      "X5LEMONC.BIN:03:A0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c7edae03eb6ab7db",
+    "locations": [
+      "X5LEMONC.BIN:03:A1"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bad51e342330591f",
+    "locations": [
+      "X5LEMONC.BIN:03:A2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "99cc2d159a39c398",
+    "locations": [
+      "X5LEMONC.BIN:03:A3"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "20a1193a638f95fd",
+    "locations": [
+      "X5LEMONC.BIN:03:A4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "5de251990c155fdd",
+    "locations": [
+      "X5LEMONC.BIN:03:A5"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b742f03179a56962",
+    "locations": [
+      "X5LEMONC.BIN:03:A7",
+      "X5BTLA3.BIN:03:A8",
+      "X5LEMONC.BIN:03:A8",
+      "X5BTLA3.BIN:03:A9",
+      "X5LEMONC.BIN:03:A9",
+      "X5BTLA3.BIN:04:18",
+      "X5LEMONC.BIN:04:18",
+      "X5BTLA3.BIN:04:19",
+      "X5LEMONC.BIN:04:19"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "92c635b029dc0ae9",
+    "locations": [
+      "X5LEMONC.BIN:03:AA",
+      "X5BTLA3.BIN:03:AB",
+      "X5LEMONC.BIN:03:AB",
+      "X5BTLA3.BIN:03:AC",
+      "X5LEMONC.BIN:03:AC",
+      "X5BTLA3.BIN:03:AD",
+      "X5LEMONC.BIN:03:AD",
+      "X5BTLA3.BIN:03:E8",
+      "X5LEMONC.BIN:03:E8"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e17fe9908a04ceb4",
+    "locations": [
+      "X5LEMONC.BIN:03:AE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a649a5f29a1045ea",
+    "locations": [
+      "X5LEMONC.BIN:03:AF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3534f69e7ee18486",
+    "locations": [
+      "X5LEMONC.BIN:03:B0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "7ccf3a47c6024564",
+    "locations": [
+      "X5LEMONC.BIN:03:B1",
+      "X5BTLA3.BIN:03:B2",
+      "X5LEMONC.BIN:03:B2",
+      "X5BTLA3.BIN:03:B3",
+      "X5LEMONC.BIN:03:B3"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3b81ae6f5564e775",
+    "locations": [
+      "X5LEMONC.BIN:03:B4",
+      "X5BTLA3.BIN:03:B5",
+      "X5LEMONC.BIN:03:B5",
+      "X5BTLA3.BIN:03:B6",
+      "X5LEMONC.BIN:03:B6"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "469ee9235e354b77",
+    "locations": [
+      "X5LEMONC.BIN:03:B7",
+      "X5BTLA3.BIN:03:B8",
+      "X5LEMONC.BIN:03:B8",
+      "X5BTLA3.BIN:03:B9",
+      "X5LEMONC.BIN:03:B9",
+      "X5BTLA3.BIN:03:BA",
+      "X5LEMONC.BIN:03:BA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ad9d40fc88b79e97",
+    "locations": [
+      "X5BTLA3.BIN:03:BB",
+      "X5LEMONC.BIN:03:BB",
+      "X5BTLA3.BIN:03:BC",
+      "X5LEMONC.BIN:03:BC",
+      "X5BTLA3.BIN:03:BD",
+      "X5LEMONC.BIN:03:BD",
+      "X5BTLA3.BIN:04:30",
+      "X5LEMONC.BIN:04:30"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "6868dd55e6448471",
+    "locations": [
+      "X5BTLA3.BIN:03:BE",
+      "X5LEMONC.BIN:03:BE",
+      "X5BTLA3.BIN:03:BF",
+      "X5LEMONC.BIN:03:BF",
+      "X5BTLA3.BIN:03:C0",
+      "X5LEMONC.BIN:03:C0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "5201af5326a6da07",
+    "locations": [
+      "X5LEMONC.BIN:03:C1",
+      "X5BTLA3.BIN:03:C2",
+      "X5LEMONC.BIN:03:C2",
+      "X5BTLA3.BIN:03:C3",
+      "X5LEMONC.BIN:03:C3",
+      "X5BTLA3.BIN:03:C4",
+      "X5LEMONC.BIN:03:C4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c0dba9f0053cdd40",
+    "locations": [
+      "X5BTLA3.BIN:03:C5",
+      "X5LEMONC.BIN:03:C5",
+      "X5BTLA3.BIN:03:C6",
+      "X5LEMONC.BIN:03:C6",
+      "X5BTLA3.BIN:03:C7",
+      "X5LEMONC.BIN:03:C7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b5ee3520a05c7471",
+    "locations": [
+      "X5BTLA3.BIN:03:C8",
+      "X5LEMONC.BIN:03:C8",
+      "X5BTLA3.BIN:03:C9",
+      "X5LEMONC.BIN:03:C9",
+      "X5BTLA3.BIN:03:CA",
+      "X5LEMONC.BIN:03:CA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a96f460c0eeac089",
+    "locations": [
+      "X5LEMONC.BIN:03:CB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a647c6cbac9e5d80",
+    "locations": [
+      "X5LEMONC.BIN:03:CC",
+      "X5BTLA3.BIN:03:CD",
+      "X5LEMONC.BIN:03:CD",
+      "X5BTLA3.BIN:03:CE",
+      "X5LEMONC.BIN:03:CE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9ba231281971ba9b",
+    "locations": [
+      "X5LEMONC.BIN:03:CF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0f342a4d75a9fadf",
+    "locations": [
+      "X5LEMONC.BIN:03:D0",
+      "X5BTLA3.BIN:03:D1",
+      "X5LEMONC.BIN:03:D1"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e4f6b889d8f68845",
+    "locations": [
+      "X5LEMONC.BIN:03:D2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4899429d2e927658",
+    "locations": [
+      "X5LEMONC.BIN:03:D3",
+      "X5BTLA3.BIN:03:D4",
+      "X5LEMONC.BIN:03:D4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "488e04e951f97dc9",
+    "locations": [
+      "X5LEMONC.BIN:03:D5"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "7f9d1ac51bca3cbe",
+    "locations": [
+      "X5LEMONC.BIN:03:D6"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f02caf126ce2ff84",
+    "locations": [
+      "X5LEMONC.BIN:03:D7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9cdf8e2d72c41488",
+    "locations": [
+      "X5LEMONC.BIN:03:D8"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "eec673ba25c80059",
+    "locations": [
+      "X5LEMONC.BIN:03:D9"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8641ed71dd099aad",
+    "locations": [
+      "X5LEMONC.BIN:03:DA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "18df797755b07e9b",
+    "locations": [
+      "X5LEMONC.BIN:03:DB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c7b17e8adfb30757",
+    "locations": [
+      "X5LEMONC.BIN:03:DC"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d58e6256107d3828",
+    "locations": [
+      "X5LEMONC.BIN:03:DD"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a5e3c1864c2a51a0",
+    "locations": [
+      "X5LEMONC.BIN:03:DE",
+      "X5BTLA3.BIN:03:DF",
+      "X5LEMONC.BIN:03:DF",
+      "X5BTLA3.BIN:03:E1",
+      "X5LEMONC.BIN:03:E1"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f9c1d3f1d5eb42d9",
+    "locations": [
+      "X5LEMONC.BIN:03:E0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "169fff8b38abfb88",
+    "locations": [
+      "X5LEMONC.BIN:03:E2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "13e4c4cabc882001",
+    "locations": [
+      "X5LEMONC.BIN:03:E3",
+      "X5BTLA3.BIN:03:E4",
+      "X5LEMONC.BIN:03:E4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a0a4913948d430da",
+    "locations": [
+      "X5LEMONC.BIN:03:E5",
+      "X5BTLA3.BIN:03:E6",
+      "X5LEMONC.BIN:03:E6",
+      "X5BTLA3.BIN:03:E7",
+      "X5LEMONC.BIN:03:E7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8cb789334ab7da8a",
+    "locations": [
+      "X5LEMONC.BIN:03:E9"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "63c7c37bf2f1f940",
+    "locations": [
+      "X5LEMONC.BIN:03:EA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e54f65ceb68122a0",
+    "locations": [
+      "X5LEMONC.BIN:03:EB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "5309a11846aa28db",
+    "locations": [
+      "X5LEMONC.BIN:03:EC"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9b46e80422e16acd",
+    "locations": [
+      "X5LEMONC.BIN:03:ED"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1e24fe2601008164",
+    "locations": [
+      "X5LEMONC.BIN:03:EE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "32f847cbccb8ff12",
+    "locations": [
+      "X5LEMONC.BIN:03:EF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1cff845281ddd3f1",
+    "locations": [
+      "X5LEMONC.BIN:03:F0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a33a1d4675dffc07",
+    "locations": [
+      "X5LEMONC.BIN:03:F1"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "53cc9372c3efc24b",
+    "locations": [
+      "X5LEMONC.BIN:03:F2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0c8829103674c352",
+    "locations": [
+      "X5LEMONC.BIN:03:F3"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "46aeeb40b0755eae",
+    "locations": [
+      "X5LEMONC.BIN:03:F4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "79d76c4c9947e013",
+    "locations": [
+      "X5LEMONC.BIN:03:F5"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c8d664475106492f",
+    "locations": [
+      "X5LEMONC.BIN:03:F6"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "55165d3cc602aecc",
+    "locations": [
+      "X5LEMONC.BIN:03:F7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "6ed2bbfade84c3ab",
+    "locations": [
+      "X5LEMONC.BIN:03:F8"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ee9b5ffe5e27e60b",
+    "locations": [
+      "X5LEMONC.BIN:03:F9"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f93395544c841012",
+    "locations": [
+      "X5LEMONC.BIN:03:FA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0ee5cc6d3b1be933",
+    "locations": [
+      "X5LEMONC.BIN:03:FB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f15634cab35d5a6a",
+    "locations": [
+      "X5LEMONC.BIN:03:FC"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1d3671a85687a322",
+    "locations": [
+      "X5LEMONC.BIN:03:FD"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "acb123ba0c1877e5",
+    "locations": [
+      "X5LEMONC.BIN:03:FE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0a67f56af8e3a1e6",
+    "locations": [
+      "X5LEMONC.BIN:03:FF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e47d8d342119bfdf",
+    "locations": [
+      "X5LEMONC.BIN:04:00"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e69635cff4ba36e2",
+    "locations": [
+      "X5LEMONC.BIN:04:01"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c9367636cdcc6e95",
+    "locations": [
+      "X5LEMONC.BIN:04:03"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "7404e9fa66fd96b0",
+    "locations": [
+      "X5LEMONC.BIN:04:04"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e348943415df504e",
+    "locations": [
+      "X5LEMONC.BIN:04:05"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "95e9221ba00a39d3",
+    "locations": [
+      "X5LEMONC.BIN:04:06"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "66f26801096fbd0b",
+    "locations": [
+      "X5LEMONC.BIN:04:07"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "790f9e370899c931",
+    "locations": [
+      "X5LEMONC.BIN:04:08"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ab819eadcd61d918",
+    "locations": [
+      "X5LEMONC.BIN:04:09"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b8eae1058b0d385f",
+    "locations": [
+      "X5LEMONC.BIN:04:0A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d23326a49821f1b7",
+    "locations": [
+      "X5LEMONC.BIN:04:0B",
+      "X5BTLA3.BIN:04:0C",
+      "X5LEMONC.BIN:04:0C",
+      "X5BTLA3.BIN:04:0D",
+      "X5LEMONC.BIN:04:0D",
+      "X5BTLA3.BIN:04:C4",
+      "X5LEMONC.BIN:04:C4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8ee4de6fe401cf14",
+    "locations": [
+      "X5LEMONC.BIN:04:0E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c092fe0578a30eda",
+    "locations": [
+      "X5LEMONC.BIN:04:0F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "7298db75e9666f19",
+    "locations": [
+      "X5LEMONC.BIN:04:10"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "98690aa26f717d38",
+    "locations": [
+      "X5LEMONC.BIN:04:11"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "629c6565e625049f",
+    "locations": [
+      "X5LEMONC.BIN:04:12"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "07f17fedaa12e80a",
+    "locations": [
+      "X5LEMONC.BIN:04:13"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bfad26ad62b1e824",
+    "locations": [
+      "X5LEMONC.BIN:04:14"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "498556e6235c7582",
+    "locations": [
+      "X5LEMONC.BIN:04:15"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bec7d704e467c2ff",
+    "locations": [
+      "X5LEMONC.BIN:04:16",
+      "X5BTLA3.BIN:04:17",
+      "X5LEMONC.BIN:04:17"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d1e345a0ca2349df",
+    "locations": [
+      "X5LEMONC.BIN:04:1A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "89f4ef7b40f45bef",
+    "locations": [
+      "X5LEMONC.BIN:04:1B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9f77563204e06d64",
+    "locations": [
+      "X5LEMONC.BIN:04:1C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a26b98a6de1eac93",
+    "locations": [
+      "X5LEMONC.BIN:04:1D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0cfaa5a1f9e4b6f0",
+    "locations": [
+      "X5LEMONC.BIN:04:1E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8d743f6e8bf4d4d0",
+    "locations": [
+      "X5LEMONC.BIN:04:1F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "aa50861ad7d58ebc",
+    "locations": [
+      "X5LEMONC.BIN:04:20"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c6befc706999de4d",
+    "locations": [
+      "X5LEMONC.BIN:04:21",
+      "X5BTLA3.BIN:04:23",
+      "X5LEMONC.BIN:04:23"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e912b0b9862b6ef7",
+    "locations": [
+      "X5LEMONC.BIN:04:22",
+      "X5BTLA3.BIN:04:AD",
+      "X5LEMONC.BIN:04:AD"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "54e96d7ab3797eb9",
+    "locations": [
+      "X5LEMONC.BIN:04:24",
+      "X5BTLA3.BIN:04:25",
+      "X5LEMONC.BIN:04:25",
+      "X5BTLA3.BIN:04:26",
+      "X5LEMONC.BIN:04:26"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "712b6f0e9e945197",
+    "locations": [
+      "X5LEMONC.BIN:04:27"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e252e9c7a5b82c03",
+    "locations": [
+      "X5LEMONC.BIN:04:28"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4d7f4eb923b5e6c5",
+    "locations": [
+      "X5LEMONC.BIN:04:29"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "46f3a0974bb3f01f",
+    "locations": [
+      "X5LEMONC.BIN:04:2A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0a358656c16e1a1f",
+    "locations": [
+      "X5LEMONC.BIN:04:2B",
+      "X5BTLA3.BIN:04:2C",
+      "X5LEMONC.BIN:04:2C",
+      "X5BTLA3.BIN:04:B1",
+      "X5LEMONC.BIN:04:B1"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e5b85fc65c6a9518",
+    "locations": [
+      "X5LEMONC.BIN:04:2D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8f821520360c0489",
+    "locations": [
+      "X5LEMONC.BIN:04:2E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "28f10e561c90eaa0",
+    "locations": [
+      "X5LEMONC.BIN:04:2F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "452200e01c842c73",
+    "locations": [
+      "X5LEMONC.BIN:04:31"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "936eda0623715b08",
+    "locations": [
+      "X5LEMONC.BIN:04:32"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "79116218334ef25c",
+    "locations": [
+      "X5LEMONC.BIN:04:33"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f4ae05cc8d6f65a3",
+    "locations": [
+      "X5LEMONC.BIN:04:34"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4fad31a7e41d9092",
+    "locations": [
+      "X5LEMONC.BIN:04:35"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c2f2c467e61d1dfb",
+    "locations": [
+      "X5LEMONC.BIN:04:36"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3e9cd99e217aeb5a",
+    "locations": [
+      "X5LEMONC.BIN:04:37"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "66973b61de911605",
+    "locations": [
+      "X5LEMONC.BIN:04:38"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f8d0196996026fd8",
+    "locations": [
+      "X5LEMONC.BIN:04:39"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ba1504e171863b55",
+    "locations": [
+      "X5LEMONC.BIN:04:3A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "800eeec0adb773a3",
+    "locations": [
+      "X5LEMONC.BIN:04:3B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2411ee6fc0954eb7",
+    "locations": [
+      "X5LEMONC.BIN:04:3C",
+      "X5BTLA3.BIN:04:3E",
+      "X5LEMONC.BIN:04:3E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "6afd74099be5d9c3",
+    "locations": [
+      "X5LEMONC.BIN:04:3D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3686c42529e7e8a4",
+    "locations": [
+      "X5LEMONC.BIN:04:3F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0b24a64cda19a521",
+    "locations": [
+      "X5LEMONC.BIN:04:40"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e08669fe806eeaf0",
+    "locations": [
+      "X5LEMONC.BIN:04:41"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1c338cf5745a3e19",
+    "locations": [
+      "X5LEMONC.BIN:04:42",
+      "X5BTLA3.BIN:04:B6",
+      "X5LEMONC.BIN:04:B6"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b83a0174e476c44c",
+    "locations": [
+      "X5LEMONC.BIN:04:43"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "06fdd356abbaa3fe",
+    "locations": [
+      "X5LEMONC.BIN:04:44"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cfa86b33aae0cfaf",
+    "locations": [
+      "X5LEMONC.BIN:04:45"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "48e9b3b7002f9d61",
+    "locations": [
+      "X5LEMONC.BIN:04:46"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a3c56772f43047d8",
+    "locations": [
+      "X5LEMONC.BIN:04:47"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "6bdd94c4b853bd27",
+    "locations": [
+      "X5LEMONC.BIN:04:48"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "da6ff02362112281",
+    "locations": [
+      "X5LEMONC.BIN:04:49"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "48d202a0f980987f",
+    "locations": [
+      "X5LEMONC.BIN:04:4A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1828b5d5f364be58",
+    "locations": [
+      "X5LEMONC.BIN:04:4B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4dc06b1c7594c181",
+    "locations": [
+      "X5LEMONC.BIN:04:4C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "585e1cf5759573ed",
+    "locations": [
+      "X5LEMONC.BIN:04:4D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cee4c656cafd08a4",
+    "locations": [
+      "X5LEMONC.BIN:04:4E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b744cecca9ac27b4",
+    "locations": [
+      "X5LEMONC.BIN:04:4F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "10628774edaf7db5",
+    "locations": [
+      "X5LEMONC.BIN:04:50"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "91b68257d4569358",
+    "locations": [
+      "X5LEMONC.BIN:04:51"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4bed7d5bbd62ede7",
+    "locations": [
+      "X5LEMONC.BIN:04:52"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3cc8424db903c711",
+    "locations": [
+      "X5LEMONC.BIN:04:53"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9738e098f2c257a4",
+    "locations": [
+      "X5LEMONC.BIN:04:54"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "92a1e6db4098c537",
+    "locations": [
+      "X5LEMONC.BIN:04:55"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "92cc50901ae0b002",
+    "locations": [
+      "X5LEMONC.BIN:04:56"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2e2f1c84d9a4ed82",
+    "locations": [
+      "X5LEMONC.BIN:04:57"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cf14b58eaf1e58da",
+    "locations": [
+      "X5LEMONC.BIN:04:58"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "7c2015719bd57edb",
+    "locations": [
+      "X5LEMONC.BIN:04:59"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "58bc0d39b3846d7d",
+    "locations": [
+      "X5LEMONC.BIN:04:5A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "78823fb043f5909d",
+    "locations": [
+      "X5LEMONC.BIN:04:5B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bfe652090f7ef84a",
+    "locations": [
+      "X5LEMONC.BIN:04:5C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b5d35c471daded76",
+    "locations": [
+      "X5LEMONC.BIN:04:5D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3b634a467905e1fa",
+    "locations": [
+      "X5LEMONC.BIN:04:5E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "332e3ec544ad96e9",
+    "locations": [
+      "X5LEMONC.BIN:04:5F",
+      "X5BTLA3.BIN:04:60",
+      "X5LEMONC.BIN:04:60",
+      "X5BTLA3.BIN:04:BE",
+      "X5LEMONC.BIN:04:BE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "144130b3857d957b",
+    "locations": [
+      "X5LEMONC.BIN:04:61"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c4449c0f407d5229",
+    "locations": [
+      "X5LEMONC.BIN:04:62"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "de0cea4e26e1388e",
+    "locations": [
+      "X5LEMONC.BIN:04:63"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "37e6558f3c96aaf1",
+    "locations": [
+      "X5LEMONC.BIN:04:64"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "e8e33cf3b60975b5",
+    "locations": [
+      "X5LEMONC.BIN:04:65"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "828cef741b1ce706",
+    "locations": [
+      "X5LEMONC.BIN:04:66"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "21bafa283036e6b4",
+    "locations": [
+      "X5LEMONC.BIN:04:67"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1ad778b0a1835cf8",
+    "locations": [
+      "X5LEMONC.BIN:04:68",
+      "X5BTLA3.BIN:04:69",
+      "X5LEMONC.BIN:04:69",
+      "X5BTLA3.BIN:04:C0",
+      "X5LEMONC.BIN:04:C0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b6b8f0db933385d7",
+    "locations": [
+      "X5LEMONC.BIN:04:6A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "62f905a2e531ddd3",
+    "locations": [
+      "X5LEMONC.BIN:04:6B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "054c4659061fd268",
+    "locations": [
+      "X5LEMONC.BIN:04:6C",
+      "X5BTLA3.BIN:04:6D",
+      "X5LEMONC.BIN:04:6D",
+      "X5BTLA3.BIN:04:AF",
+      "X5LEMONC.BIN:04:AF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1009ed0806400982",
+    "locations": [
+      "X5LEMONC.BIN:04:6E",
+      "X5BTLA3.BIN:04:6F",
+      "X5LEMONC.BIN:04:6F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "3a16fc8fe8e277aa",
+    "locations": [
+      "X5LEMONC.BIN:04:70",
+      "X5BTLA3.BIN:04:71",
+      "X5LEMONC.BIN:04:71",
+      "X5BTLA3.BIN:04:72",
+      "X5LEMONC.BIN:04:72"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9c70bcbe6e2bd1e8",
+    "locations": [
+      "X5LEMONC.BIN:04:73"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1716a3a21de70358",
+    "locations": [
+      "X5LEMONC.BIN:04:74",
+      "X5BTLA3.BIN:04:75",
+      "X5LEMONC.BIN:04:75"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b329d4f83409af33",
+    "locations": [
+      "X5LEMONC.BIN:04:76"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "5b85fe130f85f832",
+    "locations": [
+      "X5LEMONC.BIN:04:77",
+      "X5BTLA3.BIN:04:78",
+      "X5LEMONC.BIN:04:78"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bd50f336586d06a2",
+    "locations": [
+      "X5LEMONC.BIN:04:79"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "65387e281f473ada",
+    "locations": [
+      "X5LEMONC.BIN:04:7A",
+      "X5BTLA3.BIN:04:7B",
+      "X5LEMONC.BIN:04:7B",
+      "X5BTLA3.BIN:04:7C",
+      "X5LEMONC.BIN:04:7C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "71fabcd9eb52189c",
+    "locations": [
+      "X5LEMONC.BIN:04:7D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "54a7aba393495182",
+    "locations": [
+      "X5LEMONC.BIN:04:7E",
+      "X5BTLA3.BIN:04:7F",
+      "X5LEMONC.BIN:04:7F",
+      "X5BTLA3.BIN:04:80",
+      "X5LEMONC.BIN:04:80"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cdb2939da638fe19",
+    "locations": [
+      "X5LEMONC.BIN:04:81"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0b83bfd657043792",
+    "locations": [
+      "X5LEMONC.BIN:04:82"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "061f0ca9ee385941",
+    "locations": [
+      "X5LEMONC.BIN:04:83",
+      "X5BTLA3.BIN:04:B7",
+      "X5LEMONC.BIN:04:B7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a12af23b029b8cb7",
+    "locations": [
+      "X5LEMONC.BIN:04:84"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c6f4658f4f2545e1",
+    "locations": [
+      "X5LEMONC.BIN:04:85"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "236f645a1b92343b",
+    "locations": [
+      "X5LEMONC.BIN:04:86"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "fc15cdaa330cbd65",
+    "locations": [
+      "X5LEMONC.BIN:04:87"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2a6f00676efdf519",
+    "locations": [
+      "X5LEMONC.BIN:04:88"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "fdee91a53901cf96",
+    "locations": [
+      "X5LEMONC.BIN:04:89"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "37d77ffa787f4d37",
+    "locations": [
+      "X5LEMONC.BIN:04:8A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "03585d2803c8ec90",
+    "locations": [
+      "X5LEMONC.BIN:04:8B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "309bdb1425b712a6",
+    "locations": [
+      "X5LEMONC.BIN:04:8C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ec6cc9902bfea8e0",
+    "locations": [
+      "X5LEMONC.BIN:04:8D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d8a0f86880a4d20a",
+    "locations": [
+      "X5LEMONC.BIN:04:8E",
+      "X5BTLA3.BIN:04:A4",
+      "X5LEMONC.BIN:04:A4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "90344c5bdcb9e720",
+    "locations": [
+      "X5LEMONC.BIN:04:8F"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "4557d672de6741c7",
+    "locations": [
+      "X5LEMONC.BIN:04:90"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8f795a9121f6e904",
+    "locations": [
+      "X5LEMONC.BIN:04:91"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "51367a80389050be",
+    "locations": [
+      "X5LEMONC.BIN:04:92"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "58349d26a2bb0130",
+    "locations": [
+      "X5LEMONC.BIN:04:93"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cae0394e1918297f",
+    "locations": [
+      "X5LEMONC.BIN:04:94"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "883712bc94453768",
+    "locations": [
+      "X5LEMONC.BIN:04:95"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "eaf99beca47c1a98",
+    "locations": [
+      "X5LEMONC.BIN:04:96"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "b2b76882d079e485",
+    "locations": [
+      "X5LEMONC.BIN:04:97"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0e5a0c5650d97775",
+    "locations": [
+      "X5LEMONC.BIN:04:98"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "94b5bc4e9ede1532",
+    "locations": [
+      "X5LEMONC.BIN:04:99"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "840f4012db62b14b",
+    "locations": [
+      "X5LEMONC.BIN:04:9A"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2ecff4909b8c7f29",
+    "locations": [
+      "X5LEMONC.BIN:04:9B"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2cbe47d7c72b4e6f",
+    "locations": [
+      "X5LEMONC.BIN:04:9C"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c677dd4beac67f78",
+    "locations": [
+      "X5LEMONC.BIN:04:9D"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cccc9d00f3de8b7c",
+    "locations": [
+      "X5LEMONC.BIN:04:9E"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2cc6e9cee38cf532",
+    "locations": [
+      "X5LEMONC.BIN:04:9F",
+      "X5BTLA3.BIN:04:A1",
+      "X5LEMONC.BIN:04:A1",
+      "X5BTLA3.BIN:04:C3",
+      "X5LEMONC.BIN:04:C3"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "f328b6176bf83341",
+    "locations": [
+      "X5LEMONC.BIN:04:A0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "db12e89400ad92c8",
+    "locations": [
+      "X5LEMONC.BIN:04:A2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c52e4b7186385f93",
+    "locations": [
+      "X5LEMONC.BIN:04:A3"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c033fc44eded05e7",
+    "locations": [
+      "X5LEMONC.BIN:04:A5"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "40a55225f4661bf1",
+    "locations": [
+      "X5LEMONC.BIN:04:A6"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "98f914b4b7af8fcd",
+    "locations": [
+      "X5LEMONC.BIN:04:A7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8c92687213af1175",
+    "locations": [
+      "X5LEMONC.BIN:04:A8"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "59427e094c3e86cc",
+    "locations": [
+      "X5LEMONC.BIN:04:A9"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "bec8c4c633d97658",
+    "locations": [
+      "X5LEMONC.BIN:04:AA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "29313aad5bb7eddf",
+    "locations": [
+      "X5LEMONC.BIN:04:AB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "c86b9045930bb08c",
+    "locations": [
+      "X5LEMONC.BIN:04:AC"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ef8b3e29a3bece89",
+    "locations": [
+      "X5LEMONC.BIN:04:AE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2aaa5b6dc24f6887",
+    "locations": [
+      "X5LEMONC.BIN:04:B0"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "8a761ca4ec755c78",
+    "locations": [
+      "X5LEMONC.BIN:04:B2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "684732a36f7ed063",
+    "locations": [
+      "X5LEMONC.BIN:04:B3"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a58613bdbaad7307",
+    "locations": [
+      "X5LEMONC.BIN:04:B4"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "cfb23c1268eb776a",
+    "locations": [
+      "X5LEMONC.BIN:04:B5"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1914f13a8fe117e5",
+    "locations": [
+      "X5LEMONC.BIN:04:B8"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d0e2b2b6590350fe",
+    "locations": [
+      "X5LEMONC.BIN:04:B9"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d99413fff296c11f",
+    "locations": [
+      "X5LEMONC.BIN:04:BA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "047ef9c66a4fc343",
+    "locations": [
+      "X5LEMONC.BIN:04:BB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "1c02a3d977d97bb4",
+    "locations": [
+      "X5LEMONC.BIN:04:BC"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d76feb53888699ff",
+    "locations": [
+      "X5LEMONC.BIN:04:BD"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "dcbaa1fb8c275f91",
+    "locations": [
+      "X5LEMONC.BIN:04:BF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "60f4f23e6a6d9ca8",
+    "locations": [
+      "X5LEMONC.BIN:04:C1"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "2ee7e8076179169e",
+    "locations": [
+      "X5LEMONC.BIN:04:C2"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d83eef2c93260a3d",
+    "locations": [
+      "X5LEMONC.BIN:04:C5"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "9cab9b96f9021b54",
+    "locations": [
+      "X5LEMONC.BIN:04:C6"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "a09bd81aa82cc4d6",
+    "locations": [
+      "X5LEMONC.BIN:04:C7"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "d34799abcb66b740",
+    "locations": [
+      "X5LEMONC.BIN:04:C8"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "44da2ed3845c93e8",
+    "locations": [
+      "X5LEMONC.BIN:04:C9"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "89219fb66aef41f4",
+    "locations": [
+      "X5LEMONC.BIN:04:CA"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "48021d1abfd6a69a",
+    "locations": [
+      "X5LEMONC.BIN:04:CB"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "0c15b1da13321226",
+    "locations": [
+      "X5LEMONC.BIN:04:CC"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "ced81c9a05a667ac",
+    "locations": [
+      "X5LEMONC.BIN:04:CD"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "537ee8c772a77ed5",
+    "locations": [
+      "X5LEMONC.BIN:04:CE"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "56a0b3f8aa6ee67b",
+    "locations": [
+      "X5LEMONC.BIN:04:CF"
+    ]
+  },
+  {
+    "set": "equipment_effects",
+    "key": "68a5e728a91e47ce",
+    "locations": [
+      "X5LEMONC.BIN:04:D0"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "ac5917b45caf236f",
+    "locations": [
+      "X5LEMONC.BIN:05:1D"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "94b5845c654419fe",
+    "locations": [
+      "X5LEMONC.BIN:05:1E"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "42785f9fba8c4a76",
+    "locations": [
+      "X5LEMONC.BIN:05:1F"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "976b99c8fc4b6d5d",
+    "locations": [
+      "X5LEMONC.BIN:06:00"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "e282c10442577f64",
+    "locations": [
+      "X5LEMONC.BIN:06:01"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "b24a9b8af4c665a3",
+    "locations": [
+      "X5LEMONC.BIN:06:02"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "fb50941f632068ae",
+    "locations": [
+      "X5LEMONC.BIN:06:03"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "f7e6fea66a07bfef",
+    "locations": [
+      "X5LEMONC.BIN:06:04"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "65aa5afdc30899eb",
+    "locations": [
+      "X5LEMONC.BIN:06:05"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "69aa59e91cb48ee8",
+    "locations": [
+      "X5LEMONC.BIN:06:06"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "661df68af7161a54",
+    "locations": [
+      "X5LEMONC.BIN:06:07"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "6d774d1c287b2253",
+    "locations": [
+      "X5LEMONC.BIN:06:08"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "a7d2ab6d7b5a5c59",
+    "locations": [
+      "X5LEMONC.BIN:06:09"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "30776c15a0538bc0",
+    "locations": [
+      "X5LEMONC.BIN:06:0A"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "6651f664076c0283",
+    "locations": [
+      "X5LEMONC.BIN:06:0B"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "252c3cf99a3c3bfa",
+    "locations": [
+      "X5LEMONC.BIN:06:0C"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "2fe24ef706276e1e",
+    "locations": [
+      "X5LEMONC.BIN:06:0D"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "e52e6e84fd0a96e9",
+    "locations": [
+      "X5LEMONC.BIN:06:0E"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "92efe22ec039c2bd",
+    "locations": [
+      "X5LEMONC.BIN:06:0F"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "a225baefd42c8817",
+    "locations": [
+      "X5LEMONC.BIN:06:10"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "672f207db7cbeac7",
+    "locations": [
+      "X5LEMONC.BIN:06:11"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "0cf1546fa11b9025",
+    "locations": [
+      "X5LEMONC.BIN:06:12"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "20062cb05ecb2f1a",
+    "locations": [
+      "X5LEMONC.BIN:06:13"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "3d627d29f5d87422",
+    "locations": [
+      "X5LEMONC.BIN:06:14"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "633cb794811ef496",
+    "locations": [
+      "X5LEMONC.BIN:06:15"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "7d82c38a07994869",
+    "locations": [
+      "X5LEMONC.BIN:06:16"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "aaadc83842a05b04",
+    "locations": [
+      "X5LEMONC.BIN:06:17"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "b5a164c2da9974e0",
+    "locations": [
+      "X5LEMONC.BIN:06:18"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "2a0677678699c6df",
+    "locations": [
+      "X5LEMONC.BIN:06:19"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "7ebe6a7cb1e040dd",
+    "locations": [
+      "X5LEMONC.BIN:06:1A"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "fe7eb36c63d0f3a3",
+    "locations": [
+      "X5LEMONC.BIN:06:1B"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "a137a7dc8b6cb9a1",
+    "locations": [
+      "X5LEMONC.BIN:06:1C"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "9afccf71f8c3d124",
+    "locations": [
+      "X5LEMONC.BIN:06:1D",
+      "X5BTLA3.BIN:06:1E",
+      "X5LEMONC.BIN:06:1E"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "bd0c8eada64c789e",
+    "locations": [
+      "X5LEMONC.BIN:06:1F",
+      "X5BTLA3.BIN:06:20",
+      "X5LEMONC.BIN:06:20"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "1c4b7dc421f5e325",
+    "locations": [
+      "X5LEMONC.BIN:06:21"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "073c787b0b4ca1af",
+    "locations": [
+      "X5LEMONC.BIN:06:22"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "157124a220a10a42",
+    "locations": [
+      "X5LEMONC.BIN:06:23"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "23115ae576138186",
+    "locations": [
+      "X5LEMONC.BIN:06:24"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "a314636fb82b1d1b",
+    "locations": [
+      "X5LEMONC.BIN:06:25"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "41ed5a407e738b84",
+    "locations": [
+      "X5LEMONC.BIN:06:26"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "2bf9caa1f778c0d5",
+    "locations": [
+      "X5LEMONC.BIN:06:27"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "36654bae250ab7ba",
+    "locations": [
+      "X5LEMONC.BIN:06:28"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "e39fb83df9010ece",
+    "locations": [
+      "X5LEMONC.BIN:06:29"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "062331551a1550e0",
+    "locations": [
+      "X5LEMONC.BIN:06:2A"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "691357e6bef03d75",
+    "locations": [
+      "X5LEMONC.BIN:06:2B"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "c2a225a3782fc5b9",
+    "locations": [
+      "X5LEMONC.BIN:06:2C"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "c8f9a505ea957afa",
+    "locations": [
+      "X5LEMONC.BIN:06:2D"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "f91b46af1dc52fb0",
+    "locations": [
+      "X5LEMONC.BIN:06:2E"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "7110d869634c3b84",
+    "locations": [
+      "X5LEMONC.BIN:06:2F"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "a6e22b08192a03f5",
+    "locations": [
+      "X5LEMONC.BIN:06:30"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "a41b27903f7047be",
+    "locations": [
+      "X5LEMONC.BIN:06:31"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "7a52440a8dd7892e",
+    "locations": [
+      "X5LEMONC.BIN:06:32"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "160c5df3fc615c27",
+    "locations": [
+      "X5LEMONC.BIN:06:33"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "1857a4f4d5cfb0fd",
+    "locations": [
+      "X5LEMONC.BIN:06:34"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "c67580292457d007",
+    "locations": [
+      "X5LEMONC.BIN:06:35"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "40174ae986e9072a",
+    "locations": [
+      "X5LEMONC.BIN:06:36"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "dc3890a7f3aaffba",
+    "locations": [
+      "X5LEMONC.BIN:06:37"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "1f00cd2e7aa88d1e",
+    "locations": [
+      "X5LEMONC.BIN:06:38"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "541b38506c4a97ea",
+    "locations": [
+      "X5LEMONC.BIN:06:39"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "06fc1e01af8fc5a4",
+    "locations": [
+      "X5LEMONC.BIN:06:3A"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "956cd94bf15d759e",
+    "locations": [
+      "X5LEMONC.BIN:06:3B"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "21bbfa70ad890244",
+    "locations": [
+      "X5LEMONC.BIN:06:3C"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "84bdb0ddeb58b946",
+    "locations": [
+      "X5LEMONC.BIN:06:3D"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "9a21f4cf4624897c",
+    "locations": [
+      "X5LEMONC.BIN:06:3E"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "431614e5507980da",
+    "locations": [
+      "X5LEMONC.BIN:06:3F"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "34e7826a796b7c55",
+    "locations": [
+      "X5LEMONC.BIN:06:40"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "c37b06104f372905",
+    "locations": [
+      "X5LEMONC.BIN:06:41"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "123514cfeea36b01",
+    "locations": [
+      "X5LEMONC.BIN:06:42"
+    ]
+  },
+  {
+    "set": "advanced_items",
+    "key": "bc08eed95bc9c38a",
+    "locations": [
+      "X5LEMONC.BIN:06:43"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5b0925f8cf712ee5",
+    "locations": [
+      "X5LEMONC.BIN:06:44"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "dfc8526bb06fc40c",
+    "locations": [
+      "X5LEMONC.BIN:06:45"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a137a7dc8b6cb9a1",
+    "locations": [
+      "X5BTLA3.BIN:06:46",
+      "X5LEMONC.BIN:06:46"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "7613669df37ea64d",
+    "locations": [
+      "X5LEMONC.BIN:06:49"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ef21d424927877ba",
+    "locations": [
+      "X5LEMONC.BIN:06:4A"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e0b6f00638b0e9cb",
+    "locations": [
+      "X5LEMONC.BIN:06:4B"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1364ec271b962168",
+    "locations": [
+      "X5LEMONC.BIN:06:4C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "b730edeb4b05f9bf",
+    "locations": [
+      "X5LEMONC.BIN:06:4D"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ee242f9437a8150d",
+    "locations": [
+      "X5LEMONC.BIN:06:4E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "7b058b181322c531",
+    "locations": [
+      "X5LEMONC.BIN:06:4F"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ab52f15965998810",
+    "locations": [
+      "X5LEMONC.BIN:06:50"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "174a47caf9196d73",
+    "locations": [
+      "X5LEMONC.BIN:06:51"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "17446bb8043e43d8",
+    "locations": [
+      "X5LEMONC.BIN:06:52"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5f3d1cb596414d0c",
+    "locations": [
+      "X5LEMONC.BIN:06:53"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "700b7f8334efd86c",
+    "locations": [
+      "X5LEMONC.BIN:06:54"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8475e5c63963a1ee",
+    "locations": [
+      "X5LEMONC.BIN:06:55"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1839e5812a8e00d4",
+    "locations": [
+      "X5LEMONC.BIN:06:56"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "4321424f518c65db",
+    "locations": [
+      "X5LEMONC.BIN:06:57"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cc05b30839fbe30b",
+    "locations": [
+      "X5LEMONC.BIN:06:58"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "7922b483491df8eb",
+    "locations": [
+      "X5LEMONC.BIN:06:59"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "dbef19e638ad1767",
+    "locations": [
+      "X5LEMONC.BIN:06:5A"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8b8e89b176369799",
+    "locations": [
+      "X5LEMONC.BIN:06:5B"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5740cca52209c3a2",
+    "locations": [
+      "X5LEMONC.BIN:06:5C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "d6d3bfce808d52cd",
+    "locations": [
+      "X5LEMONC.BIN:06:5D"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5e320ad58afeb297",
+    "locations": [
+      "X5LEMONC.BIN:06:5E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "9f21bb81af18dda8",
+    "locations": [
+      "X5LEMONC.BIN:06:5F"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "279b23fb70f1ebde",
+    "locations": [
+      "X5LEMONC.BIN:06:60"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "3a8c42d07680e28e",
+    "locations": [
+      "X5LEMONC.BIN:06:61"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "70a0febb50eb8bc5",
+    "locations": [
+      "X5LEMONC.BIN:06:62"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a14a4f2056959645",
+    "locations": [
+      "X5LEMONC.BIN:06:63"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "60763f4eb9a6904e",
+    "locations": [
+      "X5LEMONC.BIN:06:64"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "69fb1bb6b8420d3c",
+    "locations": [
+      "X5LEMONC.BIN:06:65"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e9531c12bec00c32",
+    "locations": [
+      "X5LEMONC.BIN:06:66"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "0cea9583f6195894",
+    "locations": [
+      "X5LEMONC.BIN:06:67"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "153c706e0da745eb",
+    "locations": [
+      "X5LEMONC.BIN:06:68"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "0a38447cc6bb1b99",
+    "locations": [
+      "X5LEMONC.BIN:06:69"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e867606548b828e3",
+    "locations": [
+      "X5LEMONC.BIN:06:6A"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "88e5d3627f0d26db",
+    "locations": [
+      "X5LEMONC.BIN:06:6B"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f914e99b935a51e6",
+    "locations": [
+      "X5LEMONC.BIN:06:6C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "049aae14e204cda6",
+    "locations": [
+      "X5LEMONC.BIN:06:6D"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "eb749adfce4fe71a",
+    "locations": [
+      "X5LEMONC.BIN:06:6E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "4fa8e352bd30073a",
+    "locations": [
+      "X5LEMONC.BIN:06:6F"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "05bda86536cdfb4c",
+    "locations": [
+      "X5LEMONC.BIN:06:70"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "55c1920f2f82ac02",
+    "locations": [
+      "X5LEMONC.BIN:06:71",
+      "X5BTLA3.BIN:06:CF",
+      "X5LEMONC.BIN:06:CF"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "990db9222abaeaef",
+    "locations": [
+      "X5LEMONC.BIN:06:72"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "0f099d7d173ff522",
+    "locations": [
+      "X5LEMONC.BIN:06:73"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1d459eb971929a23",
+    "locations": [
+      "X5LEMONC.BIN:06:74"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "6d4b6566d7faee3f",
+    "locations": [
+      "X5LEMONC.BIN:06:75"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cb59773e76cf3816",
+    "locations": [
+      "X5LEMONC.BIN:06:76"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cc72fe862c934756",
+    "locations": [
+      "X5LEMONC.BIN:06:77"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "bcc3dd9782ed0280",
+    "locations": [
+      "X5LEMONC.BIN:06:78"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "57c905cbf3b789b1",
+    "locations": [
+      "X5LEMONC.BIN:06:79"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "6dd4ff214f7bcd05",
+    "locations": [
+      "X5LEMONC.BIN:06:7A"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "9c31d50a04485d2f",
+    "locations": [
+      "X5LEMONC.BIN:06:7B"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1d562cc153f0407d",
+    "locations": [
+      "X5LEMONC.BIN:06:7C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "6b89d0df9de37553",
+    "locations": [
+      "X5LEMONC.BIN:06:7D"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "aa8122cdfd3d809b",
+    "locations": [
+      "X5LEMONC.BIN:06:7E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1889f6163c2f3c05",
+    "locations": [
+      "X5LEMONC.BIN:06:7F"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "fdb23a1c19306404",
+    "locations": [
+      "X5LEMONC.BIN:06:80"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "355e612dc9d2d159",
+    "locations": [
+      "X5LEMONC.BIN:06:81"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "2655ce29753c5adb",
+    "locations": [
+      "X5LEMONC.BIN:06:82"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f5d5ff69924bffa1",
+    "locations": [
+      "X5LEMONC.BIN:06:83"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "020f155d1f8b841d",
+    "locations": [
+      "X5LEMONC.BIN:06:84"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "d6ce86bfacb42cc3",
+    "locations": [
+      "X5LEMONC.BIN:06:85"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5264922eb3b8ab73",
+    "locations": [
+      "X5LEMONC.BIN:06:86",
+      "X5BTLA3.BIN:06:9D",
+      "X5LEMONC.BIN:06:9D"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f248d5fe0b79ea3f",
+    "locations": [
+      "X5LEMONC.BIN:06:87"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "278e4ff2be8d6580",
+    "locations": [
+      "X5LEMONC.BIN:06:88"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a86233f8daf14919",
+    "locations": [
+      "X5LEMONC.BIN:06:89"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f654f7e9664edd5a",
+    "locations": [
+      "X5LEMONC.BIN:06:8A",
+      "X5BTLA3.BIN:06:DC",
+      "X5LEMONC.BIN:06:DC"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "c04aa31d09e35627",
+    "locations": [
+      "X5LEMONC.BIN:06:8B",
+      "X5BTLA3.BIN:06:96",
+      "X5LEMONC.BIN:06:96"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "394c6456bb4e439c",
+    "locations": [
+      "X5LEMONC.BIN:06:8C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cdb7f08e2a667e9e",
+    "locations": [
+      "X5LEMONC.BIN:06:8D",
+      "X5BTLA3.BIN:06:DD",
+      "X5LEMONC.BIN:06:DD"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "dbdbbb7f26ca9e46",
+    "locations": [
+      "X5LEMONC.BIN:06:8E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "d2c4dcdae7c25505",
+    "locations": [
+      "X5LEMONC.BIN:06:8F",
+      "X5BTLA3.BIN:06:93",
+      "X5LEMONC.BIN:06:93",
+      "X5BTLA3.BIN:06:C3",
+      "X5LEMONC.BIN:06:C3",
+      "X5BTLA3.BIN:06:C4",
+      "X5LEMONC.BIN:06:C4",
+      "X5BTLA3.BIN:06:C5",
+      "X5LEMONC.BIN:06:C5",
+      "X5BTLA3.BIN:06:C6",
+      "X5LEMONC.BIN:06:C6",
+      "X5BTLA3.BIN:06:C7",
+      "X5LEMONC.BIN:06:C7"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f1db748a48cdcea5",
+    "locations": [
+      "X5LEMONC.BIN:06:90"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f207d5618d62bd04",
+    "locations": [
+      "X5LEMONC.BIN:06:91",
+      "X5BTLA3.BIN:06:92",
+      "X5LEMONC.BIN:06:92",
+      "X5BTLA3.BIN:06:94",
+      "X5LEMONC.BIN:06:94",
+      "X5BTLA3.BIN:06:95",
+      "X5LEMONC.BIN:06:95"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "42056d21f32d681a",
+    "locations": [
+      "X5LEMONC.BIN:06:97"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "6f9e0f4a9a6f551a",
+    "locations": [
+      "X5LEMONC.BIN:06:98",
+      "X5BTLA3.BIN:06:99",
+      "X5LEMONC.BIN:06:99",
+      "X5BTLA3.BIN:06:9A",
+      "X5LEMONC.BIN:06:9A"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8d9a5c9de1ee2c6a",
+    "locations": [
+      "X5LEMONC.BIN:06:9B",
+      "X5BTLA3.BIN:06:E8",
+      "X5LEMONC.BIN:06:E8"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "0efb5a2b31024f61",
+    "locations": [
+      "X5LEMONC.BIN:06:9C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cd75baf009245c71",
+    "locations": [
+      "X5LEMONC.BIN:06:9E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5e33c9b448914634",
+    "locations": [
+      "X5LEMONC.BIN:06:9F"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1ac33b3fdddf561d",
+    "locations": [
+      "X5LEMONC.BIN:06:A0"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8a6360a2b15d2354",
+    "locations": [
+      "X5LEMONC.BIN:06:A1"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e08e435b03345ec1",
+    "locations": [
+      "X5LEMONC.BIN:06:A2"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ec53eee3cd0297f3",
+    "locations": [
+      "X5LEMONC.BIN:06:A4"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "7c3ca2d4e6bcbe29",
+    "locations": [
+      "X5LEMONC.BIN:06:A5"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "d854de2bb3701d13",
+    "locations": [
+      "X5LEMONC.BIN:06:A6"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cc13ae60d144c78f",
+    "locations": [
+      "X5LEMONC.BIN:06:A7"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "14e9b993a33a058c",
+    "locations": [
+      "X5LEMONC.BIN:06:A8",
+      "X5BTLA3.BIN:06:E7",
+      "X5LEMONC.BIN:06:E7",
+      "X5BTLA3.BIN:06:E9",
+      "X5LEMONC.BIN:06:E9"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "3983e29f18c873a3",
+    "locations": [
+      "X5LEMONC.BIN:06:A9"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8b024331ea5482ac",
+    "locations": [
+      "X5LEMONC.BIN:06:AA"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "0f9376665fe62d37",
+    "locations": [
+      "X5LEMONC.BIN:06:AB"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "46787f11d514fe06",
+    "locations": [
+      "X5LEMONC.BIN:06:AC"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e64acb3b1161e2bc",
+    "locations": [
+      "X5LEMONC.BIN:06:AD"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ac5bcaa0ae0ec6e8",
+    "locations": [
+      "X5LEMONC.BIN:06:AE"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e70bdb9eb4753867",
+    "locations": [
+      "X5LEMONC.BIN:06:AF"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f22f53b4f6eefcf7",
+    "locations": [
+      "X5LEMONC.BIN:06:B0"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a428611c7b192ada",
+    "locations": [
+      "X5LEMONC.BIN:06:B1"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "9efe2fa3a4bad2a8",
+    "locations": [
+      "X5LEMONC.BIN:06:B2"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8732d328c7169e30",
+    "locations": [
+      "X5LEMONC.BIN:06:B3"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "4ba63216b2cb92c7",
+    "locations": [
+      "X5LEMONC.BIN:06:B4"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "aaf82e17365a9ff7",
+    "locations": [
+      "X5LEMONC.BIN:06:B5"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a0eab15ac25efc8f",
+    "locations": [
+      "X5LEMONC.BIN:06:B6"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ea7d35d38cff06a1",
+    "locations": [
+      "X5LEMONC.BIN:06:B7"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "c36c9e3cda5f53d6",
+    "locations": [
+      "X5LEMONC.BIN:06:B8"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5826555ffe329c01",
+    "locations": [
+      "X5LEMONC.BIN:06:B9",
+      "X5BTLA3.BIN:06:D1",
+      "X5LEMONC.BIN:06:D1"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "4e40690f2ed2e622",
+    "locations": [
+      "X5LEMONC.BIN:06:BA"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ae6d00b985384aad",
+    "locations": [
+      "X5LEMONC.BIN:06:BB"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "bb4bc59772a0c7b5",
+    "locations": [
+      "X5LEMONC.BIN:06:BC"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "b5110a44b97ee390",
+    "locations": [
+      "X5LEMONC.BIN:06:BD"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "4b061212a41a9ada",
+    "locations": [
+      "X5LEMONC.BIN:06:BE"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e8648329cfe0d570",
+    "locations": [
+      "X5LEMONC.BIN:06:BF"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "cee2d2e50991514e",
+    "locations": [
+      "X5LEMONC.BIN:06:C0"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "08631d258c0b006a",
+    "locations": [
+      "X5LEMONC.BIN:06:C1"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "3a59ace7381345ea",
+    "locations": [
+      "X5LEMONC.BIN:06:C2"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "fca256da91577cbc",
+    "locations": [
+      "X5LEMONC.BIN:06:C8"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e075140ad18961eb",
+    "locations": [
+      "X5LEMONC.BIN:06:C9"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "eb5c95c02cd46147",
+    "locations": [
+      "X5LEMONC.BIN:06:CA",
+      "X5BTLA3.BIN:06:D0",
+      "X5LEMONC.BIN:06:D0"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "21986628686c2750",
+    "locations": [
+      "X5LEMONC.BIN:06:CB",
+      "X5BTLA3.BIN:06:D2",
+      "X5LEMONC.BIN:06:D2"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "473ddab7b4f8e5f1",
+    "locations": [
+      "X5LEMONC.BIN:06:CC"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "51f266c967997dc1",
+    "locations": [
+      "X5LEMONC.BIN:06:CD"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "43e2f19438bd2541",
+    "locations": [
+      "X5LEMONC.BIN:06:CE",
+      "X5BTLA3.BIN:06:D3",
+      "X5LEMONC.BIN:06:D3"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5c23dadac3fe3426",
+    "locations": [
+      "X5LEMONC.BIN:06:D4"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "fabc056c2add33b2",
+    "locations": [
+      "X5LEMONC.BIN:06:D5",
+      "X5BTLA3.BIN:06:D6",
+      "X5LEMONC.BIN:06:D6",
+      "X5BTLA3.BIN:06:D7",
+      "X5LEMONC.BIN:06:D7"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "177ddca7e8c51f85",
+    "locations": [
+      "X5LEMONC.BIN:06:D8",
+      "X5BTLA3.BIN:06:DF",
+      "X5LEMONC.BIN:06:DF",
+      "X5BTLA3.BIN:06:ED",
+      "X5LEMONC.BIN:06:ED"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e5c990417566d5a1",
+    "locations": [
+      "X5LEMONC.BIN:06:D9",
+      "X5BTLA3.BIN:06:EE",
+      "X5LEMONC.BIN:06:EE"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a0cee81186dea302",
+    "locations": [
+      "X5LEMONC.BIN:06:DA",
+      "X5BTLA3.BIN:06:E0",
+      "X5LEMONC.BIN:06:E0"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "d04faf019ca4f621",
+    "locations": [
+      "X5LEMONC.BIN:06:DB"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "690b5852c396334b",
+    "locations": [
+      "X5LEMONC.BIN:06:DE"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a1dd425caf9d7d87",
+    "locations": [
+      "X5LEMONC.BIN:06:E1"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "9abf1ae59eb93104",
+    "locations": [
+      "X5LEMONC.BIN:06:E2"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f442e10a2343c336",
+    "locations": [
+      "X5LEMONC.BIN:06:E3"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "888d95fec9008e15",
+    "locations": [
+      "X5LEMONC.BIN:06:E4"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "c255c11b8e673155",
+    "locations": [
+      "X5LEMONC.BIN:06:E5",
+      "X5BTLA3.BIN:07:00",
+      "X5LEMONC.BIN:07:00"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "7ed33cf2f58ba048",
+    "locations": [
+      "X5LEMONC.BIN:06:E6"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "5e50de4862ffea99",
+    "locations": [
+      "X5LEMONC.BIN:06:EA"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "174f88ceb682c9ad",
+    "locations": [
+      "X5LEMONC.BIN:06:EB"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "38c241cf35fcb560",
+    "locations": [
+      "X5LEMONC.BIN:06:EC"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "9b9301f2d4cb6407",
+    "locations": [
+      "X5LEMONC.BIN:06:EF"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "50fd8d5b58a834c4",
+    "locations": [
+      "X5LEMONC.BIN:06:F0"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "94b24e5283fb50bf",
+    "locations": [
+      "X5LEMONC.BIN:06:F1"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1eed569c949d0c1a",
+    "locations": [
+      "X5LEMONC.BIN:06:F2"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f9770c0a6006468f",
+    "locations": [
+      "X5LEMONC.BIN:06:F3"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "453d3db16901aec4",
+    "locations": [
+      "X5LEMONC.BIN:06:F4"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "a6753c764d3924d3",
+    "locations": [
+      "X5LEMONC.BIN:06:F5"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "97e3df237b466871",
+    "locations": [
+      "X5LEMONC.BIN:06:F6"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "35f6634d002db230",
+    "locations": [
+      "X5LEMONC.BIN:06:F7"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "61b236c55c4f522f",
+    "locations": [
+      "X5LEMONC.BIN:06:F8"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "def59cc443622d2b",
+    "locations": [
+      "X5LEMONC.BIN:06:F9"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "bce8bbfca463e9d2",
+    "locations": [
+      "X5LEMONC.BIN:06:FA"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "bd2050411c904453",
+    "locations": [
+      "X5LEMONC.BIN:06:FB"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "fe46b5bbd76d3359",
+    "locations": [
+      "X5LEMONC.BIN:06:FC"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "90e7761650837e9e",
+    "locations": [
+      "X5LEMONC.BIN:06:FD"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "6c6205ae69fdd590",
+    "locations": [
+      "X5LEMONC.BIN:06:FE"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "f70ce609b18702e2",
+    "locations": [
+      "X5LEMONC.BIN:06:FF"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "1c9b108b9f6cd105",
+    "locations": [
+      "X5LEMONC.BIN:07:01"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "ac645856d3ca0f91",
+    "locations": [
+      "X5LEMONC.BIN:07:02"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "fac9c5a42b90164e",
+    "locations": [
+      "X5LEMONC.BIN:07:03"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "e4e2b6640059431d",
+    "locations": [
+      "X5LEMONC.BIN:07:04"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "98537ed7331c3c33",
+    "locations": [
+      "X5LEMONC.BIN:07:05"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "6704592a0d60ffb8",
+    "locations": [
+      "X5LEMONC.BIN:07:06"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "af0f91eb91098fc7",
+    "locations": [
+      "X5LEMONC.BIN:07:07"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "3ebd3c86bde749c2",
+    "locations": [
+      "X5LEMONC.BIN:07:08"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "eae15f8b91fe74a6",
+    "locations": [
+      "X5LEMONC.BIN:07:09"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "0524e5205978f25e",
+    "locations": [
+      "X5LEMONC.BIN:07:0A"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "daee6473498151b5",
+    "locations": [
+      "X5LEMONC.BIN:07:0B"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "94170353fa10d1e7",
+    "locations": [
+      "X5LEMONC.BIN:07:0C"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "59ce31b50e2f95ac",
+    "locations": [
+      "X5LEMONC.BIN:07:0D"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "fc867fb9347d811d",
+    "locations": [
+      "X5LEMONC.BIN:07:0E"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "75b08f88ab28f3e0",
+    "locations": [
+      "X5LEMONC.BIN:07:0F"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "58eb494a1c65fc9e",
+    "locations": [
+      "X5LEMONC.BIN:07:10"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "8e00a30659e46e36",
+    "locations": [
+      "X5LEMONC.BIN:07:11"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "d887e41deb82c331",
+    "locations": [
+      "X5LEMONC.BIN:07:12"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "71b04823f016236e",
+    "locations": [
+      "X5LEMONC.BIN:07:13"
+    ]
+  },
+  {
+    "set": "enemy_names",
+    "key": "c8c4506032fd4b45",
+    "locations": [
+      "X5LEMONC.BIN:07:14"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a4778a27ca721499",
+    "locations": [
+      "X5LEMONC.BIN:04:D3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "dc6e41e9cb726ad9",
+    "locations": [
+      "X5LEMONC.BIN:04:D4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "9f57b1b744e68445",
+    "locations": [
+      "X5LEMONC.BIN:04:D5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ed37ebb92256cca0",
+    "locations": [
+      "X5LEMONC.BIN:04:D6",
+      "X5BTLA3.BIN:07:54",
+      "X5LEMONC.BIN:07:54"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "66e39ee39ef14aa0",
+    "locations": [
+      "X5LEMONC.BIN:04:D7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7620428ee58ea135",
+    "locations": [
+      "X5LEMONC.BIN:04:D8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ebbc97d880ec243b",
+    "locations": [
+      "X5LEMONC.BIN:04:D9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "cf5e78e527b4de4e",
+    "locations": [
+      "X5LEMONC.BIN:04:DA",
+      "X5BTLA3.BIN:07:1E",
+      "X5LEMONC.BIN:07:1E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5c1ce21d8211aeaf",
+    "locations": [
+      "X5LEMONC.BIN:04:DB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c22ee90c434b5dba",
+    "locations": [
+      "X5LEMONC.BIN:04:DC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "960f568336d892eb",
+    "locations": [
+      "X5LEMONC.BIN:04:DD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "16cf165b142dcb01",
+    "locations": [
+      "X5LEMONC.BIN:04:DE",
+      "X5BTLA3.BIN:07:22",
+      "X5LEMONC.BIN:07:22"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "59ae9a87d20cde9d",
+    "locations": [
+      "X5LEMONC.BIN:04:DF",
+      "X5BTLA3.BIN:07:20",
+      "X5LEMONC.BIN:07:20"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1f5fb173811d914c",
+    "locations": [
+      "X5LEMONC.BIN:04:E0",
+      "X5BTLA3.BIN:07:1F",
+      "X5LEMONC.BIN:07:1F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bfc4be5e3ab48998",
+    "locations": [
+      "X5LEMONC.BIN:04:E1",
+      "X5BTLA3.BIN:07:26",
+      "X5LEMONC.BIN:07:26"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5fd85219cd051c07",
+    "locations": [
+      "X5LEMONC.BIN:04:E2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4f68312289ac7f2c",
+    "locations": [
+      "X5LEMONC.BIN:04:E3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f34eb2dd52870973",
+    "locations": [
+      "X5LEMONC.BIN:04:E4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ce0fc076fd719fef",
+    "locations": [
+      "X5LEMONC.BIN:04:E5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "428cbfb5010ef656",
+    "locations": [
+      "X5LEMONC.BIN:04:E6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4ab41d3556372eef",
+    "locations": [
+      "X5LEMONC.BIN:04:E7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d3ae2322b0abc7e5",
+    "locations": [
+      "X5BTLA3.BIN:04:E8",
+      "X5LEMONC.BIN:04:E8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f714e77d5591def8",
+    "locations": [
+      "X5LEMONC.BIN:04:E9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6c9a28dd5d94ef42",
+    "locations": [
+      "X5BTLA3.BIN:04:EA",
+      "X5LEMONC.BIN:04:EA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "8e85686d408315e3",
+    "locations": [
+      "X5BTLA3.BIN:04:EB",
+      "X5LEMONC.BIN:04:EB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bf5e645e1cbe8b21",
+    "locations": [
+      "X5BTLA3.BIN:04:EC",
+      "X5LEMONC.BIN:04:EC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2c584d9fa6cbac1e",
+    "locations": [
+      "X5BTLA3.BIN:04:ED",
+      "X5LEMONC.BIN:04:ED"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "06e6adb2a08b5851",
+    "locations": [
+      "X5BTLA3.BIN:04:EE",
+      "X5LEMONC.BIN:04:EE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "fb3d5423d6dd585b",
+    "locations": [
+      "X5BTLA3.BIN:04:EF",
+      "X5LEMONC.BIN:04:EF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "31be75b66d0fa59a",
+    "locations": [
+      "X5LEMONC.BIN:04:F0",
+      "X5BTLA3.BIN:07:E1",
+      "X5LEMONC.BIN:07:E1"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "fff13e52b7f69134",
+    "locations": [
+      "X5LEMONC.BIN:04:F1",
+      "X5BTLA3.BIN:08:17",
+      "X5LEMONC.BIN:08:17"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e3eeff02d2174822",
+    "locations": [
+      "X5LEMONC.BIN:04:F2",
+      "X5BTLA3.BIN:07:FA",
+      "X5LEMONC.BIN:07:FA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1388359e6b0d00e8",
+    "locations": [
+      "X5LEMONC.BIN:04:F3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bee91cef469b4309",
+    "locations": [
+      "X5LEMONC.BIN:04:F4",
+      "X5BTLA3.BIN:07:80",
+      "X5LEMONC.BIN:07:80"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5f9eaed8b74e5537",
+    "locations": [
+      "X5LEMONC.BIN:04:F5",
+      "X5BTLA3.BIN:05:0A",
+      "X5LEMONC.BIN:05:0A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d512c6ac5af4b207",
+    "locations": [
+      "X5LEMONC.BIN:04:F6",
+      "X5BTLA3.BIN:07:E2",
+      "X5LEMONC.BIN:07:E2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b400c23568406b54",
+    "locations": [
+      "X5LEMONC.BIN:04:F7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6704592a0d60ffb8",
+    "locations": [
+      "X5BTLA3.BIN:04:F8",
+      "X5LEMONC.BIN:04:F8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "af0f91eb91098fc7",
+    "locations": [
+      "X5BTLA3.BIN:04:F9",
+      "X5LEMONC.BIN:04:F9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3ebd3c86bde749c2",
+    "locations": [
+      "X5BTLA3.BIN:04:FA",
+      "X5LEMONC.BIN:04:FA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "eae15f8b91fe74a6",
+    "locations": [
+      "X5BTLA3.BIN:04:FB",
+      "X5LEMONC.BIN:04:FB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "026684f691544870",
+    "locations": [
+      "X5LEMONC.BIN:04:FC",
+      "X5BTLA3.BIN:07:2A",
+      "X5LEMONC.BIN:07:2A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "811953dd35fe4229",
+    "locations": [
+      "X5BTLA3.BIN:04:FD",
+      "X5LEMONC.BIN:04:FD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0deae645820f5279",
+    "locations": [
+      "X5BTLA3.BIN:04:FE",
+      "X5LEMONC.BIN:04:FE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "838f12c5a32aad27",
+    "locations": [
+      "X5LEMONC.BIN:04:FF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2a23eb08de382581",
+    "locations": [
+      "X5LEMONC.BIN:05:00"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1ce42c688c6808c3",
+    "locations": [
+      "X5LEMONC.BIN:05:01"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a9f1b50fce48f7c1",
+    "locations": [
+      "X5LEMONC.BIN:05:02",
+      "X5BTLA3.BIN:07:E3",
+      "X5LEMONC.BIN:07:E3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "851aefdedd90ecf2",
+    "locations": [
+      "X5LEMONC.BIN:05:03"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "64ad5bbc35637859",
+    "locations": [
+      "X5LEMONC.BIN:05:04"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bb83e29df4ac95a3",
+    "locations": [
+      "X5LEMONC.BIN:05:05"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0524e5205978f25e",
+    "locations": [
+      "X5BTLA3.BIN:05:06",
+      "X5LEMONC.BIN:05:06"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "daee6473498151b5",
+    "locations": [
+      "X5BTLA3.BIN:05:07",
+      "X5LEMONC.BIN:05:07"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "94170353fa10d1e7",
+    "locations": [
+      "X5BTLA3.BIN:05:08",
+      "X5LEMONC.BIN:05:08"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "611dae4b7dab4097",
+    "locations": [
+      "X5LEMONC.BIN:05:09"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "70745d13f7900eb8",
+    "locations": [
+      "X5LEMONC.BIN:05:0B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d60e206d27600df5",
+    "locations": [
+      "X5LEMONC.BIN:05:0C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ee8b8d52d7744014",
+    "locations": [
+      "X5LEMONC.BIN:05:0D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7bb46cc9188ac5f2",
+    "locations": [
+      "X5LEMONC.BIN:05:0E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e4e5a84b2960f71f",
+    "locations": [
+      "X5LEMONC.BIN:05:0F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "58eb494a1c65fc9e",
+    "locations": [
+      "X5BTLA3.BIN:05:10",
+      "X5LEMONC.BIN:05:10"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "75b08f88ab28f3e0",
+    "locations": [
+      "X5BTLA3.BIN:05:11",
+      "X5LEMONC.BIN:05:11"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ef6db97d078f3814",
+    "locations": [
+      "X5LEMONC.BIN:05:12"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a8d5baa410ad0479",
+    "locations": [
+      "X5LEMONC.BIN:05:13"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3217296aa443589a",
+    "locations": [
+      "X5LEMONC.BIN:05:14"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c14685508209dead",
+    "locations": [
+      "X5LEMONC.BIN:05:15"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "96ef0b4271b77113",
+    "locations": [
+      "X5LEMONC.BIN:05:16"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0a5cee8f1b5b0f3c",
+    "locations": [
+      "X5LEMONC.BIN:05:17"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "07b8f297cf77e4fb",
+    "locations": [
+      "X5LEMONC.BIN:05:18"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "8c4613f73f6c4dc6",
+    "locations": [
+      "X5LEMONC.BIN:05:19"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "fb8d00293be7a2a0",
+    "locations": [
+      "X5LEMONC.BIN:07:1C",
+      "X5BTLA3.BIN:07:28",
+      "X5LEMONC.BIN:07:28"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6a7fdb21a986824b",
+    "locations": [
+      "X5LEMONC.BIN:07:1D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bb4c94e59e511b0b",
+    "locations": [
+      "X5LEMONC.BIN:07:21"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "73ff07efcd2ce6fe",
+    "locations": [
+      "X5LEMONC.BIN:07:23"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "447c141cdc16ec16",
+    "locations": [
+      "X5LEMONC.BIN:07:24",
+      "X5BTLA3.BIN:07:25",
+      "X5LEMONC.BIN:07:25"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bad4a3bb61548ee2",
+    "locations": [
+      "X5LEMONC.BIN:07:27"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6e250991e17b3b20",
+    "locations": [
+      "X5LEMONC.BIN:07:29"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5f9e753ea1a6cce3",
+    "locations": [
+      "X5LEMONC.BIN:07:2B",
+      "X5BTLA3.BIN:07:FC",
+      "X5LEMONC.BIN:07:FC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ae3bfd3ea4b8ecbc",
+    "locations": [
+      "X5LEMONC.BIN:07:2C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "02dd7fb48b80efb7",
+    "locations": [
+      "X5LEMONC.BIN:07:2F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f821b73e1f4edb6e",
+    "locations": [
+      "X5LEMONC.BIN:07:30"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2ba5839c4bcd4271",
+    "locations": [
+      "X5LEMONC.BIN:07:31"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7c475b4530eb1e1d",
+    "locations": [
+      "X5LEMONC.BIN:07:32"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4afb182b1495f62f",
+    "locations": [
+      "X5LEMONC.BIN:07:33"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "25ef11c5ff6c81d9",
+    "locations": [
+      "X5LEMONC.BIN:07:34"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f6b3bde56a59a6fa",
+    "locations": [
+      "X5LEMONC.BIN:07:35"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f5fc3a7f2405b9da",
+    "locations": [
+      "X5LEMONC.BIN:07:36"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a84fcfa8474bf12b",
+    "locations": [
+      "X5LEMONC.BIN:07:37"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "fc0b97e5eba7c884",
+    "locations": [
+      "X5LEMONC.BIN:07:38"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0d4f6c17641e34cb",
+    "locations": [
+      "X5LEMONC.BIN:07:39"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "971bf3e845784b7f",
+    "locations": [
+      "X5LEMONC.BIN:07:3A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "91bbecbe911bdc1e",
+    "locations": [
+      "X5LEMONC.BIN:07:3B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2c810e07e1f34f99",
+    "locations": [
+      "X5LEMONC.BIN:07:3C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "195b590f4c5d48e0",
+    "locations": [
+      "X5LEMONC.BIN:07:3D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c876ca2fabcdbd40",
+    "locations": [
+      "X5LEMONC.BIN:07:3E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "29de28f5319638b8",
+    "locations": [
+      "X5LEMONC.BIN:07:3F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "deeb5b729c0f8d99",
+    "locations": [
+      "X5LEMONC.BIN:07:40"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e9b9a83e23c42639",
+    "locations": [
+      "X5LEMONC.BIN:07:41"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c0e10cb934a51167",
+    "locations": [
+      "X5LEMONC.BIN:07:42"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "50db504af3fb0ac8",
+    "locations": [
+      "X5LEMONC.BIN:07:43"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4aa14d15f656c3ee",
+    "locations": [
+      "X5LEMONC.BIN:07:44"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "57eaf8e2fa28b5ae",
+    "locations": [
+      "X5LEMONC.BIN:07:45",
+      "X5BTLA3.BIN:07:CE",
+      "X5LEMONC.BIN:07:CE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "877829b5f280fa2f",
+    "locations": [
+      "X5LEMONC.BIN:07:46"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "74882ef5be20c9d9",
+    "locations": [
+      "X5LEMONC.BIN:07:47",
+      "X5BTLA3.BIN:07:CA",
+      "X5LEMONC.BIN:07:CA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "9835b1c572d9b68c",
+    "locations": [
+      "X5LEMONC.BIN:07:48"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "53af16b2bfe187bb",
+    "locations": [
+      "X5LEMONC.BIN:07:49"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "dade668202265edf",
+    "locations": [
+      "X5LEMONC.BIN:07:4A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "dca57fc5ab471658",
+    "locations": [
+      "X5LEMONC.BIN:07:4B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f3aaf648edbcca04",
+    "locations": [
+      "X5LEMONC.BIN:07:4C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7b1b64aebfb3246c",
+    "locations": [
+      "X5LEMONC.BIN:07:4D",
+      "X5BTLA3.BIN:07:D2",
+      "X5LEMONC.BIN:07:D2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5ec8d339cccede2e",
+    "locations": [
+      "X5LEMONC.BIN:07:4E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "729bcfe0301894da",
+    "locations": [
+      "X5LEMONC.BIN:07:4F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d8871dc89406c84d",
+    "locations": [
+      "X5LEMONC.BIN:07:50"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f69212003ad9e5e5",
+    "locations": [
+      "X5LEMONC.BIN:07:51"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d339a58e05d81caf",
+    "locations": [
+      "X5LEMONC.BIN:07:52"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c561357a2a503f1f",
+    "locations": [
+      "X5LEMONC.BIN:07:53"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "76273cdb6b639135",
+    "locations": [
+      "X5LEMONC.BIN:07:55"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f8ea90f1db65a9a7",
+    "locations": [
+      "X5LEMONC.BIN:07:56"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4992202c69af4095",
+    "locations": [
+      "X5LEMONC.BIN:07:57"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "92a3b579a55ffe8a",
+    "locations": [
+      "X5LEMONC.BIN:07:58"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "52248581bbec036a",
+    "locations": [
+      "X5LEMONC.BIN:07:59"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "249198c5aca4858a",
+    "locations": [
+      "X5LEMONC.BIN:07:5A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "82bcc672c599cb3c",
+    "locations": [
+      "X5LEMONC.BIN:07:5B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "929cdbb8136fdf17",
+    "locations": [
+      "X5LEMONC.BIN:07:5C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "443f2c252cbb0bf8",
+    "locations": [
+      "X5LEMONC.BIN:07:5D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "60fe3bd87a286512",
+    "locations": [
+      "X5LEMONC.BIN:07:5E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f9a8603f4b778cdc",
+    "locations": [
+      "X5LEMONC.BIN:07:5F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f847e9adcb65ae0f",
+    "locations": [
+      "X5LEMONC.BIN:07:60"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6244b5c2fda93984",
+    "locations": [
+      "X5LEMONC.BIN:07:61"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "292df20f121c37a6",
+    "locations": [
+      "X5LEMONC.BIN:07:62"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f7bc5e3dfc5678a2",
+    "locations": [
+      "X5LEMONC.BIN:07:63"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2d449f96c39db1f3",
+    "locations": [
+      "X5LEMONC.BIN:07:64"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d819751f2e42e64c",
+    "locations": [
+      "X5LEMONC.BIN:07:65"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "55184ad29f91e90e",
+    "locations": [
+      "X5LEMONC.BIN:07:66"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "95ab98e3c0583735",
+    "locations": [
+      "X5LEMONC.BIN:07:67"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0a2b3f10bf8aca10",
+    "locations": [
+      "X5LEMONC.BIN:07:68"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3f4425235f7dfb71",
+    "locations": [
+      "X5LEMONC.BIN:07:69"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2a61d0243f210a31",
+    "locations": [
+      "X5LEMONC.BIN:07:6A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e2f5ee83a3822019",
+    "locations": [
+      "X5LEMONC.BIN:07:6B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4a49e0eb70674134",
+    "locations": [
+      "X5LEMONC.BIN:07:6C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1bc1a1c11702e29c",
+    "locations": [
+      "X5LEMONC.BIN:07:6D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0c8a31db571ee7d4",
+    "locations": [
+      "X5LEMONC.BIN:07:6E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2f04bff16b1cbcca",
+    "locations": [
+      "X5LEMONC.BIN:07:6F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ad9898d4660d5235",
+    "locations": [
+      "X5LEMONC.BIN:07:70"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ab653d00bedd0dc7",
+    "locations": [
+      "X5LEMONC.BIN:07:71"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "965eddff7b0f3654",
+    "locations": [
+      "X5LEMONC.BIN:07:72"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "66443d566a3156c3",
+    "locations": [
+      "X5LEMONC.BIN:07:73"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "63548a17f7cbdf84",
+    "locations": [
+      "X5LEMONC.BIN:07:74"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c96d2641b5a55821",
+    "locations": [
+      "X5LEMONC.BIN:07:75"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b6b96ff6167ca264",
+    "locations": [
+      "X5LEMONC.BIN:07:76"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bfdab87e7ac1eb98",
+    "locations": [
+      "X5LEMONC.BIN:07:77"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f56eb4c4127ee581",
+    "locations": [
+      "X5LEMONC.BIN:07:78"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bb992d55b20c5883",
+    "locations": [
+      "X5LEMONC.BIN:07:79"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f7ead667265aba6e",
+    "locations": [
+      "X5LEMONC.BIN:07:7A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "fee9e3f5a51f9b3c",
+    "locations": [
+      "X5LEMONC.BIN:07:7B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1f03235762aaed16",
+    "locations": [
+      "X5LEMONC.BIN:07:7C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "94a8c646fca17c67",
+    "locations": [
+      "X5LEMONC.BIN:07:7D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1b99fe21b2552efe",
+    "locations": [
+      "X5LEMONC.BIN:07:7E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "60ce410b607227d2",
+    "locations": [
+      "X5LEMONC.BIN:07:7F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d558611dee5d1c92",
+    "locations": [
+      "X5LEMONC.BIN:07:81"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0f03e7659c3cb88a",
+    "locations": [
+      "X5LEMONC.BIN:07:82"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b80fd8f16bb122ff",
+    "locations": [
+      "X5LEMONC.BIN:07:83"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2613c0a0b029fb40",
+    "locations": [
+      "X5LEMONC.BIN:07:84"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "622397e5a31a9c52",
+    "locations": [
+      "X5LEMONC.BIN:07:85"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "06b00ab543589219",
+    "locations": [
+      "X5LEMONC.BIN:07:86"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ef0393e392cdd498",
+    "locations": [
+      "X5LEMONC.BIN:07:87"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "60fbcd3ba06dc9cd",
+    "locations": [
+      "X5LEMONC.BIN:07:88"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "addb003fe30d4032",
+    "locations": [
+      "X5LEMONC.BIN:07:89"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b464f627ff5b699c",
+    "locations": [
+      "X5LEMONC.BIN:07:8A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5a400eeb12040f89",
+    "locations": [
+      "X5LEMONC.BIN:07:8B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7ccd86d32fd5f180",
+    "locations": [
+      "X5LEMONC.BIN:07:8C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "922e64a387340349",
+    "locations": [
+      "X5LEMONC.BIN:07:8D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5736150fdd3b98f8",
+    "locations": [
+      "X5LEMONC.BIN:07:8E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "01f1db2870590a7a",
+    "locations": [
+      "X5LEMONC.BIN:07:8F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4929fe6a05cc997f",
+    "locations": [
+      "X5LEMONC.BIN:07:90"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "61970d094f1cc0bb",
+    "locations": [
+      "X5LEMONC.BIN:07:91"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3bfc10fd5b296ed8",
+    "locations": [
+      "X5LEMONC.BIN:07:92"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ee0dc6c0b4cb1ef6",
+    "locations": [
+      "X5LEMONC.BIN:07:93"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5eba4ab05333f4f9",
+    "locations": [
+      "X5LEMONC.BIN:07:94"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "95b8466894e74f5f",
+    "locations": [
+      "X5LEMONC.BIN:07:95"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3db9cd19999d514f",
+    "locations": [
+      "X5LEMONC.BIN:07:96"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "26af7c9919fbf91c",
+    "locations": [
+      "X5LEMONC.BIN:07:97"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "78e0f824279c19f4",
+    "locations": [
+      "X5LEMONC.BIN:07:98"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7d234478ecb5aec0",
+    "locations": [
+      "X5LEMONC.BIN:07:99"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4d8caa2ef25d8f88",
+    "locations": [
+      "X5LEMONC.BIN:07:9A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "39b92e96a07fb2c0",
+    "locations": [
+      "X5LEMONC.BIN:07:9B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e0297160ec3c0b3e",
+    "locations": [
+      "X5LEMONC.BIN:07:9C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "81f8b30958df980b",
+    "locations": [
+      "X5LEMONC.BIN:07:9D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b960a9437ff6d96a",
+    "locations": [
+      "X5LEMONC.BIN:07:9E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a7ef193a324572ca",
+    "locations": [
+      "X5LEMONC.BIN:07:9F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1b4fda538d570474",
+    "locations": [
+      "X5LEMONC.BIN:07:A0"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0f60c0708099131c",
+    "locations": [
+      "X5LEMONC.BIN:07:A1"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "126de397ca20a8f2",
+    "locations": [
+      "X5LEMONC.BIN:07:A2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "42ff715f09aadb26",
+    "locations": [
+      "X5LEMONC.BIN:07:A3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "33b42ce77ae3c2cb",
+    "locations": [
+      "X5LEMONC.BIN:07:A4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c5a6a156649d0522",
+    "locations": [
+      "X5LEMONC.BIN:07:A5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e7062864786aedb3",
+    "locations": [
+      "X5LEMONC.BIN:07:A6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "95c5c478f5b44124",
+    "locations": [
+      "X5LEMONC.BIN:07:A7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "8355336d61f538bb",
+    "locations": [
+      "X5LEMONC.BIN:07:A8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "946afc3579756dc0",
+    "locations": [
+      "X5LEMONC.BIN:07:A9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "cad2c1ffe57650d4",
+    "locations": [
+      "X5LEMONC.BIN:07:AA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "cb38a6586086555a",
+    "locations": [
+      "X5LEMONC.BIN:07:AB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "98c14fa8eed08b80",
+    "locations": [
+      "X5LEMONC.BIN:07:AC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "93addecc4995ed34",
+    "locations": [
+      "X5LEMONC.BIN:07:AD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "63be3313f9ca3874",
+    "locations": [
+      "X5LEMONC.BIN:07:AE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "be9a3ee88c088d23",
+    "locations": [
+      "X5LEMONC.BIN:07:AF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e069d5500f01ff99",
+    "locations": [
+      "X5LEMONC.BIN:07:B0"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c307d53231edd45f",
+    "locations": [
+      "X5LEMONC.BIN:07:B1"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "58c1401fa5d72838",
+    "locations": [
+      "X5LEMONC.BIN:07:B2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "054d49d66f846d2f",
+    "locations": [
+      "X5LEMONC.BIN:07:B3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2eca3c34b9f94a60",
+    "locations": [
+      "X5LEMONC.BIN:07:B4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a7c5cf0adddf8759",
+    "locations": [
+      "X5LEMONC.BIN:07:B5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "caa8a9bdcf3b3ff7",
+    "locations": [
+      "X5LEMONC.BIN:07:B6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c57d1cbb2b442e7a",
+    "locations": [
+      "X5LEMONC.BIN:07:B7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7f751b3aa5bbe22f",
+    "locations": [
+      "X5LEMONC.BIN:07:B8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "79a66da71575b5e6",
+    "locations": [
+      "X5LEMONC.BIN:07:B9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c8002a104fe16ad2",
+    "locations": [
+      "X5LEMONC.BIN:07:BA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "20b90a46b4060666",
+    "locations": [
+      "X5LEMONC.BIN:07:BB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f3d8615ced5b4613",
+    "locations": [
+      "X5LEMONC.BIN:07:BC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1c51f92d279070db",
+    "locations": [
+      "X5LEMONC.BIN:07:BD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5b2ba470c77cbc2a",
+    "locations": [
+      "X5LEMONC.BIN:07:BE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4f409fde2045b71b",
+    "locations": [
+      "X5LEMONC.BIN:07:BF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "9bb9f6289e438c66",
+    "locations": [
+      "X5LEMONC.BIN:07:C0"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "77be6578d38c9a39",
+    "locations": [
+      "X5LEMONC.BIN:07:C1"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ad0f854f2ce17222",
+    "locations": [
+      "X5LEMONC.BIN:07:C2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1e26a66b0120e223",
+    "locations": [
+      "X5LEMONC.BIN:07:C3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7077c83cb736feb0",
+    "locations": [
+      "X5LEMONC.BIN:07:C4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f9ebb5981cdb44a9",
+    "locations": [
+      "X5LEMONC.BIN:07:C5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "aad10f50e19e48a5",
+    "locations": [
+      "X5LEMONC.BIN:07:C6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "5927671449a5eec0",
+    "locations": [
+      "X5LEMONC.BIN:07:C7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d1d4881470fa0609",
+    "locations": [
+      "X5LEMONC.BIN:07:C8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "03761b8db67c4b50",
+    "locations": [
+      "X5LEMONC.BIN:07:C9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a8f490dcc5da80c9",
+    "locations": [
+      "X5LEMONC.BIN:07:CB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "894f599c7cbf1e08",
+    "locations": [
+      "X5LEMONC.BIN:07:CC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a68d48ca6ded4e43",
+    "locations": [
+      "X5LEMONC.BIN:07:CD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "8ac714d6c85b63e9",
+    "locations": [
+      "X5LEMONC.BIN:07:CF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b04358a87ec50dde",
+    "locations": [
+      "X5LEMONC.BIN:07:D0"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "295dfdfb8028be04",
+    "locations": [
+      "X5LEMONC.BIN:07:D1"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1ee3245f6767812e",
+    "locations": [
+      "X5LEMONC.BIN:07:D3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "730afa7a176111b1",
+    "locations": [
+      "X5LEMONC.BIN:07:D4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "514c53f77bd7bda6",
+    "locations": [
+      "X5LEMONC.BIN:07:D5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "a13ed0acd3e3b476",
+    "locations": [
+      "X5LEMONC.BIN:07:D6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "bdd060f77f4ca9a7",
+    "locations": [
+      "X5LEMONC.BIN:07:D7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d34b020a5838b447",
+    "locations": [
+      "X5LEMONC.BIN:07:D8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1b27c4d13f796c63",
+    "locations": [
+      "X5LEMONC.BIN:07:D9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f6925cf5e1388454",
+    "locations": [
+      "X5LEMONC.BIN:07:DA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4ad03a3e8e1286e6",
+    "locations": [
+      "X5LEMONC.BIN:07:DB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "eeabdbcd08591265",
+    "locations": [
+      "X5LEMONC.BIN:07:DC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1b65f9e1fac201e0",
+    "locations": [
+      "X5LEMONC.BIN:07:DD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b7519f45b2fd7885",
+    "locations": [
+      "X5LEMONC.BIN:07:DE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "203fbbcf28f8101f",
+    "locations": [
+      "X5LEMONC.BIN:07:DF",
+      "X5BTLA3.BIN:07:E6",
+      "X5LEMONC.BIN:07:E6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "9823e1a82cc5afc0",
+    "locations": [
+      "X5LEMONC.BIN:07:E0",
+      "X5BTLA3.BIN:07:E7",
+      "X5LEMONC.BIN:07:E7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "e480cefd2e352489",
+    "locations": [
+      "X5LEMONC.BIN:07:E4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1117dfebdcac139e",
+    "locations": [
+      "X5LEMONC.BIN:07:E5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "860627d86cc605c8",
+    "locations": [
+      "X5LEMONC.BIN:07:E8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2ac126790980c471",
+    "locations": [
+      "X5LEMONC.BIN:07:E9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ee1a8f793a2705c4",
+    "locations": [
+      "X5LEMONC.BIN:07:EA"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b532a4ed40cd8c27",
+    "locations": [
+      "X5LEMONC.BIN:07:EB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c2d976c4efecbd75",
+    "locations": [
+      "X5LEMONC.BIN:07:EC"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "25e153a97d750ca5",
+    "locations": [
+      "X5LEMONC.BIN:07:ED"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "422f3af549e5e09a",
+    "locations": [
+      "X5LEMONC.BIN:07:EE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6730b359754b3ef7",
+    "locations": [
+      "X5LEMONC.BIN:07:EF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b8962594ccecce65",
+    "locations": [
+      "X5LEMONC.BIN:07:F0"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0a0ab0e10c620b90",
+    "locations": [
+      "X5LEMONC.BIN:07:F1"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b44309c5f2082910",
+    "locations": [
+      "X5LEMONC.BIN:07:F2"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2c896912194ac767",
+    "locations": [
+      "X5LEMONC.BIN:07:F3"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "f3899c2307e2e8d8",
+    "locations": [
+      "X5LEMONC.BIN:07:F4"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d963f055a255e082",
+    "locations": [
+      "X5LEMONC.BIN:07:F5"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "8896c245e3b62ff9",
+    "locations": [
+      "X5LEMONC.BIN:07:F6"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "73ed8e246ca3efd7",
+    "locations": [
+      "X5LEMONC.BIN:07:F7"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7791791f3214990e",
+    "locations": [
+      "X5LEMONC.BIN:07:F8"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c24feeee3edf8d91",
+    "locations": [
+      "X5LEMONC.BIN:07:F9"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "63b5ff80bf0d93f0",
+    "locations": [
+      "X5LEMONC.BIN:07:FB"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6397b138582d4a16",
+    "locations": [
+      "X5LEMONC.BIN:07:FD"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0ff93c0fe3f84963",
+    "locations": [
+      "X5LEMONC.BIN:07:FE"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3b27db7ea6dee15b",
+    "locations": [
+      "X5LEMONC.BIN:07:FF"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "68784bf27610823f",
+    "locations": [
+      "X5LEMONC.BIN:08:00"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b1064fe70aeba9c3",
+    "locations": [
+      "X5LEMONC.BIN:08:01"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1eb6f46978d7338e",
+    "locations": [
+      "X5LEMONC.BIN:08:02"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0f099d7d173ff522",
+    "locations": [
+      "X5BTLA3.BIN:08:03",
+      "X5LEMONC.BIN:08:03"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "1081c2f93c9fbcce",
+    "locations": [
+      "X5LEMONC.BIN:08:04"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2ce66169b7329b04",
+    "locations": [
+      "X5LEMONC.BIN:08:05"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "2c4c65c021b77131",
+    "locations": [
+      "X5LEMONC.BIN:08:06"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "3245728081905faf",
+    "locations": [
+      "X5LEMONC.BIN:08:07"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "912a5d9d4f9090af",
+    "locations": [
+      "X5LEMONC.BIN:08:08"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "81c7f52aab2da296",
+    "locations": [
+      "X5LEMONC.BIN:08:09"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "705ae08a77623c8a",
+    "locations": [
+      "X5LEMONC.BIN:08:0A"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ecfe4659b5770ef7",
+    "locations": [
+      "X5LEMONC.BIN:08:0B"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "0a8e4ec90778eade",
+    "locations": [
+      "X5LEMONC.BIN:08:0C"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "7644479b91564fbd",
+    "locations": [
+      "X5LEMONC.BIN:08:0D"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c45c47e0cc5720a3",
+    "locations": [
+      "X5LEMONC.BIN:08:0E"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "9d9a2ad3e54345f7",
+    "locations": [
+      "X5LEMONC.BIN:08:0F"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "91a2ea7a8426e99e",
+    "locations": [
+      "X5LEMONC.BIN:08:10"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "4518cea359e8fa81",
+    "locations": [
+      "X5LEMONC.BIN:08:11"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "04ec0d0409a9c34f",
+    "locations": [
+      "X5LEMONC.BIN:08:12"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "b034957efc697bef",
+    "locations": [
+      "X5LEMONC.BIN:08:13"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "6caddcbe29db73ab",
+    "locations": [
+      "X5LEMONC.BIN:08:14"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "ec1294401f0c7092",
+    "locations": [
+      "X5LEMONC.BIN:08:15"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "d1bbd5557464738f",
+    "locations": [
+      "X5LEMONC.BIN:08:16"
+    ]
+  },
+  {
+    "set": "special_moves",
+    "key": "c974cff4ff9c83a5",
+    "locations": [
+      "X5LEMONC.BIN:08:18"
+    ]
   }
 ]

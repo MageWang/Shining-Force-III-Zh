@@ -1,10 +1,11 @@
 {
-  "schema_version": 10,
-  "date": "2026-11-06",
-  "status": "67-bank internal prototype; +10 percentage-point translation-data target achieved; new scene banks not gameplay verified",
+  "schema_version": 11,
+  "date": "2026-11-12",
+  "status": "67-bank internal prototype; +10 percentage-point translation-data target achieved; common-text menus and gameplay pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-  "target_sha256": "cd55f1f120a863ec56ddb00a10df0189c9365bef93791c59747835e937403960",
+  "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
   "translation_json_canonical_sha256": {
+    "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
     "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
     "translations/scenario3/aspia_city.json": "6a9c76f280511ce69ed5e5fb4ecc66b8061dee5cf03351cb114267e154c8710e",
     "translations/scenario3/aspia_council.json": "bf82060b5cdea737bef09846cdf4eee46789437e813b6c59f3ba753439295813",
@@ -18,6 +19,8 @@
     "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
     "translations/scenario3/dormant_towns.json": "1ce47d7965d9464277e6bcc798b0c89581808ee773b9c764e39b65f2234df576",
     "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
+    "translations/scenario3/enemy_names.json": "d485fdb184384fd82aeeda9f3158546efa7568657ea28fba87a04c94c01ecb3f",
+    "translations/scenario3/equipment_effects.json": "30cecb58c9b4069cd2a6844a08a8562657fc30fc24c00dfc27cd07c84883de5f",
     "translations/scenario3/field_interactions.json": "ac26ea2367c8bf26ef932b70a26a51a5fc77aa4ca6a37e49abbf96aa6659743e",
     "translations/scenario3/flagship.json": "56a948818fb848dc6e9d570e27097e476436f73d834ad618bc8dc31c69b827ff",
     "translations/scenario3/fleet_route.json": "2f5d27fad7603cc1086dab7a9a724a0feca0eb1c1d2a5569c7fcdbfb777d6e13",
@@ -33,12 +36,13 @@
     "translations/scenario3/republic_services.json": "5c14dadd1dc6e12b24d627adb527207cf4bd9ad5a18bc5613623cb870bf25d74",
     "translations/scenario3/reserve_battles.json": "d9281d5c5aaee49d20752f140c1b445eab3db3d2c5bc9cf3c13b7eae3ba1747b",
     "translations/scenario3/route_closures.json": "597177bf4514d51fa7561910c718661346562a763a89ee4d490e865557ba424c",
+    "translations/scenario3/special_moves.json": "361f96d52f146e509cf48685da9230fe53ee187065abac2572c901c1678cb88a",
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "84df8b6be07c50a9800d25022cb4ed6f3bc599d527a140fe67104d2ee555a462",
+    "data/scenario3-bindings.json": "37830a7c4f255e99267155700297b0a473df7747371270df6de8cf8326acf7b0",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "23e1dcc517258694e4b3891ca8a5d8dad5d70cb82920a8b8f9e6e2ccf3a46be8"
+    "data/scenario3-terminology.json": "5e5ca47f826dbe9a04716b3b0b0d929b18a7fa9c8ba4279e725f4ecea952b842"
   },
   "image_created": true,
   "release_created": false,
@@ -464,9 +468,9 @@
     {
       "bank": "X5BTLA3.BIN",
       "source_bytes": 36088,
-      "bytes": 56056,
-      "translated_positions": 557,
-      "cjk_glyphs": 724,
+      "bytes": 60016,
+      "translated_positions": 1527,
+      "cjk_glyphs": 1113,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -477,8 +481,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 94,
-      "sha256": "bd22a4e46c48a4c415ab0da2007bd60f9f8bbc0bb88c1fd76302c2c11743481f"
+      "max_record": 101,
+      "sha256": "c6a0f39acfc355177b115bd6b9895686244f111e965e76c39f83a74e5b527131"
     },
     {
       "bank": "X5BTLA5.BIN",
@@ -1129,9 +1133,9 @@
     {
       "bank": "X5LEMONC.BIN",
       "source_bytes": 37464,
-      "bytes": 58940,
-      "translated_positions": 566,
-      "cjk_glyphs": 802,
+      "bytes": 62324,
+      "translated_positions": 1536,
+      "cjk_glyphs": 1165,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -1142,8 +1146,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 94,
-      "sha256": "e2ca4ad6aa50e040b4d747eda194a4d9b82be5106e5fc4c05a1242aa79ad0351"
+      "max_record": 102,
+      "sha256": "a70bce3f742c4bd709737fbdc625f26e8c507fe7b8bd42f57c01a24e5f48066d"
     },
     {
       "bank": "X5LEMO_C.BIN",
@@ -1319,7 +1323,7 @@
   ],
   "integrity": {
     "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-    "target_sha256": "cd55f1f120a863ec56ddb00a10df0189c9365bef93791c59747835e937403960",
+    "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
     "file_count": 1184,
     "changed_files": [
       "X5ASBRK3.BIN",
@@ -1391,14 +1395,19 @@
       "X5Z_AS.BIN"
     ],
     "unchanged_files": 1117,
-    "changed_sector_count": 1977,
+    "changed_sector_count": 1981,
     "all_changed_sectors_edc_ecc_verified": true,
     "only_expected_sector_ranges_changed": true,
     "name_pages_and_original_fonts_preserved": true,
     "boot_sectors_preserved": true,
     "source_unchanged": true,
     "audio_unchanged": true,
-    "previous_sixty_one_banks_identical": true
+    "unchanged_previous_bank_count": 65,
+    "modified_previous_banks": [
+      "X5BTLA3.BIN",
+      "X5LEMONC.BIN"
+    ],
+    "historical_three_runtime_banks_identical": true
   },
   "runtime": {
     "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
@@ -1412,10 +1421,10 @@
     ],
     "visually_checked_samples": [
       {
-        "private_directory": "build/scenario3-native-plus10e/boot-check",
+        "private_directory": "build/scenario3-native-plus10f/boot-check",
         "frame": 5999,
         "capture_sha256": "2d646862a9ec8ea0fca4ce926851d05f70e0809fd63de9ed6b98ce9df660798d",
-        "observation": "Opening Chinese dialogue remains readable after 67-bank integration"
+        "observation": "Opening Chinese dialogue remains readable; this does not verify new common-text menus or effects"
       }
     ],
     "full_scenario_verified": false,
@@ -1423,16 +1432,14 @@
     "normal_save_and_trilogy_inheritance_verified": false,
     "existing_user_saves_used_or_modified": false,
     "new_scene_banks_gameplay_verified": false,
-    "new_scene_bank_names": [
-      "X5BTL91.BIN",
-      "X5BTL92.BIN",
+    "new_scene_bank_names": [],
+    "item_name_menus_and_cross_bank_cache_verified": false,
+    "previous_sixty_four_scene_banks_gameplay_verified": false,
+    "expanded_common_text_bank_names": [
       "X5BTLA3.BIN",
-      "X5BTLA5.BIN",
-      "X5FED89.BIN",
       "X5LEMONC.BIN"
     ],
-    "previous_fifty_eight_scene_banks_gameplay_verified": false,
-    "item_name_menus_and_cross_bank_cache_verified": false
+    "expanded_common_text_menus_and_rendering_verified": false
   },
   "previous_three_bank_evidence": {
     "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
@@ -1451,11 +1458,12 @@
   "end_or_graphics_modified": false,
   "name_page_modified": false,
   "limits": [
-    "The 6 newly integrated banks and fifty-eight prior scene banks have static, control, font and capacity verification only; gameplay routes and branches remain pending.",
-    "Previous sixty-one bank bytes are unchanged; historical three-bank runtime evidence remains applicable only to its recorded samples.",
-    "24 prior reviewed records remain deferred outside active translations and are excluded from progress; no previously private keys were activated in this batch.",
-    "Images, original script, screenshots and saves remain private and ignored.",
-    "New investigation, service and item-name strings are explicitly bound to selected BTLA3/LEMONC records only. Earlier-bank rollout, item-name menu layout and cross-bank cache behavior remain unverified; item IDs and editable page-one records are unchanged."
+    "Sixty-four integrated scene banks remain without gameplay verification. New common-text menus, enemy-name rendering and special moves are not runtime verified.",
+    "Only existing BTLA3 and LEMONC changed relative to the previous prototype. Other sixty-five banks, including the three historical runtime sample banks, are byte-identical.",
+    "Common-text translations are explicitly bound only to selected records in BTLA3/LEMONC; identical source keys elsewhere do not imply rollout.",
+    "24 previously deferred records remain excluded from active translations and progress. No new deferred records.",
+    "Player-editable page one, IDs, engine, graphics, End, user saves and emulator settings are unchanged.",
+    "Images, original script, drafts, screenshots and saves remain private and ignored."
   ],
   "previous_sixteen_bank_evidence": {
     "target_sha256": "a6267572e704923836ae5d3a98720725b5b99832ec15b4abeaebda78da7e05f9",
@@ -1487,8 +1495,19 @@
     "fresh_boot_frames": 6000,
     "new_eleven_scene_banks_gameplay_verified": false
   },
+  "previous_sixty_seven_bank_evidence": {
+    "target_sha256": "cd55f1f120a863ec56ddb00a10df0189c9365bef93791c59747835e937403960",
+    "unchanged_bank_count": 65,
+    "modified_banks": [
+      "X5BTLA3.BIN",
+      "X5LEMONC.BIN"
+    ],
+    "historical_three_runtime_banks_identical": true,
+    "fresh_boot_frames": 6000,
+    "all_scene_banks_gameplay_verified": false
+  },
   "clean_public_export": {
-    "indexed_public_files": 165,
+    "indexed_public_files": 171,
     "all_banks_rebuilt_identically": true,
     "bank_sha256": {
       "X5ASBRK3.BIN": "4d960c48bb522071f9c6889647a97387381d077455e54a8ccec07efa2b08779a",
@@ -1513,7 +1532,7 @@
       "X5BTL399.BIN": "cfd9874a9dbc6bdebeed424dc5aa76f52cb011b6b5da57f34072e478d050d234",
       "X5BTL91.BIN": "45f75f8d23240cce7ecf74915980812029b2193ff06234932483cc064221c584",
       "X5BTL92.BIN": "946ace6b5603bbf15a8ec58e023de5f99e9011357dddf4ff38664d1e34adf6d7",
-      "X5BTLA3.BIN": "bd22a4e46c48a4c415ab0da2007bd60f9f8bbc0bb88c1fd76302c2c11743481f",
+      "X5BTLA3.BIN": "c6a0f39acfc355177b115bd6b9895686244f111e965e76c39f83a74e5b527131",
       "X5BTLA5.BIN": "6da43d9bdc58d71536ee8ecccf222c8b174943b788274c1621e947e88eb4c6dc",
       "X5BTLAHL.BIN": "bc5f5c53be787b08d1e841748b282a284b1eb77ec6751a4d3bab7ab1037f6c8e",
       "X5BUBBLE.BIN": "16f9528479f7d0eb912175aca1cd5de09dc7714ca2fab5d2977c2456d1d70a2b",
@@ -1548,7 +1567,7 @@
       "X5LEMO3J.BIN": "8138c817fd58b67c42e26419f49df28e17071c0a32cb3d1efbbb844c121317af",
       "X5LEMOIN.BIN": "16fd19962900607d1f9f43609705e10683353bbba0cafcbacc3855d755cd408e",
       "X5LEMON.BIN": "a2e3c98839ac02a586632c2f6c86631b7f5bcba9b1b12897d0248374d71d45f4",
-      "X5LEMONC.BIN": "e2ca4ad6aa50e040b4d747eda194a4d9b82be5106e5fc4c05a1242aa79ad0351",
+      "X5LEMONC.BIN": "a70bce3f742c4bd709737fbdc625f26e8c507fe7b8bd42f57c01a24e5f48066d",
       "X5LEMO_C.BIN": "e98f5e86da4fc8022887acd6b168d4fe468c01edba9eaf0e5518c1ea4f17d20b",
       "X5LEMO_J.BIN": "14c726c4d9f027b9f2457e6b861929a1e51a5e1fe6e12d0623b8dfe97ef40d60",
       "X5MAYA.BIN": "0709d80d1dd8d8672e093ff3d50694ce0c80f8082097c8c19eecc70fabf68df3",
