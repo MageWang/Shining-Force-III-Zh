@@ -53,9 +53,9 @@
       "unique_raw_keys": 8047,
       "unique_keys_with_letters": 7938,
       "unkeyable_records": 0,
-      "translation_files": 35,
-      "zh_unique_keys_excluding_preserve": 6536,
-      "zh_keys_matching_source": 6536,
+      "translation_files": 41,
+      "zh_unique_keys_excluding_preserve": 7390,
+      "zh_keys_matching_source": 7390,
       "zh_keys_not_in_source": 0,
       "zh_key_source_match_rate": 1.0,
       "preserve_unique_keys": 0,
@@ -68,8 +68,8 @@
     }
   },
   "trilogy_denominator_unique_raw_keys_sum_no_cross_scenario_dedup": 21344,
-  "trilogy_matching_zh_keys_sum": 11861,
-  "trilogy_source_key_data_coverage_ratio": 0.5557065217391305,
+  "trilogy_matching_zh_keys_sum": 12715,
+  "trilogy_source_key_data_coverage_ratio": 0.5957177661169415,
   "trilogy_unique_preserve_keys_sum_separate": 210,
   "source_hash_validation": {
     "scenario1": "matches data/scenario1.json pinned SHA-256",

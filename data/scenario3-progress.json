@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "6536 reviewed translation keys; 67-bank internal prototype; expanded common text and scenes not gameplay verified",
+  "status": "7390 reviewed translation keys; 71-bank internal prototype; dossiers, additional banks and expanded scenes not runtime verified",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -10,7 +10,16 @@
     "unkeyable_words_over_255_records": 0,
     "one_bank": 5486,
     "multiple_but_not_all_75_banks": 2054,
-    "all_75_banks": 507
+    "all_75_banks": 507,
+    "remaining_unique_keys": 657,
+    "remaining_initial_classification": {
+      "protected_page1_only": 218,
+      "code_candidate": 215,
+      "internal_bank_identifier": 97,
+      "symbols_or_controls": 80,
+      "text_candidates_excluded_or_deferred": 47
+    },
+    "remaining_classification_note": "Mechanical candidates only, with manual exclusions in this batch; denominator unchanged. Remaining text candidates include 24 previously deferred records, code/test labels, partial words, placeholders and unresolved abbreviations/categories."
   },
   "english_text": {
     "unique_full_raw_including_control_differences": 8047,
@@ -33,16 +42,16 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 35,
-    "unique_translation_keys": 6536,
+    "files": 41,
+    "unique_translation_keys": 7390,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 6536,
+    "keys_matching_source_strings": 7390,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 125448,
+    "matched_source_positions_across_all_banks": 150999,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 81.223,
+    "raw_key_data_coverage_percent": 91.835,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
@@ -87,7 +96,14 @@
     "equipment_effects_new_keys": 299,
     "advanced_items_new_keys": 69,
     "enemy_names_new_keys": 175,
-    "special_moves_new_keys": 281
+    "special_moves_new_keys": 281,
+    "reviewed_plus10g_source_positions": 1347,
+    "remaining_ui_new_keys": 30,
+    "dossier_labels_new_keys": 99,
+    "route_labels_new_keys": 164,
+    "common_messages_new_keys": 193,
+    "dialogue_gaps_new_keys": 174,
+    "dossier_profiles_new_keys": 194
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -97,23 +113,26 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Equipment effects, advanced item names, enemies and special moves explicitly bound in existing BTLA3/LEMONC; rollout to other banks and runtime verification pending"
+    "scenario3": "Dossier descriptions, display labels, remaining branches and common messages integrated at explicit positions; full rollout, load paths and gameplay/menu verification pending"
   },
   "runtime": {
-    "status": "Two existing banks expanded; other sixty-five previous banks unchanged; sixty-four scene banks still await gameplay verification",
+    "status": "Eight previous banks changed and four banks added; fifty-nine previous banks unchanged. DREAM and HNSNOP historical samples remain applicable; BTL399 needs new runtime verification.",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
-    "first_battle_start_verified": true,
+    "first_battle_start_verified": false,
     "first_battle_complete_or_aftermath_verified": false,
-    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "selected_battle_common_message_verified": null,
     "new_scene_bank_runtime_verified_count": 0,
-    "integrated_scene_banks_awaiting_gameplay_verification": 64,
     "item_name_menus_and_cross_bank_cache_verified": false,
-    "expanded_common_text_menus_and_rendering_verified": false
+    "expanded_common_text_menus_and_rendering_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 69,
+    "historical_first_battle_start_verified": true,
+    "historical_selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "first_battle_bank_modified_since_historical_verification": true
   },
   "integration": {
-    "installed_banks": 67,
+    "installed_banks": 71,
     "installed_bank_names": [
       "X5ASBRK3.BIN",
       "X5ASCASL.BIN",
@@ -165,6 +184,7 @@
       "X5HOWLET.BIN",
       "X5HOW_J.BIN",
       "X5IWAOKA.BIN",
+      "X5JINMEI.BIN",
       "X5LEMIN2.BIN",
       "X5LEMO1C.BIN",
       "X5LEMO2C.BIN",
@@ -178,23 +198,38 @@
       "X5MAYA.BIN",
       "X5MAYAIN.BIN",
       "X5MAYA_J.BIN",
+      "X5NEOPRO.BIN",
       "X5NISI.BIN",
       "X5OHRAL.BIN",
       "X5OHRA_J.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 24431,
+    "translated_positions_in_installed_banks": 26626,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 26127,
+    "capacity_report_translated_positions": 27474,
     "formal_release": false,
-    "new_interaction_and_item_name_bank_names": [
-      "X5BTLA3.BIN",
-      "X5LEMONC.BIN"
+    "latest_translation_bank_names": [
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN",
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
     ],
-    "explicit_common_text_bank_names": [
-      "X5BTLA3.BIN",
-      "X5LEMONC.BIN"
+    "latest_new_bank_names": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
     ],
-    "new_common_text_rolled_out_to_other_banks": false
+    "all_common_text_rolled_out_across_banks": false
   }
 }

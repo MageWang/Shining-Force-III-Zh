@@ -659,6 +659,30 @@
       "approved_zh_tw": "憲兵指揮官",
       "status": "provisional",
       "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Stump",
+      "approved_zh_tw": "史坦普",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    },
+    {
+      "english": "Guardiana",
+      "approved_zh_tw": "格迪安娜",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    },
+    {
+      "english": "Half Centaur",
+      "approved_zh_tw": "半人馬混血",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    },
+    {
+      "english": "Destonia Refinery",
+      "approved_zh_tw": "德斯托尼亞精煉廠",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
     }
   ],
   "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"

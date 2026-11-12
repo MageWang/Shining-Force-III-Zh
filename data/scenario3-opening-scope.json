@@ -149,7 +149,7 @@
     ],
     "battle_message_continuation_frames": 400,
     "evidence": "data/scenario3-prototype-validation.json",
-    "scope": "Historical runtime evidence for unchanged first three banks; latest integrated image evidence is separate."
+    "scope": "Historical DREAM/HNSNOP/BTL399 samples only. Latest DREAM/HNSNOP bytes are unchanged; latest BTL399 is modified and needs runtime revalidation."
   },
   "latest_ten_bank_validation": {
     "target_sha256": "4bf6939e9d0b5ab6e05d6c1ad300261d08f2700967456608b140cf284c4329d6",
@@ -168,18 +168,30 @@
     "scope": "Historical sixteen-bank prototype; latest integrated image evidence is separate."
   },
   "latest_integrated_validation": {
-    "bank_count": 67,
-    "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "bank_count": 71,
+    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "fresh_boot_frames": 6000,
-    "unchanged_previous_bank_count": 65,
+    "unchanged_previous_bank_count": 59,
     "modified_previous_banks": [
-      "X5BTLA3.BIN",
-      "X5LEMONC.BIN"
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN"
     ],
-    "historical_three_runtime_banks_identical": true,
-    "new_scene_banks_added": 0,
+    "new_banks": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
+    ],
+    "historical_dream_and_flagship_banks_identical": true,
+    "historical_first_battle_bank_identical": false,
     "common_text_menus_verified": false,
-    "scene_banks_awaiting_gameplay_verification": 64,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 69,
     "evidence": "data/scenario3-prototype-validation.json"
   },
   "previous_twenty_seven_bank_validation": {
@@ -231,5 +243,21 @@
     "previous_fifty_eight_scene_banks_gameplay_verified": false,
     "evidence": "data/scenario3-prototype-validation.json",
     "scope": "Historical +10E 67-bank prototype; latest common-text expansion changes two banks."
+  },
+  "previous_plus10f_validation": {
+    "bank_count": 67,
+    "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "fresh_boot_frames": 6000,
+    "unchanged_previous_bank_count": 65,
+    "modified_previous_banks": [
+      "X5BTLA3.BIN",
+      "X5LEMONC.BIN"
+    ],
+    "historical_three_runtime_banks_identical": true,
+    "new_scene_banks_added": 0,
+    "common_text_menus_verified": false,
+    "scene_banks_awaiting_gameplay_verification": 64,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical +10F prototype; latest expanded branches and dossier evidence is separate."
   }
 }

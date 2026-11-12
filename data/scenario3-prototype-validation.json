@@ -1,9 +1,9 @@
 {
-  "schema_version": 11,
+  "schema_version": 12,
   "date": "2026-11-12",
-  "status": "67-bank internal prototype; +10 percentage-point translation-data target achieved; common-text menus and gameplay pending",
+  "status": "71-bank internal prototype; +10 percentage-point translation-data target achieved; new-bank load paths, dossiers, menus and gameplay pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-  "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+  "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
   "translation_json_canonical_sha256": {
     "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
     "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
@@ -15,9 +15,13 @@
     "translations/scenario3/bridge_routes.json": "545c1a4c67e1fab4cfecf965b005fa8705e742198baefc2b19f25b483cf6aed9",
     "translations/scenario3/castle_assault.json": "1ec6ab08513394df6d4744f3095e6b7e707003ffb0195cf3184b2ed2d523c8a3",
     "translations/scenario3/coastal_pursuit.json": "c2d650f83e80d92b2f382813aca6b164764b991fb111fbb8af50ff9def060cfa",
+    "translations/scenario3/common_messages.json": "82647c95cfc5d037d2f6cd07b5d08933ef3f63c8d1878b5663c65bbfb9015a3b",
     "translations/scenario3/destonia_church.json": "7929ee0837adb04812e7cd9bf9f296cf90f37f3e139bee36b89ca24be650d41c",
     "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
+    "translations/scenario3/dialogue_gaps.json": "664904bf01d3ea91c9ddc2d54e4aea0d5d857fa07558190c20a7654a435b734e",
     "translations/scenario3/dormant_towns.json": "1ce47d7965d9464277e6bcc798b0c89581808ee773b9c764e39b65f2234df576",
+    "translations/scenario3/dossier_labels.json": "91706bd1e17c19684bfc938316228ee6ef49669062ada98c7f3bdb4eaa9bf042",
+    "translations/scenario3/dossier_profiles.json": "250a2f8c25193cb780617ae68904d39f7bff4c508a38fada405c8cb888fb9e0a",
     "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
     "translations/scenario3/enemy_names.json": "d485fdb184384fd82aeeda9f3158546efa7568657ea28fba87a04c94c01ecb3f",
     "translations/scenario3/equipment_effects.json": "30cecb58c9b4069cd2a6844a08a8562657fc30fc24c00dfc27cd07c84883de5f",
@@ -30,19 +34,21 @@
     "translations/scenario3/maya_heritage.json": "d6df4fe760de57acf0365b192dc39519c754930ba69a0c356bb47b146c34eb81",
     "translations/scenario3/northern_route.json": "a6993908f1e68d80acf702fbe3edeae578d8e631cbf3034321d47e04414fe409",
     "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
+    "translations/scenario3/remaining_ui.json": "e07954a9a294e36a332ee284fd8a40b3e282a7eeeaf90c6a88b7c2580a7012b8",
     "translations/scenario3/remotest_after.json": "d69c10c875883de3ea62134ab6ec2a7584fc102fbc7701e9955bfdbd858da614",
     "translations/scenario3/remotest_inns.json": "98edfab0b037c4037d030455d12102f975c700d395aa2c927636d30a16d3fdf7",
     "translations/scenario3/remotest_pre.json": "2e25c3dc38b28b0a53ce2a8223461f32348aa0c95e26ba2af78d24d8ecce8a95",
     "translations/scenario3/republic_services.json": "5c14dadd1dc6e12b24d627adb527207cf4bd9ad5a18bc5613623cb870bf25d74",
     "translations/scenario3/reserve_battles.json": "d9281d5c5aaee49d20752f140c1b445eab3db3d2c5bc9cf3c13b7eae3ba1747b",
     "translations/scenario3/route_closures.json": "597177bf4514d51fa7561910c718661346562a763a89ee4d490e865557ba424c",
+    "translations/scenario3/route_labels.json": "aa9a7fd24b5b0e8066d27e86cf059161bf1caf6056768f232d3c3dd477f4bb52",
     "translations/scenario3/special_moves.json": "361f96d52f146e509cf48685da9230fe53ee187065abac2572c901c1678cb88a",
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "37830a7c4f255e99267155700297b0a473df7747371270df6de8cf8326acf7b0",
+    "data/scenario3-bindings.json": "a499a0ec9e063b56c16b7ba213035b69710f565cf0487ed08a4d447b4c781cce",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
-    "data/scenario3-terminology.json": "5e5ca47f826dbe9a04716b3b0b0d929b18a7fa9c8ba4279e725f4ecea952b842"
+    "data/scenario3-terminology.json": "24645ef06d30f97447f3c169abf6ba287e40c55b313b421aeb5f8c59bfbda886"
   },
   "image_created": true,
   "release_created": false,
@@ -202,9 +208,9 @@
     {
       "bank": "X5BTL304.BIN",
       "source_bytes": 41884,
-      "bytes": 60240,
-      "translated_positions": 343,
-      "cjk_glyphs": 668,
+      "bytes": 60296,
+      "translated_positions": 345,
+      "cjk_glyphs": 671,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -215,8 +221,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "10ae7d78c53c93dd7558be21e18ed9f9296ac17c36333528018ec59557a387a4"
+      "max_record": 94,
+      "sha256": "52a370278429e1cca2ff33065ff8580e369f00df18c0c4b04323ee23757c62c5"
     },
     {
       "bank": "X5BTL305.BIN",
@@ -297,9 +303,9 @@
     {
       "bank": "X5BTL314.BIN",
       "source_bytes": 37192,
-      "bytes": 51264,
-      "translated_positions": 257,
-      "cjk_glyphs": 446,
+      "bytes": 52676,
+      "translated_positions": 348,
+      "cjk_glyphs": 524,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -311,7 +317,7 @@
       "roundtrip_verified": true,
       "within_64k": true,
       "max_record": 93,
-      "sha256": "f976886bec2d5bf42563f747851aa04c97558fa85c8265da3cabb050126d6996"
+      "sha256": "d438b0f1708f88b0a5436c6f36654aaf643ed004c1daa14cdc4519b3959ec992"
     },
     {
       "bank": "X5BTL317.BIN",
@@ -411,9 +417,9 @@
     {
       "bank": "X5BTL399.BIN",
       "source_bytes": 38248,
-      "bytes": 52796,
-      "translated_positions": 342,
-      "cjk_glyphs": 461,
+      "bytes": 55280,
+      "translated_positions": 376,
+      "cjk_glyphs": 610,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -424,8 +430,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 140,
-      "sha256": "cfd9874a9dbc6bdebeed424dc5aa76f52cb011b6b5da57f34072e478d050d234"
+      "max_record": 93,
+      "sha256": "45129661797c37d75b37b2d6cb3fab5afd98105bbc898652840d2bf9afce8297"
     },
     {
       "bank": "X5BTL91.BIN",
@@ -506,9 +512,9 @@
     {
       "bank": "X5BTLAHL.BIN",
       "source_bytes": 45180,
-      "bytes": 65204,
-      "translated_positions": 421,
-      "cjk_glyphs": 754,
+      "bytes": 65252,
+      "translated_positions": 447,
+      "cjk_glyphs": 775,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -519,8 +525,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "bc5f5c53be787b08d1e841748b282a284b1eb77ec6751a4d3bab7ab1037f6c8e"
+      "max_record": 94,
+      "sha256": "616fe3116487bc8299da8c2e740bc67f447b2ea0e8f2b3a5a28366b691740611"
     },
     {
       "bank": "X5BUBBLE.BIN",
@@ -639,9 +645,9 @@
     {
       "bank": "X5DST_C.BIN",
       "source_bytes": 44604,
-      "bytes": 63316,
-      "translated_positions": 299,
-      "cjk_glyphs": 650,
+      "bytes": 64320,
+      "translated_positions": 340,
+      "cjk_glyphs": 747,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -652,8 +658,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 146,
-      "sha256": "2129a213c998019f40bf847a88c077961280b0ba780dabac5443411aa02a28b7"
+      "max_record": 93,
+      "sha256": "6d51856af135c569980d4fe70df95a443dc5a7d5d0c3d48d83ac9b336d130903"
     },
     {
       "bank": "X5DST_I.BIN",
@@ -715,9 +721,9 @@
     {
       "bank": "X5FED89.BIN",
       "source_bytes": 37400,
-      "bytes": 54200,
-      "translated_positions": 266,
-      "cjk_glyphs": 574,
+      "bytes": 54744,
+      "translated_positions": 276,
+      "cjk_glyphs": 597,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -729,7 +735,7 @@
       "roundtrip_verified": true,
       "within_64k": true,
       "max_record": 93,
-      "sha256": "3b0e4bd8b1812535ff21a6393d435d76859032dfe0ea01d20cb8e0b17295b722"
+      "sha256": "8bba8c60739d2995dc4a6e95f2065c111e3653ab80c1d99e3d101c0da8609b9b"
     },
     {
       "bank": "X5FEDEND.BIN",
@@ -791,9 +797,9 @@
     {
       "bank": "X5FUTTO.BIN",
       "source_bytes": 45804,
-      "bytes": 64688,
-      "translated_positions": 286,
-      "cjk_glyphs": 614,
+      "bytes": 65176,
+      "translated_positions": 298,
+      "cjk_glyphs": 655,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -804,8 +810,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 131,
-      "sha256": "01f092cd600da9b2ae5f9d0ce385c2e0abb7bbac81ab6e35ae484b73cf285b52"
+      "max_record": 106,
+      "sha256": "e4ac1a41bab6528988f6fe2cfbf3a9f5c24953fe31ca4560973dd65926661497"
     },
     {
       "bank": "X5FUT_CJ.BIN",
@@ -981,9 +987,9 @@
     {
       "bank": "X5IWAOKA.BIN",
       "source_bytes": 36216,
-      "bytes": 50016,
-      "translated_positions": 233,
-      "cjk_glyphs": 426,
+      "bytes": 54424,
+      "translated_positions": 522,
+      "cjk_glyphs": 661,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -994,8 +1000,27 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "32057d4a13304d01bad694cdc1a708d8d1f1e199ed1ed181eb7d76dd62e7ed66"
+      "max_record": 92,
+      "sha256": "67d7eeb40f084556b1d0bbb9ead59458e0c6cf65507948af16211ee5be17e7c5"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "source_bytes": 38000,
+      "bytes": 58236,
+      "translated_positions": 998,
+      "cjk_glyphs": 1079,
+      "new_glyph_start": 256,
+      "high_glyph_stride": 24,
+      "high_glyph_width": 14,
+      "high_glyph_base": 2103024,
+      "shared_ui_glyphs": 283,
+      "original_font_preserved": true,
+      "unselected_records_preserved": true,
+      "name_page_preserved": true,
+      "roundtrip_verified": true,
+      "within_64k": true,
+      "max_record": 132,
+      "sha256": "d600f369c0b647069eaf8202ac83d5d89141072fb1485611225788d7be004b9a"
     },
     {
       "bank": "X5LEMIN2.BIN",
@@ -1245,6 +1270,25 @@
       "sha256": "633b234a2de53540c29a264088513bc529b52ff4ebd900129da83515216bc98b"
     },
     {
+      "bank": "X5NEOPRO.BIN",
+      "source_bytes": 34952,
+      "bytes": 45128,
+      "translated_positions": 217,
+      "cjk_glyphs": 304,
+      "new_glyph_start": 256,
+      "high_glyph_stride": 24,
+      "high_glyph_width": 14,
+      "high_glyph_base": 2103024,
+      "shared_ui_glyphs": 283,
+      "original_font_preserved": true,
+      "unselected_records_preserved": true,
+      "name_page_preserved": true,
+      "roundtrip_verified": true,
+      "within_64k": true,
+      "max_record": 90,
+      "sha256": "61d15ad975f7d9a32f51eb891a62952e6b10e7a69794e1983c635783123c5ff5"
+    },
+    {
       "bank": "X5NISI.BIN",
       "source_bytes": 44332,
       "bytes": 61576,
@@ -1302,6 +1346,44 @@
       "sha256": "20e7e7999d44525a45d8592ff535ec01ecaa0c137ff64f1a25398a31fc538588"
     },
     {
+      "bank": "X5OP201.BIN",
+      "source_bytes": 37348,
+      "bytes": 53900,
+      "translated_positions": 256,
+      "cjk_glyphs": 554,
+      "new_glyph_start": 256,
+      "high_glyph_stride": 24,
+      "high_glyph_width": 14,
+      "high_glyph_base": 2103024,
+      "shared_ui_glyphs": 283,
+      "original_font_preserved": true,
+      "unselected_records_preserved": true,
+      "name_page_preserved": true,
+      "roundtrip_verified": true,
+      "within_64k": true,
+      "max_record": 92,
+      "sha256": "b27570b38247e4e36038bddca7056014ecac4cec7b42943cca8f1b938d443e15"
+    },
+    {
+      "bank": "X5SAMPLE.BIN",
+      "source_bytes": 45484,
+      "bytes": 57824,
+      "translated_positions": 219,
+      "cjk_glyphs": 324,
+      "new_glyph_start": 256,
+      "high_glyph_stride": 24,
+      "high_glyph_width": 14,
+      "high_glyph_base": 2103024,
+      "shared_ui_glyphs": 283,
+      "original_font_preserved": true,
+      "unselected_records_preserved": true,
+      "name_page_preserved": true,
+      "roundtrip_verified": true,
+      "within_64k": true,
+      "max_record": 110,
+      "sha256": "385bbc913e2c70f9563c777f0e9f1bca3b101d727555dffd8c36630579dc5f58"
+    },
+    {
       "bank": "X5Z_AS.BIN",
       "source_bytes": 45180,
       "bytes": 65440,
@@ -1323,7 +1405,7 @@
   ],
   "integrity": {
     "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-    "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "file_count": 1184,
     "changed_files": [
       "X5ASBRK3.BIN",
@@ -1376,6 +1458,7 @@
       "X5HOWLET.BIN",
       "X5HOW_J.BIN",
       "X5IWAOKA.BIN",
+      "X5JINMEI.BIN",
       "X5LEMIN2.BIN",
       "X5LEMO1C.BIN",
       "X5LEMO2C.BIN",
@@ -1389,25 +1472,41 @@
       "X5MAYA.BIN",
       "X5MAYAIN.BIN",
       "X5MAYA_J.BIN",
+      "X5NEOPRO.BIN",
       "X5NISI.BIN",
       "X5OHRAL.BIN",
       "X5OHRA_J.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "unchanged_files": 1117,
-    "changed_sector_count": 1981,
+    "unchanged_files": 1113,
+    "changed_sector_count": 2093,
     "all_changed_sectors_edc_ecc_verified": true,
     "only_expected_sector_ranges_changed": true,
     "name_pages_and_original_fonts_preserved": true,
     "boot_sectors_preserved": true,
     "source_unchanged": true,
     "audio_unchanged": true,
-    "unchanged_previous_bank_count": 65,
+    "unchanged_previous_bank_count": 59,
     "modified_previous_banks": [
-      "X5BTLA3.BIN",
-      "X5LEMONC.BIN"
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN"
     ],
-    "historical_three_runtime_banks_identical": true
+    "historical_dream_and_flagship_banks_identical": true,
+    "historical_first_battle_bank_identical": false,
+    "new_banks": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
+    ]
   },
   "runtime": {
     "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
@@ -1421,33 +1520,54 @@
     ],
     "visually_checked_samples": [
       {
-        "private_directory": "build/scenario3-native-plus10f/boot-check",
+        "private_directory": "build/scenario3-native-plus10g/boot-check",
         "frame": 5999,
         "capture_sha256": "2d646862a9ec8ea0fca4ce926851d05f70e0809fd63de9ed6b98ce9df660798d",
-        "observation": "Opening Chinese dialogue remains readable; this does not verify new common-text menus or effects"
+        "observation": "Opening Chinese dialogue remains readable; this does not verify new dossiers, additional load paths, expanded common text or the modified first-battle bank"
       }
     ],
     "full_scenario_verified": false,
     "all_branches_and_dynamic_fields_verified": false,
     "normal_save_and_trilogy_inheritance_verified": false,
     "existing_user_saves_used_or_modified": false,
-    "new_scene_banks_gameplay_verified": false,
-    "new_scene_bank_names": [],
     "item_name_menus_and_cross_bank_cache_verified": false,
-    "previous_sixty_four_scene_banks_gameplay_verified": false,
-    "expanded_common_text_bank_names": [
-      "X5BTLA3.BIN",
-      "X5LEMONC.BIN"
+    "expanded_common_text_menus_and_rendering_verified": false,
+    "new_bank_names": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
     ],
-    "expanded_common_text_menus_and_rendering_verified": false
+    "new_banks_runtime_verified": false,
+    "affected_bank_names": [
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN",
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
+    ],
+    "affected_banks_gameplay_or_menu_verified": false,
+    "first_battle_bank_requires_reverification": true,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 69
   },
   "previous_three_bank_evidence": {
     "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
-    "all_three_bank_bytes_unchanged": true,
+    "all_three_bank_bytes_unchanged": false,
     "fresh_boot_frames": 56400,
     "same_image_message_continuation_frames": 400,
     "selected_message": "X5BTL399.BIN:09:50",
-    "first_battle_victory_or_aftermath_verified": false
+    "first_battle_victory_or_aftermath_verified": false,
+    "historical_all_three_bank_bytes_unchanged": true,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "tests": {
     "suite": "python -m unittest discover -s tests -q",
@@ -1458,42 +1578,63 @@
   "end_or_graphics_modified": false,
   "name_page_modified": false,
   "limits": [
-    "Sixty-four integrated scene banks remain without gameplay verification. New common-text menus, enemy-name rendering and special moves are not runtime verified.",
-    "Only existing BTLA3 and LEMONC changed relative to the previous prototype. Other sixty-five banks, including the three historical runtime sample banks, are byte-identical.",
-    "Common-text translations are explicitly bound only to selected records in BTLA3/LEMONC; identical source keys elsewhere do not imply rollout.",
-    "24 previously deferred records remain excluded from active translations and progress. No new deferred records.",
-    "Player-editable page one, IDs, engine, graphics, End, user saves and emulator settings are unchanged.",
+    "The four newly compiled source banks have no verified gameplay load paths or menu access. Their data coverage does not establish they are used during a normal playthrough.",
+    "Eight existing banks changed relative to +10F. Other fifty-nine previous banks are byte-identical. DREAM and HNSNOP historical sample evidence remains limited to those samples; BTL399 historical runtime evidence must be rechecked for this build.",
+    "Sixty-nine integrated banks lack current gameplay or menu verification; existing historical samples do not establish full-bank completion.",
+    "New translations and 493 additional dossier bindings are explicit. Matching source keys elsewhere do not imply rollout.",
+    "24 previously deferred records remain excluded from active translations and progress. No new deferred records. Code/test labels, placeholders and unresolved Size/Reserve/SU remain unmodified.",
+    "Player-editable page one, record IDs, engine, graphics, End, user saves and emulator settings are unchanged. Dossier display names and metadata are translated only outside page one.",
     "Images, original script, drafts, screenshots and saves remain private and ignored."
   ],
   "previous_sixteen_bank_evidence": {
     "target_sha256": "a6267572e704923836ae5d3a98720725b5b99832ec15b4abeaebda78da7e05f9",
-    "all_sixteen_bank_bytes_unchanged": true,
+    "all_sixteen_bank_bytes_unchanged": false,
     "fresh_boot_frames": 6000,
-    "new_six_scene_banks_gameplay_verified": false
+    "new_six_scene_banks_gameplay_verified": false,
+    "historical_all_sixteen_bank_bytes_unchanged": true,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_twenty_seven_bank_evidence": {
     "target_sha256": "8a60877b7c246a01d36efe4d12d90a2c5b3fa27e1a25a5298f70c49a665927a7",
-    "all_twenty_seven_bank_bytes_unchanged": true,
+    "all_twenty_seven_bank_bytes_unchanged": false,
     "fresh_boot_frames": 6000,
-    "new_eleven_scene_banks_gameplay_verified": false
+    "new_eleven_scene_banks_gameplay_verified": false,
+    "historical_all_twenty_seven_bank_bytes_unchanged": true,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_thirty_nine_bank_evidence": {
     "target_sha256": "4337d6e2f4ba0b0cc02381e2a537d926df7cf20a5edcde52195e2df8f4269b69",
-    "all_thirty_nine_bank_bytes_unchanged": true,
+    "all_thirty_nine_bank_bytes_unchanged": false,
     "fresh_boot_frames": 6000,
-    "new_twelve_scene_banks_gameplay_verified": false
+    "new_twelve_scene_banks_gameplay_verified": false,
+    "historical_all_thirty_nine_bank_bytes_unchanged": true,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_fifty_bank_evidence": {
     "target_sha256": "f1a94ea9ec4c6b7760141e204320e0782ecb5083c71c68359c0036d519914a5d",
-    "all_fifty_bank_bytes_unchanged": true,
+    "all_fifty_bank_bytes_unchanged": false,
     "fresh_boot_frames": 6000,
-    "new_eleven_scene_banks_gameplay_verified": false
+    "new_eleven_scene_banks_gameplay_verified": false,
+    "historical_all_fifty_bank_bytes_unchanged": true,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_sixty_one_bank_evidence": {
     "target_sha256": "630cc2d3579c1e6cfe6a39ea4aa6fdad3a7f24b3cc49cb87f9da8c0df263088c",
-    "all_sixty_one_bank_bytes_unchanged": true,
+    "all_sixty_one_bank_bytes_unchanged": false,
     "fresh_boot_frames": 6000,
-    "new_eleven_scene_banks_gameplay_verified": false
+    "new_eleven_scene_banks_gameplay_verified": false,
+    "historical_all_sixty_one_bank_bytes_unchanged": true,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_sixty_seven_bank_evidence": {
     "target_sha256": "cd55f1f120a863ec56ddb00a10df0189c9365bef93791c59747835e937403960",
@@ -1504,10 +1645,55 @@
     ],
     "historical_three_runtime_banks_identical": true,
     "fresh_boot_frames": 6000,
-    "all_scene_banks_gameplay_verified": false
+    "all_scene_banks_gameplay_verified": false,
+    "compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "scope": "Historical +10E to +10F comparison only: target_sha256 is +10E and compared_image_sha256 is +10F. The unchanged count and historical three-bank flag do not describe the current +10G image.",
+    "current_image_comparison": {
+      "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+      "unchanged_bank_count": 57,
+      "modified_banks": [
+        "X5BTL304.BIN",
+        "X5BTL314.BIN",
+        "X5BTL399.BIN",
+        "X5BTLA3.BIN",
+        "X5BTLAHL.BIN",
+        "X5DST_C.BIN",
+        "X5FED89.BIN",
+        "X5FUTTO.BIN",
+        "X5IWAOKA.BIN",
+        "X5LEMONC.BIN"
+      ],
+      "historical_three_runtime_banks_identical": false
+    }
+  },
+  "previous_plus10f_evidence": {
+    "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "unchanged_bank_count": 59,
+    "modified_banks": [
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN"
+    ],
+    "new_banks": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
+    ],
+    "historical_dream_and_flagship_banks_identical": true,
+    "historical_first_battle_bank_identical": false,
+    "fresh_boot_frames": 6000,
+    "all_banks_runtime_verified": false,
+    "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "scope": "Comparison from the historical +10F target_sha256 to the current +10G compared_image_sha256. fresh_boot_frames belongs to the historical reference; current boot evidence is in runtime."
   },
   "clean_public_export": {
-    "indexed_public_files": 171,
+    "indexed_public_files": 179,
     "all_banks_rebuilt_identically": true,
     "bank_sha256": {
       "X5ASBRK3.BIN": "4d960c48bb522071f9c6889647a97387381d077455e54a8ccec07efa2b08779a",
@@ -1518,38 +1704,38 @@
       "X5BEERIN.BIN": "06fc732c085eda3b017cbb370674d334a6c57c5faa104887773921ae86073e0c",
       "X5BEER_C.BIN": "0ab61dbe496e5df5adb3a7535515fad11c4cca4c556133434e2a832196335345",
       "X5BEER_J.BIN": "822a0cf7fc265c9d34e9e746bc2437a21e98fb5f4a39aade09658dc3f2c4bc2b",
-      "X5BTL304.BIN": "10ae7d78c53c93dd7558be21e18ed9f9296ac17c36333528018ec59557a387a4",
+      "X5BTL304.BIN": "52a370278429e1cca2ff33065ff8580e369f00df18c0c4b04323ee23757c62c5",
       "X5BTL305.BIN": "bf49dd9dbffb6bc90c16a63f0332815d45b49933257056c7333b7efbb56ca204",
       "X5BTL309.BIN": "caacd9409f34136d77b2057746757db5d033688666b96ce71aa2da46e9486c1b",
       "X5BTL311.BIN": "1c1e6620ceab903a3580926623b9ace758f0624553057a3508245c5469550308",
       "X5BTL313.BIN": "38536c48b5fa096c2a6e02f85f8d8230927261f1ed5d8d69ad06167f93333969",
-      "X5BTL314.BIN": "f976886bec2d5bf42563f747851aa04c97558fa85c8265da3cabb050126d6996",
+      "X5BTL314.BIN": "d438b0f1708f88b0a5436c6f36654aaf643ed004c1daa14cdc4519b3959ec992",
       "X5BTL317.BIN": "0d967db34ef4b9558dc2f41ceeb733252112169b384fce12cef2d621bbe16eb0",
       "X5BTL318.BIN": "248a396e6532156a5a4cf4a8256e0e2158165e31780aec75dd8c3734edab8676",
       "X5BTL320.BIN": "c82830c923dab475920e2bf0785b978944c96502825de2f186e0ad25764c5016",
       "X5BTL324.BIN": "d5102894509be08a19b7d80ddf12d9d5972eae4e599f3c2069138beadac19caa",
       "X5BTL325.BIN": "3b64724f3fe9671dcd6570f80ade0076aa47c6c923bb49d2755dbfbaa05f4d60",
-      "X5BTL399.BIN": "cfd9874a9dbc6bdebeed424dc5aa76f52cb011b6b5da57f34072e478d050d234",
+      "X5BTL399.BIN": "45129661797c37d75b37b2d6cb3fab5afd98105bbc898652840d2bf9afce8297",
       "X5BTL91.BIN": "45f75f8d23240cce7ecf74915980812029b2193ff06234932483cc064221c584",
       "X5BTL92.BIN": "946ace6b5603bbf15a8ec58e023de5f99e9011357dddf4ff38664d1e34adf6d7",
       "X5BTLA3.BIN": "c6a0f39acfc355177b115bd6b9895686244f111e965e76c39f83a74e5b527131",
       "X5BTLA5.BIN": "6da43d9bdc58d71536ee8ecccf222c8b174943b788274c1621e947e88eb4c6dc",
-      "X5BTLAHL.BIN": "bc5f5c53be787b08d1e841748b282a284b1eb77ec6751a4d3bab7ab1037f6c8e",
+      "X5BTLAHL.BIN": "616fe3116487bc8299da8c2e740bc67f447b2ea0e8f2b3a5a28366b691740611",
       "X5BUBBLE.BIN": "16f9528479f7d0eb912175aca1cd5de09dc7714ca2fab5d2977c2456d1d70a2b",
       "X5DLMAIN.BIN": "4b5386ce0810720186c5d77f4bd930f15f4999d7c04ab22ddf72308c60cc2e0a",
       "X5DLMANT.BIN": "6e7ac360243ccb9e104dce03d98be8fe117f3f7f6ad6f2ebc48a3a564c58a2c0",
       "X5DLMA_C.BIN": "baed7c7c3113fddd1b8c320692e88bf06b5e93b1c835c6472c95330cfbd7df1f",
       "X5DLMA_J.BIN": "8744a55262af158392664ace34b63dd71f1632ae3a7b15b27ade5cbd76ae09f8",
       "X5DREAM.BIN": "426678f7a1333ad47d5b1e7bcb47469771b62c8392d7f8f07522199fab18f73d",
-      "X5DST_C.BIN": "2129a213c998019f40bf847a88c077961280b0ba780dabac5443411aa02a28b7",
+      "X5DST_C.BIN": "6d51856af135c569980d4fe70df95a443dc5a7d5d0c3d48d83ac9b336d130903",
       "X5DST_I.BIN": "c7b84b1fbe85380846bd70f7e98e19e16fe978c83dcde60044e48a161203c174",
       "X5DST_J.BIN": "078f4255d8e7b01e813207a72215f37ec9d893cda0f9854d3676850cd741d9ff",
       "X5DST_T.BIN": "8381403c20361d566f78f95e060eb07dcebae3cd6a194708157e2a1cf4b40975",
-      "X5FED89.BIN": "3b0e4bd8b1812535ff21a6393d435d76859032dfe0ea01d20cb8e0b17295b722",
+      "X5FED89.BIN": "8bba8c60739d2995dc4a6e95f2065c111e3653ab80c1d99e3d101c0da8609b9b",
       "X5FEDEND.BIN": "87ab50bd4de52dfc43243f3d8b5b4973062bbab464d0bbb1df4e45a8be92e4c6",
       "X5FNKA01.BIN": "d3eddbb5944763a77b26180d1357c3aec4d694beaeb0e9a2e71a9b98704eed94",
       "X5FNKA6.BIN": "f3cfdf591e949b50e93bc33cd9b412711592ede54caa88cdfed67923dcef4bdc",
-      "X5FUTTO.BIN": "01f092cd600da9b2ae5f9d0ce385c2e0abb7bbac81ab6e35ae484b73cf285b52",
+      "X5FUTTO.BIN": "e4ac1a41bab6528988f6fe2cfbf3a9f5c24953fe31ca4560973dd65926661497",
       "X5FUT_CJ.BIN": "56e10abd2f10c32d2bdef2bbaa553d2ffee9a0cf00199911270e42b661e983f7",
       "X5GL_C.BIN": "418cb12be076f742e02942f2a7cfd93dc96da12524059934e89cffcba24aef8d",
       "X5GL_J.BIN": "e393074bd83040a349c94ce35b2c2dc5608f69afe28560b737a18816c5e3d4f6",
@@ -1559,7 +1745,8 @@
       "X5HNSNOP.BIN": "c5fabc37bf57e9a2c0fd0a5ae670291ab6cac7b64e52d9c126a9518733b44752",
       "X5HOWLET.BIN": "5c1938b75e36019762413aa81c6ed312d63470dee08cf5271eaf2793ebcbdf92",
       "X5HOW_J.BIN": "ce6e8ca281d35d939bd9153e98952a6d04f5798a0f0108043cfd166605ac31b8",
-      "X5IWAOKA.BIN": "32057d4a13304d01bad694cdc1a708d8d1f1e199ed1ed181eb7d76dd62e7ed66",
+      "X5IWAOKA.BIN": "67d7eeb40f084556b1d0bbb9ead59458e0c6cf65507948af16211ee5be17e7c5",
+      "X5JINMEI.BIN": "d600f369c0b647069eaf8202ac83d5d89141072fb1485611225788d7be004b9a",
       "X5LEMIN2.BIN": "bd7f6188a454e088140f0e463996fac4a3dd269f735325bc791d4deb9a2f2240",
       "X5LEMO1C.BIN": "6d9245e1ac06058694b7d4c5197069ff3bc9e7506cb06f65210e5d83da54da0f",
       "X5LEMO2C.BIN": "cbc974d0479cbe552806eb2c0ec85f6e663db5d83fecd769d848038fe5e128ae",
@@ -1573,9 +1760,12 @@
       "X5MAYA.BIN": "0709d80d1dd8d8672e093ff3d50694ce0c80f8082097c8c19eecc70fabf68df3",
       "X5MAYAIN.BIN": "44080714210f7aafe3a7f6a8eb555bfc2017a2409c229ddb918fe05233f1ce9e",
       "X5MAYA_J.BIN": "633b234a2de53540c29a264088513bc529b52ff4ebd900129da83515216bc98b",
+      "X5NEOPRO.BIN": "61d15ad975f7d9a32f51eb891a62952e6b10e7a69794e1983c635783123c5ff5",
       "X5NISI.BIN": "2f93f4ec4a69c3e30e48d91c9fcae9d94d6ff5df8685c0baf7488db6e138d859",
       "X5OHRAL.BIN": "28c6c21806532da54437326eff04785035c0f5e2165ee6c0c0d1a02cced3f378",
       "X5OHRA_J.BIN": "20e7e7999d44525a45d8592ff535ec01ecaa0c137ff64f1a25398a31fc538588",
+      "X5OP201.BIN": "b27570b38247e4e36038bddca7056014ecac4cec7b42943cca8f1b938d443e15",
+      "X5SAMPLE.BIN": "385bbc913e2c70f9563c777f0e9f1bca3b101d727555dffd8c36630579dc5f58",
       "X5Z_AS.BIN": "9d7e50b9ef7043a9da72c22225bf0e360d5da1659d0aeb0db044a55cd9a24e1a"
     },
     "source_context_or_research_tools_required_to_compile": false,

@@ -1,6 +1,6 @@
 # Scenario 3 inventory
 
-Scenario 3 is the next project target after the Scenario 1 release. This document records the initial source inventory. Subsequent work has produced 6,536 translation keys and an internal 67-bank Chinese prototype. Runtime tracing confirms DREAM → HNSNOP → BTL399; display coverage is recorded separately in the progress evidence. There is no formal Scenario 3 release. See the [current assessment](SCENARIO3-ASSESSMENT.md).
+Scenario 3 is the next project target after the Scenario 1 release. This document records the initial source inventory. Subsequent work has produced 7,390 translation keys and an internal 71-bank Chinese prototype. Runtime tracing confirms DREAM → HNSNOP → BTL399; display coverage is recorded separately in the progress evidence. There is no formal Scenario 3 release. See the [current assessment](SCENARIO3-ASSESSMENT.md).
 
 ## Verified source and parsing
 
