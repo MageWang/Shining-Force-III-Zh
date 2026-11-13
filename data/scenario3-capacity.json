@@ -45,7 +45,7 @@
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "59c45fe1d71b4576a6e76df177c8edff0da431a3ba1763103e8b8f58c7fa7bb3",
+    "data/scenario3-bindings.json": "421c3dd8b81dac92e341b40c7079a9ff7b6ca1a774f1c1c377b4726551b381e2",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
     "data/scenario3-terminology.json": "24645ef06d30f97447f3c169abf6ba287e40c55b313b421aeb5f8c59bfbda886"
   },
@@ -96,7 +96,7 @@
   "mode": "report-only; no all-bank image created",
   "bank_count": 75,
   "all_checks_passed": true,
-  "translated_positions_if_all_banks_compiled": 29803,
+  "translated_positions_if_all_banks_compiled": 35979,
   "limit_bytes": 65536,
   "largest_bank": "X5ASBRK3.BIN",
   "largest_bytes": 65476,
@@ -403,9 +403,9 @@
     },
     {
       "bank": "X5DST_C.BIN",
-      "bytes": 64320,
-      "translated_positions": 340,
-      "cjk_glyphs": 747,
+      "bytes": 64956,
+      "translated_positions": 969,
+      "cjk_glyphs": 997,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -421,18 +421,18 @@
     },
     {
       "bank": "X5DST_J.BIN",
-      "bytes": 60176,
-      "translated_positions": 315,
-      "cjk_glyphs": 691,
+      "bytes": 65308,
+      "translated_positions": 1473,
+      "cjk_glyphs": 1188,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5DST_T.BIN",
-      "bytes": 55796,
-      "translated_positions": 265,
-      "cjk_glyphs": 594,
+      "bytes": 63632,
+      "translated_positions": 1728,
+      "cjk_glyphs": 1244,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -520,18 +520,18 @@
     },
     {
       "bank": "X5HARBOR.BIN",
-      "bytes": 50700,
-      "translated_positions": 232,
-      "cjk_glyphs": 449,
+      "bytes": 60488,
+      "translated_positions": 1695,
+      "cjk_glyphs": 1178,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
     },
     {
       "bank": "X5HNEND2.BIN",
-      "bytes": 50112,
-      "translated_positions": 231,
-      "cjk_glyphs": 429,
+      "bytes": 60320,
+      "translated_positions": 1694,
+      "cjk_glyphs": 1170,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true

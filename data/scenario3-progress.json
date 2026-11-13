@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "7414 reviewed translation keys; 71-bank internal prototype; deferred dialogue recovered and early common text expanded; current first-battle samples verified, full rollout and gameplay pending",
+  "status": "7414 reviewed translation keys; 71-bank internal I prototype; 6176 common-text positions added in five banks; first-battle item-name/effect sample verified, broader rollout and gameplay pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -106,7 +106,8 @@
     "dossier_profiles_new_keys": 194,
     "resolved_prior_deferred_keys": 24,
     "destonia_interiors_extra_new_keys": 24,
-    "reviewed_rollout_h_source_positions": 2329
+    "reviewed_rollout_h_source_positions": 2329,
+    "reviewed_rollout_i_source_positions": 6176
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -116,10 +117,10 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Deferred dialogue recovered; flagship and first-battle explicit common-text rollout expanded; cold boot and selected command/no-target samples verified; other load paths, menus, full rollout and gameplay pending"
+    "scenario3": "Existing common-text rollout expanded into five more banks; cold boot, first-battle item name/effect and no-target samples verified; changed-bank load paths, complete rollout, menus, gameplay and inheritance pending"
   },
   "runtime": {
-    "status": "Current H image cold-booted through DREAM, HNSNOP and BTL399. Selected dialogue, battle start, standby command and no-target message checked. Other banks and complete item/menu rendering remain pending.",
+    "status": "Current I image cold-booted through DREAM, HNSNOP and BTL399; selected dialogue, battle start, standby, Healing Drop name/effect and no-target samples checked. Five changed banks and complete menu/gameplay coverage remain pending.",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
@@ -138,7 +139,13 @@
       "X5HNSNOP.BIN",
       "X5BTL399.BIN"
     ],
-    "verification_count_scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified."
+    "verification_count_scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified.",
+    "item_name_or_description_sample_verified": true,
+    "item_name_or_description_sample": {
+      "name": "治癒露滴",
+      "description": "恢復約30血",
+      "bank": "X5BTL399.BIN"
+    }
   },
   "integration": {
     "installed_banks": 71,
@@ -215,17 +222,19 @@
       "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 28955,
+    "translated_positions_in_installed_banks": 35131,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 29803,
+    "capacity_report_translated_positions": 35979,
     "formal_release": false,
     "latest_translation_bank_names": [
-      "X5BTL399.BIN",
-      "X5DST_I.BIN",
-      "X5HNSNOP.BIN"
+      "X5DST_C.BIN",
+      "X5DST_J.BIN",
+      "X5DST_T.BIN",
+      "X5HARBOR.BIN",
+      "X5HNEND2.BIN"
     ],
     "latest_new_bank_names": [],
     "all_common_text_rolled_out_across_banks": false,
-    "latest_existing_translation_rollout_positions": 2305
+    "latest_existing_translation_rollout_positions": 6176
   }
 }

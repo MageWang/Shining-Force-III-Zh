@@ -149,7 +149,7 @@
     ],
     "battle_message_continuation_frames": 400,
     "evidence": "data/scenario3-prototype-validation.json",
-    "scope": "Historical three-bank image samples only. H preserves DREAM but changes HNSNOP and BTL399; fresh H samples are recorded in latest_integrated_validation and prototype-validation runtime."
+    "scope": "Historical three-bank samples only; H revalidated changed HNSNOP/BTL399, and I keeps all three H banks identical. Current I samples are in latest_integrated_validation."
   },
   "latest_ten_bank_validation": {
     "target_sha256": "4bf6939e9d0b5ab6e05d6c1ad300261d08f2700967456608b140cf284c4329d6",
@@ -169,7 +169,7 @@
   },
   "latest_integrated_validation": {
     "bank_count": 71,
-    "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
+    "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
     "fresh_boot_frames": 23700,
     "fresh_boot_state_in_used": false,
     "fresh_boot_trace": [
@@ -186,18 +186,21 @@
         "file": "X5BTL399.BIN"
       }
     ],
-    "unchanged_previous_bank_count": 68,
+    "unchanged_previous_bank_count": 66,
     "modified_previous_banks": [
-      "X5BTL399.BIN",
-      "X5DST_I.BIN",
-      "X5HNSNOP.BIN"
+      "X5DST_C.BIN",
+      "X5DST_J.BIN",
+      "X5DST_T.BIN",
+      "X5HARBOR.BIN",
+      "X5HNEND2.BIN"
     ],
     "new_banks": [],
     "first_battle_start_verified": true,
     "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "selected_item_name_and_description_verified": true,
     "common_text_menus_verified": false,
     "integrated_banks_without_current_gameplay_or_menu_verification": 68,
-    "scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified.",
+    "scope": "Current I opening/flagship/first-battle and single item samples only; not all-bank or complete-menu verification.",
     "evidence": "data/scenario3-prototype-validation.json"
   },
   "previous_twenty_seven_bank_validation": {
@@ -292,6 +295,39 @@
     "common_text_menus_verified": false,
     "integrated_banks_without_current_gameplay_or_menu_verification": 69,
     "evidence": "data/scenario3-prototype-validation.json",
-    "scope": "Historical +10G image; current H evidence is separate."
+    "scope": "Historical +10G image; H and I evidence are recorded separately."
+  },
+  "previous_rollout_h_validation": {
+    "bank_count": 71,
+    "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 68,
+    "modified_previous_banks": [
+      "X5BTL399.BIN",
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
+    ],
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "Historical H image and its own fresh samples; current I evidence is separate.",
+    "evidence": "data/scenario3-prototype-validation.json"
   }
 }

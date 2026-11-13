@@ -4,7 +4,7 @@
 
 ## 重現方式
 
-編譯目前71庫內部原型（42組譯文，恢復24筆延期及新增2,305個既有譯文位置）：
+編譯目前71庫內部原型（42組譯文，五庫新增6,176個既有譯文位置）：
 
 ```powershell
 python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-next --translation advanced_items --translation ark_trials --translation aspia_city --translation aspia_council --translation battle_common --translation battle_route --translation border_snow_villages --translation bridge_routes --translation castle_assault --translation coastal_pursuit --translation common_messages --translation destonia_church --translation destonia_interiors --translation destonia_interiors_extra --translation dialogue_gaps --translation dormant_towns --translation dossier_labels --translation dossier_profiles --translation dream_extra --translation enemy_names --translation equipment_effects --translation field_interactions --translation flagship --translation fleet_route --translation fortress_villages --translation guarder_fleet --translation item_names --translation maya_heritage --translation northern_route --translation opening --translation remaining_ui --translation remotest_after --translation remotest_inns --translation remotest_pre --translation republic_services --translation reserve_battles --translation route_closures --translation route_labels --translation special_moves --translation temple_battles --translation ui --translation volcano_ending --bank X5ASBRK3.BIN --bank X5ASCASL.BIN --bank X5ASPI_H.BIN --bank X5BARRIE.BIN --bank X5BEER.BIN --bank X5BEERIN.BIN --bank X5BEER_C.BIN --bank X5BEER_J.BIN --bank X5BTL304.BIN --bank X5BTL305.BIN --bank X5BTL309.BIN --bank X5BTL311.BIN --bank X5BTL313.BIN --bank X5BTL314.BIN --bank X5BTL317.BIN --bank X5BTL318.BIN --bank X5BTL320.BIN --bank X5BTL324.BIN --bank X5BTL325.BIN --bank X5BTL399.BIN --bank X5BTL91.BIN --bank X5BTL92.BIN --bank X5BTLA3.BIN --bank X5BTLA5.BIN --bank X5BTLAHL.BIN --bank X5BUBBLE.BIN --bank X5DLMAIN.BIN --bank X5DLMANT.BIN --bank X5DLMA_C.BIN --bank X5DLMA_J.BIN --bank X5DREAM.BIN --bank X5DST_C.BIN --bank X5DST_I.BIN --bank X5DST_J.BIN --bank X5DST_T.BIN --bank X5FED89.BIN --bank X5FEDEND.BIN --bank X5FNKA01.BIN --bank X5FNKA6.BIN --bank X5FUTTO.BIN --bank X5FUT_CJ.BIN --bank X5GL_C.BIN --bank X5GL_J.BIN --bank X5GUILD.BIN --bank X5HARBOR.BIN --bank X5HNEND2.BIN --bank X5HNSNOP.BIN --bank X5HOWLET.BIN --bank X5HOW_J.BIN --bank X5IWAOKA.BIN --bank X5JINMEI.BIN --bank X5LEMIN2.BIN --bank X5LEMO1C.BIN --bank X5LEMO2C.BIN --bank X5LEMO2J.BIN --bank X5LEMO3J.BIN --bank X5LEMOIN.BIN --bank X5LEMON.BIN --bank X5LEMONC.BIN --bank X5LEMO_C.BIN --bank X5LEMO_J.BIN --bank X5MAYA.BIN --bank X5MAYAIN.BIN --bank X5MAYA_J.BIN --bank X5NEOPRO.BIN --bank X5NISI.BIN --bank X5OHRAL.BIN --bank X5OHRA_J.BIN --bank X5OP201.BIN --bank X5SAMPLE.BIN --bank X5Z_AS.BIN
@@ -16,7 +16,7 @@ python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out bu
 python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-capacity-next --translation advanced_items --translation ark_trials --translation aspia_city --translation aspia_council --translation battle_common --translation battle_route --translation border_snow_villages --translation bridge_routes --translation castle_assault --translation coastal_pursuit --translation common_messages --translation destonia_church --translation destonia_interiors --translation destonia_interiors_extra --translation dialogue_gaps --translation dormant_towns --translation dossier_labels --translation dossier_profiles --translation dream_extra --translation enemy_names --translation equipment_effects --translation field_interactions --translation flagship --translation fleet_route --translation fortress_villages --translation guarder_fleet --translation item_names --translation maya_heritage --translation northern_route --translation opening --translation remaining_ui --translation remotest_after --translation remotest_inns --translation remotest_pre --translation republic_services --translation reserve_battles --translation route_closures --translation route_labels --translation special_moves --translation temple_battles --translation ui --translation volcano_ending --all-banks --report-only
 ```
 
-省略 `--translation` 時只使用 `ui`。UI 依完整來源 key 套用於第 00 頁；開場譯文則綁定指定庫與位置，不以相同文字自動擴散至其他場景。玩家名稱所在的第 01 頁受保護。`remaining_ui`是個別位置綁定，不會擴大`ui`的共用字碼表；第00頁介面另依明確綁定擴至HNSNOP與BTL399；不自動擴至其它庫。
+省略 `--translation` 時只使用 `ui`。UI 依完整來源 key 套用於第 00 頁；開場譯文則綁定指定庫與位置，不以相同文字自動擴散至其他場景。玩家名稱所在的第 01 頁受保護。`remaining_ui`是個別位置綁定，不會擴大`ui`的共用字碼表；第00頁介面依明確綁定擴至HNSNOP、BTL399及I輪五庫；不自動擴至其它庫。
 
 目前42組一併選取，包含本輪恢復延期對話的`destonia_interiors_extra`。相同來源 key 的譯文只保留一個代表位置，其他位置由綁定資料列出，因此單獨選取一批可能缺少其依賴的共用 key；上述完整指令已包含所需組合。
 
@@ -34,10 +34,10 @@ python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out bu
 
 ## 驗證範圍
 
-目前71庫內部原型只改71個X5，全碟1,184檔其餘1,113檔相同；2,098個變動扇區EDC/ECC正確且均在預期範圍。本輪只改前版DST_I、HNSNOP、BTL399，另68庫相同；DREAM完全不變。
+目前71庫內部原型只改71個X5，全碟1,184檔其餘1,113檔相同；2,114個變動扇區EDC/ECC正確且均在預期範圍。本輪相較H版只改DST_C、DST_J、DST_T、HARBOR及HNEND2，其它66庫相同；DREAM、HNSNOP、BTL399及DST_I完全不變。
 
-最終H映像在獨立私人存檔目錄冷啟動23,700幀，未使用舊即時存檔；RAM匹配DREAM→HNSNOP→BTL399。開場、旗艦對話與首戰畫面已目視抽驗，從同映像私人檢查點續行再確認待命指令及「沒有目標……」。道具名稱／說明、所有新增共用文字、勝利後流程與存檔繼承仍待驗；68庫尚無本版場景或選單樣本，已抽樣三庫也未整庫驗證。
+最終I映像在獨立私人存檔目錄冷啟動23,700幀，未使用舊即時存檔；RAM匹配DREAM→HNSNOP→BTL399。開場、旗艦對話與首戰畫面已目視抽驗；同映像私人檢查點續行確認待命指令、「沒有目標……」及「治癒露滴／恢復約30血」道具選單樣本。68庫尚無本版場景或選單樣本，包含本輪五個改動庫；已抽樣三庫也未整庫驗證。
 
-75庫容量與重新解碼通過；最大`X5ASBRK3.BIN`為65,476bytes，餘60bytes。DST_I為65,264bytes、HNSNOP為65,076bytes、BTL399為62,024bytes。原低字碼字型、完整第01頁、啟動區、引擎、圖像、End、來源與音軌均不變；第01頁的英文角色與職業顯示依保護政策保留。
+75庫容量與重新解碼通過；最大X5ASBRK3.BIN為65,476bytes，餘60bytes。五個改動庫最終bytes依序64,956／65,308／63,632／60,488／60,320。原低字碼字型、完整第01頁、啟動區、引擎、圖像、End、來源與音軌均不變；第01頁英文角色與職業顯示依保護政策保留。
 
-本輪恢復24筆延期對話，另補2,305個已有譯文位置，共增2,329個明確位置。保守靜態行寬以14px基礎、預設姓名及已知動態欄位計算通過；自訂姓名、其它樣式、實際道具／事典／技能選單及跨庫快取仍待驗。旗艦敵名與必殺技整類加入超出64KiB，仍列未套用，未放寬容量或修改引擎。詳見[本輪紀錄](SCENARIO3-ROLLOUT-H.md)、[容量資料](../data/scenario3-capacity.json)及[原型驗證](../data/scenario3-prototype-validation.json)。
+本輪補6,176個已有譯文的明確位置，key總數維持7,414。保守靜態行寬以14px基礎、預設姓名及已知動態欄位計算通過。整類超過64KiB時保留未套用，沒有修改譯文或引擎來強塞；自訂姓名、其它樣式、全部道具／事典／技能、跨庫快取、勝利後流程及存檔繼承仍待驗證。詳見[本輪紀錄](SCENARIO3-ROLLOUT-I.md)、[容量資料](../data/scenario3-capacity.json)及[原型驗證](../data/scenario3-prototype-validation.json)。
