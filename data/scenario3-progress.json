@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "7390 reviewed translation keys; 71-bank internal prototype; dossiers, additional banks and expanded scenes not runtime verified",
+  "status": "7414 reviewed translation keys; 71-bank internal prototype; deferred dialogue recovered and early common text expanded; current first-battle samples verified, full rollout and gameplay pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -11,15 +11,15 @@
     "one_bank": 5486,
     "multiple_but_not_all_75_banks": 2054,
     "all_75_banks": 507,
-    "remaining_unique_keys": 657,
+    "remaining_unique_keys": 633,
     "remaining_initial_classification": {
       "protected_page1_only": 218,
       "code_candidate": 215,
       "internal_bank_identifier": 97,
       "symbols_or_controls": 80,
-      "text_candidates_excluded_or_deferred": 47
+      "text_candidates_excluded_or_deferred": 23
     },
-    "remaining_classification_note": "Mechanical candidates only, with manual exclusions in this batch; denominator unchanged. Remaining text candidates include 24 previously deferred records, code/test labels, partial words, placeholders and unresolved abbreviations/categories."
+    "remaining_classification_note": "Mechanical candidates only; denominator unchanged. Prior 24 deferred dialogue keys are now active. Remaining 23 text candidates include test labels, partial words, placeholders and unresolved abbreviations/categories, not 23 confirmed story lines."
   },
   "english_text": {
     "unique_full_raw_including_control_differences": 8047,
@@ -42,16 +42,16 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 41,
-    "unique_translation_keys": 7390,
+    "files": 42,
+    "unique_translation_keys": 7414,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 7390,
+    "keys_matching_source_strings": 7414,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 150999,
+    "matched_source_positions_across_all_banks": 151023,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 91.835,
+    "raw_key_data_coverage_percent": 92.134,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
@@ -62,7 +62,7 @@
     "destonia_church_new_keys": 134,
     "destonia_interiors_new_keys": 151,
     "reviewed_new_scene_positions": 448,
-    "deferred_reviewed_keys_not_counted": 24,
+    "deferred_reviewed_keys_not_counted": 0,
     "castle_assault_new_keys": 131,
     "coastal_pursuit_new_keys": 151,
     "border_snow_villages_new_keys": 185,
@@ -103,7 +103,10 @@
     "route_labels_new_keys": 164,
     "common_messages_new_keys": 193,
     "dialogue_gaps_new_keys": 174,
-    "dossier_profiles_new_keys": 194
+    "dossier_profiles_new_keys": 194,
+    "resolved_prior_deferred_keys": 24,
+    "destonia_interiors_extra_new_keys": 24,
+    "reviewed_rollout_h_source_positions": 2329
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -113,23 +116,29 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Dossier descriptions, display labels, remaining branches and common messages integrated at explicit positions; full rollout, load paths and gameplay/menu verification pending"
+    "scenario3": "Deferred dialogue recovered; flagship and first-battle explicit common-text rollout expanded; cold boot and selected command/no-target samples verified; other load paths, menus, full rollout and gameplay pending"
   },
   "runtime": {
-    "status": "Eight previous banks changed and four banks added; fifty-nine previous banks unchanged. DREAM and HNSNOP historical samples remain applicable; BTL399 needs new runtime verification.",
+    "status": "Current H image cold-booted through DREAM, HNSNOP and BTL399. Selected dialogue, battle start, standby command and no-target message checked. Other banks and complete item/menu rendering remain pending.",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
-    "first_battle_start_verified": false,
+    "first_battle_start_verified": true,
     "first_battle_complete_or_aftermath_verified": false,
-    "selected_battle_common_message_verified": null,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
     "new_scene_bank_runtime_verified_count": 0,
     "item_name_menus_and_cross_bank_cache_verified": false,
     "expanded_common_text_menus_and_rendering_verified": false,
-    "integrated_banks_without_current_gameplay_or_menu_verification": 69,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
     "historical_first_battle_start_verified": true,
     "historical_selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
-    "first_battle_bank_modified_since_historical_verification": true
+    "first_battle_bank_modified_since_historical_verification": true,
+    "current_image_sampled_bank_names": [
+      "X5DREAM.BIN",
+      "X5HNSNOP.BIN",
+      "X5BTL399.BIN"
+    ],
+    "verification_count_scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified."
   },
   "integration": {
     "installed_banks": 71,
@@ -206,30 +215,17 @@
       "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 26626,
+    "translated_positions_in_installed_banks": 28955,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 27474,
+    "capacity_report_translated_positions": 29803,
     "formal_release": false,
     "latest_translation_bank_names": [
-      "X5BTL304.BIN",
-      "X5BTL314.BIN",
       "X5BTL399.BIN",
-      "X5BTLAHL.BIN",
-      "X5DST_C.BIN",
-      "X5FED89.BIN",
-      "X5FUTTO.BIN",
-      "X5IWAOKA.BIN",
-      "X5JINMEI.BIN",
-      "X5NEOPRO.BIN",
-      "X5OP201.BIN",
-      "X5SAMPLE.BIN"
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
     ],
-    "latest_new_bank_names": [
-      "X5JINMEI.BIN",
-      "X5NEOPRO.BIN",
-      "X5OP201.BIN",
-      "X5SAMPLE.BIN"
-    ],
-    "all_common_text_rolled_out_across_banks": false
+    "latest_new_bank_names": [],
+    "all_common_text_rolled_out_across_banks": false,
+    "latest_existing_translation_rollout_positions": 2305
   }
 }

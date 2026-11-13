@@ -1,9 +1,9 @@
 {
-  "schema_version": 12,
-  "date": "2026-11-12",
-  "status": "71-bank internal prototype; +10 percentage-point translation-data target achieved; new-bank load paths, dossiers, menus and gameplay pending",
+  "schema_version": 13,
+  "date": "2026-11-13",
+  "status": "71-bank internal H prototype; 24 deferred dialogue keys recovered, 2305 existing-translation positions added; cold boot through first battle and selected no-target message verified; full gameplay and menu coverage pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-  "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+  "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
   "translation_json_canonical_sha256": {
     "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
     "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
@@ -18,6 +18,7 @@
     "translations/scenario3/common_messages.json": "82647c95cfc5d037d2f6cd07b5d08933ef3f63c8d1878b5663c65bbfb9015a3b",
     "translations/scenario3/destonia_church.json": "7929ee0837adb04812e7cd9bf9f296cf90f37f3e139bee36b89ca24be650d41c",
     "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
+    "translations/scenario3/destonia_interiors_extra.json": "1945898811f4b63e229c6b1b568348f9f129ceb18de01e280df067f0061860e4",
     "translations/scenario3/dialogue_gaps.json": "664904bf01d3ea91c9ddc2d54e4aea0d5d857fa07558190c20a7654a435b734e",
     "translations/scenario3/dormant_towns.json": "1ce47d7965d9464277e6bcc798b0c89581808ee773b9c764e39b65f2234df576",
     "translations/scenario3/dossier_labels.json": "91706bd1e17c19684bfc938316228ee6ef49669062ada98c7f3bdb4eaa9bf042",
@@ -46,7 +47,7 @@
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "a499a0ec9e063b56c16b7ba213035b69710f565cf0487ed08a4d447b4c781cce",
+    "data/scenario3-bindings.json": "59c45fe1d71b4576a6e76df177c8edff0da431a3ba1763103e8b8f58c7fa7bb3",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
     "data/scenario3-terminology.json": "24645ef06d30f97447f3c169abf6ba287e40c55b313b421aeb5f8c59bfbda886"
   },
@@ -417,9 +418,9 @@
     {
       "bank": "X5BTL399.BIN",
       "source_bytes": 38248,
-      "bytes": 55280,
-      "translated_positions": 376,
-      "cjk_glyphs": 610,
+      "bytes": 62024,
+      "translated_positions": 1740,
+      "cjk_glyphs": 1180,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -430,8 +431,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "45129661797c37d75b37b2d6cb3fab5afd98105bbc898652840d2bf9afce8297"
+      "max_record": 92,
+      "sha256": "5f383ce8889cc9bd125144fd4c137b85650ed1ab58943326deb197a1d2ef3c08"
     },
     {
       "bank": "X5BTL91.BIN",
@@ -664,9 +665,9 @@
     {
       "bank": "X5DST_I.BIN",
       "source_bytes": 44844,
-      "bytes": 65052,
-      "translated_positions": 275,
-      "cjk_glyphs": 672,
+      "bytes": 65264,
+      "translated_positions": 299,
+      "cjk_glyphs": 732,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -677,8 +678,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 151,
-      "sha256": "c7b84b1fbe85380846bd70f7e98e19e16fe978c83dcde60044e48a161203c174"
+      "max_record": 93,
+      "sha256": "028e7d0a86a9cf0b34c82c9dbc455afc0f7f20926046618dc7ee80d000c40699"
     },
     {
       "bank": "X5DST_J.BIN",
@@ -930,9 +931,9 @@
     {
       "bank": "X5HNSNOP.BIN",
       "source_bytes": 41768,
-      "bytes": 61988,
-      "translated_positions": 315,
-      "cjk_glyphs": 751,
+      "bytes": 65076,
+      "translated_positions": 1256,
+      "cjk_glyphs": 1143,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -943,8 +944,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "c5fabc37bf57e9a2c0fd0a5ae670291ab6cac7b64e52d9c126a9518733b44752"
+      "max_record": 89,
+      "sha256": "f38ee9b3267a2236f02a46567d8c2587c6cce3b2f35358ae5679549e130ab060"
     },
     {
       "bank": "X5HOWLET.BIN",
@@ -1405,7 +1406,7 @@
   ],
   "integrity": {
     "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
     "file_count": 1184,
     "changed_files": [
       "X5ASBRK3.BIN",
@@ -1481,81 +1482,103 @@
       "X5Z_AS.BIN"
     ],
     "unchanged_files": 1113,
-    "changed_sector_count": 2093,
+    "changed_sector_count": 2098,
     "all_changed_sectors_edc_ecc_verified": true,
     "only_expected_sector_ranges_changed": true,
     "name_pages_and_original_fonts_preserved": true,
     "boot_sectors_preserved": true,
     "source_unchanged": true,
     "audio_unchanged": true,
-    "unchanged_previous_bank_count": 59,
+    "unchanged_previous_bank_count": 68,
     "modified_previous_banks": [
-      "X5BTL304.BIN",
-      "X5BTL314.BIN",
       "X5BTL399.BIN",
-      "X5BTLAHL.BIN",
-      "X5DST_C.BIN",
-      "X5FED89.BIN",
-      "X5FUTTO.BIN",
-      "X5IWAOKA.BIN"
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
     ],
-    "historical_dream_and_flagship_banks_identical": true,
+    "dream_identical_to_previous": true,
+    "flagship_identical_to_previous": false,
     "historical_first_battle_bank_identical": false,
-    "new_banks": [
-      "X5JINMEI.BIN",
-      "X5NEOPRO.BIN",
-      "X5OP201.BIN",
-      "X5SAMPLE.BIN"
-    ]
+    "new_banks": []
   },
   "runtime": {
     "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
     "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
-    "final_cue_fresh_boot_frames": 6000,
+    "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
+    "final_cue_fresh_boot_frames": 23700,
+    "state_in_used_for_fresh_boot": false,
     "fresh_boot_bank_trace": [
       {
         "frame": 1200,
         "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
       }
     ],
     "visually_checked_samples": [
       {
-        "private_directory": "build/scenario3-native-plus10g/boot-check",
-        "frame": 5999,
-        "capture_sha256": "2d646862a9ec8ea0fca4ce926851d05f70e0809fd63de9ed6b98ce9df660798d",
-        "observation": "Opening Chinese dialogue remains readable; this does not verify new dossiers, additional load paths, expanded common text or the modified first-battle bank"
+        "private_directory": "build/scenario3-native-rollout-h/fresh-battle-check",
+        "frame": 4800,
+        "capture_sha256": "e629a63fa3cb5e95b9b37c37ecc4e9d82f1dec91e05ab0cbd4858cfbd7b62079",
+        "observation": "Opening Traditional Chinese dialogue is readable."
+      },
+      {
+        "private_directory": "build/scenario3-native-rollout-h/fresh-battle-check",
+        "frame": 15600,
+        "capture_sha256": "26d4d20e651b85d2be0904f6afff40d5133f818cfadfd89845b792159404d134",
+        "observation": "Flagship Gracia dialogue is readable; this is a scene sample, not every new common-text binding."
+      },
+      {
+        "private_directory": "build/scenario3-native-rollout-h/fresh-battle-check",
+        "frame": 23699,
+        "capture_sha256": "49d7b1afb6bc77f4e2d4e218603fe625875712140ece58125b504fcf9d704010",
+        "observation": "First battle entered from cold boot. English player and class names remain in protected page one."
+      },
+      {
+        "private_directory": "build/scenario3-native-rollout-h/item-select-check",
+        "frame": 50,
+        "capture_sha256": "5c13c59be6c5d3811c1f76356480ad6d2948ada16d64e86c8475efc3b7fd0c2c",
+        "observation": "Battle action menu selected command 待命 is readable."
+      },
+      {
+        "private_directory": "build/scenario3-native-rollout-h/attack-menu-check",
+        "frame": 240,
+        "capture_sha256": "f82971b0e56e673942d04fc4d919b74e34246e854455521e7c5bb7e1a4b83ed9",
+        "observation": "Selecting attack without a reachable target displays 沒有目標…… correctly; selected record X5BTL399.BIN:09:50."
       }
     ],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "same_image_private_checkpoint_continuations": true,
+    "continuation_bank_trace": [
+      {
+        "frame": 300,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "item_name_or_description_sample_verified": false,
     "full_scenario_verified": false,
     "all_branches_and_dynamic_fields_verified": false,
     "normal_save_and_trilogy_inheritance_verified": false,
     "existing_user_saves_used_or_modified": false,
     "item_name_menus_and_cross_bank_cache_verified": false,
     "expanded_common_text_menus_and_rendering_verified": false,
-    "new_bank_names": [
-      "X5JINMEI.BIN",
-      "X5NEOPRO.BIN",
-      "X5OP201.BIN",
-      "X5SAMPLE.BIN"
-    ],
+    "new_bank_names": [],
     "new_banks_runtime_verified": false,
     "affected_bank_names": [
-      "X5BTL304.BIN",
-      "X5BTL314.BIN",
       "X5BTL399.BIN",
-      "X5BTLAHL.BIN",
-      "X5DST_C.BIN",
-      "X5FED89.BIN",
-      "X5FUTTO.BIN",
-      "X5IWAOKA.BIN",
-      "X5JINMEI.BIN",
-      "X5NEOPRO.BIN",
-      "X5OP201.BIN",
-      "X5SAMPLE.BIN"
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
     ],
     "affected_banks_gameplay_or_menu_verified": false,
-    "first_battle_bank_requires_reverification": true,
-    "integrated_banks_without_current_gameplay_or_menu_verification": 69
+    "first_battle_bank_requires_reverification": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "verification_count_scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified."
   },
   "previous_three_bank_evidence": {
     "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
@@ -1567,7 +1590,7 @@
     "historical_all_three_bank_bytes_unchanged": true,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (historical +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "tests": {
     "suite": "python -m unittest discover -s tests -q",
@@ -1578,13 +1601,13 @@
   "end_or_graphics_modified": false,
   "name_page_modified": false,
   "limits": [
-    "The four newly compiled source banks have no verified gameplay load paths or menu access. Their data coverage does not establish they are used during a normal playthrough.",
-    "Eight existing banks changed relative to +10F. Other fifty-nine previous banks are byte-identical. DREAM and HNSNOP historical sample evidence remains limited to those samples; BTL399 historical runtime evidence must be rechecked for this build.",
-    "Sixty-nine integrated banks lack current gameplay or menu verification; existing historical samples do not establish full-bank completion.",
-    "New translations and 493 additional dossier bindings are explicit. Matching source keys elsewhere do not imply rollout.",
-    "24 previously deferred records remain excluded from active translations and progress. No new deferred records. Code/test labels, placeholders and unresolved Size/Reserve/SU remain unmodified.",
-    "Player-editable page one, record IDs, engine, graphics, End, user saves and emulator settings are unchanged. Dossier display names and metadata are translated only outside page one.",
-    "Images, original script, drafts, screenshots and saves remain private and ignored."
+    "68 integrated banks have no recorded current-image gameplay or menu sample. The three sampled banks are not fully verified.",
+    "Current cold boot and selected command/no-target samples do not verify first-battle victory, aftermath, every expanded binding, item names/descriptions, cross-bank caches, all branches or the full scenario.",
+    "JINMEI, NEOPRO, OP201 and SAMPLE from milestone G still have no confirmed gameplay load paths or menu access.",
+    "24 prior deferred dialogue keys are now active. 2305 additional existing-translation positions do not add unique translation keys. Bindings are explicit; source-key matches elsewhere do not imply rollout.",
+    "Flagship enemy-name and special-move whole categories remain unapplied because trial bank sizes exceed 64 KiB. DREAM common-text expansion and other-bank rollout remain pending.",
+    "All player-editable page one, record IDs, engine, graphics, End, user saves and emulator settings are unchanged. English player/class names in protected page one are expected.",
+    "Code/test labels, placeholders and unresolved Size/Reserve/SU remain under review. Images, original script, drafts, screenshots and saves remain private and ignored."
   ],
   "previous_sixteen_bank_evidence": {
     "target_sha256": "a6267572e704923836ae5d3a98720725b5b99832ec15b4abeaebda78da7e05f9",
@@ -1594,7 +1617,7 @@
     "historical_all_sixteen_bank_bytes_unchanged": true,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (historical +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_twenty_seven_bank_evidence": {
     "target_sha256": "8a60877b7c246a01d36efe4d12d90a2c5b3fa27e1a25a5298f70c49a665927a7",
@@ -1604,7 +1627,7 @@
     "historical_all_twenty_seven_bank_bytes_unchanged": true,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (historical +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_thirty_nine_bank_evidence": {
     "target_sha256": "4337d6e2f4ba0b0cc02381e2a537d926df7cf20a5edcde52195e2df8f4269b69",
@@ -1614,7 +1637,7 @@
     "historical_all_thirty_nine_bank_bytes_unchanged": true,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (historical +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_fifty_bank_evidence": {
     "target_sha256": "f1a94ea9ec4c6b7760141e204320e0782ecb5083c71c68359c0036d519914a5d",
@@ -1624,7 +1647,7 @@
     "historical_all_fifty_bank_bytes_unchanged": true,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (historical +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_sixty_one_bank_evidence": {
     "target_sha256": "630cc2d3579c1e6cfe6a39ea4aa6fdad3a7f24b3cc49cb87f9da8c0df263088c",
@@ -1634,7 +1657,7 @@
     "historical_all_sixty_one_bank_bytes_unchanged": true,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
     "historical_compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (current +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
+    "scope": "target_sha256 identifies the historical reference image. all_*_bank_bytes_unchanged compares that reference to compared_image_sha256 (historical +10G). historical_all_* compares it to historical_compared_image_sha256 (+10F). Boot and gameplay observations belong only to the historical reference image."
   },
   "previous_sixty_seven_bank_evidence": {
     "target_sha256": "cd55f1f120a863ec56ddb00a10df0189c9365bef93791c59747835e937403960",
@@ -1647,8 +1670,8 @@
     "fresh_boot_frames": 6000,
     "all_scene_banks_gameplay_verified": false,
     "compared_image_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
-    "scope": "Historical +10E to +10F comparison only: target_sha256 is +10E and compared_image_sha256 is +10F. The unchanged count and historical three-bank flag do not describe the current +10G image.",
-    "current_image_comparison": {
+    "scope": "Historical +10E to +10F comparison only: target_sha256 is +10E and compared_image_sha256 is +10F. The unchanged count and historical three-bank flag do not describe the historical +10G image.",
+    "plus10g_image_comparison": {
       "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
       "unchanged_bank_count": 57,
       "modified_banks": [
@@ -1690,10 +1713,74 @@
     "fresh_boot_frames": 6000,
     "all_banks_runtime_verified": false,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
-    "scope": "Comparison from the historical +10F target_sha256 to the current +10G compared_image_sha256. fresh_boot_frames belongs to the historical reference; current boot evidence is in runtime."
+    "scope": "Comparison from the historical +10F target_sha256 to the historical +10G compared_image_sha256. fresh_boot_frames belongs to the historical reference; that build’s boot evidence is in runtime."
+  },
+  "previous_plus10g_evidence": {
+    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "compared_image_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
+    "unchanged_bank_count": 68,
+    "modified_banks": [
+      "X5BTL399.BIN",
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
+    ],
+    "new_banks": [],
+    "dream_identical": true,
+    "flagship_identical": false,
+    "first_battle_bank_identical": false,
+    "historical_runtime": {
+      "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
+      "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
+      "final_cue_fresh_boot_frames": 6000,
+      "fresh_boot_bank_trace": [
+        {
+          "frame": 1200,
+          "file": "X5DREAM.BIN"
+        }
+      ],
+      "visually_checked_samples": [
+        {
+          "private_directory": "build/scenario3-native-plus10g/boot-check",
+          "frame": 5999,
+          "capture_sha256": "2d646862a9ec8ea0fca4ce926851d05f70e0809fd63de9ed6b98ce9df660798d",
+          "observation": "Opening Chinese dialogue remains readable; this does not verify new dossiers, additional load paths, expanded common text or the modified first-battle bank"
+        }
+      ],
+      "full_scenario_verified": false,
+      "all_branches_and_dynamic_fields_verified": false,
+      "normal_save_and_trilogy_inheritance_verified": false,
+      "existing_user_saves_used_or_modified": false,
+      "item_name_menus_and_cross_bank_cache_verified": false,
+      "expanded_common_text_menus_and_rendering_verified": false,
+      "new_bank_names": [
+        "X5JINMEI.BIN",
+        "X5NEOPRO.BIN",
+        "X5OP201.BIN",
+        "X5SAMPLE.BIN"
+      ],
+      "new_banks_runtime_verified": false,
+      "affected_bank_names": [
+        "X5BTL304.BIN",
+        "X5BTL314.BIN",
+        "X5BTL399.BIN",
+        "X5BTLAHL.BIN",
+        "X5DST_C.BIN",
+        "X5FED89.BIN",
+        "X5FUTTO.BIN",
+        "X5IWAOKA.BIN",
+        "X5JINMEI.BIN",
+        "X5NEOPRO.BIN",
+        "X5OP201.BIN",
+        "X5SAMPLE.BIN"
+      ],
+      "affected_banks_gameplay_or_menu_verified": false,
+      "first_battle_bank_requires_reverification": true,
+      "integrated_banks_without_current_gameplay_or_menu_verification": 69
+    },
+    "scope": "Explicit +10G to H byte comparison. historical_runtime belongs only to the G image; current H observations are in runtime."
   },
   "clean_public_export": {
-    "indexed_public_files": 179,
+    "indexed_public_files": 182,
     "all_banks_rebuilt_identically": true,
     "bank_sha256": {
       "X5ASBRK3.BIN": "4d960c48bb522071f9c6889647a97387381d077455e54a8ccec07efa2b08779a",
@@ -1715,7 +1802,7 @@
       "X5BTL320.BIN": "c82830c923dab475920e2bf0785b978944c96502825de2f186e0ad25764c5016",
       "X5BTL324.BIN": "d5102894509be08a19b7d80ddf12d9d5972eae4e599f3c2069138beadac19caa",
       "X5BTL325.BIN": "3b64724f3fe9671dcd6570f80ade0076aa47c6c923bb49d2755dbfbaa05f4d60",
-      "X5BTL399.BIN": "45129661797c37d75b37b2d6cb3fab5afd98105bbc898652840d2bf9afce8297",
+      "X5BTL399.BIN": "5f383ce8889cc9bd125144fd4c137b85650ed1ab58943326deb197a1d2ef3c08",
       "X5BTL91.BIN": "45f75f8d23240cce7ecf74915980812029b2193ff06234932483cc064221c584",
       "X5BTL92.BIN": "946ace6b5603bbf15a8ec58e023de5f99e9011357dddf4ff38664d1e34adf6d7",
       "X5BTLA3.BIN": "c6a0f39acfc355177b115bd6b9895686244f111e965e76c39f83a74e5b527131",
@@ -1728,7 +1815,7 @@
       "X5DLMA_J.BIN": "8744a55262af158392664ace34b63dd71f1632ae3a7b15b27ade5cbd76ae09f8",
       "X5DREAM.BIN": "426678f7a1333ad47d5b1e7bcb47469771b62c8392d7f8f07522199fab18f73d",
       "X5DST_C.BIN": "6d51856af135c569980d4fe70df95a443dc5a7d5d0c3d48d83ac9b336d130903",
-      "X5DST_I.BIN": "c7b84b1fbe85380846bd70f7e98e19e16fe978c83dcde60044e48a161203c174",
+      "X5DST_I.BIN": "028e7d0a86a9cf0b34c82c9dbc455afc0f7f20926046618dc7ee80d000c40699",
       "X5DST_J.BIN": "078f4255d8e7b01e813207a72215f37ec9d893cda0f9854d3676850cd741d9ff",
       "X5DST_T.BIN": "8381403c20361d566f78f95e060eb07dcebae3cd6a194708157e2a1cf4b40975",
       "X5FED89.BIN": "8bba8c60739d2995dc4a6e95f2065c111e3653ab80c1d99e3d101c0da8609b9b",
@@ -1742,7 +1829,7 @@
       "X5GUILD.BIN": "3773b8c2cbc1958a45747d36657f09b17a3ed3f57a4468a674a12d4c3684f0eb",
       "X5HARBOR.BIN": "76f8c005f8e3f9e74774be39681ed8be95391204f033d7f4eb37a560bcb1f105",
       "X5HNEND2.BIN": "d681e6d55d3e334f843d0d0ec8d1858c89b3465c9e6e4613b4569be0222c1a8d",
-      "X5HNSNOP.BIN": "c5fabc37bf57e9a2c0fd0a5ae670291ab6cac7b64e52d9c126a9518733b44752",
+      "X5HNSNOP.BIN": "f38ee9b3267a2236f02a46567d8c2587c6cce3b2f35358ae5679549e130ab060",
       "X5HOWLET.BIN": "5c1938b75e36019762413aa81c6ed312d63470dee08cf5271eaf2793ebcbdf92",
       "X5HOW_J.BIN": "ce6e8ca281d35d939bd9153e98952a6d04f5798a0f0108043cfd166605ac31b8",
       "X5IWAOKA.BIN": "67d7eeb40f084556b1d0bbb9ead59458e0c6cf65507948af16211ee5be17e7c5",

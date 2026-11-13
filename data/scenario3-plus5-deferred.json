@@ -1,6 +1,6 @@
 {
   "bank": "X5DST_I.BIN",
-  "reason": "整批加入會超出64KiB，保留24筆覆核稿供後續容量處理；不計入目前進度或映像。",
+  "reason": "原24筆容量延期稿已於2026-11-13修訂並啟用；此處保留舊稿沿革，現行譯文以destonia_interiors_extra為準，不再列為未套用。",
   "count": 24,
   "translations": [
     {
@@ -123,5 +123,11 @@
       "location": "X5DST_I.BIN:09:A4",
       "zh": "<00>「地位與金錢」<03>把別人踩下去，就有了地位。<03>地位接著帶來收入。<03>這就是成功。<02><00>"
     }
-  ]
+  ],
+  "status": "historical-resolved",
+  "remaining_deferred_count": 0,
+  "resolved_unique_keys": 24,
+  "resolved_translation_set": "destonia_interiors_extra",
+  "resolved_date": "2026-11-13",
+  "historical_drafts_preserved": true
 }

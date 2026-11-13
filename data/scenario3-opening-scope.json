@@ -149,7 +149,7 @@
     ],
     "battle_message_continuation_frames": 400,
     "evidence": "data/scenario3-prototype-validation.json",
-    "scope": "Historical DREAM/HNSNOP/BTL399 samples only. Latest DREAM/HNSNOP bytes are unchanged; latest BTL399 is modified and needs runtime revalidation."
+    "scope": "Historical three-bank image samples only. H preserves DREAM but changes HNSNOP and BTL399; fresh H samples are recorded in latest_integrated_validation and prototype-validation runtime."
   },
   "latest_ten_bank_validation": {
     "target_sha256": "4bf6939e9d0b5ab6e05d6c1ad300261d08f2700967456608b140cf284c4329d6",
@@ -169,29 +169,35 @@
   },
   "latest_integrated_validation": {
     "bank_count": 71,
-    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
-    "fresh_boot_frames": 6000,
-    "unchanged_previous_bank_count": 59,
+    "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 68,
     "modified_previous_banks": [
-      "X5BTL304.BIN",
-      "X5BTL314.BIN",
       "X5BTL399.BIN",
-      "X5BTLAHL.BIN",
-      "X5DST_C.BIN",
-      "X5FED89.BIN",
-      "X5FUTTO.BIN",
-      "X5IWAOKA.BIN"
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
     ],
-    "new_banks": [
-      "X5JINMEI.BIN",
-      "X5NEOPRO.BIN",
-      "X5OP201.BIN",
-      "X5SAMPLE.BIN"
-    ],
-    "historical_dream_and_flagship_banks_identical": true,
-    "historical_first_battle_bank_identical": false,
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
     "common_text_menus_verified": false,
-    "integrated_banks_without_current_gameplay_or_menu_verification": 69,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified.",
     "evidence": "data/scenario3-prototype-validation.json"
   },
   "previous_twenty_seven_bank_validation": {
@@ -259,5 +265,33 @@
     "scene_banks_awaiting_gameplay_verification": 64,
     "evidence": "data/scenario3-prototype-validation.json",
     "scope": "Historical +10F prototype; latest expanded branches and dossier evidence is separate."
+  },
+  "previous_plus10g_validation": {
+    "bank_count": 71,
+    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "fresh_boot_frames": 6000,
+    "unchanged_previous_bank_count": 59,
+    "modified_previous_banks": [
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN"
+    ],
+    "new_banks": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
+    ],
+    "historical_dream_and_flagship_banks_identical": true,
+    "historical_first_battle_bank_identical": false,
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 69,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical +10G image; current H evidence is separate."
   }
 }

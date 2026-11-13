@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-11-12",
+  "date": "2026-11-13",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "translation_json_canonical_sha256": {
     "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
@@ -16,6 +16,7 @@
     "translations/scenario3/common_messages.json": "82647c95cfc5d037d2f6cd07b5d08933ef3f63c8d1878b5663c65bbfb9015a3b",
     "translations/scenario3/destonia_church.json": "7929ee0837adb04812e7cd9bf9f296cf90f37f3e139bee36b89ca24be650d41c",
     "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
+    "translations/scenario3/destonia_interiors_extra.json": "1945898811f4b63e229c6b1b568348f9f129ceb18de01e280df067f0061860e4",
     "translations/scenario3/dialogue_gaps.json": "664904bf01d3ea91c9ddc2d54e4aea0d5d857fa07558190c20a7654a435b734e",
     "translations/scenario3/dormant_towns.json": "1ce47d7965d9464277e6bcc798b0c89581808ee773b9c764e39b65f2234df576",
     "translations/scenario3/dossier_labels.json": "91706bd1e17c19684bfc938316228ee6ef49669062ada98c7f3bdb4eaa9bf042",
@@ -44,7 +45,7 @@
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "a499a0ec9e063b56c16b7ba213035b69710f565cf0487ed08a4d447b4c781cce",
+    "data/scenario3-bindings.json": "59c45fe1d71b4576a6e76df177c8edff0da431a3ba1763103e8b8f58c7fa7bb3",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
     "data/scenario3-terminology.json": "24645ef06d30f97447f3c169abf6ba287e40c55b313b421aeb5f8c59bfbda886"
   },
@@ -62,6 +63,7 @@
     "common_messages",
     "destonia_church",
     "destonia_interiors",
+    "destonia_interiors_extra",
     "dialogue_gaps",
     "dormant_towns",
     "dossier_labels",
@@ -94,7 +96,7 @@
   "mode": "report-only; no all-bank image created",
   "bank_count": 75,
   "all_checks_passed": true,
-  "translated_positions_if_all_banks_compiled": 27474,
+  "translated_positions_if_all_banks_compiled": 29803,
   "limit_bytes": 65536,
   "largest_bank": "X5ASBRK3.BIN",
   "largest_bytes": 65476,
@@ -275,9 +277,9 @@
     },
     {
       "bank": "X5BTL399.BIN",
-      "bytes": 55280,
-      "translated_positions": 376,
-      "cjk_glyphs": 610,
+      "bytes": 62024,
+      "translated_positions": 1740,
+      "cjk_glyphs": 1180,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -410,9 +412,9 @@
     },
     {
       "bank": "X5DST_I.BIN",
-      "bytes": 65052,
-      "translated_positions": 275,
-      "cjk_glyphs": 672,
+      "bytes": 65264,
+      "translated_positions": 299,
+      "cjk_glyphs": 732,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
@@ -536,9 +538,9 @@
     },
     {
       "bank": "X5HNSNOP.BIN",
-      "bytes": 61988,
-      "translated_positions": 315,
-      "cjk_glyphs": 751,
+      "bytes": 65076,
+      "translated_positions": 1256,
+      "cjk_glyphs": 1143,
       "roundtrip_verified": true,
       "name_page_preserved": true,
       "unselected_records_preserved": true
