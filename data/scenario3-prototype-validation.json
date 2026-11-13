@@ -1,9 +1,9 @@
 {
-  "schema_version": 14,
+  "schema_version": 15,
   "date": "2026-11-13",
-  "status": "71-bank internal I prototype; 6176 additional existing-translation positions in five banks; cold boot through first battle and selected item name/effect and no-target message verified; changed-bank runtime and complete gameplay remain pending",
+  "status": "71-bank internal J prototype; 8778 existing-translation positions added in six banks; fresh opening/flagship/first-battle and selected item/command samples verified; changed-bank runtime, full rollout and gameplay pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-  "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
+  "target_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
   "translation_json_canonical_sha256": {
     "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
     "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
@@ -47,7 +47,7 @@
     "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
     "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
     "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
-    "data/scenario3-bindings.json": "421c3dd8b81dac92e341b40c7079a9ff7b6ca1a774f1c1c377b4726551b381e2",
+    "data/scenario3-bindings.json": "96f43448e6b305c1fa1520a0c346df0f7dbee74a9c990a87d5e20ff02bb73d14",
     "data/scenario3-ui-edits.json": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
     "data/scenario3-terminology.json": "24645ef06d30f97447f3c169abf6ba287e40c55b313b421aeb5f8c59bfbda886"
   },
@@ -95,9 +95,9 @@
     {
       "bank": "X5ASPI_H.BIN",
       "source_bytes": 39496,
-      "bytes": 56936,
-      "translated_positions": 315,
-      "cjk_glyphs": 613,
+      "bytes": 64384,
+      "translated_positions": 1778,
+      "cjk_glyphs": 1249,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -108,8 +108,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "256e5b7c8ab4c267ca46e17851a64b05b163f1921a3a3c6c715ed8508d9f36fc"
+      "max_record": 57,
+      "sha256": "5deac1143bb13a3949004f8fa5409de445d108f1885fdc807928f401eefd9558"
     },
     {
       "bank": "X5BARRIE.BIN",
@@ -133,9 +133,9 @@
     {
       "bank": "X5BEER.BIN",
       "source_bytes": 38616,
-      "bytes": 55372,
-      "translated_positions": 266,
-      "cjk_glyphs": 577,
+      "bytes": 63108,
+      "translated_positions": 1729,
+      "cjk_glyphs": 1222,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -146,8 +146,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "fd90c3b74829c51ca59d2502c54911779cc3aaf37d89e349ffe4d04db63285d7"
+      "max_record": 75,
+      "sha256": "33b11b3c44d02e5a33ac524c92b106b4341a57f44fa68c1d70cda4a12f139b4f"
     },
     {
       "bank": "X5BEERIN.BIN",
@@ -171,9 +171,9 @@
     {
       "bank": "X5BEER_C.BIN",
       "source_bytes": 37384,
-      "bytes": 52484,
-      "translated_positions": 269,
-      "cjk_glyphs": 492,
+      "bytes": 61616,
+      "translated_positions": 1732,
+      "cjk_glyphs": 1193,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -184,15 +184,15 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "0ab61dbe496e5df5adb3a7535515fad11c4cca4c556133434e2a832196335345"
+      "max_record": 70,
+      "sha256": "9aad048c0a238d6c9b1b667c775375304e81df0078cd8dcfd1d13f5687cf000d"
     },
     {
       "bank": "X5BEER_J.BIN",
       "source_bytes": 37432,
-      "bytes": 53188,
-      "translated_positions": 268,
-      "cjk_glyphs": 519,
+      "bytes": 62068,
+      "translated_positions": 1731,
+      "cjk_glyphs": 1210,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -203,8 +203,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "822a0cf7fc265c9d34e9e746bc2437a21e98fb5f4a39aade09658dc3f2c4bc2b"
+      "max_record": 72,
+      "sha256": "9d64800e6d008a2b598387b57a7747a2430dfaad8767311ae56512d1d4087faa"
     },
     {
       "bank": "X5BTL304.BIN",
@@ -741,9 +741,9 @@
     {
       "bank": "X5FEDEND.BIN",
       "source_bytes": 37176,
-      "bytes": 52732,
-      "translated_positions": 246,
-      "cjk_glyphs": 507,
+      "bytes": 61704,
+      "translated_positions": 1709,
+      "cjk_glyphs": 1203,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -754,8 +754,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 93,
-      "sha256": "87ab50bd4de52dfc43243f3d8b5b4973062bbab464d0bbb1df4e45a8be92e4c6"
+      "max_record": 65,
+      "sha256": "6aa59a632e80f1c76c4c22985cb92e7fb3c859031ea6175568bdbdf0d1d375ae"
     },
     {
       "bank": "X5FNKA01.BIN",
@@ -969,9 +969,9 @@
     {
       "bank": "X5HOW_J.BIN",
       "source_bytes": 38616,
-      "bytes": 54748,
-      "translated_positions": 253,
-      "cjk_glyphs": 527,
+      "bytes": 63488,
+      "translated_positions": 1716,
+      "cjk_glyphs": 1206,
       "new_glyph_start": 256,
       "high_glyph_stride": 24,
       "high_glyph_width": 14,
@@ -982,8 +982,8 @@
       "name_page_preserved": true,
       "roundtrip_verified": true,
       "within_64k": true,
-      "max_record": 118,
-      "sha256": "ce6e8ca281d35d939bd9153e98952a6d04f5798a0f0108043cfd166605ac31b8"
+      "max_record": 131,
+      "sha256": "32b2577834967d15028228c8ad82ab162830087b7c9180deede2123d5d72573f"
     },
     {
       "bank": "X5IWAOKA.BIN",
@@ -1406,7 +1406,7 @@
   ],
   "integrity": {
     "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
-    "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
+    "target_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
     "file_count": 1184,
     "changed_files": [
       "X5ASBRK3.BIN",
@@ -1482,20 +1482,21 @@
       "X5Z_AS.BIN"
     ],
     "unchanged_files": 1113,
-    "changed_sector_count": 2114,
+    "changed_sector_count": 2140,
     "all_changed_sectors_edc_ecc_verified": true,
     "only_expected_sector_ranges_changed": true,
     "name_pages_and_original_fonts_preserved": true,
     "boot_sectors_preserved": true,
     "source_unchanged": true,
     "audio_unchanged": true,
-    "unchanged_previous_bank_count": 66,
+    "unchanged_previous_bank_count": 65,
     "modified_previous_banks": [
-      "X5DST_C.BIN",
-      "X5DST_J.BIN",
-      "X5DST_T.BIN",
-      "X5HARBOR.BIN",
-      "X5HNEND2.BIN"
+      "X5ASPI_H.BIN",
+      "X5BEER.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5FEDEND.BIN",
+      "X5HOW_J.BIN"
     ],
     "dream_identical_to_previous": true,
     "flagship_identical_to_previous": true,
@@ -1505,7 +1506,7 @@
   "runtime": {
     "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
     "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
-    "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
+    "target_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
     "final_cue_fresh_boot_frames": 23700,
     "state_in_used_for_fresh_boot": false,
     "fresh_boot_bank_trace": [
@@ -1524,40 +1525,40 @@
     ],
     "visually_checked_samples": [
       {
-        "private_directory": "build/scenario3-native-rollout-i/fresh-battle-check",
+        "private_directory": "build/scenario3-native-rollout-j/fresh-battle-check",
         "frame": 4800,
         "capture_sha256": "e629a63fa3cb5e95b9b37c37ecc4e9d82f1dec91e05ab0cbd4858cfbd7b62079",
         "observation": "Opening Traditional Chinese dialogue is readable."
       },
       {
-        "private_directory": "build/scenario3-native-rollout-i/fresh-battle-check",
+        "private_directory": "build/scenario3-native-rollout-j/fresh-battle-check",
         "frame": 15600,
         "capture_sha256": "26d4d20e651b85d2be0904f6afff40d5133f818cfadfd89845b792159404d134",
         "observation": "Flagship Gracia dialogue is readable; scene sample only."
       },
       {
-        "private_directory": "build/scenario3-native-rollout-i/fresh-battle-check",
+        "private_directory": "build/scenario3-native-rollout-j/fresh-battle-check",
         "frame": 23699,
         "capture_sha256": "49d7b1afb6bc77f4e2d4e218603fe625875712140ece58125b504fcf9d704010",
-        "observation": "First battle entered from fresh boot. Protected page one still displays English player and class names."
+        "observation": "First battle entered from cold boot; English player and class names remain in protected page one."
       },
       {
-        "private_directory": "build/scenario3-native-rollout-i/item-select-check",
+        "private_directory": "build/scenario3-native-rollout-j/item-select-check",
         "frame": 50,
         "capture_sha256": "5c13c59be6c5d3811c1f76356480ad6d2948ada16d64e86c8475efc3b7fd0c2c",
         "observation": "Selected command 待命 is readable."
       },
       {
-        "private_directory": "build/scenario3-native-rollout-i/item-menu-check",
+        "private_directory": "build/scenario3-native-rollout-j/item-menu-check",
         "frame": 699,
         "capture_sha256": "4d9a04cfa74ced0406fed7ef777d3122444fe5908d4772d29361fa9411f0f8f1",
-        "observation": "Item name 治癒露滴 and effect 恢復約30血 are readable without overlap in the first battle item menu."
+        "observation": "Selected item 治癒露滴 and effect 恢復約30血 are readable without overlap."
       },
       {
-        "private_directory": "build/scenario3-native-rollout-i/attack-menu-check",
+        "private_directory": "build/scenario3-native-rollout-j/attack-menu-check",
         "frame": 240,
         "capture_sha256": "f82971b0e56e673942d04fc4d919b74e34246e854455521e7c5bb7e1a4b83ed9",
-        "observation": "Selected no-target attack message 沒有目標…… is readable; X5BTL399.BIN:09:50."
+        "observation": "Selected no-target message 沒有目標…… is readable; X5BTL399.BIN:09:50."
       }
     ],
     "first_battle_start_verified": true,
@@ -1579,11 +1580,12 @@
     "new_bank_names": [],
     "new_banks_runtime_verified": false,
     "affected_bank_names": [
-      "X5DST_C.BIN",
-      "X5DST_J.BIN",
-      "X5DST_T.BIN",
-      "X5HARBOR.BIN",
-      "X5HNEND2.BIN"
+      "X5ASPI_H.BIN",
+      "X5BEER.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5FEDEND.BIN",
+      "X5HOW_J.BIN"
     ],
     "affected_banks_gameplay_or_menu_verified": false,
     "first_battle_bank_requires_reverification": false,
@@ -1616,15 +1618,15 @@
   "end_or_graphics_modified": false,
   "name_page_modified": false,
   "limits": [
-    "Five banks changed relative to H: DST_C, DST_J, DST_T, HARBOR and HNEND2. Their new common-text positions have compile/roundtrip evidence but no gameplay load or menu samples.",
+    "Six banks changed relative to I: ASPI_H, BEER, BEER_C, BEER_J, FEDEND and HOW_J. Their new common-text positions have compile/roundtrip evidence but no gameplay or menu samples.",
     "68 integrated banks have no recorded current-image gameplay or menu sample. The three sampled banks are not fully verified.",
-    "Current item sample verifies only Healing Drop name and effect description in the first-battle item menu, not all items, skills, dossiers, custom names, changed-bank rendering or cross-bank caches.",
-    "Cold boot and selected command/no-target samples do not establish first-battle victory, aftermath, all expanded positions, branches, normal saves, inheritance or full-scenario completion.",
-    "JINMEI, NEOPRO, OP201 and SAMPLE from milestone G still have no confirmed gameplay load paths or menu access.",
-    "6176 additional existing-translation positions do not add unique translation keys; 7414/8047 translation-data coverage remains unchanged. Source-key matches elsewhere do not imply rollout.",
-    "Whole categories exceeding 64 KiB remain unapplied. DST_C still lacks item_names, advanced_items, enemy_names and special_moves; DST_J lacks special_moves. Other pending categories/banks are not declared complete.",
-    "Page one, record IDs, engine, graphics, End, original low fonts, user saves and emulator settings are unchanged. English player/class names in protected page one are expected.",
-    "Code/test labels, placeholders and unresolved Size/Reserve/SU remain under review. Images, original script, drafts, screenshots and saves remain private and ignored."
+    "Fresh cold boot and selected Healing Drop name/effect, standby and no-target samples do not establish first-battle victory, aftermath, all items, skills, dossiers, changed-bank rendering, custom names, cross-bank caches, saves, inheritance or full-scenario completion.",
+    "JINMEI, NEOPRO, OP201 and SAMPLE still have no confirmed gameplay load paths or menu access.",
+    "8778 existing-translation positions do not add unique keys. Translation-data coverage remains 7414/8047. Source-key matches elsewhere do not imply rollout.",
+    "All ten selected shared owner categories fit in these six banks; this does not establish all text in them is reachable gameplay content. Previously rejected whole categories and other banks remain pending.",
+    "Private Huffman capacity research does not change the production encoder, engine, translation texts or Scenario 1 output.",
+    "Page one, record IDs, original low fonts, engine, graphics, End, user saves and emulator settings remain unchanged. English player/class names in protected page one are expected.",
+    "Code/test labels, placeholders and unresolved Size/Reserve/SU remain under review. Images, original script, drafts, screenshots and saves stay private and ignored."
   ],
   "previous_sixteen_bank_evidence": {
     "target_sha256": "a6267572e704923836ae5d3a98720725b5b99832ec15b4abeaebda78da7e05f9",
@@ -1730,7 +1732,7 @@
     "fresh_boot_frames": 6000,
     "all_banks_runtime_verified": false,
     "compared_image_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
-    "scope": "Comparison from historical +10F target_sha256 to historical +10G compared_image_sha256. fresh_boot_frames belongs to the historical reference. Historical +10F/+10G observations do not describe the current I image; current I evidence is in runtime."
+    "scope": "Historical +10F to +10G byte comparison. fresh_boot_frames belongs to the historical reference. Current J evidence is in runtime."
   },
   "previous_plus10g_evidence": {
     "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
@@ -1794,7 +1796,7 @@
       "first_battle_bank_requires_reverification": true,
       "integrated_banks_without_current_gameplay_or_menu_verification": 69
     },
-    "scope": "Explicit historical +10G to H byte comparison. historical_runtime belongs to G; this comparison does not describe I. Current observations are in runtime."
+    "scope": "Historical +10G to H byte comparison. historical_runtime belongs only to G; current J evidence is in runtime."
   },
   "previous_rollout_h_evidence": {
     "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
@@ -1915,20 +1917,129 @@
       "all_items_or_descriptions_verified": false,
       "cross_bank_cache_verified": false
     },
-    "scope": "H to I byte comparison. H runtime and item samples belong to H; current I samples are in runtime. None of the five changed banks has gameplay evidence."
+    "scope": "Historical H to I byte comparison. H runtime and item samples belong to H. I observations are now archived in previous_rollout_i_evidence.historical_runtime; current J observations are in runtime."
+  },
+  "previous_rollout_i_evidence": {
+    "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
+    "compared_image_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
+    "unchanged_bank_count": 65,
+    "modified_banks": [
+      "X5ASPI_H.BIN",
+      "X5BEER.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5FEDEND.BIN",
+      "X5HOW_J.BIN"
+    ],
+    "new_banks": [],
+    "previous_h_and_i_rollout_banks_identical": true,
+    "historical_runtime": {
+      "core": "Beetle Saturn / mednafen_saturn_libretro.dll",
+      "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
+      "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
+      "final_cue_fresh_boot_frames": 23700,
+      "state_in_used_for_fresh_boot": false,
+      "fresh_boot_bank_trace": [
+        {
+          "frame": 1200,
+          "file": "X5DREAM.BIN"
+        },
+        {
+          "frame": 6600,
+          "file": "X5HNSNOP.BIN"
+        },
+        {
+          "frame": 23100,
+          "file": "X5BTL399.BIN"
+        }
+      ],
+      "visually_checked_samples": [
+        {
+          "private_directory": "build/scenario3-native-rollout-i/fresh-battle-check",
+          "frame": 4800,
+          "capture_sha256": "e629a63fa3cb5e95b9b37c37ecc4e9d82f1dec91e05ab0cbd4858cfbd7b62079",
+          "observation": "Opening Traditional Chinese dialogue is readable."
+        },
+        {
+          "private_directory": "build/scenario3-native-rollout-i/fresh-battle-check",
+          "frame": 15600,
+          "capture_sha256": "26d4d20e651b85d2be0904f6afff40d5133f818cfadfd89845b792159404d134",
+          "observation": "Flagship Gracia dialogue is readable; scene sample only."
+        },
+        {
+          "private_directory": "build/scenario3-native-rollout-i/fresh-battle-check",
+          "frame": 23699,
+          "capture_sha256": "49d7b1afb6bc77f4e2d4e218603fe625875712140ece58125b504fcf9d704010",
+          "observation": "First battle entered from fresh boot. Protected page one still displays English player and class names."
+        },
+        {
+          "private_directory": "build/scenario3-native-rollout-i/item-select-check",
+          "frame": 50,
+          "capture_sha256": "5c13c59be6c5d3811c1f76356480ad6d2948ada16d64e86c8475efc3b7fd0c2c",
+          "observation": "Selected command 待命 is readable."
+        },
+        {
+          "private_directory": "build/scenario3-native-rollout-i/item-menu-check",
+          "frame": 699,
+          "capture_sha256": "4d9a04cfa74ced0406fed7ef777d3122444fe5908d4772d29361fa9411f0f8f1",
+          "observation": "Item name 治癒露滴 and effect 恢復約30血 are readable without overlap in the first battle item menu."
+        },
+        {
+          "private_directory": "build/scenario3-native-rollout-i/attack-menu-check",
+          "frame": 240,
+          "capture_sha256": "f82971b0e56e673942d04fc4d919b74e34246e854455521e7c5bb7e1a4b83ed9",
+          "observation": "Selected no-target attack message 沒有目標…… is readable; X5BTL399.BIN:09:50."
+        }
+      ],
+      "first_battle_start_verified": true,
+      "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+      "same_image_private_checkpoint_continuations": true,
+      "continuation_bank_trace": [
+        {
+          "frame": 300,
+          "file": "X5BTL399.BIN"
+        }
+      ],
+      "item_name_or_description_sample_verified": true,
+      "full_scenario_verified": false,
+      "all_branches_and_dynamic_fields_verified": false,
+      "normal_save_and_trilogy_inheritance_verified": false,
+      "existing_user_saves_used_or_modified": false,
+      "item_name_menus_and_cross_bank_cache_verified": false,
+      "expanded_common_text_menus_and_rendering_verified": false,
+      "new_bank_names": [],
+      "new_banks_runtime_verified": false,
+      "affected_bank_names": [
+        "X5DST_C.BIN",
+        "X5DST_J.BIN",
+        "X5DST_T.BIN",
+        "X5HARBOR.BIN",
+        "X5HNEND2.BIN"
+      ],
+      "affected_banks_gameplay_or_menu_verified": false,
+      "first_battle_bank_requires_reverification": false,
+      "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+      "verification_count_scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified.",
+      "item_name_or_description_sample": {
+        "name": "治癒露滴",
+        "description": "恢復約30血",
+        "bank": "X5BTL399.BIN"
+      }
+    },
+    "scope": "I to J byte comparison. historical_runtime belongs only to I. Current J samples are in runtime. The six newly changed banks have no gameplay or menu samples."
   },
   "clean_public_export": {
-    "indexed_public_files": 184,
+    "indexed_public_files": 186,
     "all_banks_rebuilt_identically": true,
     "bank_sha256": {
       "X5ASBRK3.BIN": "4d960c48bb522071f9c6889647a97387381d077455e54a8ccec07efa2b08779a",
       "X5ASCASL.BIN": "529f54d1a18e393ea2525f552690cb5992fb74f5378c45390fb2c70f1d18ec12",
-      "X5ASPI_H.BIN": "256e5b7c8ab4c267ca46e17851a64b05b163f1921a3a3c6c715ed8508d9f36fc",
+      "X5ASPI_H.BIN": "5deac1143bb13a3949004f8fa5409de445d108f1885fdc807928f401eefd9558",
       "X5BARRIE.BIN": "b1eb9427c1a2b65e53956afbf6dfb267456101eab0f9615502d07932b9543879",
-      "X5BEER.BIN": "fd90c3b74829c51ca59d2502c54911779cc3aaf37d89e349ffe4d04db63285d7",
+      "X5BEER.BIN": "33b11b3c44d02e5a33ac524c92b106b4341a57f44fa68c1d70cda4a12f139b4f",
       "X5BEERIN.BIN": "06fc732c085eda3b017cbb370674d334a6c57c5faa104887773921ae86073e0c",
-      "X5BEER_C.BIN": "0ab61dbe496e5df5adb3a7535515fad11c4cca4c556133434e2a832196335345",
-      "X5BEER_J.BIN": "822a0cf7fc265c9d34e9e746bc2437a21e98fb5f4a39aade09658dc3f2c4bc2b",
+      "X5BEER_C.BIN": "9aad048c0a238d6c9b1b667c775375304e81df0078cd8dcfd1d13f5687cf000d",
+      "X5BEER_J.BIN": "9d64800e6d008a2b598387b57a7747a2430dfaad8767311ae56512d1d4087faa",
       "X5BTL304.BIN": "52a370278429e1cca2ff33065ff8580e369f00df18c0c4b04323ee23757c62c5",
       "X5BTL305.BIN": "bf49dd9dbffb6bc90c16a63f0332815d45b49933257056c7333b7efbb56ca204",
       "X5BTL309.BIN": "caacd9409f34136d77b2057746757db5d033688666b96ce71aa2da46e9486c1b",
@@ -1957,7 +2068,7 @@
       "X5DST_J.BIN": "8e6d4d1df8c6a7aca1b3e31f535f5eefb4360caaedeb476aff93400f6a05acd3",
       "X5DST_T.BIN": "bf95717b4b7f93623181f2e88dd63f880586f6de3a3e3d1cf4957592f3b6919c",
       "X5FED89.BIN": "8bba8c60739d2995dc4a6e95f2065c111e3653ab80c1d99e3d101c0da8609b9b",
-      "X5FEDEND.BIN": "87ab50bd4de52dfc43243f3d8b5b4973062bbab464d0bbb1df4e45a8be92e4c6",
+      "X5FEDEND.BIN": "6aa59a632e80f1c76c4c22985cb92e7fb3c859031ea6175568bdbdf0d1d375ae",
       "X5FNKA01.BIN": "d3eddbb5944763a77b26180d1357c3aec4d694beaeb0e9a2e71a9b98704eed94",
       "X5FNKA6.BIN": "f3cfdf591e949b50e93bc33cd9b412711592ede54caa88cdfed67923dcef4bdc",
       "X5FUTTO.BIN": "e4ac1a41bab6528988f6fe2cfbf3a9f5c24953fe31ca4560973dd65926661497",
@@ -1969,7 +2080,7 @@
       "X5HNEND2.BIN": "5a9f7540e2e74c775e867dddc0fefd8755665deeb7cb842372678e9fd3ce09c0",
       "X5HNSNOP.BIN": "f38ee9b3267a2236f02a46567d8c2587c6cce3b2f35358ae5679549e130ab060",
       "X5HOWLET.BIN": "5c1938b75e36019762413aa81c6ed312d63470dee08cf5271eaf2793ebcbdf92",
-      "X5HOW_J.BIN": "ce6e8ca281d35d939bd9153e98952a6d04f5798a0f0108043cfd166605ac31b8",
+      "X5HOW_J.BIN": "32b2577834967d15028228c8ad82ab162830087b7c9180deede2123d5d72573f",
       "X5IWAOKA.BIN": "67d7eeb40f084556b1d0bbb9ead59458e0c6cf65507948af16211ee5be17e7c5",
       "X5JINMEI.BIN": "d600f369c0b647069eaf8202ac83d5d89141072fb1485611225788d7be004b9a",
       "X5LEMIN2.BIN": "bd7f6188a454e088140f0e463996fac4a3dd269f735325bc791d4deb9a2f2240",

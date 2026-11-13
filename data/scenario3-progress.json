@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "7414 reviewed translation keys; 71-bank internal I prototype; 6176 common-text positions added in five banks; first-battle item-name/effect sample verified, broader rollout and gameplay pending",
+  "status": "7414 reviewed translation keys; 71-bank internal J prototype; 8778 common-text positions added in six banks; fresh first-battle samples checked, broader rollout and gameplay pending",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -107,7 +107,8 @@
     "resolved_prior_deferred_keys": 24,
     "destonia_interiors_extra_new_keys": 24,
     "reviewed_rollout_h_source_positions": 2329,
-    "reviewed_rollout_i_source_positions": 6176
+    "reviewed_rollout_i_source_positions": 6176,
+    "reviewed_rollout_j_source_positions": 8778
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -117,10 +118,10 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Existing common-text rollout expanded into five more banks; cold boot, first-battle item name/effect and no-target samples verified; changed-bank load paths, complete rollout, menus, gameplay and inheritance pending"
+    "scenario3": "Existing common text expanded into six more banks; opening/flagship/first-battle and selected item/command samples verified; changed-bank load paths, complete rollout, menus, gameplay and inheritance pending"
   },
   "runtime": {
-    "status": "Current I image cold-booted through DREAM, HNSNOP and BTL399; selected dialogue, battle start, standby, Healing Drop name/effect and no-target samples checked. Five changed banks and complete menu/gameplay coverage remain pending.",
+    "status": "Current J image cold-booted through DREAM, HNSNOP and BTL399; selected dialogue, first battle, standby, Healing Drop name/effect and no-target samples checked. Six newly changed banks and complete menu/gameplay coverage remain pending.",
     "evidence": "data/scenario3-prototype-validation.json",
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
@@ -222,19 +223,20 @@
       "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 35131,
+    "translated_positions_in_installed_banks": 43909,
     "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 35979,
+    "capacity_report_translated_positions": 44757,
     "formal_release": false,
     "latest_translation_bank_names": [
-      "X5DST_C.BIN",
-      "X5DST_J.BIN",
-      "X5DST_T.BIN",
-      "X5HARBOR.BIN",
-      "X5HNEND2.BIN"
+      "X5ASPI_H.BIN",
+      "X5BEER.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5FEDEND.BIN",
+      "X5HOW_J.BIN"
     ],
     "latest_new_bank_names": [],
     "all_common_text_rolled_out_across_banks": false,
-    "latest_existing_translation_rollout_positions": 6176
+    "latest_existing_translation_rollout_positions": 8778
   }
 }
