@@ -1,0 +1,4245 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "baseline_active_translation_keys": 7414,
+  "active_translation_keys": 7416,
+  "new_active_keys": 2,
+  "reviewed_pending_translation_keys": 199,
+  "pending_page1_keys": 191,
+  "pending_label_keys": 8,
+  "preserve_keys": 421,
+  "unresolved_meaning_keys": 8,
+  "unresolved_scope_keys": 1,
+  "unresolved_fragment_keys": 2,
+  "raw_key_denominator": 8047,
+  "partition_check": "7416 active + 199 translated pending + 421 preserve + 11 unresolved = 8047; pending is not counted in active coverage.",
+  "existing_active_translation_changes": 0,
+  "capacity_or_style_rewording_performed": false,
+  "pending_sources": [
+    "translations/scenario3-pending/page1.json",
+    "translations/scenario3-pending/labels.json"
+  ],
+  "provisional_name_notes": [
+    "Thousand與Rollie目前是新暫譯，並無既有active直接姓名可證明，待最終專名覆核。",
+    "Queen的皇后詞典只適用棋子語境；本職業譯女王。"
+  ],
+  "records": [
+    {
+      "key": "be33180e9dc18c88",
+      "location": "X5ASBRK3.BIN:01:00",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "2103c8d438893ece",
+      "location": "X5ASBRK3.BIN:01:01",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "a1bff94ce39a65e6",
+      "location": "X5ASBRK3.BIN:01:02",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5e5292f27e312ac3",
+      "location": "X5ASBRK3.BIN:01:03",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1d3405c5785b37ca",
+      "location": "X5ASBRK3.BIN:01:04",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "391cbafc4e9069b9",
+      "location": "X5ASBRK3.BIN:01:05",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "d1f09cd3fa69f4ae",
+      "location": "X5ASBRK3.BIN:01:06",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "575a9352c6bcbcaf",
+      "location": "X5ASBRK3.BIN:01:07",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "83161bb1e2498b92",
+      "location": "X5ASBRK3.BIN:01:08",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "fa83b25fb39e8577",
+      "location": "X5ASBRK3.BIN:01:09",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "66df0bfcd05c1245",
+      "location": "X5ASBRK3.BIN:01:0A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5e963a56b7b3cd30",
+      "location": "X5ASBRK3.BIN:01:0B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "a99ce7c298edbf1f",
+      "location": "X5ASBRK3.BIN:01:0C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "6079091a528186c3",
+      "location": "X5ASBRK3.BIN:01:0D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "6cad746c3f296eda",
+      "location": "X5ASBRK3.BIN:01:0E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "b0051d8a03921291",
+      "location": "X5ASBRK3.BIN:01:10",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "599b58fdb46e0e55",
+      "location": "X5ASBRK3.BIN:01:11",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4eda238fd142a3bd",
+      "location": "X5ASBRK3.BIN:01:12",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9b2abd9349403157",
+      "location": "X5ASBRK3.BIN:01:14",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "30f26e249e2c6f47",
+      "location": "X5ASBRK3.BIN:01:15",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "86cf0404208a7a7c",
+      "location": "X5ASBRK3.BIN:01:16",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "27dac2f85370013f",
+      "location": "X5ASBRK3.BIN:01:17",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "35e81db71d716993",
+      "location": "X5ASBRK3.BIN:01:18",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "296e050880912d0f",
+      "location": "X5ASBRK3.BIN:01:19",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "b249bf01e76255d2",
+      "location": "X5ASBRK3.BIN:01:1A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "fe77d6532b06c221",
+      "location": "X5ASBRK3.BIN:01:1B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "42b4ee722f8d83f3",
+      "location": "X5ASBRK3.BIN:01:1C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c1171dc998c4835b",
+      "location": "X5ASBRK3.BIN:01:1D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5180f52cd6befe7e",
+      "location": "X5ASBRK3.BIN:01:1E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "626cb0b3d1c91be4",
+      "location": "X5ASBRK3.BIN:01:1F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9c1b14485e28995c",
+      "location": "X5ASBRK3.BIN:01:20",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "ed1d05d5e6141166",
+      "location": "X5ASBRK3.BIN:01:22",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9ada086a4bf8726f",
+      "location": "X5ASBRK3.BIN:01:23",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "6bd9dcb4a5aa74cc",
+      "location": "X5ASBRK3.BIN:01:27",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "f0895a6ecc85421e",
+      "location": "X5ASBRK3.BIN:01:2A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "8d27dafc9f70b0c9",
+      "location": "X5ASBRK3.BIN:01:2C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "a8d414f38026e901",
+      "location": "X5ASBRK3.BIN:01:2E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5e687428b00a6505",
+      "location": "X5ASBRK3.BIN:01:30",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "b16549c3c50c40bb",
+      "location": "X5ASBRK3.BIN:01:32",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5b6aa9efb6784cf3",
+      "location": "X5ASBRK3.BIN:01:33",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "01122980e07f7a70",
+      "location": "X5ASBRK3.BIN:01:34",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "ff836a7394fe4021",
+      "location": "X5ASBRK3.BIN:01:35",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c002d5de6cdd5350",
+      "location": "X5ASBRK3.BIN:01:36",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "90aff624751706af",
+      "location": "X5ASBRK3.BIN:01:3A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7d72e656c0c4c9d7",
+      "location": "X5ASBRK3.BIN:01:3B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "015348eb5ddee1e8",
+      "location": "X5ASBRK3.BIN:01:3C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "995456fdd19b05d9",
+      "location": "X5ASBRK3.BIN:01:3D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "84cea83236b8b9d0",
+      "location": "X5ASBRK3.BIN:01:3E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3ef75e18e6106688",
+      "location": "X5ASBRK3.BIN:01:3F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "25ccf76e7c9c5a3f",
+      "location": "X5ASBRK3.BIN:01:40",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7911ae2d72d2f2ef",
+      "location": "X5ASBRK3.BIN:01:41",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "a2727a953d7fc6f1",
+      "location": "X5ASBRK3.BIN:01:42",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "311612965c40351b",
+      "location": "X5ASBRK3.BIN:01:43",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "18312496213758a8",
+      "location": "X5ASBRK3.BIN:01:44",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "0110aed342b1aec3",
+      "location": "X5ASBRK3.BIN:01:45",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "424787168c92ac3d",
+      "location": "X5ASBRK3.BIN:01:46",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "87e161967a91936a",
+      "location": "X5ASBRK3.BIN:01:47",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "14e047e059c54291",
+      "location": "X5ASBRK3.BIN:01:49",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "253f29d5c330639a",
+      "location": "X5ASBRK3.BIN:01:4A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "879b242e314392b1",
+      "location": "X5ASBRK3.BIN:01:4B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "ffafb9cce6c60734",
+      "location": "X5ASBRK3.BIN:01:4D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4b654183a17ae6a3",
+      "location": "X5ASBRK3.BIN:01:4E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "208c6967568067a9",
+      "location": "X5ASBRK3.BIN:01:4F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1c2678f00024b406",
+      "location": "X5ASBRK3.BIN:01:50",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "fba0d8fa137cc36b",
+      "location": "X5ASBRK3.BIN:01:51",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3459b6d293fbf76a",
+      "location": "X5ASBRK3.BIN:01:52",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4d6f87bebea4345d",
+      "location": "X5ASBRK3.BIN:01:53",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "fdb3737404caa7d6",
+      "location": "X5ASBRK3.BIN:01:54",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "431b635ecec0908c",
+      "location": "X5ASBRK3.BIN:01:55",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3332e0ea36b7bd9c",
+      "location": "X5ASBRK3.BIN:01:56",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "73cd878c0c909d2d",
+      "location": "X5ASBRK3.BIN:01:57",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "ee230466f696523a",
+      "location": "X5ASBRK3.BIN:01:58",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "ef5070443ae2c8c2",
+      "location": "X5ASBRK3.BIN:01:59",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "8845b6fe0845904c",
+      "location": "X5ASBRK3.BIN:01:5A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "8f3f40937e3a2e2e",
+      "location": "X5ASBRK3.BIN:01:5B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4b2adae62d28b8f9",
+      "location": "X5ASBRK3.BIN:01:5C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "463b3a88d690c840",
+      "location": "X5ASBRK3.BIN:01:5D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9d37033ee0fcf518",
+      "location": "X5ASBRK3.BIN:01:5E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "f83d86dcecace87f",
+      "location": "X5ASBRK3.BIN:01:5F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4013f055747874db",
+      "location": "X5ASBRK3.BIN:01:61",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "fb9c732d92152405",
+      "location": "X5ASBRK3.BIN:01:62",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5bae0328b4e294e0",
+      "location": "X5ASBRK3.BIN:01:65",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5ee943bc22b9b342",
+      "location": "X5ASBRK3.BIN:01:66",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "382470bc27ba7de4",
+      "location": "X5ASBRK3.BIN:01:67",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3278552bc34b5312",
+      "location": "X5ASBRK3.BIN:01:68",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "75ec857c28e4660a",
+      "location": "X5ASBRK3.BIN:01:69",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "d6542c90d7b775a1",
+      "location": "X5ASBRK3.BIN:01:6A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1e4c067fa61f5815",
+      "location": "X5ASBRK3.BIN:01:6B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "66da265b967385af",
+      "location": "X5ASBRK3.BIN:01:6D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "daca84d0c6057e0d",
+      "location": "X5ASBRK3.BIN:01:6E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "96531d45d045f3d3",
+      "location": "X5ASBRK3.BIN:01:70",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "dd8feff9059f9070",
+      "location": "X5ASBRK3.BIN:01:71",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c0b52f0763cea0d8",
+      "location": "X5ASBRK3.BIN:01:73",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c71ffba3b111f878",
+      "location": "X5ASBRK3.BIN:01:74",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "edb421b790b48edf",
+      "location": "X5ASBRK3.BIN:01:76",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1bb4d200a7788144",
+      "location": "X5ASBRK3.BIN:01:78",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "56d9d625866ea15e",
+      "location": "X5ASBRK3.BIN:01:7A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "d16afcbc4cd3753c",
+      "location": "X5ASBRK3.BIN:01:7B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3901926a55c6bc17",
+      "location": "X5ASBRK3.BIN:01:7D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "520c756bc586fa22",
+      "location": "X5ASBRK3.BIN:01:7E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "af3698dd59b99b16",
+      "location": "X5ASBRK3.BIN:01:7F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "339abbfa5be59fc2",
+      "location": "X5ASBRK3.BIN:01:81",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7e152f25a420012c",
+      "location": "X5ASBRK3.BIN:01:82",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "f191e35c5dabde66",
+      "location": "X5ASBRK3.BIN:01:83",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1755dc1d6e5b6821",
+      "location": "X5ASBRK3.BIN:01:86",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "10220e8d9d1f94c2",
+      "location": "X5ASBRK3.BIN:01:87",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "64c0a65d7387baa7",
+      "location": "X5ASBRK3.BIN:01:88",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "342e539efb6caa12",
+      "location": "X5ASBRK3.BIN:01:89",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9f046faca470cd5e",
+      "location": "X5ASBRK3.BIN:01:8A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c8536f8b18af8561",
+      "location": "X5ASBRK3.BIN:01:8B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "59b6c56e008b3257",
+      "location": "X5ASBRK3.BIN:01:8C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c55e6c18329ec1ad",
+      "location": "X5ASBRK3.BIN:01:8D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3d4a04f71f10c669",
+      "location": "X5ASBRK3.BIN:01:8E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "33116ee1c4cf75ed",
+      "location": "X5ASBRK3.BIN:01:8F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "20529656c5d2c038",
+      "location": "X5ASBRK3.BIN:01:90",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9326c19ba70d55c1",
+      "location": "X5ASBRK3.BIN:01:91",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "f47aed22f1298ab3",
+      "location": "X5ASBRK3.BIN:01:92",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1bf355ac3d2e6275",
+      "location": "X5ASBRK3.BIN:01:93",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3c6a6fef95fa8ef5",
+      "location": "X5ASBRK3.BIN:01:94",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7b83aac0cd709972",
+      "location": "X5ASBRK3.BIN:01:95",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "115c5de4e9e049c9",
+      "location": "X5ASBRK3.BIN:01:96",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9ee85bbc7d8c0e48",
+      "location": "X5ASBRK3.BIN:01:97",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7f8bfae2264100a8",
+      "location": "X5ASBRK3.BIN:01:98",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e7c2685c058bcdb4",
+      "location": "X5ASBRK3.BIN:01:99",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "aa94472d66431471",
+      "location": "X5ASBRK3.BIN:01:9A",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5f4d9184dfe6e0a7",
+      "location": "X5ASBRK3.BIN:01:9B",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e0578983b9c67290",
+      "location": "X5ASBRK3.BIN:01:9C",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "60a61c73811a72c4",
+      "location": "X5ASBRK3.BIN:01:9D",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "2528c39e472faf2c",
+      "location": "X5ASBRK3.BIN:01:9E",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "898a8e7334ecda1d",
+      "location": "X5ASBRK3.BIN:01:9F",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7bb694ab89600629",
+      "location": "X5ASBRK3.BIN:01:A0",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "89f151edd55d5a63",
+      "location": "X5ASBRK3.BIN:01:A1",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c54807b33ffc01ab",
+      "location": "X5ASBRK3.BIN:01:A3",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e16d6404e778d989",
+      "location": "X5ASBRK3.BIN:01:A6",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e5145ff2e3bc1ac8",
+      "location": "X5ASBRK3.BIN:01:A7",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "afcfd149912455cf",
+      "location": "X5ASBRK3.BIN:01:A9",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "49fd823e8a9504ae",
+      "location": "X5ASBRK3.BIN:01:AA",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "5a7de9ddeac8c705",
+      "location": "X5ASBRK3.BIN:01:AB",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "386efacde58eb5b4",
+      "location": "X5ASBRK3.BIN:01:AC",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3f1a3190f0b4dcd8",
+      "location": "X5ASBRK3.BIN:01:AD",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e360b8c147f6ff3d",
+      "location": "X5ASBRK3.BIN:01:AE",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "60a7b1a17bd5b1c6",
+      "location": "X5ASBRK3.BIN:01:AF",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "bd1117bf2f810b83",
+      "location": "X5ASBRK3.BIN:01:B0",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "90b25551a61e03a4",
+      "location": "X5ASBRK3.BIN:01:B2",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "7cfa7b3599aa9e8a",
+      "location": "X5ASBRK3.BIN:01:B3",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c2b8b82f6cf1e42f",
+      "location": "X5ASBRK3.BIN:01:B4",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "18efad4ee198039e",
+      "location": "X5ASBRK3.BIN:01:B5",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "739dd55a33910b26",
+      "location": "X5ASBRK3.BIN:01:B6",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e30df533889de732",
+      "location": "X5ASBRK3.BIN:01:B7",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1f9beffbe720de7d",
+      "location": "X5ASBRK3.BIN:01:B9",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "d7a9b48ca7e82e03",
+      "location": "X5ASBRK3.BIN:01:BC",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "34047186207d7f2b",
+      "location": "X5ASBRK3.BIN:01:BD",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "6e92c55c6e198a74",
+      "location": "X5ASBRK3.BIN:01:BE",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "26076d026b3dcb36",
+      "location": "X5ASBRK3.BIN:01:BF",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "02ff5a2402731cdf",
+      "location": "X5ASBRK3.BIN:01:C0",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e89743fd4016dd11",
+      "location": "X5ASBRK3.BIN:01:C2",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3f588440696dd329",
+      "location": "X5ASBRK3.BIN:01:C3",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "8dbf40f67872db30",
+      "location": "X5ASBRK3.BIN:01:C6",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "80475626466dd1d2",
+      "location": "X5ASBRK3.BIN:01:C8",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "978109cbd2baa047",
+      "location": "X5ASBRK3.BIN:01:CD",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4fa384b4c39dcb9b",
+      "location": "X5ASBRK3.BIN:01:CE",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "d10b1ef83d5b46c0",
+      "location": "X5ASBRK3.BIN:01:CF",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "919c652ee9f45bbe",
+      "location": "X5ASBRK3.BIN:01:D1",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "3d097796464f0e8d",
+      "location": "X5ASBRK3.BIN:01:D2",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "928a5c34e26b5f36",
+      "location": "X5ASBRK3.BIN:01:D3",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1d29ff4530ead20e",
+      "location": "X5ASBRK3.BIN:01:D9",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "632f16b973f66e2a",
+      "location": "X5ASBRK3.BIN:01:DC",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "1280194e39d0141e",
+      "location": "X5ASBRK3.BIN:01:DE",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "289a3711d6967ab5",
+      "location": "X5ASBRK3.BIN:01:DF",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "2960d908040823b7",
+      "location": "X5ASBRK3.BIN:01:E0",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "f3dcd889f8678d35",
+      "location": "X5ASBRK3.BIN:01:E1",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "f0118765e512ea24",
+      "location": "X5ASBRK3.BIN:01:E7",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9ba77ee84220f5b9",
+      "location": "X5ASBRK3.BIN:01:E8",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "35529a6907cbe69c",
+      "location": "X5ASBRK3.BIN:01:EA",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "98259cbea9a9e8cc",
+      "location": "X5ASBRK3.BIN:01:EB",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "62815b838f4725bb",
+      "location": "X5ASBRK3.BIN:01:EC",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "4d4f0539edf0590f",
+      "location": "X5ASBRK3.BIN:01:ED",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "e685cb0f8abfaafe",
+      "location": "X5ASBRK3.BIN:01:EE",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "672e567293ae6866",
+      "location": "X5ASBRK3.BIN:01:EF",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "aea22fa8ce37133d",
+      "location": "X5ASBRK3.BIN:01:F0",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "83ae5e4507c69f43",
+      "location": "X5ASBRK3.BIN:01:F2",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "058b6933befcb626",
+      "location": "X5ASBRK3.BIN:01:F3",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "bcf4261fbb2c2668",
+      "location": "X5ASBRK3.BIN:01:F4",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "464e022070503936",
+      "location": "X5ASBRK3.BIN:01:F5",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9380938e6f8a43ef",
+      "location": "X5ASBRK3.BIN:01:F6",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "acb2306ad9068eb0",
+      "location": "X5ASBRK3.BIN:01:F8",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "9a73437316e5baa1",
+      "location": "X5ASBRK3.BIN:01:FA",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "539befa2e10105fd",
+      "location": "X5ASBRK3.BIN:01:FB",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "20c812f071ce32a3",
+      "location": "X5ASBRK3.BIN:01:FC",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "371c49f324f2c655",
+      "location": "X5ASBRK3.BIN:01:FE",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "c2bf1a08997ef68b",
+      "location": "X5ASBRK3.BIN:01:FF",
+      "status": "translated_pending_page1",
+      "reason": "待套用新譯稿；完整第01頁與存檔相容性尚未變更，少數專名與版面留待最後覆核。"
+    },
+    {
+      "key": "d32ffb8015729f77",
+      "location": "X5ASBRK3.BIN:01:38",
+      "status": "preserve",
+      "reason": "純控制碼，無可譯文字"
+    },
+    {
+      "key": "4161208d1b290add",
+      "location": "X5ASBRK3.BIN:01:39",
+      "status": "preserve",
+      "reason": "純控制碼，無可譯文字"
+    },
+    {
+      "key": "32ff478096f60cad",
+      "location": "X5ASBRK3.BIN:01:E3",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "e1d1e334188e8cb3",
+      "location": "X5ASBRK3.BIN:01:E4",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "d05d68a4e3435769",
+      "location": "X5ASBRK3.BIN:01:E5",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "1fbf7e3d115b7f1c",
+      "location": "X5ASBRK3.BIN:01:E6",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "aaab973571c0f014",
+      "location": "X5OP201.BIN:01:E8",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "a819f8dca27460e6",
+      "location": "X5OP201.BIN:01:EC",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "3b4b9c17e5e9ffd4",
+      "location": "X5OP201.BIN:01:ED",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "ae60c0e8f0276380",
+      "location": "X5OP201.BIN:01:EE",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "b8f1396dc4e4ea1f",
+      "location": "X5OP201.BIN:01:EF",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "6f7681f2eceb5858",
+      "location": "X5OP201.BIN:01:F0",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "4593f491e16a054c",
+      "location": "X5OP201.BIN:01:F1",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "f7e740457e140a35",
+      "location": "X5OP201.BIN:01:F2",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "a62e95aaac8b0eff",
+      "location": "X5OP201.BIN:01:F3",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "eb1646fdafc1b78c",
+      "location": "X5OP201.BIN:01:F4",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "daf7c17c2d0558e4",
+      "location": "X5OP201.BIN:01:F5",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "48ea9f383229ec95",
+      "location": "X5OP201.BIN:01:F6",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "c4aab9ada9b9bc58",
+      "location": "X5OP201.BIN:01:F7",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "3a5e2a2ce9f56f35",
+      "location": "X5OP201.BIN:01:F8",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "76975328ab12d5ec",
+      "location": "X5OP201.BIN:01:F9",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "531b99dea1f7ca55",
+      "location": "X5OP201.BIN:01:FA",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "81365c7cd3672bd0",
+      "location": "X5OP201.BIN:01:FB",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "ab8e1bb8dad473c8",
+      "location": "X5OP201.BIN:01:FC",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "8a4b084a35867b4c",
+      "location": "X5OP201.BIN:01:FD",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "0703b762d387aab2",
+      "location": "X5OP201.BIN:01:FE",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "f2cd2873a38d6292",
+      "location": "X5OP201.BIN:01:FF",
+      "status": "preserve",
+      "reason": "數字代碼佔位，依要求不造譯文"
+    },
+    {
+      "key": "5302663c1a337161",
+      "location": "X5ASBRK3.BIN:00:22",
+      "status": "preserve",
+      "classification": "unknown_slot_or_debug_marker",
+      "reason": "純問號／井號標記；是未知槽或診斷分隔字樣，沒有可合理補寫的原文詞。"
+    },
+    {
+      "key": "dbbc7025e89eb9b1",
+      "location": "X5ASBRK3.BIN:00:6B",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "60ce024d2a1941fb",
+      "location": "X5ASBRK3.BIN:00:85",
+      "status": "confirm_meaning",
+      "classification": "ui_abbreviation_unresolved",
+      "reason": "00:85夾在CND與SKL之間，同列ATK/DEF/AGL/CND/SU/SKL/LCK，控制碼是UI顏色格式。"
+    },
+    {
+      "key": "f4581186371edef1",
+      "location": "X5ASBRK3.BIN:00:A8",
+      "status": "active_translation",
+      "classification": "readable_ui_text",
+      "reason": "UI統計標籤；00:A3–A8為EFFECTS/SUPPORT/KILLS/DEFEAT/CURE/MAGIC，非檔名或內部ID。"
+    },
+    {
+      "key": "af71d18962c3fdd4",
+      "location": "X5ASBRK3.BIN:00:BA",
+      "status": "active_translation",
+      "classification": "readable_ui_text",
+      "reason": "00:BA位於GOLD、Total Gold、RNG、PACIFY、RESIST附近，是可讀UI標籤。"
+    },
+    {
+      "key": "d4ad5d39921deb3c",
+      "location": "X5ASBRK3.BIN:00:BD",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "eaf452437654e5c2",
+      "location": "X5ASBRK3.BIN:00:D5",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "624cd0032387cdc7",
+      "location": "X5ASBRK3.BIN:00:D8",
+      "status": "preserve",
+      "classification": "unknown_slot_or_debug_marker",
+      "reason": "純問號／井號標記；是未知槽或診斷分隔字樣，沒有可合理補寫的原文詞。"
+    },
+    {
+      "key": "9c756c25331a1f5f",
+      "location": "X5JINMEI.BIN:04:25",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "2854c06b6589db09",
+      "location": "X5ASBRK3.BIN:02:0C",
+      "status": "confirm_scope",
+      "classification": "mixed_display_and_internal_identifier",
+      "reason": "相同key同時出現於顯示名稱表（02:0C，Sleepy Wise Man與Ending之間）及load-code列（02:B5或移位表，DREAM與ENDING之間），另有OP201:01:EA。"
+    },
+    {
+      "key": "ede507dcb5f4f7ee",
+      "location": "X5ASBRK3.BIN:02:AF",
+      "status": "translated_pending_label",
+      "classification": "readable_debug_label",
+      "reason": "02:AF–B2連續四個英文Test顯示標題，前接Epilogue、後接OPMOVIE代碼列。"
+    },
+    {
+      "key": "db00645e1da42753",
+      "location": "X5ASBRK3.BIN:02:B0",
+      "status": "translated_pending_label",
+      "classification": "readable_debug_label",
+      "reason": "與Polygon Character Test、Store Test、Ryuta Test構成測試選單標題；同key另落OP201:01:E5受保護頁。"
+    },
+    {
+      "key": "67a0c614baa22ba9",
+      "location": "X5ASBRK3.BIN:02:B1",
+      "status": "translated_pending_label",
+      "classification": "readable_debug_label",
+      "reason": "與另外三個Test項目形成顯示標題；同key另有OP201:01:E6。"
+    },
+    {
+      "key": "e9f7c6bd47805e1f",
+      "location": "X5ASBRK3.BIN:02:B2",
+      "status": "confirm_meaning",
+      "classification": "readable_debug_label_named_unresolved",
+      "reason": "Test顯示標題而非load-code；Ryuta又出現在內部TESTRYUTA代碼。"
+    },
+    {
+      "key": "6ad76fd17cdc4e8c",
+      "location": "X5ASBRK3.BIN:02:B3",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x00），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "425b68e917192bcd",
+      "location": "X5ASBRK3.BIN:02:B4",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x01），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "380107748b426222",
+      "location": "X5ASBRK3.BIN:02:B6",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x03），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "f37c387af8f426eb",
+      "location": "X5ASBRK3.BIN:02:B7",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x04），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "27de340f0b1df8cf",
+      "location": "X5ASBRK3.BIN:02:B8",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x05），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "feeb6811a72db6de",
+      "location": "X5ASBRK3.BIN:02:B9",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x06），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "8bfc39411a94e042",
+      "location": "X5ASBRK3.BIN:02:BA",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x07），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "46f1157f08515241",
+      "location": "X5ASBRK3.BIN:02:BB",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x08），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "36d257c38d9bf596",
+      "location": "X5ASBRK3.BIN:02:BC",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x09），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "43be4afccfe9c609",
+      "location": "X5ASBRK3.BIN:02:BD",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x0A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5a417b11a4e01084",
+      "location": "X5ASBRK3.BIN:02:BE",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x0B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "8db5057f4530e6e0",
+      "location": "X5ASBRK3.BIN:02:BF",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x0C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "007233252de1f489",
+      "location": "X5ASBRK3.BIN:02:C0",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x0D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d9bc0c985fea70d9",
+      "location": "X5ASBRK3.BIN:02:C1",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x0E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "dd892defcd7670b8",
+      "location": "X5ASBRK3.BIN:02:C2",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x0F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "2b6d786397c926dd",
+      "location": "X5ASBRK3.BIN:02:C3",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x10），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "20e71bf589c1e20a",
+      "location": "X5ASBRK3.BIN:02:C4",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x11），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "fa867a991737a9f6",
+      "location": "X5ASBRK3.BIN:02:C5",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x12），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "94ae1d57bd12f48d",
+      "location": "X5ASBRK3.BIN:02:C6",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x13），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "9625994c08c01674",
+      "location": "X5ASBRK3.BIN:02:C7",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x14），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6286b1b18ded755a",
+      "location": "X5ASBRK3.BIN:02:C8",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x15），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "92f8cda7a11d8007",
+      "location": "X5ASBRK3.BIN:02:C9",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x16），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "c275507b4aceb5dc",
+      "location": "X5ASBRK3.BIN:02:CA",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x17），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0b8acf53eaa841a7",
+      "location": "X5ASBRK3.BIN:02:CB",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x18），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d6c99539b7cad83f",
+      "location": "X5ASBRK3.BIN:02:CC",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x19），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "8764bd049f2862cc",
+      "location": "X5ASBRK3.BIN:02:CD",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x1A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "536e6e73d0ec6e08",
+      "location": "X5ASBRK3.BIN:02:CE",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x1B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "c874bbd1b7c309b2",
+      "location": "X5ASBRK3.BIN:02:CF",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x1C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5f065876cd338f0f",
+      "location": "X5ASBRK3.BIN:02:D0",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x1D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "bc65dd1e830c6649",
+      "location": "X5ASBRK3.BIN:02:D1",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x1E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "fe7272c7fa51f475",
+      "location": "X5ASBRK3.BIN:02:D2",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x1F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "149174d670646c41",
+      "location": "X5ASBRK3.BIN:02:D3",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x20），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "b7d2a3c72001cbf7",
+      "location": "X5ASBRK3.BIN:02:D4",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x21），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d36660c0efb4821c",
+      "location": "X5ASBRK3.BIN:02:D5",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x22），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "3ac12f83976234d7",
+      "location": "X5ASBRK3.BIN:02:D6",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x23），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "969f2ebef957811b",
+      "location": "X5ASBRK3.BIN:02:D7",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x24），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "da8504e549db1496",
+      "location": "X5ASBRK3.BIN:02:D8",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x25），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "7c4a4d57d4b9581a",
+      "location": "X5ASBRK3.BIN:02:D9",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x26），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5bfb1d635fceb5e5",
+      "location": "X5ASBRK3.BIN:02:DA",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x27），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "3605d289a07b66f2",
+      "location": "X5ASBRK3.BIN:02:DB",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x28），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "812468acc9684959",
+      "location": "X5ASBRK3.BIN:02:DC",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x29），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6f3ac2b5bdd6fc9c",
+      "location": "X5ASBRK3.BIN:02:DD",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x2A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "2eb197c5345d47b5",
+      "location": "X5ASBRK3.BIN:02:DE",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x2B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "4f718088c1eca1a7",
+      "location": "X5ASBRK3.BIN:02:DF",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x2C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "17cfa1e5d0f00edd",
+      "location": "X5ASBRK3.BIN:02:E0",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x2D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "ac0b1c3ca4fc26c7",
+      "location": "X5ASBRK3.BIN:02:E1",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x2E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "e018a3b42e40be77",
+      "location": "X5ASBRK3.BIN:02:E2",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x2F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d7173c43fc8f3af6",
+      "location": "X5ASBRK3.BIN:02:E3",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x30），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "571172ed32c181e4",
+      "location": "X5ASBRK3.BIN:02:E4",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x31），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "16e914c134943bec",
+      "location": "X5ASBRK3.BIN:02:E5",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x32），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1050d73ed7442f58",
+      "location": "X5ASBRK3.BIN:02:E6",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x33），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "606f02309aec7a90",
+      "location": "X5ASBRK3.BIN:02:E7",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x34），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "eb442feb97e02900",
+      "location": "X5ASBRK3.BIN:02:E8",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x35），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "05bfcd105e58ca38",
+      "location": "X5ASBRK3.BIN:02:E9",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x36），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "3449d0da874ca220",
+      "location": "X5ASBRK3.BIN:02:EA",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x37），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "319f543749ab01e0",
+      "location": "X5ASBRK3.BIN:02:EB",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x38），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0ff4d51c9a0af059",
+      "location": "X5ASBRK3.BIN:02:EC",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x39），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "3e84df431864d0a7",
+      "location": "X5ASBRK3.BIN:02:ED",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x3A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "3fbab2baf0e2f644",
+      "location": "X5ASBRK3.BIN:02:EE",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x3B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d52ed10567b04437",
+      "location": "X5ASBRK3.BIN:02:EF",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x3C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6242dbe9c8480f74",
+      "location": "X5ASBRK3.BIN:02:F0",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x3D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0a3127c6f1504bee",
+      "location": "X5ASBRK3.BIN:02:F1",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x3E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "be0074dccdb247c7",
+      "location": "X5ASBRK3.BIN:02:F2",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x3F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "ac2522e5db9d2602",
+      "location": "X5ASBRK3.BIN:02:F3",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x40），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1e09cce834dbebb9",
+      "location": "X5ASBRK3.BIN:02:F4",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x41），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d894498421530535",
+      "location": "X5ASBRK3.BIN:02:F5",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x42），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d29f1a6a8d7abf40",
+      "location": "X5ASBRK3.BIN:02:F6",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x43），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1c71aa627c897369",
+      "location": "X5ASBRK3.BIN:02:F7",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x44），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "e2a7d8744a88eca4",
+      "location": "X5ASBRK3.BIN:02:F8",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x45），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0aa2be1ee0d24959",
+      "location": "X5ASBRK3.BIN:02:F9",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x46），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "8bb729fe14234537",
+      "location": "X5ASBRK3.BIN:02:FA",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x47），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "580cc8d3b221e6d6",
+      "location": "X5ASBRK3.BIN:02:FB",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x48），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "4575000fc743f3bb",
+      "location": "X5ASBRK3.BIN:02:FC",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x49），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "508561a6adc43977",
+      "location": "X5ASBRK3.BIN:02:FD",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x4A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5aed1b1e482185c7",
+      "location": "X5ASBRK3.BIN:02:FE",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x4B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6a92ffd718d7c446",
+      "location": "X5ASBRK3.BIN:02:FF",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x4C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "2e50cc569a52e133",
+      "location": "X5ASBRK3.BIN:03:00",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x4D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "cfa6f62268147ea1",
+      "location": "X5ASBRK3.BIN:03:01",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x4E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a485501ff5b213c8",
+      "location": "X5ASBRK3.BIN:03:02",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x4F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0f6ee32d3acc045b",
+      "location": "X5ASBRK3.BIN:03:03",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x50），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d0ea229593b24cf1",
+      "location": "X5ASBRK3.BIN:03:04",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x51），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "88baa8d96249bdc2",
+      "location": "X5ASBRK3.BIN:03:05",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x52），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "88ea9460f19aaf6f",
+      "location": "X5ASBRK3.BIN:03:06",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x53），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "30f799115074ccbc",
+      "location": "X5ASBRK3.BIN:03:07",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x54），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "c73933799df15dee",
+      "location": "X5ASBRK3.BIN:03:08",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x55），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "330b925831e24052",
+      "location": "X5ASBRK3.BIN:03:09",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x56），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "4dc628930185b13a",
+      "location": "X5ASBRK3.BIN:03:0A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x57），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6fcabc5cdc25cdbc",
+      "location": "X5ASBRK3.BIN:03:0B",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x58），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1d5a329ba8cf81cf",
+      "location": "X5ASBRK3.BIN:03:0C",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x59），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6483019c3d1ceb11",
+      "location": "X5ASBRK3.BIN:03:0D",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x5A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "44bc01d6f2552d6d",
+      "location": "X5ASBRK3.BIN:03:0E",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x5B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "9e146e037c3cf687",
+      "location": "X5ASBRK3.BIN:03:0F",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x5C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d73a53610988dfda",
+      "location": "X5ASBRK3.BIN:03:10",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x5D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "be39014c63dd5c3f",
+      "location": "X5ASBRK3.BIN:03:11",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x5E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "432e44df6d4fa93d",
+      "location": "X5ASBRK3.BIN:03:12",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x5F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "f9bd69675ebe601a",
+      "location": "X5ASBRK3.BIN:03:13",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x60），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "049c4473a5d2aecc",
+      "location": "X5ASBRK3.BIN:03:14",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x61），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "fa39ad230cf9a364",
+      "location": "X5ASBRK3.BIN:03:15",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x62），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "269be530dd52c1af",
+      "location": "X5ASBRK3.BIN:03:16",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x63），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d58e4c0c7d782e93",
+      "location": "X5ASBRK3.BIN:03:17",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x64），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "cfe892d6f729b56c",
+      "location": "X5ASBRK3.BIN:03:18",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x65），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "2f58ac0f0f0d8c0e",
+      "location": "X5ASBRK3.BIN:03:19",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x66），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "43541da21e92c962",
+      "location": "X5ASBRK3.BIN:03:1A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x67），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0f423244218fe85f",
+      "location": "X5ASBRK3.BIN:03:1B",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "連續load-code表中的場景代碼，且S3/FileIndexes.xml含相同stem檔名。"
+    },
+    {
+      "key": "e92b338b515a3ad3",
+      "location": "X5ASBRK3.BIN:03:1C",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x69），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "78ad76dc31bdcfbb",
+      "location": "X5ASBRK3.BIN:03:1D",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x6A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "c3bcf9ee2f4a80ca",
+      "location": "X5ASBRK3.BIN:03:1E",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x6B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "112c320ca9f6a6d9",
+      "location": "X5ASBRK3.BIN:03:1F",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x6C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "4fe77c1cfe09ee0e",
+      "location": "X5ASBRK3.BIN:03:20",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x6D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "e3b64b8ef9528744",
+      "location": "X5ASBRK3.BIN:03:21",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x6E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a4a1c5e5c63e552f",
+      "location": "X5ASBRK3.BIN:03:22",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x6F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "786484d8ec1ff277",
+      "location": "X5ASBRK3.BIN:03:23",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x70），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "78d709ac3524522e",
+      "location": "X5ASBRK3.BIN:03:24",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x71），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "9a37192c1f5ce55d",
+      "location": "X5ASBRK3.BIN:03:25",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x72），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5513a45daf544f05",
+      "location": "X5ASBRK3.BIN:03:26",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x73），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "ef812621a334a199",
+      "location": "X5ASBRK3.BIN:03:27",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x74），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0ea3783668a65d64",
+      "location": "X5ASBRK3.BIN:03:28",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x75），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a926961d1a8c2394",
+      "location": "X5ASBRK3.BIN:03:29",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x76），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "88c9c6154bddaa3d",
+      "location": "X5ASBRK3.BIN:03:2A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x77），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a09f46188fa21587",
+      "location": "X5ASBRK3.BIN:03:2B",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x78），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a2ceba0854718387",
+      "location": "X5ASBRK3.BIN:03:2C",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x79），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "72f131ba7322a670",
+      "location": "X5ASBRK3.BIN:03:2D",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x7A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "e27b0f9cc5f4871c",
+      "location": "X5ASBRK3.BIN:03:2E",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x7B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "28d985bece6ebcb7",
+      "location": "X5ASBRK3.BIN:03:2F",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x7C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "4432d01cc2d716b6",
+      "location": "X5ASBRK3.BIN:03:30",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x7D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "66b9a57f7ace6cb9",
+      "location": "X5ASBRK3.BIN:03:31",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x7E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "f9268694fba35308",
+      "location": "X5ASBRK3.BIN:03:32",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x7F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "c5ef33ccd9eb1c8a",
+      "location": "X5ASBRK3.BIN:03:33",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x80），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5473ae2cd988c4ab",
+      "location": "X5ASBRK3.BIN:03:34",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x81），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "b28ffe28ae30b06e",
+      "location": "X5ASBRK3.BIN:03:35",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x82），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "b9463c55795ac3c4",
+      "location": "X5ASBRK3.BIN:03:36",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x83），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a1c9220e3ce0e1e2",
+      "location": "X5ASBRK3.BIN:03:37",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x84），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5ecab8276cd7df37",
+      "location": "X5ASBRK3.BIN:03:38",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x85），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "736942f356eb8532",
+      "location": "X5ASBRK3.BIN:03:39",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x86），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a32483e2d1564a67",
+      "location": "X5ASBRK3.BIN:03:3A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x87），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1263eab6529de3db",
+      "location": "X5ASBRK3.BIN:03:3B",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x88），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "2a36a62ec7cc6dbf",
+      "location": "X5ASBRK3.BIN:03:3C",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x89），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "057dd09a8c469c75",
+      "location": "X5ASBRK3.BIN:03:3D",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x8A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1cd1bdfb67b109b2",
+      "location": "X5ASBRK3.BIN:03:3E",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x8B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "18443d5184521f7b",
+      "location": "X5ASBRK3.BIN:03:3F",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x8C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "21e8022be192aa89",
+      "location": "X5ASBRK3.BIN:03:40",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x8D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "543acdcbe3fde3de",
+      "location": "X5ASBRK3.BIN:03:41",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x8E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6ba1acb95e84932b",
+      "location": "X5ASBRK3.BIN:03:42",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x8F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "1607cb5057ce4d54",
+      "location": "X5ASBRK3.BIN:03:43",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x90），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "3d7dbe8e3a0e06d9",
+      "location": "X5ASBRK3.BIN:03:44",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x91），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "0db13e8ab74d4252",
+      "location": "X5ASBRK3.BIN:03:45",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x92），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "650f4a15be9612ee",
+      "location": "X5ASBRK3.BIN:03:46",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x93），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "a82a0619ebc34f48",
+      "location": "X5ASBRK3.BIN:03:47",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x94），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "b79f5bbbafa5d981",
+      "location": "X5ASBRK3.BIN:03:48",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x95），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "33452f58289147e9",
+      "location": "X5ASBRK3.BIN:03:49",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x96），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "724fd8a449d4e238",
+      "location": "X5ASBRK3.BIN:03:4A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x97），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "9e1e80b235c137a0",
+      "location": "X5ASBRK3.BIN:03:4B",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x98），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "5f153af105d64367",
+      "location": "X5ASBRK3.BIN:03:4C",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x99），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "f39606358ff24a98",
+      "location": "X5ASBRK3.BIN:03:4D",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x9A），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d7765e897ab42c0b",
+      "location": "X5ASBRK3.BIN:03:4E",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x9B），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "4becea67cf5336ca",
+      "location": "X5ASBRK3.BIN:03:4F",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x9C），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "154bef08a9f55582",
+      "location": "X5ASBRK3.BIN:03:50",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x9D），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "fe55cb0e41389605",
+      "location": "X5ASBRK3.BIN:03:51",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x9E），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "d51a9edfbf899a86",
+      "location": "X5ASBRK3.BIN:03:52",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0x9F），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "6a814fd89ff0764b",
+      "location": "X5ASBRK3.BIN:03:53",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA0），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "7c9de351a4e406a2",
+      "location": "X5ASBRK3.BIN:03:54",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA1），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "dd70cd0fff1d9ba1",
+      "location": "X5ASBRK3.BIN:03:55",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA2），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "b1b20ec03c713836",
+      "location": "X5ASBRK3.BIN:03:56",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA3），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "7081f6d9fdb79f76",
+      "location": "X5ASBRK3.BIN:03:57",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA4），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "7920d171ab12d0b2",
+      "location": "X5ASBRK3.BIN:03:58",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA5），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "e3df857c1ccd443f",
+      "location": "X5ASBRK3.BIN:03:59",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA6），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "2adbde2a8570cd13",
+      "location": "X5ASBRK3.BIN:03:5A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA7），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "de5297878e3be4dc",
+      "location": "X5ASBRK3.BIN:03:5B",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "與本機S3/LoadList.xml名稱精確相同（0xA8），且位於跨庫共用load-code連續表。"
+    },
+    {
+      "key": "125cfd346559585c",
+      "location": "X5ASBRK3.BIN:06:A3",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "e57b4c6f2ac11b39",
+      "location": "X5ASBRK3.BIN:07:1B",
+      "status": "translated_pending_label",
+      "classification": "readable_unset_placeholder",
+      "reason": "224處分布於敵／特技等表，常在???槽與Critical Hit/Counter/Slow等名稱列之間，為未設定占位文字。"
+    },
+    {
+      "key": "417b2919d8e16a0a",
+      "location": "X5ASBRK3.BIN:08:1B",
+      "status": "translated_pending_label",
+      "classification": "readable_unset_placeholder",
+      "reason": "一般庫08:1B位於Dazzle Curse之後、Regular Weapon之前；OP201移至07:DF，屬未定義表項標籤。"
+    },
+    {
+      "key": "5d53cf1fa151cfbb",
+      "location": "X5ASBRK3.BIN:08:1D",
+      "status": "preserve",
+      "classification": "unknown_slot_or_debug_marker",
+      "reason": "純問號／井號標記；是未知槽或診斷分隔字樣，沒有可合理補寫的原文詞。"
+    },
+    {
+      "key": "8315fe1ce3282758",
+      "location": "X5ASBRK3.BIN:08:43",
+      "status": "confirm_meaning",
+      "classification": "weapon_type_label_unresolved",
+      "reason": "71處08:43與OP201:06:72都是同一武器類型表；Knife/Sword等自08:25排列，該列對應weapon type 0x28。本機WeaponTypes.xml未列0x28。"
+    },
+    {
+      "key": "8ade66fd482d5fea",
+      "location": "X5ASBRK3.BIN:08:D5",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "82d971d71fa5dab1",
+      "location": "X5ASBRK3.BIN:08:F3",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "f8a52e72764ffe52",
+      "location": "X5ASBRK3.BIN:08:F4",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "ec2c920a27932461",
+      "location": "X5ASBRK3.BIN:09:12",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "a1d58b9db3882886",
+      "location": "X5ASBRK3.BIN:09:1E",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "d253ab3d1dc18da7",
+      "location": "X5ASBRK3.BIN:09:1F",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "e7f64f2020f6d7f7",
+      "location": "X5ASBRK3.BIN:09:20",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "97a37666c8308409",
+      "location": "X5ASBRK3.BIN:09:6F",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "96a296d224f285c6",
+      "location": "X5ASBRK3.BIN:09:AD",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "ab54a0a63dd8d08b",
+      "location": "X5BARRIE.BIN:09:8E",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "5d822e03c870af8e",
+      "location": "X5BARRIE.BIN:09:FD",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "762695c650c2cdec",
+      "location": "X5BTL304.BIN:08:9D",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "593458868b661218",
+      "location": "X5BTL304.BIN:08:9F",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "34d48c87e8c23e3e",
+      "location": "X5BTL304.BIN:08:A4",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "45738fc2fbaff7ef",
+      "location": "X5BTL304.BIN:09:44",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "faa96b828cbf11d3",
+      "location": "X5BTL304.BIN:09:48",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "b4f6d1e6cf96fe91",
+      "location": "X5BTL304.BIN:09:8E",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "7b3b11fa2477bbdc",
+      "location": "X5BTL311.BIN:09:8F",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "11bc8bd5aa263c53",
+      "location": "X5BTL311.BIN:09:DD",
+      "status": "preserve",
+      "classification": "unknown_slot_or_debug_marker",
+      "reason": "純問號／井號標記；是未知槽或診斷分隔字樣，沒有可合理補寫的原文詞。"
+    },
+    {
+      "key": "e0457754caf12c5c",
+      "location": "X5BTL311.BIN:09:E5",
+      "status": "preserve",
+      "classification": "unknown_slot_or_debug_marker",
+      "reason": "純問號／井號標記；是未知槽或診斷分隔字樣，沒有可合理補寫的原文詞。"
+    },
+    {
+      "key": "e07c9c0b410b51ea",
+      "location": "X5BTL313.BIN:09:D8",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "9ef050590537a591",
+      "location": "X5BTL313.BIN:09:E4",
+      "status": "preserve",
+      "classification": "unknown_slot_or_debug_marker",
+      "reason": "純問號／井號標記；是未知槽或診斷分隔字樣，沒有可合理補寫的原文詞。"
+    },
+    {
+      "key": "d30dc0fde4e8eea7",
+      "location": "X5BTL325.BIN:09:9D",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "6e987c922a8a77ef",
+      "location": "X5BTL89.BIN:09:66",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "2e1502b5539e6c6f",
+      "location": "X5BTL89.BIN:09:67",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4f8a2f70a65c430f",
+      "location": "X5BTL89.BIN:09:68",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "83e3573027ffbc91",
+      "location": "X5BTL89.BIN:09:69",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "c1aa82f6f2ee90f9",
+      "location": "X5BTL89.BIN:09:6A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "2c0c9b4983c88ff8",
+      "location": "X5BTL89.BIN:09:6B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "1386b3dfa8bf8f3a",
+      "location": "X5BTL89.BIN:09:6C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "a50f9d27ee480b09",
+      "location": "X5BTL89.BIN:09:6D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "120b938c5fe6e7d4",
+      "location": "X5BTL89.BIN:09:6E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b3aebc5eb7c35d8d",
+      "location": "X5BTL89.BIN:09:6F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "458c9580fcbb5367",
+      "location": "X5BTL89.BIN:09:70",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6f36bd754a8e01a0",
+      "location": "X5BTL89.BIN:09:71",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "26efb7dc26ebf5a4",
+      "location": "X5BTL89.BIN:09:72",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6a1c8442b1b14a09",
+      "location": "X5BTL89.BIN:09:73",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "2402892ad313369b",
+      "location": "X5BTL89.BIN:09:74",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "81c3a0dbc3057601",
+      "location": "X5BTL89.BIN:09:75",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f197cff05bc716ff",
+      "location": "X5BTL89.BIN:09:76",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "2ed7e70cbd351740",
+      "location": "X5BTL89.BIN:09:77",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6d5c3b05ed28a059",
+      "location": "X5BTL89.BIN:09:78",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "12ca36a79b824926",
+      "location": "X5BTL89.BIN:09:79",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "715359584a73c466",
+      "location": "X5BTL89.BIN:09:7A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "d407f61f7c7e19a1",
+      "location": "X5BTL89.BIN:09:7B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "46f85500ab577210",
+      "location": "X5BTL89.BIN:09:7C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "9996ee1dc3df2232",
+      "location": "X5BTL89.BIN:09:7D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "c7c3d4383a73bdf2",
+      "location": "X5BTL89.BIN:09:7E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "aef675cadc7cb05f",
+      "location": "X5BTL89.BIN:09:7F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "e3e5d301da7c0cd5",
+      "location": "X5BTL89.BIN:09:80",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "331b84143a460703",
+      "location": "X5BTL89.BIN:09:81",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b3d00c224d22c3ec",
+      "location": "X5BTL89.BIN:09:82",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "1e61fb74426a4fb5",
+      "location": "X5BTL91.BIN:09:9F",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "8aea24dbb9c0167d",
+      "location": "X5BTL99.BIN:09:85",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "613edd004125a04d",
+      "location": "X5BTL99.BIN:09:86",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4218abed823ccfd0",
+      "location": "X5BTL99.BIN:09:87",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "33981a25e7e93983",
+      "location": "X5BTLA5.BIN:09:FB",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "c89a9c1d798bdd47",
+      "location": "X5BTLAHL.BIN:09:8E",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "6ed066abeccdf77a",
+      "location": "X5BTLAHL.BIN:0A:39",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "2a88c4fa8df73421",
+      "location": "X5DREAM.BIN:09:66",
+      "status": "translated_pending_label",
+      "classification": "readable_scene_label",
+      "reason": "DREAM:09:66 Scene 1及09:67 Scene 2，09:68起接Dear guests等開場敘事，為場景分段標記。"
+    },
+    {
+      "key": "0881ef7fa4acd31b",
+      "location": "X5DREAM.BIN:09:67",
+      "status": "translated_pending_label",
+      "classification": "readable_scene_label",
+      "reason": "DREAM:09:66 Scene 1及09:67 Scene 2，09:68起接開場敘事，為場景分段標記。"
+    },
+    {
+      "key": "c1a10e2c75a30a22",
+      "location": "X5DREAM.BIN:09:CD",
+      "status": "preserve_pending_evidence",
+      "classification": "isolated_fragment_unresolved",
+      "reason": "DREAM:09:CD位於整頁末尾，前接Premium Disc紀錄提示，無後續對話；只有es兩字母。"
+    },
+    {
+      "key": "dc287fb006aa0c88",
+      "location": "X5DST_C.BIN:09:7E",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "d2f0c1c184dc6933",
+      "location": "X5FED89.BIN:02:FB",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "在連續load-code表中，與編號／底線場景代碼交錯；KUNIE2–4為同族編號名稱，沒有一般語句語法。"
+    },
+    {
+      "key": "075679c04fc84dcc",
+      "location": "X5FED89.BIN:03:20",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "連續load-code表中的場景代碼，且S3/FileIndexes.xml含相同stem檔名。"
+    },
+    {
+      "key": "f1ea2ca996c6b9dd",
+      "location": "X5FED89.BIN:03:21",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "連續load-code表中的場景代碼，且S3/FileIndexes.xml含相同stem檔名。"
+    },
+    {
+      "key": "ccdaae205c960407",
+      "location": "X5FED89.BIN:08:B7",
+      "status": "confirm_meaning",
+      "classification": "reserved_slot_placeholder_mixed_page1",
+      "reason": "35位置中17個OP201:01:D4–E4為受保護名稱預留槽；其餘18處位於調查物件／空箱／發現道具訊息表中的連續Reserve槽。"
+    },
+    {
+      "key": "72e50ea273d68c15",
+      "location": "X5FNKA01.BIN:09:99",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "495ca7959e729a9f",
+      "location": "X5HNEND2.BIN:09:66",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "4a7d1a44c2aef24d",
+      "location": "X5HNEND2.BIN:09:67",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "30ff00497e97ba6e",
+      "location": "X5HNEND2.BIN:09:68",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "980f1760c0a7fb2d",
+      "location": "X5HNEND2.BIN:09:69",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "cb84387fa775d103",
+      "location": "X5HNEND2.BIN:09:6A",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "a63734be2c6fa8e3",
+      "location": "X5JINMEI.BIN:04:26",
+      "status": "preserve",
+      "classification": "numeric_test_string",
+      "reason": "純數字測試字串，沒有待翻文字。"
+    },
+    {
+      "key": "b1e64b71f179028e",
+      "location": "X5JINMEI.BIN:04:27",
+      "status": "confirm_meaning",
+      "classification": "dossier_abbreviation_unresolved",
+      "reason": "JINMEI:04:25為動態<12>，04:26為數字字樣，04:27–2A依次O:/F:/C:/R:，04:2B起人物傳記。"
+    },
+    {
+      "key": "ae7df5c1cf8760cf",
+      "location": "X5JINMEI.BIN:04:28",
+      "status": "confirm_meaning",
+      "classification": "dossier_abbreviation_unresolved",
+      "reason": "與O:/C:/R:成組，位於人物傳記開始前。"
+    },
+    {
+      "key": "23a34c27e1eecec0",
+      "location": "X5JINMEI.BIN:04:29",
+      "status": "confirm_meaning",
+      "classification": "dossier_abbreviation_unresolved",
+      "reason": "與O:/F:/R:成組，位於人物傳記開始前。"
+    },
+    {
+      "key": "f6935144441cf68b",
+      "location": "X5JINMEI.BIN:04:2A",
+      "status": "confirm_meaning",
+      "classification": "dossier_abbreviation_unresolved",
+      "reason": "與O:/F:/C:成組，位於人物傳記開始前。"
+    },
+    {
+      "key": "d46cdccc4e4e6bd2",
+      "location": "X5JINMEI.BIN:04:FC",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "45aa7214eeca658f",
+      "location": "X5JINMEI.BIN:05:31",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "5fbd3806485a2e29",
+      "location": "X5JINMEI.BIN:06:00",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "5a192563350ced9a",
+      "location": "X5JINMEI.BIN:06:0D",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "f64bc72ef194a006",
+      "location": "X5JINMEI.BIN:06:1D",
+      "status": "preserve",
+      "classification": "controls_or_empty",
+      "reason": "空字串、空白或僅控制碼／動態姓名參數，沒有待翻自然語言。"
+    },
+    {
+      "key": "38d3a4e59a151113",
+      "location": "X5JINMEI.BIN:06:A8",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "a2eecc6b50bf3d44",
+      "location": "X5KANSHO.BIN:09:66",
+      "status": "preserve",
+      "classification": "numeric_test_string",
+      "reason": "純數字測試字串，沒有待翻文字。"
+    },
+    {
+      "key": "1d0e559ca3b5be38",
+      "location": "X5LEMO2J.BIN:09:F5",
+      "status": "preserve_pending_evidence",
+      "classification": "isolated_fragment_unresolved",
+      "reason": "三個教會庫中都緊接同一惡魔自述I'm a demon awoken from the abyss...之後，且位於頁末；字面僅kk。"
+    },
+    {
+      "key": "0c0229a9776964ec",
+      "location": "X5LEMO_J.BIN:09:AA",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "2cff7d0eb53b6fb8",
+      "location": "X5NEOPRO.BIN:03:32",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "在連續load-code表中，與編號／底線場景代碼交錯；KUNIE2–4為同族編號名稱，沒有一般語句語法。"
+    },
+    {
+      "key": "67ce33c027a0179c",
+      "location": "X5NEOPRO.BIN:03:33",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "在連續load-code表中，與編號／底線場景代碼交錯；KUNIE2–4為同族編號名稱，沒有一般語句語法。"
+    },
+    {
+      "key": "8d7d89a930e73605",
+      "location": "X5NEOPRO.BIN:03:34",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "在連續load-code表中，與編號／底線場景代碼交錯；KUNIE2–4為同族編號名稱，沒有一般語句語法。"
+    },
+    {
+      "key": "71dd1b3c86989b0f",
+      "location": "X5NEOPRO.BIN:06:85",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "02f11718a2aff492",
+      "location": "X5NEOPRO.BIN:09:47",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4f91c07470ed4555",
+      "location": "X5NEOPRO.BIN:09:48",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "e7a1429462caf19c",
+      "location": "X5NEOPRO.BIN:09:49",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "01f51fc2722ad225",
+      "location": "X5NEOPRO.BIN:09:4A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "807f3f232711c817",
+      "location": "X5NEOPRO.BIN:09:4B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "94475386d3ad8df8",
+      "location": "X5NEOPRO.BIN:09:4C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "8d25431c7c3ab11d",
+      "location": "X5NEOPRO.BIN:09:4D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "d42bbc5216309f6e",
+      "location": "X5NEOPRO.BIN:09:4E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "50156400d00339a7",
+      "location": "X5NEOPRO.BIN:09:4F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4a789eb98b29f771",
+      "location": "X5NEOPRO.BIN:09:50",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "50c11b06f96269e3",
+      "location": "X5NEOPRO.BIN:09:51",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b2e87aa4e4441656",
+      "location": "X5NEOPRO.BIN:09:52",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f891296465eb77ac",
+      "location": "X5NEOPRO.BIN:09:53",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f9da7baac518c409",
+      "location": "X5NEOPRO.BIN:09:54",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "e4cb9b5867dcebe9",
+      "location": "X5NEOPRO.BIN:09:55",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "935e09367de37217",
+      "location": "X5NEOPRO.BIN:09:56",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "480cb82a1e1ee347",
+      "location": "X5NEOPRO.BIN:09:57",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "5870b075f42f06b6",
+      "location": "X5NEOPRO.BIN:09:58",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "9003726098c29258",
+      "location": "X5NEOPRO.BIN:09:59",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "5c2447dcaa85d784",
+      "location": "X5NEOPRO.BIN:09:5A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "1b073592b0fa9205",
+      "location": "X5NEOPRO.BIN:09:5B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "29e2f16a065a673e",
+      "location": "X5NEOPRO.BIN:09:5C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "53c9f3c37a9a590a",
+      "location": "X5NISI.BIN:09:90",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "ce58532a9fc9b959",
+      "location": "X5NISI.BIN:09:CF",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "8366ea0f24f45e21",
+      "location": "X5OP201.BIN:02:00",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "a66a2e48fb98c89b",
+      "location": "X5OP201.BIN:02:01",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "b0fd69e4465b0969",
+      "location": "X5OP201.BIN:02:02",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "8438c5cee1490b82",
+      "location": "X5OP201.BIN:02:03",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "b1a13c828c826a45",
+      "location": "X5OP201.BIN:02:04",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "ba120ea62a22ee9f",
+      "location": "X5OP201.BIN:02:05",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "36ac483acc39dcb3",
+      "location": "X5OP201.BIN:02:06",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "47ac7b1e52f6ddd0",
+      "location": "X5OP201.BIN:02:07",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "ccccd0b008b7af2c",
+      "location": "X5OP201.BIN:02:08",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "a9fcfb6ea38a1fe8",
+      "location": "X5OP201.BIN:02:09",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "33944511fe9c1f75",
+      "location": "X5OP201.BIN:02:0A",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "eb5f52ef89c214b7",
+      "location": "X5OP201.BIN:02:0B",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "3984d087370739a6",
+      "location": "X5OP201.BIN:02:0C",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "3df7c6d9213a9336",
+      "location": "X5OP201.BIN:02:0D",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "72091903ae7d23ab",
+      "location": "X5OP201.BIN:02:0E",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "a71b7783942a46ba",
+      "location": "X5OP201.BIN:02:0F",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "8a784117289ff8b9",
+      "location": "X5OP201.BIN:02:10",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "fac25ad784921926",
+      "location": "X5OP201.BIN:02:11",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "53e045ee942501c4",
+      "location": "X5OP201.BIN:02:12",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "be443613b4591305",
+      "location": "X5OP201.BIN:02:13",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "d8edfbc724dff7e8",
+      "location": "X5OP201.BIN:02:14",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "c9cf7e29ae650177",
+      "location": "X5OP201.BIN:02:15",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "fed60b905c4b766f",
+      "location": "X5OP201.BIN:02:16",
+      "status": "preserve",
+      "classification": "numeric_record_placeholder",
+      "reason": "數字頁號／位置形式，鄰近大量相同編號或占位文字，沒有自然語言詞。"
+    },
+    {
+      "key": "6eec3a0473c3dffd",
+      "location": "X5OP201.BIN:02:1A",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "OP201:02:1A處於OPMOVIE、LOGO、DREAM、COMPLETE、ENDING、BTL301的load-code序列。"
+    },
+    {
+      "key": "cad19f06b57ef9a0",
+      "location": "X5OP201.BIN:02:45",
+      "status": "preserve",
+      "classification": "internal_load_identifier",
+      "reason": "在連續load-code表中，與編號／底線場景代碼交錯；KUNIE2–4為同族編號名稱，沒有一般語句語法。"
+    },
+    {
+      "key": "6a2db863837b0340",
+      "location": "X5OP201.BIN:05:1E",
+      "status": "translated_pending_label",
+      "classification": "generic_actor_label",
+      "reason": "OP201:05:1E位於Yeti與Killer Fish之間，同頁連續敵／物件名稱表。"
+    },
+    {
+      "key": "2696f0d562e582a9",
+      "location": "X5OP201.BIN:07:96",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "50ea6c2ee8469eea",
+      "location": "X5OP201.BIN:07:B7",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    },
+    {
+      "key": "fce7f44f42939a75",
+      "location": "X5OP201.BIN:08:2A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "865d2b88ee2c498d",
+      "location": "X5OP201.BIN:08:2B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f344499e94463d13",
+      "location": "X5OP201.BIN:08:2C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "557d521728c89f4a",
+      "location": "X5OP201.BIN:08:2D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "afe9fc499144115a",
+      "location": "X5OP201.BIN:08:2E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "dd8b54f3d9f673fd",
+      "location": "X5OP201.BIN:08:2F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "cf1c23cb1cf3e032",
+      "location": "X5OP201.BIN:08:30",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "225373c195504e5d",
+      "location": "X5OP201.BIN:08:31",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "cb73bffe5721fff0",
+      "location": "X5OP201.BIN:08:32",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4592e243e19983a5",
+      "location": "X5OP201.BIN:08:33",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "d04e2598f48d3c99",
+      "location": "X5OP201.BIN:08:34",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "bc503fe4ebfd992e",
+      "location": "X5OP201.BIN:08:35",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "c825d99407c99541",
+      "location": "X5OP201.BIN:08:36",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f1d919916e42bcdd",
+      "location": "X5OP201.BIN:08:37",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b5698ae952911480",
+      "location": "X5OP201.BIN:08:38",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "8b1808c0206ed1f2",
+      "location": "X5OP201.BIN:08:39",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f59725db736bf30e",
+      "location": "X5OP201.BIN:08:3A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "355cfa918d941e2f",
+      "location": "X5OP201.BIN:08:3B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "7dfdf20b3d4415a4",
+      "location": "X5OP201.BIN:08:3C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4d913668dd46b173",
+      "location": "X5OP201.BIN:08:3D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "c6e01f0799f55eac",
+      "location": "X5OP201.BIN:08:3E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "693e0fe140e28956",
+      "location": "X5OP201.BIN:08:3F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "77cd9a058694e91d",
+      "location": "X5OP201.BIN:08:40",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6a6674a160b0bb45",
+      "location": "X5OP201.BIN:08:41",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "fb813e2c0bc703cc",
+      "location": "X5OP201.BIN:08:42",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b250071e47bb1db9",
+      "location": "X5OP201.BIN:08:43",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b3b6b54ce05c415d",
+      "location": "X5OP201.BIN:08:44",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6599b49b4831015c",
+      "location": "X5OP201.BIN:08:45",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "905a22fb531bc6c6",
+      "location": "X5OP201.BIN:08:46",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "7ead0d005a1f95ef",
+      "location": "X5OP201.BIN:08:47",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "e1317a6207742d23",
+      "location": "X5OP201.BIN:08:48",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "c9ec5f8df29cf192",
+      "location": "X5OP201.BIN:08:49",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "133db2a2be90d447",
+      "location": "X5OP201.BIN:08:4A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "523a610f02d7cb53",
+      "location": "X5OP201.BIN:08:4B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "3a18e2cc0f3c46b6",
+      "location": "X5OP201.BIN:08:4C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "ca086671e9293a3f",
+      "location": "X5OP201.BIN:08:4D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "94ce457100bb2e9e",
+      "location": "X5OP201.BIN:08:4E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6fd487d1235c9bd7",
+      "location": "X5OP201.BIN:08:4F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "500025f4c5cb0893",
+      "location": "X5OP201.BIN:08:50",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "02e30fd9bc8ae840",
+      "location": "X5OP201.BIN:08:51",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4e46e70d6c201df7",
+      "location": "X5OP201.BIN:08:52",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "933b06d40aa64f76",
+      "location": "X5OP201.BIN:08:53",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "7098496b3cd6c6f2",
+      "location": "X5OP201.BIN:08:54",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "7ad8a5abb30cd90f",
+      "location": "X5OP201.BIN:08:55",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "18299a624cb11a1c",
+      "location": "X5OP201.BIN:08:56",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "bccbadf27682eec9",
+      "location": "X5OP201.BIN:08:57",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "59815bddc68da50b",
+      "location": "X5OP201.BIN:08:58",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "a8a812777bc85d1d",
+      "location": "X5OP201.BIN:08:59",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6b93408ce947e0d1",
+      "location": "X5OP201.BIN:08:5A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f871528b66f9bef1",
+      "location": "X5OP201.BIN:08:5B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "629b155887711b7e",
+      "location": "X5OP201.BIN:08:5C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b2342530eee34e84",
+      "location": "X5OP201.BIN:08:5D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "a78af001eb623e56",
+      "location": "X5OP201.BIN:08:5E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "e478ed0dde2fddd1",
+      "location": "X5OP201.BIN:08:5F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "0abfdfb6b987d4dc",
+      "location": "X5OP201.BIN:08:60",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "7a9d3a0464c610cc",
+      "location": "X5OP201.BIN:08:61",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "1256a0f3ed560855",
+      "location": "X5OP201.BIN:08:62",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "5771014e027c5ef0",
+      "location": "X5OP201.BIN:08:63",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "ed34302e61e511ba",
+      "location": "X5OP201.BIN:08:64",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f4a615be99eb94bc",
+      "location": "X5OP201.BIN:08:65",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "dfbf41dd189cdc11",
+      "location": "X5OP201.BIN:08:66",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "483be55a3b5214f3",
+      "location": "X5OP201.BIN:08:67",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "177336693badbaaf",
+      "location": "X5OP201.BIN:08:68",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "1f818fe2cf60914a",
+      "location": "X5OP201.BIN:08:69",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "4bde7fc1699b8843",
+      "location": "X5OP201.BIN:08:6A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6bc5e2ebc4640923",
+      "location": "X5OP201.BIN:08:6B",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "fda6ddca87d9bf00",
+      "location": "X5OP201.BIN:08:6C",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "70933816c5162a23",
+      "location": "X5OP201.BIN:08:6D",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "8fbd25352d5f2ad7",
+      "location": "X5OP201.BIN:08:6E",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "7c9c9e6d08b92d21",
+      "location": "X5OP201.BIN:08:6F",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "e676dcf1c11e82a3",
+      "location": "X5OP201.BIN:08:70",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "9606cf204b5b2a38",
+      "location": "X5OP201.BIN:08:71",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "0f54933e44d1cfc4",
+      "location": "X5OP201.BIN:08:72",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "396692e3ff2af25b",
+      "location": "X5OP201.BIN:08:73",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "305a216b85907d85",
+      "location": "X5OP201.BIN:08:74",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "27dfdddcd86ebf3a",
+      "location": "X5OP201.BIN:08:75",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b9447da0fc693628",
+      "location": "X5OP201.BIN:08:76",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "25e102d1a6f7a41d",
+      "location": "X5OP201.BIN:08:77",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b38c88d21a9c6e5e",
+      "location": "X5OP201.BIN:08:78",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "f757e36b27b1f223",
+      "location": "X5OP201.BIN:08:79",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6e15e39e12c34188",
+      "location": "X5OP201.BIN:08:7A",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "5162c9aabd284384",
+      "location": "X5SAMPLE.BIN:09:66",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "b6aee9f81cca236c",
+      "location": "X5SAMPLE.BIN:09:67",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "6ad1a67e151206de",
+      "location": "X5SHOP_T.BIN:09:66",
+      "status": "preserve",
+      "classification": "diagnostic_record_identifier",
+      "reason": "bank/page縮寫＋帶色十進位連號，屬診斷／未填文字位置標記，同區大量相同格式遞增；不是可翻對話。"
+    },
+    {
+      "key": "ea1787903ee72490",
+      "location": "X5Z_AS.BIN:09:93",
+      "status": "preserve",
+      "classification": "punctuation_or_dynamic_utterance",
+      "reason": "只有標點、停頓或動態名稱與標點；可維持原語氣，不需增加新譯詞。"
+    }
+  ],
+  "pending_translation_json_canonical_sha256": {
+    "translations/scenario3-pending/page1.json": "868f3fab1ff4cdc7231aaccb0b667407665131d00ecc79f74bdf1fb6a218abda",
+    "translations/scenario3-pending/labels.json": "9730e9445b9ca2ce89b4ef450742d277307e083a789ad38cbb92fed1f39dbd43"
+  }
+}

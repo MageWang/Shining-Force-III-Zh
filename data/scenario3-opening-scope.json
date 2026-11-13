@@ -149,7 +149,7 @@
     ],
     "battle_message_continuation_frames": 400,
     "evidence": "data/scenario3-prototype-validation.json",
-    "scope": "Historical original three-bank image. H changed/revalidated HNSNOP and BTL399; I and J retain those H bytes. Current J samples are in latest_integrated_validation."
+    "scope": "Historical original three-bank image only. Current translation-pass changes all three banks; fresh evidence is in latest_integrated_validation."
   },
   "latest_ten_bank_validation": {
     "target_sha256": "4bf6939e9d0b5ab6e05d6c1ad300261d08f2700967456608b140cf284c4329d6",
@@ -169,7 +169,7 @@
   },
   "latest_integrated_validation": {
     "bank_count": 71,
-    "target_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
+    "target_sha256": "f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e",
     "fresh_boot_frames": 23700,
     "fresh_boot_state_in_used": false,
     "fresh_boot_trace": [
@@ -186,14 +186,79 @@
         "file": "X5BTL399.BIN"
       }
     ],
-    "unchanged_previous_bank_count": 65,
+    "unchanged_previous_bank_count": 0,
     "modified_previous_banks": [
+      "X5ASBRK3.BIN",
+      "X5ASCASL.BIN",
       "X5ASPI_H.BIN",
+      "X5BARRIE.BIN",
       "X5BEER.BIN",
+      "X5BEERIN.BIN",
       "X5BEER_C.BIN",
       "X5BEER_J.BIN",
+      "X5BTL304.BIN",
+      "X5BTL305.BIN",
+      "X5BTL309.BIN",
+      "X5BTL311.BIN",
+      "X5BTL313.BIN",
+      "X5BTL314.BIN",
+      "X5BTL317.BIN",
+      "X5BTL318.BIN",
+      "X5BTL320.BIN",
+      "X5BTL324.BIN",
+      "X5BTL325.BIN",
+      "X5BTL399.BIN",
+      "X5BTL91.BIN",
+      "X5BTL92.BIN",
+      "X5BTLA3.BIN",
+      "X5BTLA5.BIN",
+      "X5BTLAHL.BIN",
+      "X5BUBBLE.BIN",
+      "X5DLMAIN.BIN",
+      "X5DLMANT.BIN",
+      "X5DLMA_C.BIN",
+      "X5DLMA_J.BIN",
+      "X5DREAM.BIN",
+      "X5DST_C.BIN",
+      "X5DST_I.BIN",
+      "X5DST_J.BIN",
+      "X5DST_T.BIN",
+      "X5FED89.BIN",
       "X5FEDEND.BIN",
-      "X5HOW_J.BIN"
+      "X5FNKA01.BIN",
+      "X5FNKA6.BIN",
+      "X5FUTTO.BIN",
+      "X5FUT_CJ.BIN",
+      "X5GL_C.BIN",
+      "X5GL_J.BIN",
+      "X5GUILD.BIN",
+      "X5HARBOR.BIN",
+      "X5HNEND2.BIN",
+      "X5HNSNOP.BIN",
+      "X5HOWLET.BIN",
+      "X5HOW_J.BIN",
+      "X5IWAOKA.BIN",
+      "X5JINMEI.BIN",
+      "X5LEMIN2.BIN",
+      "X5LEMO1C.BIN",
+      "X5LEMO2C.BIN",
+      "X5LEMO2J.BIN",
+      "X5LEMO3J.BIN",
+      "X5LEMOIN.BIN",
+      "X5LEMON.BIN",
+      "X5LEMONC.BIN",
+      "X5LEMO_C.BIN",
+      "X5LEMO_J.BIN",
+      "X5MAYA.BIN",
+      "X5MAYAIN.BIN",
+      "X5MAYA_J.BIN",
+      "X5NEOPRO.BIN",
+      "X5NISI.BIN",
+      "X5OHRAL.BIN",
+      "X5OHRA_J.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN",
+      "X5Z_AS.BIN"
     ],
     "new_banks": [],
     "first_battle_start_verified": true,
@@ -201,7 +266,7 @@
     "selected_item_name_and_description_verified": true,
     "common_text_menus_verified": false,
     "integrated_banks_without_current_gameplay_or_menu_verification": 68,
-    "scope": "Current J opening/flagship/first-battle and selected item samples only; none of the six newly changed banks is runtime verified.",
+    "scope": "Current translation-pass samples only; all-bank, pending-draft and complete-menu verification remain pending.",
     "evidence": "data/scenario3-prototype-validation.json"
   },
   "previous_twenty_seven_bank_validation": {
@@ -364,7 +429,44 @@
     "selected_item_name_and_description_verified": true,
     "common_text_menus_verified": false,
     "integrated_banks_without_current_gameplay_or_menu_verification": 68,
-    "scope": "Historical I image and its fresh samples; current J evidence is separate.",
+    "scope": "Historical I image and its own fresh samples; J and current translation-pass evidence are separate.",
+    "evidence": "data/scenario3-prototype-validation.json"
+  },
+  "previous_rollout_j_validation": {
+    "bank_count": 71,
+    "target_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 65,
+    "modified_previous_banks": [
+      "X5ASPI_H.BIN",
+      "X5BEER.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5FEDEND.BIN",
+      "X5HOW_J.BIN"
+    ],
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "selected_item_name_and_description_verified": true,
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "Historical J image; translation-pass changes all three early banks and records its own fresh samples.",
     "evidence": "data/scenario3-prototype-validation.json"
   }
 }

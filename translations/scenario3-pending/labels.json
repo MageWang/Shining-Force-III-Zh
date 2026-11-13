@@ -1,0 +1,42 @@
+[
+  {
+    "key": "ede507dcb5f4f7ee",
+    "location": "X5ASBRK3.BIN:02:AF",
+    "zh": "<00>多邊形角色測試<00>"
+  },
+  {
+    "key": "db00645e1da42753",
+    "location": "X5ASBRK3.BIN:02:B0",
+    "zh": "<00>測量測試<00>"
+  },
+  {
+    "key": "67a0c614baa22ba9",
+    "location": "X5ASBRK3.BIN:02:B1",
+    "zh": "<00>商店測試<00>"
+  },
+  {
+    "key": "e57b4c6f2ac11b39",
+    "location": "X5ASBRK3.BIN:07:1B",
+    "zh": "<00>未設定<00>"
+  },
+  {
+    "key": "417b2919d8e16a0a",
+    "location": "X5ASBRK3.BIN:08:1B",
+    "zh": "<00>未定義<00>"
+  },
+  {
+    "key": "2a88c4fa8df73421",
+    "location": "X5DREAM.BIN:09:66",
+    "zh": "<00>場景一<00>"
+  },
+  {
+    "key": "0881ef7fa4acd31b",
+    "location": "X5DREAM.BIN:09:67",
+    "zh": "<00>場景二<00>"
+  },
+  {
+    "key": "6a2db863837b0340",
+    "location": "X5OP201.BIN:05:1E",
+    "zh": "<00>非玩家角色<00>"
+  }
+]
