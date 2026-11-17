@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "status": "translated_pending_graphics",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "chapters": [
+    {
+      "chapter": 1,
+      "heading_zh": "第一章",
+      "title_zh": "收復帝都"
+    },
+    {
+      "chapter": 2,
+      "heading_zh": "第二章",
+      "title_zh": "馬傑隆的背叛"
+    },
+    {
+      "chapter": 3,
+      "heading_zh": "第三章",
+      "title_zh": "登陸阿斯皮尼亞"
+    },
+    {
+      "chapter": 4,
+      "heading_zh": "第四章",
+      "title_zh": "北方遠征"
+    },
+    {
+      "chapter": 5,
+      "heading_zh": "第五章",
+      "title_zh": "創造者的遺產"
+    },
+    {
+      "chapter": 6,
+      "heading_zh": "第六章",
+      "title_zh": "極北之都"
+    }
+  ],
+  "logo": {
+    "scenario_zh": "第三部",
+    "subtitle_zh": "布爾佐姆崛起"
+  },
+  "source_regions": [
+    {
+      "file": "LOGO.SPR",
+      "file_sha256": "e36c82062bc0ebb0f6e5ffc72a8500a2b5ec00afe773ce311653734170dd248f",
+      "region": {
+        "id": "full",
+        "offset": 0,
+        "width": 320,
+        "height": 224
+      },
+      "png_sha256": "47d1e9d59979d828b5387cc9d0f0c04ec9b5279565bb598a996fde557db7e1d8"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-1",
+        "offset": 55296,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "c7b853aacdf9c6db8381b2d93d1acab53e9f17ab2573dc812f6815ee9d67966d"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-2",
+        "offset": 110592,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "d939ea2194153606791deffd340396658d74f50582ae20242386f94ea3250a02"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-3",
+        "offset": 165888,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "baa5b9692e8a3cf9e64ee7547f62c7c464fdd1bcbcac61ef450348cbe3acd65b"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-4",
+        "offset": 221184,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "77d383e324d1cd39e765b89dfa537e6e5a66133e8b0a194183837e5b2d739c5f"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-5",
+        "offset": 276480,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "7da5b32b66ae36d3a388355ce75435c7f3c150a228bca6c31c8ecb122763cfed"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-6",
+        "offset": 331776,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "023a8739cc1f7b0e09d353fad497a129d571d6192e790de80d380e58e7613182"
+    }
+  ],
+  "rendered_replacements": false,
+  "graphics_modified": false,
+  "runtime_verified": false,
+  "main_logo_and_copyright_notice_preserved": true,
+  "end_and_hardcoded_text_not_processed": true,
+  "scope": "Read-only previews of six chapter banners and title sublabels; drafts only. No resized text, replacements, End work or executable edits. Graphics fields are outside the 8047 raw-key denominator."
+}

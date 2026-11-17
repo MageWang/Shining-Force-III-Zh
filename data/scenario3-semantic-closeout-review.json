@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "baseline_commit": "374abd0",
+  "new_pending_translation_keys": 7,
+  "total_pending_translation_keys": 206,
+  "active_translation_keys": 7416,
+  "active_translation_files": 43,
+  "preserved_keys": 422,
+  "unresolved_keys": 3,
+  "raw_denominator": 8047,
+  "active_image_changed": false,
+  "existing_translation_text_changes": 0,
+  "production_encoder_changed": false,
+  "capacity_work_performed": false,
+  "source_control_glyph_encoding_errors": 0,
+  "new_graphics_chapter_drafts": 6,
+  "new_graphics_logo_fields": 2,
+  "graphics_replacements_rendered": false,
+  "dossier_functions": [
+    "origin",
+    "affiliation",
+    "class_or_role",
+    "race"
+  ],
+  "dossier_layout_adjustment_required_before_apply": true,
+  "complete_allowed_display_positions": 74,
+  "complete_preserved_internal_or_page1_positions": 76,
+  "size_type28_item_count": 0,
+  "size_checked_item_rows": 300,
+  "size_scope": "Bounded fixed-source item-table non-use; not proof of all debug/menu reachability.",
+  "pending_drafts_applied": false,
+  "runtime_executed": false,
+  "existing_runtime_evidence_date": "2026-11-13",
+  "unresolved": [
+    "SU",
+    "es",
+    "kk"
+  ],
+  "policy": "Complete translation meaning first. Keep full wording and postpone capacity-driven edits, layout and final style review."
+}

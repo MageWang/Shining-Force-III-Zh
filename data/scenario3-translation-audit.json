@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "date": "2026-11-13",
+  "date": "2026-11-17",
   "baseline_active_translation_keys": 7414,
   "active_translation_keys": 7416,
   "new_active_keys": 2,
-  "reviewed_pending_translation_keys": 199,
+  "reviewed_pending_translation_keys": 206,
   "pending_page1_keys": 191,
-  "pending_label_keys": 8,
-  "preserve_keys": 421,
-  "unresolved_meaning_keys": 8,
-  "unresolved_scope_keys": 1,
+  "pending_label_keys": 15,
+  "preserve_keys": 422,
+  "unresolved_meaning_keys": 1,
+  "unresolved_scope_keys": 0,
   "unresolved_fragment_keys": 2,
   "raw_key_denominator": 8047,
-  "partition_check": "7416 active + 199 translated pending + 421 preserve + 11 unresolved = 8047; pending is not counted in active coverage.",
+  "partition_check": "7416 active + 206 translated pending + 422 preserve + 3 unresolved = 8047; pending and graphics drafts are not counted in active coverage.",
   "existing_active_translation_changes": 0,
   "capacity_or_style_rewording_performed": false,
   "pending_sources": [
@@ -1398,9 +1398,9 @@
     {
       "key": "2854c06b6589db09",
       "location": "X5ASBRK3.BIN:02:0C",
-      "status": "confirm_scope",
-      "classification": "mixed_display_and_internal_identifier",
-      "reason": "相同key同時出現於顯示名稱表（02:0C，Sleepy Wise Man與Ending之間）及load-code列（02:B5或移位表，DREAM與ENDING之間），另有OP201:01:EA。"
+      "status": "translated_pending_label",
+      "classification": "readable_label_position_scoped",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "ede507dcb5f4f7ee",
@@ -1426,9 +1426,9 @@
     {
       "key": "e9f7c6bd47805e1f",
       "location": "X5ASBRK3.BIN:02:B2",
-      "status": "confirm_meaning",
-      "classification": "readable_debug_label_named_unresolved",
-      "reason": "Test顯示標題而非load-code；Ryuta又出現在內部TESTRYUTA代碼。"
+      "status": "translated_pending_label",
+      "classification": "readable_label_position_scoped",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "6ad76fd17cdc4e8c",
@@ -2637,9 +2637,9 @@
     {
       "key": "8315fe1ce3282758",
       "location": "X5ASBRK3.BIN:08:43",
-      "status": "confirm_meaning",
-      "classification": "weapon_type_label_unresolved",
-      "reason": "71處08:43與OP201:06:72都是同一武器類型表；Knife/Sword等自08:25排列，該列對應weapon type 0x28。本機WeaponTypes.xml未列0x28。"
+      "status": "preserve",
+      "classification": "unused_weapon_type_slot_in_fixed_item_table",
+      "reason": "固定第三部原盤300個物品的WeaponEqType皆不使用0x28，上游未定名，按未分配種類槽保留原字串；不是猜譯成大小或鐮刀，也不宣稱debug或修改版永不可見。"
     },
     {
       "key": "8ade66fd482d5fea",
@@ -3106,9 +3106,9 @@
     {
       "key": "ccdaae205c960407",
       "location": "X5FED89.BIN:08:B7",
-      "status": "confirm_meaning",
-      "classification": "reserved_slot_placeholder_mixed_page1",
-      "reason": "35位置中17個OP201:01:D4–E4為受保護名稱預留槽；其餘18處位於調查物件／空箱／發現道具訊息表中的連續Reserve槽。"
+      "status": "translated_pending_label",
+      "classification": "readable_label_position_scoped",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "72e50ea273d68c15",
@@ -3162,30 +3162,30 @@
     {
       "key": "b1e64b71f179028e",
       "location": "X5JINMEI.BIN:04:27",
-      "status": "confirm_meaning",
-      "classification": "dossier_abbreviation_unresolved",
-      "reason": "JINMEI:04:25為動態<12>，04:26為數字字樣，04:27–2A依次O:/F:/C:/R:，04:2B起人物傳記。"
+      "status": "translated_pending_label",
+      "classification": "semantic_function_verified",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "ae7df5c1cf8760cf",
       "location": "X5JINMEI.BIN:04:28",
-      "status": "confirm_meaning",
-      "classification": "dossier_abbreviation_unresolved",
-      "reason": "與O:/C:/R:成組，位於人物傳記開始前。"
+      "status": "translated_pending_label",
+      "classification": "semantic_function_verified",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "23a34c27e1eecec0",
       "location": "X5JINMEI.BIN:04:29",
-      "status": "confirm_meaning",
-      "classification": "dossier_abbreviation_unresolved",
-      "reason": "與O:/F:/R:成組，位於人物傳記開始前。"
+      "status": "translated_pending_label",
+      "classification": "semantic_function_verified",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "f6935144441cf68b",
       "location": "X5JINMEI.BIN:04:2A",
-      "status": "confirm_meaning",
-      "classification": "dossier_abbreviation_unresolved",
-      "reason": "與O:/F:/C:成組，位於人物傳記開始前。"
+      "status": "translated_pending_label",
+      "classification": "semantic_function_verified",
+      "reason": "依2026-11-17原盤表格／原生繪製讀值流程完成新稿；尚未套用，位置限制見scenario3-pending-label-scopes.json。"
     },
     {
       "key": "d46cdccc4e4e6bd2",
@@ -4240,6 +4240,14 @@
   ],
   "pending_translation_json_canonical_sha256": {
     "translations/scenario3-pending/page1.json": "868f3fab1ff4cdc7231aaccb0b667407665131d00ecc79f74bdf1fb6a218abda",
-    "translations/scenario3-pending/labels.json": "9730e9445b9ca2ce89b4ef450742d277307e083a789ad38cbb92fed1f39dbd43"
-  }
+    "translations/scenario3-pending/labels.json": "2ae036fe72fa3486b69a6ed3845988b415b3771f0f574c6af3d82b62b6b76ceb"
+  },
+  "latest_update_new_active_keys": 0,
+  "latest_update_new_pending_keys": 7,
+  "latest_update_new_preserve_decisions": 1,
+  "remaining_unresolved_labels": [
+    "SU",
+    "es",
+    "kk"
+  ]
 }

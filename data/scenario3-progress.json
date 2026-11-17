@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "7416 active translation keys and 199 reviewed pending drafts; translation-first full-bank inventory; 73427 installed positions, over-capacity proposals preserved and final wording deferred",
+  "status": "7416 active keys; 206 reviewed pending drafts; six chapter and two title-sublabel graphics drafts; three short strings remain unresolved; no active image or existing wording changed",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -19,7 +19,7 @@
       "symbols_or_controls": 80,
       "text_candidates_excluded_or_deferred": 23
     },
-    "remaining_classification_note": "631 keys lack active translations: 199 have separate reviewed pending drafts, 421 are preserved identifiers/placeholders/control keys, and 11 need meaning/scope/fragment evidence. The initial mechanical page classification is retained separately; denominator unchanged."
+    "remaining_classification_note": "631 keys lack active translations: 206 have reviewed pending drafts, 422 are deliberately preserved identifiers/placeholders/control or bounded unused-slot labels, and 3 (SU/es/kk) still need semantic evidence. Graphics drafts are outside the raw-key denominator."
   },
   "english_text": {
     "unique_full_raw_including_control_differences": 8047,
@@ -111,8 +111,11 @@
     "reviewed_rollout_j_source_positions": 8778,
     "final_ui_new_keys": 2,
     "reviewed_translation_pass_positions": 29518,
-    "reviewed_pending_translation_keys": 199,
-    "pending_translation_files": 2
+    "reviewed_pending_translation_keys": 206,
+    "pending_translation_files": 2,
+    "semantic_closeout_new_pending_keys": 7,
+    "pending_graphics_chapters": 6,
+    "pending_graphics_logo_fields": 2
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -122,7 +125,7 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Complete identifiable new drafts and full common-text proposals first; keep 199 drafts and 38 over-capacity proposals separate; postpone existing wording changes, capacity optimization and final layout/style review"
+    "scenario3": "Translation-first semantic closeout: new label and graphics drafts complete; preserve bounded unused slots and retain three unresolved strings. Pending application, capacity, layout and final wording review remain separate."
   },
   "runtime": {
     "status": "Current translation-pass image freshly booted through DREAM/HNSNOP/BTL399; selected dialogue, first battle, standby, Healing Drop name/effect and no-target checked. All-bank completeness and pending drafts remain unverified.",

@@ -1,7 +1,7 @@
 {
-  "schema_version": 16,
-  "date": "2026-11-13",
-  "status": "Translation-first pass: 7416 active keys plus 199 reviewed pending drafts; 71-bank image with 73427 positions; all common-category proposals inventoried, over-capacity proposals retained without rewording; selected runtime samples only",
+  "schema_version": 17,
+  "date": "2026-11-17",
+  "status": "Metadata/pending-draft semantic update only: 7416 active keys, 206 pending drafts and separate chapter/title graphics drafts. Active inputs and existing translation-pass image unchanged; three short strings remain unresolved.",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "target_sha256": "f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e",
   "translation_json_canonical_sha256": {
@@ -1728,7 +1728,9 @@
       "bank": "X5BTL399.BIN"
     },
     "final_ui_labels_runtime_verified": false,
-    "pending_drafts_applied": false
+    "pending_drafts_applied": false,
+    "evidence_date": "2026-11-13",
+    "evidence_reuse_scope": "Original translation-pass image evidence retained. Active translation/binding inputs are unchanged in this metadata-only update; no new runtime execution is claimed."
   },
   "previous_three_bank_evidence": {
     "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
@@ -1751,10 +1753,10 @@
   "end_or_graphics_modified": false,
   "name_page_modified": false,
   "limits": [
-    "Active translation-data coverage is 7416/8047; 199 pending drafts are separate and not applied. Pending page-one names, classes and settings are not runtime verified.",
+    "Active coverage remains 7416/8047. The 206 pending drafts and separate six-chapter/two-logo-field graphics drafts are unapplied and excluded from active coverage.",
     "All 71 banks changed due to final_ui; 23 also accepted complete additional common-category proposals. Only three banks have recorded current-image scene/menu samples; none is fully verified.",
     "38 full common-category proposals comprising 53109 positions exceed the current 64 KiB build guard and remain unapplied. They were preserved intact without changing existing wording or selecting partial categories.",
-    "Eleven short-label, mixed-use or fragment keys remain unresolved. 421 identifiers/placeholders/control keys are preserved, not counted as Chinese translations.",
+    "Three short strings (SU, es, kk) remain unresolved. 422 keys are preserved, including Size as a bounded currently unused weapon-type slot; no unsupported lexical translation was invented.",
     "Current cold boot, standby, Healing Drop name/effect and no-target samples do not establish the two new final_ui labels, every expanded position, all menus, victory/aftermath, branches, custom names, caches, normal saves, inheritance or full-scenario completion.",
     "JINMEI, NEOPRO, OP201 and SAMPLE gameplay load paths remain unconfirmed. Shared-category completeness is not proof of reachability.",
     "Existing translation texts, production encoder, page one, record IDs, original low fonts, engine, graphics, End, user saves and emulator settings remain unchanged. Capacity-driven rewording and final style/layout review are postponed by user instruction.",
@@ -2334,8 +2336,49 @@
     },
     "scope": "J to translation-pass byte comparison. All 71 banks changed, including the two final_ui labels. J observations are historical; current samples are in runtime."
   },
+  "semantic_closeout": {
+    "schema_version": 1,
+    "date": "2026-11-17",
+    "baseline_commit": "374abd0",
+    "new_pending_translation_keys": 7,
+    "total_pending_translation_keys": 206,
+    "active_translation_keys": 7416,
+    "active_translation_files": 43,
+    "preserved_keys": 422,
+    "unresolved_keys": 3,
+    "raw_denominator": 8047,
+    "active_image_changed": false,
+    "existing_translation_text_changes": 0,
+    "production_encoder_changed": false,
+    "capacity_work_performed": false,
+    "source_control_glyph_encoding_errors": 0,
+    "new_graphics_chapter_drafts": 6,
+    "new_graphics_logo_fields": 2,
+    "graphics_replacements_rendered": false,
+    "dossier_functions": [
+      "origin",
+      "affiliation",
+      "class_or_role",
+      "race"
+    ],
+    "dossier_layout_adjustment_required_before_apply": true,
+    "complete_allowed_display_positions": 74,
+    "complete_preserved_internal_or_page1_positions": 76,
+    "size_type28_item_count": 0,
+    "size_checked_item_rows": 300,
+    "size_scope": "Bounded fixed-source item-table non-use; not proof of all debug/menu reachability.",
+    "pending_drafts_applied": false,
+    "runtime_executed": false,
+    "existing_runtime_evidence_date": "2026-11-13",
+    "unresolved": [
+      "SU",
+      "es",
+      "kk"
+    ],
+    "policy": "Complete translation meaning first. Keep full wording and postpone capacity-driven edits, layout and final style review."
+  },
   "clean_public_export": {
-    "indexed_public_files": 193,
+    "indexed_public_files": 197,
     "all_banks_rebuilt_identically": true,
     "bank_sha256": {
       "X5ASBRK3.BIN": "a7739ba8092605b0ef37613a4882c802c1bf05342d85e3abaf522b4a7b0f0e8e",

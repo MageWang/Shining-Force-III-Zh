@@ -4,7 +4,7 @@
 
 ## 重現方式
 
-編譯目前71庫內部原型（43組啟用譯文，另199筆待套用稿不選入）：
+編譯目前71庫內部原型（43組啟用譯文，另206筆待套用稿不選入）：
 
 ```powershell
 python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out build/scenario3-next --translation advanced_items --translation ark_trials --translation aspia_city --translation aspia_council --translation battle_common --translation battle_route --translation border_snow_villages --translation bridge_routes --translation castle_assault --translation coastal_pursuit --translation common_messages --translation destonia_church --translation destonia_interiors --translation destonia_interiors_extra --translation dialogue_gaps --translation dormant_towns --translation dossier_labels --translation dossier_profiles --translation dream_extra --translation enemy_names --translation equipment_effects --translation field_interactions --translation final_ui --translation flagship --translation fleet_route --translation fortress_villages --translation guarder_fleet --translation item_names --translation maya_heritage --translation northern_route --translation opening --translation remaining_ui --translation remotest_after --translation remotest_inns --translation remotest_pre --translation republic_services --translation reserve_battles --translation route_closures --translation route_labels --translation special_moves --translation temple_battles --translation ui --translation volcano_ending --bank X5ASBRK3.BIN --bank X5ASCASL.BIN --bank X5ASPI_H.BIN --bank X5BARRIE.BIN --bank X5BEER.BIN --bank X5BEERIN.BIN --bank X5BEER_C.BIN --bank X5BEER_J.BIN --bank X5BTL304.BIN --bank X5BTL305.BIN --bank X5BTL309.BIN --bank X5BTL311.BIN --bank X5BTL313.BIN --bank X5BTL314.BIN --bank X5BTL317.BIN --bank X5BTL318.BIN --bank X5BTL320.BIN --bank X5BTL324.BIN --bank X5BTL325.BIN --bank X5BTL399.BIN --bank X5BTL91.BIN --bank X5BTL92.BIN --bank X5BTLA3.BIN --bank X5BTLA5.BIN --bank X5BTLAHL.BIN --bank X5BUBBLE.BIN --bank X5DLMAIN.BIN --bank X5DLMANT.BIN --bank X5DLMA_C.BIN --bank X5DLMA_J.BIN --bank X5DREAM.BIN --bank X5DST_C.BIN --bank X5DST_I.BIN --bank X5DST_J.BIN --bank X5DST_T.BIN --bank X5FED89.BIN --bank X5FEDEND.BIN --bank X5FNKA01.BIN --bank X5FNKA6.BIN --bank X5FUTTO.BIN --bank X5FUT_CJ.BIN --bank X5GL_C.BIN --bank X5GL_J.BIN --bank X5GUILD.BIN --bank X5HARBOR.BIN --bank X5HNEND2.BIN --bank X5HNSNOP.BIN --bank X5HOWLET.BIN --bank X5HOW_J.BIN --bank X5IWAOKA.BIN --bank X5JINMEI.BIN --bank X5LEMIN2.BIN --bank X5LEMO1C.BIN --bank X5LEMO2C.BIN --bank X5LEMO2J.BIN --bank X5LEMO3J.BIN --bank X5LEMOIN.BIN --bank X5LEMON.BIN --bank X5LEMONC.BIN --bank X5LEMO_C.BIN --bank X5LEMO_J.BIN --bank X5MAYA.BIN --bank X5MAYAIN.BIN --bank X5MAYA_J.BIN --bank X5NEOPRO.BIN --bank X5NISI.BIN --bank X5OHRAL.BIN --bank X5OHRA_J.BIN --bank X5OP201.BIN --bank X5SAMPLE.BIN --bank X5Z_AS.BIN
@@ -32,7 +32,11 @@ python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out bu
 
 第三部的動態姓名表也與第一部不同，例如 DREAM 的 Synbios／Julian／Medion 分別在 `01:3A`／`01:41`／`01:4E`，對應姓名參數 `01`／`08`／`15`。目前保留原表與參數，不沿用第一部快取姓名位移或字碼補丁。
 
-## 驗證範圍
+## 2026-11-17待稿更新
+
+本輪僅新增7筆待稿及六章／標題圖像稿，啟用43組、綁定、字型與遊戲映像完全不變，重建指令仍相同。206筆文字稿與圖像稿均未套用；COMPLETE與Reserve需遵守[位置限制](../data/scenario3-pending-label-scopes.json)。事典四標籤約42px、原值起點x32，必須留到最後調整版面，不能以一般204px行寬通過當作欄位無重疊證據。見[最新紀錄](SCENARIO3-SEMANTIC-CLOSEOUT.md)。
+
+## 2026-11-13映像驗證範圍（歷史證據保留）
 
 71庫映像共73,427位置，75庫報告模式74,275位置，所有容量及重新解碼通過。最大DLMANT為65,512bytes、餘24；38庫尚有53,109個完整共用類別proposal超出目前建置上限，保留在未套用檔，不改字強塞。
 

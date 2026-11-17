@@ -38,5 +38,40 @@
     "key": "6a2db863837b0340",
     "location": "X5OP201.BIN:05:1E",
     "zh": "<00>非玩家角色<00>"
+  },
+  {
+    "key": "ccdaae205c960407",
+    "location": "X5FED89.BIN:08:B7",
+    "zh": "<00>預留<00>"
+  },
+  {
+    "key": "e9f7c6bd47805e1f",
+    "location": "X5ASBRK3.BIN:02:B2",
+    "zh": "<00>Ryuta 測試<00>"
+  },
+  {
+    "key": "b1e64b71f179028e",
+    "location": "X5JINMEI.BIN:04:27",
+    "zh": "<00>出身：<00>"
+  },
+  {
+    "key": "ae7df5c1cf8760cf",
+    "location": "X5JINMEI.BIN:04:28",
+    "zh": "<00>所屬：<00>"
+  },
+  {
+    "key": "23a34c27e1eecec0",
+    "location": "X5JINMEI.BIN:04:29",
+    "zh": "<00>職業：<00>"
+  },
+  {
+    "key": "f6935144441cf68b",
+    "location": "X5JINMEI.BIN:04:2A",
+    "zh": "<00>種族：<00>"
+  },
+  {
+    "key": "2854c06b6589db09",
+    "location": "X5ASBRK3.BIN:02:0C",
+    "zh": "<00>完成<00>"
   }
 ]
