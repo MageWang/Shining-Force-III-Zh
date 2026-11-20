@@ -32,6 +32,10 @@ python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --out bu
 
 第三部的動態姓名表也與第一部不同，例如 DREAM 的 Synbios／Julian／Medion 分別在 `01:3A`／`01:41`／`01:4E`，對應姓名參數 `01`／`08`／`15`。目前保留原表與參數，不沿用第一部快取姓名位移或字碼補丁。
 
+## 2026-11-20譯稿核對
+
+本輪全7,622筆已知譯稿來源、控制碼、字模與編碼檢查通過，但沒有改變43組啟用資料或206筆待稿，重建指令與映像仍相同。SU／es／kk未定譯，不以刪記錄、補猜測文字或改庫當作完成；詳見[完整審核](SCENARIO3-TRANSLATION-FINAL-AUDIT.md)。下面的2026-11-17及11-13記錄保留原日期與範圍，並非本輪新增遊玩驗收。
+
 ## 2026-11-17待稿更新
 
 本輪僅新增7筆待稿及六章／標題圖像稿，啟用43組、綁定、字型與遊戲映像完全不變，重建指令仍相同。206筆文字稿與圖像稿均未套用；COMPLETE與Reserve需遵守[位置限制](../data/scenario3-pending-label-scopes.json)。事典四標籤約42px、原值起點x32，必須留到最後調整版面，不能以一般204px行寬通過當作欄位無重疊證據。見[最新紀錄](SCENARIO3-SEMANTIC-CLOSEOUT.md)。

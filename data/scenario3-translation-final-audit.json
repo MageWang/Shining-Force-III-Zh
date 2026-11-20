@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-20",
+  "status": "existing_translation_structural_audit_passed_with_three_unresolved_source_tokens",
+  "new_translation_keys": 0,
+  "new_pending_drafts": 0,
+  "translation_rows_changed": 0,
+  "bank_layout_changed": false,
+  "engine_or_capacity_work_performed": false,
+  "runtime_executed": false,
+  "active_keys": 7416,
+  "pending_keys": 206,
+  "known_translation_keys": 7622,
+  "source_banks_checked": 71,
+  "translation_files": 45,
+  "source_control_font_encoding_errors": 0,
+  "translation_json_canonical_sha256": {
+    "translations/scenario3/advanced_items.json": "080c94edd088abc1a5940ef58a5ddcecfa8c6614899ac70a38455144fa19e8ba",
+    "translations/scenario3/ark_trials.json": "becc81b54f6f90da9da24cc1d6d7eb18d27733ff4e818b940aa8e680c2a15ba8",
+    "translations/scenario3/aspia_city.json": "6a9c76f280511ce69ed5e5fb4ecc66b8061dee5cf03351cb114267e154c8710e",
+    "translations/scenario3/aspia_council.json": "bf82060b5cdea737bef09846cdf4eee46789437e813b6c59f3ba753439295813",
+    "translations/scenario3/battle_common.json": "a44bce6eb686c94858c2102131b3be786b020ef1bfe122760d411f5c14242ba1",
+    "translations/scenario3/battle_route.json": "07d154a106cba3a23480c46cf82913c1cb8f2664dff2fc59812e7c4e33aa4d1d",
+    "translations/scenario3/border_snow_villages.json": "a64c3498a88cc24aab5f76c3fe7bdb857edd116301bf44568cd8fd6bf2ef96b6",
+    "translations/scenario3/bridge_routes.json": "545c1a4c67e1fab4cfecf965b005fa8705e742198baefc2b19f25b483cf6aed9",
+    "translations/scenario3/castle_assault.json": "1ec6ab08513394df6d4744f3095e6b7e707003ffb0195cf3184b2ed2d523c8a3",
+    "translations/scenario3/coastal_pursuit.json": "c2d650f83e80d92b2f382813aca6b164764b991fb111fbb8af50ff9def060cfa",
+    "translations/scenario3/common_messages.json": "82647c95cfc5d037d2f6cd07b5d08933ef3f63c8d1878b5663c65bbfb9015a3b",
+    "translations/scenario3/destonia_church.json": "7929ee0837adb04812e7cd9bf9f296cf90f37f3e139bee36b89ca24be650d41c",
+    "translations/scenario3/destonia_interiors.json": "182706a3a54819bf48ad782b99d467ea840dddae460fe111b783d03e1b0d2927",
+    "translations/scenario3/destonia_interiors_extra.json": "1945898811f4b63e229c6b1b568348f9f129ceb18de01e280df067f0061860e4",
+    "translations/scenario3/dialogue_gaps.json": "664904bf01d3ea91c9ddc2d54e4aea0d5d857fa07558190c20a7654a435b734e",
+    "translations/scenario3/dormant_towns.json": "1ce47d7965d9464277e6bcc798b0c89581808ee773b9c764e39b65f2234df576",
+    "translations/scenario3/dossier_labels.json": "91706bd1e17c19684bfc938316228ee6ef49669062ada98c7f3bdb4eaa9bf042",
+    "translations/scenario3/dossier_profiles.json": "250a2f8c25193cb780617ae68904d39f7bff4c508a38fada405c8cb888fb9e0a",
+    "translations/scenario3/dream_extra.json": "99316e82a82af5dce466428f183a670eba44d15d3e1d8f9c7087c91454e52883",
+    "translations/scenario3/enemy_names.json": "d485fdb184384fd82aeeda9f3158546efa7568657ea28fba87a04c94c01ecb3f",
+    "translations/scenario3/equipment_effects.json": "30cecb58c9b4069cd2a6844a08a8562657fc30fc24c00dfc27cd07c84883de5f",
+    "translations/scenario3/field_interactions.json": "ac26ea2367c8bf26ef932b70a26a51a5fc77aa4ca6a37e49abbf96aa6659743e",
+    "translations/scenario3/final_ui.json": "a8cb9655af4fb5363a060d3816c1050b76bd05da72cff48150a868d34b0211e8",
+    "translations/scenario3/flagship.json": "56a948818fb848dc6e9d570e27097e476436f73d834ad618bc8dc31c69b827ff",
+    "translations/scenario3/fleet_route.json": "2f5d27fad7603cc1086dab7a9a724a0feca0eb1c1d2a5569c7fcdbfb777d6e13",
+    "translations/scenario3/fortress_villages.json": "6ff9882029bb248df0d8b452d4f7d10279a0a3d4556dee7f7787a864d68dec5a",
+    "translations/scenario3/guarder_fleet.json": "a64aaf71d26e7d7119fe6687db5bf07c9beeaa99784105d640361be3d78702f0",
+    "translations/scenario3/item_names.json": "fd6d09aab8618cbc3ecf499521508b60fff1e25de04a80578ff54a0f37efb6cc",
+    "translations/scenario3/maya_heritage.json": "d6df4fe760de57acf0365b192dc39519c754930ba69a0c356bb47b146c34eb81",
+    "translations/scenario3/northern_route.json": "a6993908f1e68d80acf702fbe3edeae578d8e631cbf3034321d47e04414fe409",
+    "translations/scenario3/opening.json": "ce42ac8152cd29f801fa284c409468d65c92028d26b312d5e2ec736a24d2259f",
+    "translations/scenario3/remaining_ui.json": "e07954a9a294e36a332ee284fd8a40b3e282a7eeeaf90c6a88b7c2580a7012b8",
+    "translations/scenario3/remotest_after.json": "d69c10c875883de3ea62134ab6ec2a7584fc102fbc7701e9955bfdbd858da614",
+    "translations/scenario3/remotest_inns.json": "98edfab0b037c4037d030455d12102f975c700d395aa2c927636d30a16d3fdf7",
+    "translations/scenario3/remotest_pre.json": "2e25c3dc38b28b0a53ce2a8223461f32348aa0c95e26ba2af78d24d8ecce8a95",
+    "translations/scenario3/republic_services.json": "5c14dadd1dc6e12b24d627adb527207cf4bd9ad5a18bc5613623cb870bf25d74",
+    "translations/scenario3/reserve_battles.json": "d9281d5c5aaee49d20752f140c1b445eab3db3d2c5bc9cf3c13b7eae3ba1747b",
+    "translations/scenario3/route_closures.json": "597177bf4514d51fa7561910c718661346562a763a89ee4d490e865557ba424c",
+    "translations/scenario3/route_labels.json": "aa9a7fd24b5b0e8066d27e86cf059161bf1caf6056768f232d3c3dd477f4bb52",
+    "translations/scenario3/special_moves.json": "361f96d52f146e509cf48685da9230fe53ee187065abac2572c901c1678cb88a",
+    "translations/scenario3/temple_battles.json": "766a4061c9afb018ee4b6e61c96c96155d20f381c41cfe7a730173bd50cb1138",
+    "translations/scenario3/ui.json": "6446ab61fb48e9dea0a7f8daa0d94a1a2cbc6a64ab91a3366973814009918e9c",
+    "translations/scenario3/volcano_ending.json": "6a581869c8cdf3cda961e68edd7903ecd1b6fb8ad0c68cb902f0633f0f686b92",
+    "translations/scenario3-pending/labels.json": "2ae036fe72fa3486b69a6ed3845988b415b3771f0f574c6af3d82b62b6b76ceb",
+    "translations/scenario3-pending/page1.json": "868f3fab1ff4cdc7231aaccb0b667407665131d00ecc79f74bdf1fb6a218abda"
+  },
+  "latin_scan_normalization": "Unicode NFKC after removing control tokens",
+  "latin_rows": 16,
+  "latin_token_counts": {
+    "Ryuta": 1,
+    "HP": 4,
+    "MP": 6,
+    "X": 1,
+    "Saturn": 3,
+    "G": 1
+  },
+  "latin_classifications": [
+    {
+      "key": "e9f7c6bd47805e1f",
+      "location": "X5ASBRK3.BIN:02:B2",
+      "file": "translations/scenario3-pending/labels.json",
+      "words": [
+        "Ryuta"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "original_test_identifier"
+      ]
+    },
+    {
+      "key": "dccbef29b5552b51",
+      "location": "X5BTL399.BIN:09:16",
+      "file": "translations/scenario3/battle_common.json",
+      "words": [
+        "HP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "bac0d9690e4a6b76",
+      "location": "X5BTL399.BIN:09:17",
+      "file": "translations/scenario3/battle_common.json",
+      "words": [
+        "MP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "6f619b422cee8001",
+      "location": "X5BTL399.BIN:09:24",
+      "file": "translations/scenario3/battle_common.json",
+      "words": [
+        "HP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "7efc427ca0f4c19c",
+      "location": "X5BTL399.BIN:09:25",
+      "file": "translations/scenario3/battle_common.json",
+      "words": [
+        "MP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "1c624c8911969f54",
+      "location": "X5BTL399.BIN:09:52",
+      "file": "translations/scenario3/battle_common.json",
+      "words": [
+        "MP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "d785e3157fa59dd5",
+      "location": "X5BTLA3.BIN:09:56",
+      "file": "translations/scenario3/field_interactions.json",
+      "words": [
+        "MP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "ec33687cfdf1adb7",
+      "location": "X5BTLA3.BIN:09:57",
+      "file": "translations/scenario3/field_interactions.json",
+      "words": [
+        "MP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "838f12c5a32aad27",
+      "location": "X5BTLA3.BIN:04:FF",
+      "file": "translations/scenario3/special_moves.json",
+      "words": [
+        "X"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "weapon_name_designator"
+      ],
+      "evidence": "X is retained from the original X-Laser item name; Laser is translated."
+    },
+    {
+      "key": "3708501719918ccc",
+      "location": "X5DREAM.BIN:00:0F",
+      "file": "translations/scenario3/ui.json",
+      "words": [
+        "Saturn"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "platform_proper_name"
+      ]
+    },
+    {
+      "key": "f8d8d230e1d1d2d9",
+      "location": "X5DREAM.BIN:00:10",
+      "file": "translations/scenario3/ui.json",
+      "words": [
+        "Saturn"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "platform_proper_name"
+      ]
+    },
+    {
+      "key": "b318ec1555fef333",
+      "location": "X5DREAM.BIN:00:29",
+      "file": "translations/scenario3/ui.json",
+      "words": [
+        "Saturn"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "platform_proper_name"
+      ]
+    },
+    {
+      "key": "95ff8c11a72ceab1",
+      "location": "X5DREAM.BIN:00:8E",
+      "file": "translations/scenario3/ui.json",
+      "words": [
+        "HP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "aa27d4ccd8c2b258",
+      "location": "X5DREAM.BIN:00:8F",
+      "file": "translations/scenario3/ui.json",
+      "words": [
+        "MP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "78525963092e591a",
+      "location": "X5DREAM.BIN:00:DE",
+      "file": "translations/scenario3/ui.json",
+      "words": [
+        "HP"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "standard_stat_abbreviation"
+      ]
+    },
+    {
+      "key": "987a4576a960d81c",
+      "location": "X5FNKA01.BIN:09:AF",
+      "file": "translations/scenario3/fleet_route.json",
+      "words": [
+        "G"
+      ],
+      "source_key_verified": true,
+      "classification": [
+        "currency_unit"
+      ],
+      "evidence": "Source has the same standalone currency G next to NUMBER/GOLD labels."
+    }
+  ],
+  "unresolved_tokens": [
+    "SU",
+    "es",
+    "kk"
+  ],
+  "all_source_semantics_resolved": false,
+  "su": {
+    "result": "unresolved",
+    "method": "bounded_SH2_CFG_wrapper_caller_analysis",
+    "verified_static_chain": {
+      "x003_static_base": "0x06036800",
+      "window_entry_excluded": "X003+0x18 -> file+0x7BC",
+      "text_print_entry": "X003+0xD8 -> file+0x28B0",
+      "decode_start": "X003 file+0x2AF0",
+      "native_page_pointer": "0x00200024",
+      "width_entry": "X003+0x15C -> file+0x350C",
+      "size_entry": "X003+0x168 -> file+0x3544",
+      "scaled_text_entry": "X003+0xA8 -> file+0x3604"
+    },
+    "positive_controls": [
+      {
+        "call_offset": "0x12A8",
+        "text_id": "0x81",
+        "x": "0x54",
+        "y": "0x0",
+        "passed": true
+      },
+      {
+        "call_offset": "0x12B4",
+        "text_id": "0x82",
+        "x": "0x79",
+        "y": "0x0",
+        "passed": true
+      },
+      {
+        "call_offset": "0x1662",
+        "text_id": "0x81",
+        "x": "0x8C",
+        "y": "0x12",
+        "passed": true
+      },
+      {
+        "call_offset": "0x166E",
+        "text_id": "0x82",
+        "x": "0x8C",
+        "y": "0x1E",
+        "passed": true
+      }
+    ],
+    "negative_window_controls_excluded": true,
+    "draw_decode_analysis": {
+      "original_x0xx_modules": 35,
+      "candidate_function_roots": 2256,
+      "modeled_wrapper_calls": 482,
+      "calls_with_unknown_text_argument": 246,
+      "known_0085_candidates": 0,
+      "roots_reaching_visit_bound": 82
+    },
+    "width_size_analysis": {
+      "literal_prefilter_modules": [
+        "X003.BIN",
+        "X007.BIN",
+        "X008.BIN",
+        "X011.BIN",
+        "X014.BIN",
+        "X015.BIN",
+        "X017.BIN",
+        "X021.BIN",
+        "X022.BIN",
+        "X025.BIN",
+        "X032.BIN"
+      ],
+      "modeled_calls": 41,
+      "calls_with_unknown_text_argument": 17,
+      "known_0085_candidates": 0
+    },
+    "limitations": [
+      "No original hardware or emulated instruction execution, breakpoint hook, memory write or game change.",
+      "CFG roots are static candidates from prologues/export stubs; data can mimic code. Only the listed positive controls and wrapper chains were manually adjudicated.",
+      "Branch conditions are overapproximated, register sets capped, loops bounded, and unknown indirect jumps terminate paths. Therefore modeled values can include infeasible states and miss later values.",
+      "Callee effects use a volatile-register approximation; unusual assembly ABI and unmodeled stack/global accesses can lose dataflow.",
+      "246 first-pass calls already have unknown text arguments. No known-0x85 hit is only bounded negative evidence, never proof the field is unused.",
+      "The additional width/size pass prefilters literal addresses and may miss computed target addresses.",
+      "Interprocedural parameters and dynamic/event paths remain unresolved; do not expand SU as Support, Succumb or any invented Chinese term."
+    ]
+  },
+  "tail_records": {
+    "result": "valid_records_semantics_unresolved",
+    "independent_records_checked": 10207,
+    "banks_compared": 75,
+    "findings": [
+      {
+        "bank": "X5DREAM.BIN",
+        "bank_sha256": "ac94b7a7136cf7d1f96ee1b5e9978ce6ad75616744a136d2d4c5ac5812670d82",
+        "location": "X5DREAM.BIN:09:CD",
+        "key": "c1a10e2c75a30a22",
+        "length_byte_offset": 39160,
+        "length": 2,
+        "consumed_bits": 15,
+        "available_bits": 16,
+        "padding_zero_bytes": 5,
+        "explicit_zero_word_terminator": true,
+        "independent_decode_matches_project_decoder": true,
+        "native_page_line_lookup_resolves_record": true,
+        "original_huffman_tree_reencode_matches_bytes": true
+      },
+      {
+        "bank": "X5LEMO2J.BIN",
+        "bank_sha256": "705dc8ae3cfded6f8bab94fd9b2c114461e03c624ed1666d6a54ba82f887d7f1",
+        "location": "X5LEMO2J.BIN:09:F5",
+        "key": "1d0e559ca3b5be38",
+        "length_byte_offset": 42942,
+        "length": 3,
+        "consumed_bits": 20,
+        "available_bits": 24,
+        "padding_zero_bytes": 14,
+        "explicit_zero_word_terminator": true,
+        "independent_decode_matches_project_decoder": true,
+        "native_page_line_lookup_resolves_record": true,
+        "original_huffman_tree_reencode_matches_bytes": true
+      },
+      {
+        "bank": "X5LEMO3J.BIN",
+        "bank_sha256": "04a48622ee26e295ce2ffc809ce9ba9c0ff8b00ca70612c0cc8129caf1658177",
+        "location": "X5LEMO3J.BIN:0A:03",
+        "key": "1d0e559ca3b5be38",
+        "length_byte_offset": 43385,
+        "length": 3,
+        "consumed_bits": 20,
+        "available_bits": 24,
+        "padding_zero_bytes": 3,
+        "explicit_zero_word_terminator": true,
+        "independent_decode_matches_project_decoder": true,
+        "native_page_line_lookup_resolves_record": true,
+        "original_huffman_tree_reencode_matches_bytes": true
+      },
+      {
+        "bank": "X5LEMO_J.BIN",
+        "bank_sha256": "5f2e8c20c9d3f0e594c8ada5f6d599104d625f9308bd0db2e3b251e1c8f572af",
+        "location": "X5LEMO_J.BIN:0A:16",
+        "key": "1d0e559ca3b5be38",
+        "length_byte_offset": 43790,
+        "length": 3,
+        "consumed_bits": 20,
+        "available_bits": 24,
+        "padding_zero_bytes": 14,
+        "explicit_zero_word_terminator": true,
+        "independent_decode_matches_project_decoder": true,
+        "native_page_line_lookup_resolves_record": true,
+        "original_huffman_tree_reencode_matches_bytes": true
+      }
+    ],
+    "native_lookup": {
+      "x003_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "first_sha256": "6f25cffaa3423e243752430c82ab94998d4573f26ff89607556ff52e97973aa5",
+      "file_offsets": [
+        "0x2AF0",
+        "0x2C94"
+      ],
+      "page_table_pointer": "0x00200024",
+      "page": "positive text ID >> 8",
+      "line": "low byte",
+      "record_skip": "unsigned length byte + 1",
+      "independent_zero_terminating_decoder": true,
+      "virtual_addresses_from_old_disassembly_not_assumed": true
+    },
+    "limitations": [
+      "No original Japanese image or source-author note was available in this workspace; English v24 alone cannot reconstruct intended missing content.",
+      "No full interprocedural/dynamic event-reference analysis or normal gameplay observation was completed.",
+      "A record may be an editor remnant, deliberate marker, fragment or actual script text; these possibilities remain unproven.",
+      "No emulator execution, engine/core changes or RAM injection was used."
+    ]
+  },
+  "limits": [
+    "This checks existing known X5 translations, not every source label, complete semantic fidelity or all in-game rendering.",
+    "Approved Latin tokens are explicitly retained abbreviations, proper names, currency or item/test identifiers; no ordinary untranslated English sentence was found in these fields.",
+    "Valid tail records are not padding. Neither a bounded callgraph non-hit nor valid encoding establishes author intent or runtime reachability.",
+    "SU/es/kk remain unresolved with original bytes retained. No percentages were inflated and no new Chinese meaning was invented.",
+    "206 pending drafts and graphic drafts remain unapplied. Chapter/title graphics retain their prior draft status. Existing bank/capacity/style/layout work is postponed."
+  ]
+}

@@ -4249,5 +4249,17 @@
     "SU",
     "es",
     "kk"
-  ]
+  ],
+  "latest_full_existing_translation_audit": {
+    "date": "2026-11-20",
+    "review": "data/scenario3-translation-final-audit.json",
+    "known_keys_checked": 7622,
+    "new_translation_keys": 0,
+    "new_pending_drafts": 0,
+    "unresolved_tokens": [
+      "SU",
+      "es",
+      "kk"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "7416 active keys; 206 reviewed pending drafts; six chapter and two title-sublabel graphics drafts; three short strings remain unresolved; no active image or existing wording changed",
+  "status": "Existing translation audit: all 7622 active/pending rows verified structurally; 16 approved Latin-token rows, three unresolved source tokens; no text-bank or wording changes",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -115,7 +115,15 @@
     "pending_translation_files": 2,
     "semantic_closeout_new_pending_keys": 7,
     "pending_graphics_chapters": 6,
-    "pending_graphics_logo_fields": 2
+    "pending_graphics_logo_fields": 2,
+    "latest_full_existing_translation_audit": {
+      "date": "2026-11-20",
+      "known_keys": 7622,
+      "source_control_font_encoding_errors": 0,
+      "retained_latin_rows": 16,
+      "new_translation_keys": 0,
+      "new_pending_drafts": 0
+    }
   },
   "structural_pages": {
     "page_0_7_records": 153443,
@@ -125,7 +133,7 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Translation-first semantic closeout: new label and graphics drafts complete; preserve bounded unused slots and retain three unresolved strings. Pending application, capacity, layout and final wording review remain separate."
+    "scenario3": "Existing identifiable draft corpus checked; SU/es/kk remain unresolved without guessed translation. Keep translation/bank data unchanged; capacity, final wording and layout remain deferred."
   },
   "runtime": {
     "status": "Current translation-pass image freshly booted through DREAM/HNSNOP/BTL399; selected dialogue, first battle, standby, Healing Drop name/effect and no-target checked. All-bank completeness and pending drafts remain unverified.",

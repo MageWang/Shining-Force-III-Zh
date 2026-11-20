@@ -1,7 +1,7 @@
 {
-  "schema_version": 17,
-  "date": "2026-11-17",
-  "status": "Metadata/pending-draft semantic update only: 7416 active keys, 206 pending drafts and separate chapter/title graphics drafts. Active inputs and existing translation-pass image unchanged; three short strings remain unresolved.",
+  "schema_version": 18,
+  "date": "2026-11-20",
+  "status": "Metadata-only existing-translation audit: 7622 rows verified; 7416 active keys and 206 pending drafts unchanged; three source tokens unresolved. No new translation, image or runtime execution.",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "target_sha256": "f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e",
   "translation_json_canonical_sha256": {
@@ -2377,8 +2377,19 @@
     ],
     "policy": "Complete translation meaning first. Keep full wording and postpone capacity-driven edits, layout and final style review."
   },
+  "existing_translation_audit": {
+    "date": "2026-11-20",
+    "review": "data/scenario3-translation-final-audit.json",
+    "known_keys": 7622,
+    "source_control_font_encoding_errors": 0,
+    "new_translation_keys": 0,
+    "new_pending_drafts": 0,
+    "text_bank_changes": false,
+    "active_image_changed": false,
+    "runtime_executed": false
+  },
   "clean_public_export": {
-    "indexed_public_files": 197,
+    "indexed_public_files": 199,
     "all_banks_rebuilt_identically": true,
     "bank_sha256": {
       "X5ASBRK3.BIN": "a7739ba8092605b0ef37613a4882c802c1bf05342d85e3abaf522b4a7b0f0e8e",
