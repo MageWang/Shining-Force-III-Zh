@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Seven ancillary journals and twelve bibliography rows drafted and reviewed separately; X5 totals unchanged and three tokens unresolved; text-bank adjustments deferred",
+  "status": "Game body only: known X5 draft corpus retained; three short tokens unresolved. Ancillary documents excluded from further localization work and delivery metrics.",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -133,7 +133,7 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Ancillary document drafts reviewed; 7416 active plus 206 pending X5 keys unchanged, SU/es/kk unresolved. End/hardcoded held. Capacity, wording and layout deferred."
+    "scenario3": "Game body only. 7416 active plus 206 pending X5 keys drafted; SU/es/kk unresolved, End/hardcoded held. Main remaining work is bank/graphics integration and runtime verification."
   },
   "runtime": {
     "status": "Current translation-pass image freshly booted through DREAM/HNSNOP/BTL399; selected dialogue, first battle, standby, Healing Drop name/effect and no-target checked. All-bank completeness and pending drafts remain unverified.",
@@ -339,6 +339,22 @@
     "journal_entries": 7,
     "bibliography_rows": 12,
     "counts_toward_x5_keys": false,
-    "applied_to_disc": false
+    "applied_to_disc": false,
+    "current_scope": "excluded_by_user; retain historical files without further work or disc integration"
+  },
+  "localization_scope": {
+    "date": "2026-11-26",
+    "game_body_only": true,
+    "user_instruction": "開發日誌不用翻，翻遊戲主體就好",
+    "ancillary_documents_in_scope": false,
+    "existing_ancillary_drafts": "historical_only_not_planned_for_integration",
+    "identified_remaining_ordinary_story_batches": 0,
+    "unresolved_source_tokens": [
+      "SU",
+      "es",
+      "kk"
+    ],
+    "all_runtime_text_verified": false,
+    "end_and_embedded_program_labels": "held_pending_user_review"
   }
 }
