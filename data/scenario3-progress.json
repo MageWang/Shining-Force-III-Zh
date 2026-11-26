@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Game body only: known X5 draft corpus retained; three short tokens unresolved. Ancillary documents excluded from further localization work and delivery metrics.",
+  "status": "Integrated 144 prior draft keys and 16 graphic captions; 71-bank test image sampled in emulator. Names and complete common rollout still pending.",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -11,7 +11,7 @@
     "one_bank": 5486,
     "multiple_but_not_all_75_banks": 2054,
     "all_75_banks": 507,
-    "remaining_unique_keys": 631,
+    "remaining_unique_keys": 487,
     "remaining_initial_classification": {
       "protected_page1_only": 218,
       "code_candidate": 213,
@@ -19,7 +19,7 @@
       "symbols_or_controls": 80,
       "text_candidates_excluded_or_deferred": 23
     },
-    "remaining_classification_note": "631 keys lack active translations: 206 have reviewed pending drafts, 422 are deliberately preserved identifiers/placeholders/control or bounded unused-slot labels, and 3 (SU/es/kk) still need semantic evidence. Graphics drafts are outside the raw-key denominator."
+    "remaining_classification_note": "487 keys without active translations: 62 pending drafts, 422 preserved keys, SU/es/kk unresolved."
   },
   "english_text": {
     "unique_full_raw_including_control_differences": 8047,
@@ -42,16 +42,16 @@
     "all_75_banks": 494
   },
   "translations": {
-    "files": 43,
-    "unique_translation_keys": 7416,
+    "files": 45,
+    "unique_translation_keys": 7560,
     "ui_keys": 187,
     "opening_keys": 56,
-    "keys_matching_source_strings": 7416,
+    "keys_matching_source_strings": 7560,
     "keys_not_in_source": 0,
-    "matched_source_positions_across_all_banks": 151173,
+    "matched_source_positions_across_all_banks": 161801,
     "reviewed_ui_source_positions": 212,
     "reviewed_opening_source_positions": 101,
-    "raw_key_data_coverage_percent": 92.159,
+    "raw_key_data_coverage_percent": 93.948,
     "coverage_warning": "Raw-key data ratio only, not story, gameplay or whole-localization completion.",
     "dream_extra_keys": 45,
     "flagship_keys": 103,
@@ -111,11 +111,11 @@
     "reviewed_rollout_j_source_positions": 8778,
     "final_ui_new_keys": 2,
     "reviewed_translation_pass_positions": 29518,
-    "reviewed_pending_translation_keys": 206,
+    "reviewed_pending_translation_keys": 62,
     "pending_translation_files": 2,
     "semantic_closeout_new_pending_keys": 7,
-    "pending_graphics_chapters": 6,
-    "pending_graphics_logo_fields": 2,
+    "pending_graphics_chapters": 0,
+    "pending_graphics_logo_fields": 0,
     "latest_full_existing_translation_audit": {
       "date": "2026-11-20",
       "known_keys": 7622,
@@ -133,35 +133,16 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Game body only. 7416 active plus 206 pending X5 keys drafted; SU/es/kk unresolved, End/hardcoded held. Main remaining work is bank/graphics integration and runtime verification."
+    "scenario3": "Native integration underway: 140 page-one non-name keys, 4 dossier labels, 16 graphic captions and 1238 prior bindings added. 51 editable names, 11 other labels and 51871 common positions pending."
   },
   "runtime": {
-    "status": "Current translation-pass image freshly booted through DREAM/HNSNOP/BTL399; selected dialogue, first battle, standby, Healing Drop name/effect and no-target checked. All-bank completeness and pending drafts remain unverified.",
-    "evidence": "data/scenario3-prototype-validation.json",
+    "status": "Current image title/opening/flagship/first-battle and Commander class HUD sampled",
+    "evidence": "data/scenario3-integration-validation.json",
+    "first_battle_start_verified": true,
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
-    "first_battle_start_verified": true,
     "first_battle_complete_or_aftermath_verified": false,
-    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
-    "new_scene_bank_runtime_verified_count": 0,
-    "item_name_menus_and_cross_bank_cache_verified": false,
-    "expanded_common_text_menus_and_rendering_verified": false,
-    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
-    "historical_first_battle_start_verified": true,
-    "historical_selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
-    "first_battle_bank_modified_since_historical_verification": true,
-    "current_image_sampled_bank_names": [
-      "X5DREAM.BIN",
-      "X5HNSNOP.BIN",
-      "X5BTL399.BIN"
-    ],
-    "verification_count_scope": "68 banks have no recorded current-image scene or menu samples; the three sampled banks are not fully verified.",
-    "item_name_or_description_sample_verified": true,
-    "item_name_or_description_sample": {
-      "name": "治癒露滴",
-      "description": "恢復約30血",
-      "bank": "X5BTL399.BIN"
-    }
+    "dossier_screen_runtime_verified": false
   },
   "integration": {
     "installed_banks": 71,
@@ -238,9 +219,9 @@
       "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 73427,
-    "capacity_report_banks": 75,
-    "capacity_report_translated_positions": 74275,
+    "translated_positions_in_installed_banks": 87767,
+    "capacity_report_banks": 71,
+    "capacity_report_translated_positions": 87767,
     "formal_release": false,
     "latest_translation_bank_names": [
       "X5ASBRK3.BIN",
@@ -317,10 +298,13 @@
     ],
     "latest_new_bank_names": [],
     "all_common_text_rolled_out_across_banks": false,
-    "latest_existing_translation_rollout_positions": 29376,
-    "latest_new_ui_positions": 142,
-    "pending_common_binding_positions": 53109,
-    "common_category_complete_banks": 33
+    "latest_existing_translation_rollout_positions": 1238,
+    "pending_common_binding_positions": 51871,
+    "common_category_complete_banks": 33,
+    "latest_validation": "data/scenario3-integration-validation.json",
+    "historical_final_ui_positions": 142,
+    "new_integration_page1_positions": 13098,
+    "new_dossier_field_positions": 4
   },
   "resource_scope_review": {
     "date": "2026-11-26",

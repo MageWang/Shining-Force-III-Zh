@@ -71,6 +71,25 @@ def caption_panel(width, height, text, scale, glyphs):
     return output
 
 
+def chapter_panels(original, region, glyphs, panels):
+    """Replace only verified caption rectangles, retaining original banner art."""
+    width, height = region['width'], region['height']
+    if len(original) != width * height * 2:
+        raise ValueError('Chapter source dimensions do not match')
+    if set(panels) != {'heading_zh', 'title_zh'}:
+        raise ValueError('Chapter caption fields must be complete')
+    output = bytearray(original)
+    for field, rectangle in panels.items():
+        x, y, w, h = (rectangle[k] for k in ('x', 'y', 'width', 'height'))
+        if x < 0 or y < 0 or x + w > width or y + h > height:
+            raise ValueError('Chapter caption rectangle outside banner')
+        panel = caption_panel(w, h, region[field], rectangle['scale'], glyphs)
+        for row in range(h):
+            at = ((y + row) * width + x) * 2
+            output[at:at + w * 2] = panel[row * w * 2:(row + 1) * w * 2]
+    return bytes(output)
+
+
 def validate_changes(originals, changes, profiles, policy):
     allowed = set(policy['allowed_graphics_files']) & ALLOWED_FILES
     if set(changes) - allowed or set(changes) & set(policy['held_graphics_files']):
@@ -88,6 +107,14 @@ def validate_changes(originals, changes, profiles, policy):
             for offset, (a, b) in enumerate(zip(original, updated)):
                 if a != b and not any(start <= offset < end for start, end in editable):
                     raise ValueError('STTL1: changed bytes outside chapter banners')
+                if a != b and profiles[name].get('chapter_caption_panels'):
+                    region = next(r for r in profiles[name]['regions']
+                                  if r['offset'] <= offset < r['offset'] + r['width'] * r['height'] * 2)
+                    pixel = (offset - region['offset']) // 2
+                    x, y = pixel % region['width'], pixel // region['width']
+                    if not any(r['x'] <= x < r['x'] + r['width'] and r['y'] <= y < r['y'] + r['height']
+                               for r in profiles[name]['chapter_caption_panels'].values()):
+                        raise ValueError('STTL1: changed pixels outside approved caption rectangles')
         else:
             width = profiles[name]['regions'][0]['width']
             rectangles = policy['logo_edit_rectangles']
@@ -110,11 +137,18 @@ def compile_assets(originals, profiles, policy, glyphs):
             raise ValueError(f'{name}: source asset hash/size mismatch')
         output = bytearray(original)
         if name == 'STTL1.SPR':
-            blank = next(r for r in profile['regions'] if r['id'] == 'blank-banner')
-            blank_data = original[blank['offset']:blank['offset'] + blank['width'] * blank['height'] * 2]
+            panels = profile.get('chapter_caption_panels')
+            if not panels:
+                blank = next(r for r in profile['regions'] if r['id'] == 'blank-banner')
+                blank_data = original[blank['offset']:blank['offset'] + blank['width'] * blank['height'] * 2]
             for region in profile['regions']:
                 if region['id'].startswith('chapter-'):
-                    result = chapter_banner(blank_data, region, glyphs)
+                    if panels:
+                        start = region['offset']
+                        source = original[start:start + region['width'] * region['height'] * 2]
+                        result = chapter_panels(source, region, glyphs, panels)
+                    else:
+                        result = chapter_banner(blank_data, region, glyphs)
                     output[region['offset']:region['offset'] + len(result)] = result
         else:
             width = profile['regions'][0]['width']

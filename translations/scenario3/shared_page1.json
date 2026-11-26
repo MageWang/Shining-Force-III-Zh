@@ -1,0 +1,702 @@
+[
+  {
+    "key": "be33180e9dc18c88",
+    "location": "X5ASBRK3.BIN:01:00",
+    "zh": "<00>音效<00>"
+  },
+  {
+    "key": "2103c8d438893ece",
+    "location": "X5ASBRK3.BIN:01:01",
+    "zh": "<00>語音<00>"
+  },
+  {
+    "key": "a1bff94ce39a65e6",
+    "location": "X5ASBRK3.BIN:01:02",
+    "zh": "<00>自動鏡頭角度<00>"
+  },
+  {
+    "key": "5e5292f27e312ac3",
+    "location": "X5ASBRK3.BIN:01:03",
+    "zh": "<00>戰鬥指南<00>"
+  },
+  {
+    "key": "1d3405c5785b37ca",
+    "location": "X5ASBRK3.BIN:01:04",
+    "zh": "<00>戰鬥訊息<00>"
+  },
+  {
+    "key": "391cbafc4e9069b9",
+    "location": "X5ASBRK3.BIN:01:05",
+    "zh": "<00>戰鬥難度<00>"
+  },
+  {
+    "key": "d1f09cd3fa69f4ae",
+    "location": "X5ASBRK3.BIN:01:06",
+    "zh": "<00>調整訊息速度<00>"
+  },
+  {
+    "key": "575a9352c6bcbcaf",
+    "location": "X5ASBRK3.BIN:01:07",
+    "zh": "<00>文字陰影 開／關<00>"
+  },
+  {
+    "key": "83161bb1e2498b92",
+    "location": "X5ASBRK3.BIN:01:08",
+    "zh": "<00>調整視窗色彩<00>"
+  },
+  {
+    "key": "fa83b25fb39e8577",
+    "location": "X5ASBRK3.BIN:01:09",
+    "zh": "<00>調整視窗亮度<00>"
+  },
+  {
+    "key": "66df0bfcd05c1245",
+    "location": "X5ASBRK3.BIN:01:0A",
+    "zh": "<00>調整視窗透明度<00>"
+  },
+  {
+    "key": "5e963a56b7b3cd30",
+    "location": "X5ASBRK3.BIN:01:0B",
+    "zh": "<00>選擇立體聲或單聲道<00>"
+  },
+  {
+    "key": "a99ce7c298edbf1f",
+    "location": "X5ASBRK3.BIN:01:0C",
+    "zh": "<00>戰鬥語音 開／關<00>"
+  },
+  {
+    "key": "6079091a528186c3",
+    "location": "X5ASBRK3.BIN:01:0D",
+    "zh": "<00>自動鏡頭調整<00>"
+  },
+  {
+    "key": "6cad746c3f296eda",
+    "location": "X5ASBRK3.BIN:01:0E",
+    "zh": "<00>戰鬥自動選擇<00>"
+  },
+  {
+    "key": "b0051d8a03921291",
+    "location": "X5ASBRK3.BIN:01:10",
+    "zh": "<00>調整敵人強度<00>"
+  },
+  {
+    "key": "599b58fdb46e0e55",
+    "location": "X5ASBRK3.BIN:01:11",
+    "zh": "<00>關<00>"
+  },
+  {
+    "key": "4eda238fd142a3bd",
+    "location": "X5ASBRK3.BIN:01:12",
+    "zh": "<00>開<00>"
+  },
+  {
+    "key": "9b2abd9349403157",
+    "location": "X5ASBRK3.BIN:01:14",
+    "zh": "<00>普通<00>"
+  },
+  {
+    "key": "30f26e249e2c6f47",
+    "location": "X5ASBRK3.BIN:01:15",
+    "zh": "<00>快速<00>"
+  },
+  {
+    "key": "86cf0404208a7a7c",
+    "location": "X5ASBRK3.BIN:01:16",
+    "zh": "<00>最快<00>"
+  },
+  {
+    "key": "27dac2f85370013f",
+    "location": "X5ASBRK3.BIN:01:17",
+    "zh": "<00>單聲道<00>"
+  },
+  {
+    "key": "35e81db71d716993",
+    "location": "X5ASBRK3.BIN:01:18",
+    "zh": "<00>立體聲<00>"
+  },
+  {
+    "key": "296e050880912d0f",
+    "location": "X5ASBRK3.BIN:01:19",
+    "zh": "<00>標準<00>"
+  },
+  {
+    "key": "b249bf01e76255d2",
+    "location": "X5ASBRK3.BIN:01:1A",
+    "zh": "<00>困難<00>"
+  },
+  {
+    "key": "fe77d6532b06c221",
+    "location": "X5ASBRK3.BIN:01:1B",
+    "zh": "<00>更困難<00>"
+  },
+  {
+    "key": "42b4ee722f8d83f3",
+    "location": "X5ASBRK3.BIN:01:1C",
+    "zh": "<00>瘋狂<00>"
+  },
+  {
+    "key": "c1171dc998c4835b",
+    "location": "X5ASBRK3.BIN:01:1D",
+    "zh": "<00>頭像<00>"
+  },
+  {
+    "key": "5180f52cd6befe7e",
+    "location": "X5ASBRK3.BIN:01:1E",
+    "zh": "<00>歌曲<00>"
+  },
+  {
+    "key": "626cb0b3d1c91be4",
+    "location": "X5ASBRK3.BIN:01:1F",
+    "zh": "<00>提示音<00>"
+  },
+  {
+    "key": "9c1b14485e28995c",
+    "location": "X5ASBRK3.BIN:01:20",
+    "zh": "<00>音效<00>"
+  },
+  {
+    "key": "ed1d05d5e6141166",
+    "location": "X5ASBRK3.BIN:01:22",
+    "zh": "<00>開始<00>"
+  },
+  {
+    "key": "9ada086a4bf8726f",
+    "location": "X5ASBRK3.BIN:01:23",
+    "zh": "<00>讀取<00>"
+  },
+  {
+    "key": "6bd9dcb4a5aa74cc",
+    "location": "X5ASBRK3.BIN:01:27",
+    "zh": "<00>取代<00>"
+  },
+  {
+    "key": "f0895a6ecc85421e",
+    "location": "X5ASBRK3.BIN:01:2A",
+    "zh": "<00>系統記憶體<00>"
+  },
+  {
+    "key": "8d27dafc9f70b0c9",
+    "location": "X5ASBRK3.BIN:01:2C",
+    "zh": "<00>卡匣記憶體<00>"
+  },
+  {
+    "key": "a8d414f38026e901",
+    "location": "X5ASBRK3.BIN:01:2E",
+    "zh": "<00>從輸入名稱<00>"
+  },
+  {
+    "key": "5e687428b00a6505",
+    "location": "X5ASBRK3.BIN:01:30",
+    "zh": "<00>從繼承資料<00>"
+  },
+  {
+    "key": "b16549c3c50c40bb",
+    "location": "X5ASBRK3.BIN:01:32",
+    "zh": "<00><08><08>金幣<00>"
+  },
+  {
+    "key": "5b6aa9efb6784cf3",
+    "location": "X5ASBRK3.BIN:01:33",
+    "zh": "<00><08><08>經驗值<00>"
+  },
+  {
+    "key": "01122980e07f7a70",
+    "location": "X5ASBRK3.BIN:01:34",
+    "zh": "<00><08><08>系統記憶體<00>"
+  },
+  {
+    "key": "ff836a7394fe4021",
+    "location": "X5ASBRK3.BIN:01:35",
+    "zh": "<00><08><08>卡匣記憶體<00>"
+  },
+  {
+    "key": "c002d5de6cdd5350",
+    "location": "X5ASBRK3.BIN:01:36",
+    "zh": "<00><08><07>新<00>"
+  },
+  {
+    "key": "edb421b790b48edf",
+    "location": "X5ASBRK3.BIN:01:76",
+    "zh": "<00>無<00>"
+  },
+  {
+    "key": "1bb4d200a7788144",
+    "location": "X5ASBRK3.BIN:01:78",
+    "zh": "<00>暴擊<00>"
+  },
+  {
+    "key": "56d9d625866ea15e",
+    "location": "X5ASBRK3.BIN:01:7A",
+    "zh": "<00>經驗值<00>"
+  },
+  {
+    "key": "d16afcbc4cd3753c",
+    "location": "X5ASBRK3.BIN:01:7B",
+    "zh": "<00>金幣<00>"
+  },
+  {
+    "key": "3901926a55c6bc17",
+    "location": "X5ASBRK3.BIN:01:7D",
+    "zh": "<00>防禦<00>"
+  },
+  {
+    "key": "520c756bc586fa22",
+    "location": "X5ASBRK3.BIN:01:7E",
+    "zh": "<00>暴擊迴避<00>"
+  },
+  {
+    "key": "af3698dd59b99b16",
+    "location": "X5ASBRK3.BIN:01:7F",
+    "zh": "<00>閃避<00>"
+  },
+  {
+    "key": "339abbfa5be59fc2",
+    "location": "X5ASBRK3.BIN:01:81",
+    "zh": "<00>魔法防禦<00>"
+  },
+  {
+    "key": "7e152f25a420012c",
+    "location": "X5ASBRK3.BIN:01:82",
+    "zh": "<00>幸運<00>"
+  },
+  {
+    "key": "f191e35c5dabde66",
+    "location": "X5ASBRK3.BIN:01:83",
+    "zh": "<00>掩護<00>"
+  },
+  {
+    "key": "1755dc1d6e5b6821",
+    "location": "X5ASBRK3.BIN:01:86",
+    "zh": "<00><08><06>夥伴<00>"
+  },
+  {
+    "key": "10220e8d9d1f94c2",
+    "location": "X5ASBRK3.BIN:01:87",
+    "zh": "<00><08><06>朋友<00>"
+  },
+  {
+    "key": "64c0a65d7387baa7",
+    "location": "X5ASBRK3.BIN:01:88",
+    "zh": "<00><08><06>信賴<00>"
+  },
+  {
+    "key": "342e539efb6caa12",
+    "location": "X5ASBRK3.BIN:01:89",
+    "zh": "<00><08><18>靈魂伴侶<00>"
+  },
+  {
+    "key": "9f046faca470cd5e",
+    "location": "X5ASBRK3.BIN:01:8A",
+    "zh": "<00>無效果<00>"
+  },
+  {
+    "key": "c8536f8b18af8561",
+    "location": "X5ASBRK3.BIN:01:8B",
+    "zh": "<00>提升攻擊力<00>"
+  },
+  {
+    "key": "59b6c56e008b3257",
+    "location": "X5ASBRK3.BIN:01:8C",
+    "zh": "<00>提升暴擊率<00>"
+  },
+  {
+    "key": "c55e6c18329ec1ad",
+    "location": "X5ASBRK3.BIN:01:8D",
+    "zh": "<00>提升魔法威力<00>"
+  },
+  {
+    "key": "3d4a04f71f10c669",
+    "location": "X5ASBRK3.BIN:01:8E",
+    "zh": "<00>增加獲得經驗值<00>"
+  },
+  {
+    "key": "33116ee1c4cf75ed",
+    "location": "X5ASBRK3.BIN:01:8F",
+    "zh": "<00>增加獲得金幣<00>"
+  },
+  {
+    "key": "20529656c5d2c038",
+    "location": "X5ASBRK3.BIN:01:90",
+    "zh": "<00>提高道具掉落率<00>"
+  },
+  {
+    "key": "9326c19ba70d55c1",
+    "location": "X5ASBRK3.BIN:01:91",
+    "zh": "<00>提升防禦力<00>"
+  },
+  {
+    "key": "f47aed22f1298ab3",
+    "location": "X5ASBRK3.BIN:01:92",
+    "zh": "<00>降低敵人暴擊率<00>"
+  },
+  {
+    "key": "1bf355ac3d2e6275",
+    "location": "X5ASBRK3.BIN:01:93",
+    "zh": "<00>提高閃避率<00>"
+  },
+  {
+    "key": "3c6a6fef95fa8ef5",
+    "location": "X5ASBRK3.BIN:01:94",
+    "zh": "<00>提高反擊率<00>"
+  },
+  {
+    "key": "7b83aac0cd709972",
+    "location": "X5ASBRK3.BIN:01:95",
+    "zh": "<00>提升魔法抗性<00>"
+  },
+  {
+    "key": "115c5de4e9e049c9",
+    "location": "X5ASBRK3.BIN:01:96",
+    "zh": "<00>降低負面狀態發生率<00>"
+  },
+  {
+    "key": "9ee85bbc7d8c0e48",
+    "location": "X5ASBRK3.BIN:01:97",
+    "zh": "<00>有機會代同伴承受攻擊<00>"
+  },
+  {
+    "key": "7f8bfae2264100a8",
+    "location": "X5ASBRK3.BIN:01:98",
+    "zh": "<00>提升魔法抗性與幸運<00>"
+  },
+  {
+    "key": "e7c2685c058bcdb4",
+    "location": "X5ASBRK3.BIN:01:99",
+    "zh": "<00>提升反擊率與魔法抗性<00>"
+  },
+  {
+    "key": "aa94472d66431471",
+    "location": "X5ASBRK3.BIN:01:9A",
+    "zh": "<00>提升閃避率與幸運<00>"
+  },
+  {
+    "key": "5f4d9184dfe6e0a7",
+    "location": "X5ASBRK3.BIN:01:9B",
+    "zh": "<00>提升暴擊率與反擊率<00>"
+  },
+  {
+    "key": "e0578983b9c67290",
+    "location": "X5ASBRK3.BIN:01:9C",
+    "zh": "<00>提升反擊率與魔法威力<00>"
+  },
+  {
+    "key": "60a61c73811a72c4",
+    "location": "X5ASBRK3.BIN:01:9D",
+    "zh": "<00>要儲存進度嗎？<1E><00>"
+  },
+  {
+    "key": "2528c39e472faf2c",
+    "location": "X5ASBRK3.BIN:01:9E",
+    "zh": "<00>儲存中，請勿關機。<1E><00>"
+  },
+  {
+    "key": "898a8e7334ecda1d",
+    "location": "X5ASBRK3.BIN:01:9F",
+    "zh": "<00>劍士<00>"
+  },
+  {
+    "key": "7bb694ab89600629",
+    "location": "X5ASBRK3.BIN:01:A0",
+    "zh": "<00>騎士<00>"
+  },
+  {
+    "key": "89f151edd55d5a63",
+    "location": "X5ASBRK3.BIN:01:A1",
+    "zh": "<00>戰士<00>"
+  },
+  {
+    "key": "c54807b33ffc01ab",
+    "location": "X5ASBRK3.BIN:01:A3",
+    "zh": "<00>魔法師<00>"
+  },
+  {
+    "key": "e16d6404e778d989",
+    "location": "X5ASBRK3.BIN:01:A6",
+    "zh": "<00>鳥人士兵<00>"
+  },
+  {
+    "key": "e5145ff2e3bc1ac8",
+    "location": "X5ASBRK3.BIN:01:A7",
+    "zh": "<00>遊俠<00>"
+  },
+  {
+    "key": "afcfd149912455cf",
+    "location": "X5ASBRK3.BIN:01:A9",
+    "zh": "<00>蒸汽士兵<00>"
+  },
+  {
+    "key": "49fd823e8a9504ae",
+    "location": "X5ASBRK3.BIN:01:AA",
+    "zh": "<00>狼人<00>"
+  },
+  {
+    "key": "5a7de9ddeac8c705",
+    "location": "X5ASBRK3.BIN:01:AB",
+    "zh": "<00>見習忍者<00>"
+  },
+  {
+    "key": "386efacde58eb5b4",
+    "location": "X5ASBRK3.BIN:01:AC",
+    "zh": "<00>女忍者<00>"
+  },
+  {
+    "key": "3f1a3190f0b4dcd8",
+    "location": "X5ASBRK3.BIN:01:AD",
+    "zh": "<00>精靈遊俠<00>"
+  },
+  {
+    "key": "e360b8c147f6ff3d",
+    "location": "X5ASBRK3.BIN:01:AE",
+    "zh": "<00>巫師<00>"
+  },
+  {
+    "key": "60a7b1a17bd5b1c6",
+    "location": "X5ASBRK3.BIN:01:AF",
+    "zh": "<00>機械機器人<00>"
+  },
+  {
+    "key": "bd1117bf2f810b83",
+    "location": "X5ASBRK3.BIN:01:B0",
+    "zh": "<00>金屬駕駛員<00>"
+  },
+  {
+    "key": "90b25551a61e03a4",
+    "location": "X5ASBRK3.BIN:01:B2",
+    "zh": "<00>馴獸師<00>"
+  },
+  {
+    "key": "7cfa7b3599aa9e8a",
+    "location": "X5ASBRK3.BIN:01:B3",
+    "zh": "<00>兒童<00>"
+  },
+  {
+    "key": "c2b8b82f6cf1e42f",
+    "location": "X5ASBRK3.BIN:01:B4",
+    "zh": "<00>軍官<00>"
+  },
+  {
+    "key": "18efad4ee198039e",
+    "location": "X5ASBRK3.BIN:01:B5",
+    "zh": "<00>王族少年<00>"
+  },
+  {
+    "key": "739dd55a33910b26",
+    "location": "X5ASBRK3.BIN:01:B6",
+    "zh": "<00>龍族少年<00>"
+  },
+  {
+    "key": "e30df533889de732",
+    "location": "X5ASBRK3.BIN:01:B7",
+    "zh": "<00>獨角雌駒<00>"
+  },
+  {
+    "key": "1f9beffbe720de7d",
+    "location": "X5ASBRK3.BIN:01:B9",
+    "zh": "<00>獅人戰士<00>"
+  },
+  {
+    "key": "d7a9b48ca7e82e03",
+    "location": "X5ASBRK3.BIN:01:BC",
+    "zh": "<00>見習武士<00>"
+  },
+  {
+    "key": "34047186207d7f2b",
+    "location": "X5ASBRK3.BIN:01:BD",
+    "zh": "<00>妖精<00>"
+  },
+  {
+    "key": "6e92c55c6e198a74",
+    "location": "X5ASBRK3.BIN:01:BE",
+    "zh": "<00>悍婦<00>"
+  },
+  {
+    "key": "26076d026b3dcb36",
+    "location": "X5ASBRK3.BIN:01:BF",
+    "zh": "<00>英雄<00>"
+  },
+  {
+    "key": "02ff5a2402731cdf",
+    "location": "X5ASBRK3.BIN:01:C0",
+    "zh": "<00>重騎士<00>"
+  },
+  {
+    "key": "e89743fd4016dd11",
+    "location": "X5ASBRK3.BIN:01:C2",
+    "zh": "<00>司祭<00>"
+  },
+  {
+    "key": "3f588440696dd329",
+    "location": "X5ASBRK3.BIN:01:C3",
+    "zh": "<00>魔導士<00>"
+  },
+  {
+    "key": "8dbf40f67872db30",
+    "location": "X5ASBRK3.BIN:01:C6",
+    "zh": "<00>鳥人騎士<00>"
+  },
+  {
+    "key": "80475626466dd1d2",
+    "location": "X5ASBRK3.BIN:01:C8",
+    "zh": "<00>電能企鵝<00>"
+  },
+  {
+    "key": "978109cbd2baa047",
+    "location": "X5ASBRK3.BIN:01:CD",
+    "zh": "<00>突擊兵<00>"
+  },
+  {
+    "key": "4fa384b4c39dcb9b",
+    "location": "X5ASBRK3.BIN:01:CE",
+    "zh": "<00>召喚師<00>"
+  },
+  {
+    "key": "d10b1ef83d5b46c0",
+    "location": "X5ASBRK3.BIN:01:CF",
+    "zh": "<00>機械士兵<00>"
+  },
+  {
+    "key": "919c652ee9f45bbe",
+    "location": "X5ASBRK3.BIN:01:D1",
+    "zh": "<00>歌姬<00>"
+  },
+  {
+    "key": "3d097796464f0e8d",
+    "location": "X5ASBRK3.BIN:01:D2",
+    "zh": "<00>馴獸師<00>"
+  },
+  {
+    "key": "928a5c34e26b5f36",
+    "location": "X5ASBRK3.BIN:01:D3",
+    "zh": "<00>神子<00>"
+  },
+  {
+    "key": "1d29ff4530ead20e",
+    "location": "X5ASBRK3.BIN:01:D9",
+    "zh": "<00>獅人戰士<00>"
+  },
+  {
+    "key": "632f16b973f66e2a",
+    "location": "X5ASBRK3.BIN:01:DC",
+    "zh": "<00>武士<00>"
+  },
+  {
+    "key": "1280194e39d0141e",
+    "location": "X5ASBRK3.BIN:01:DE",
+    "zh": "<00>魔女<00>"
+  },
+  {
+    "key": "289a3711d6967ab5",
+    "location": "X5ASBRK3.BIN:01:DF",
+    "zh": "<00>食人魔騎士<00>"
+  },
+  {
+    "key": "2960d908040823b7",
+    "location": "X5ASBRK3.BIN:01:E0",
+    "zh": "<00>大師<00>"
+  },
+  {
+    "key": "f3dcd889f8678d35",
+    "location": "X5ASBRK3.BIN:01:E1",
+    "zh": "<00>騎手<00>"
+  },
+  {
+    "key": "f0118765e512ea24",
+    "location": "X5ASBRK3.BIN:01:E7",
+    "zh": "<00>鬥士<00>"
+  },
+  {
+    "key": "9ba77ee84220f5b9",
+    "location": "X5ASBRK3.BIN:01:E8",
+    "zh": "<00>聖騎士<00>"
+  },
+  {
+    "key": "35529a6907cbe69c",
+    "location": "X5ASBRK3.BIN:01:EA",
+    "zh": "<00>主教<00>"
+  },
+  {
+    "key": "98259cbea9a9e8cc",
+    "location": "X5ASBRK3.BIN:01:EB",
+    "zh": "<00>弓術大師<00>"
+  },
+  {
+    "key": "62815b838f4725bb",
+    "location": "X5ASBRK3.BIN:01:EC",
+    "zh": "<00>男爵<00>"
+  },
+  {
+    "key": "4d4f0539edf0590f",
+    "location": "X5ASBRK3.BIN:01:ED",
+    "zh": "<00>拳術大師<00>"
+  },
+  {
+    "key": "e685cb0f8abfaafe",
+    "location": "X5ASBRK3.BIN:01:EE",
+    "zh": "<00>翼之王<00>"
+  },
+  {
+    "key": "672e567293ae6866",
+    "location": "X5ASBRK3.BIN:01:EF",
+    "zh": "<00>聖者<00>"
+  },
+  {
+    "key": "aea22fa8ce37133d",
+    "location": "X5ASBRK3.BIN:01:F0",
+    "zh": "<00>破壞騎士<00>"
+  },
+  {
+    "key": "83ae5e4507c69f43",
+    "location": "X5ASBRK3.BIN:01:F2",
+    "zh": "<00>蒸汽男爵<00>"
+  },
+  {
+    "key": "058b6933befcb626",
+    "location": "X5ASBRK3.BIN:01:F3",
+    "zh": "<00>狂戰士<00>"
+  },
+  {
+    "key": "bcf4261fbb2c2668",
+    "location": "X5ASBRK3.BIN:01:F4",
+    "zh": "<00>上忍<00>"
+  },
+  {
+    "key": "464e022070503936",
+    "location": "X5ASBRK3.BIN:01:F5",
+    "zh": "<00>突擊隊員<00>"
+  },
+  {
+    "key": "9380938e6f8a43ef",
+    "location": "X5ASBRK3.BIN:01:F6",
+    "zh": "<00>女巫<00>"
+  },
+  {
+    "key": "acb2306ad9068eb0",
+    "location": "X5ASBRK3.BIN:01:F8",
+    "zh": "<00>機械之神<00>"
+  },
+  {
+    "key": "9a73437316e5baa1",
+    "location": "X5ASBRK3.BIN:01:FA",
+    "zh": "<00>破壞者<00>"
+  },
+  {
+    "key": "539befa2e10105fd",
+    "location": "X5ASBRK3.BIN:01:FB",
+    "zh": "<00>女王<00>"
+  },
+  {
+    "key": "20c812f071ce32a3",
+    "location": "X5ASBRK3.BIN:01:FC",
+    "zh": "<00>獸王<00>"
+  },
+  {
+    "key": "371c49f324f2c655",
+    "location": "X5ASBRK3.BIN:01:FE",
+    "zh": "<00>光之公主<00>"
+  },
+  {
+    "key": "c2bf1a08997ef68b",
+    "location": "X5ASBRK3.BIN:01:FF",
+    "zh": "<00>龍人大師<00>"
+  }
+]

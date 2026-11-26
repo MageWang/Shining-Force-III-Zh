@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "resources": [
+    {
+      "file": "LOGO.SPR",
+      "bytes": 143360,
+      "sha256": "e36c82062bc0ebb0f6e5ffc72a8500a2b5ec00afe773ce311653734170dd248f",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 320,
+          "height": 224
+        }
+      ]
+    },
+    {
+      "file": "STTL1.SPR",
+      "bytes": 442368,
+      "sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "format": "big-endian-rgb555",
+      "unresolved_prefix_bytes": 55296,
+      "chapter_caption_panels": {
+        "heading_zh": {
+          "x": 8,
+          "y": 12,
+          "width": 272,
+          "height": 38,
+          "scale": 2
+        },
+        "title_zh": {
+          "x": 8,
+          "y": 50,
+          "width": 272,
+          "height": 38,
+          "scale": 2
+        }
+      },
+      "regions": [
+        {
+          "id": "chapter-1",
+          "offset": 55296,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第一章",
+          "title_zh": "收復帝都"
+        },
+        {
+          "id": "chapter-2",
+          "offset": 110592,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第二章",
+          "title_zh": "馬傑隆的背叛"
+        },
+        {
+          "id": "chapter-3",
+          "offset": 165888,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第三章",
+          "title_zh": "登陸阿斯皮尼亞"
+        },
+        {
+          "id": "chapter-4",
+          "offset": 221184,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第四章",
+          "title_zh": "北方遠征"
+        },
+        {
+          "id": "chapter-5",
+          "offset": 276480,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第五章",
+          "title_zh": "創造者的遺產"
+        },
+        {
+          "id": "chapter-6",
+          "offset": 331776,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第六章",
+          "title_zh": "極北之都"
+        },
+        {
+          "id": "chapter-final",
+          "offset": 387072,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "終章",
+          "title_zh": "光明軍團永存"
+        }
+      ]
+    }
+  ]
+}

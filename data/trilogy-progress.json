@@ -53,9 +53,9 @@
       "unique_raw_keys": 8047,
       "unique_keys_with_letters": 7938,
       "unkeyable_records": 0,
-      "translation_files": 43,
-      "zh_unique_keys_excluding_preserve": 7416,
-      "zh_keys_matching_source": 7416,
+      "translation_files": 45,
+      "zh_unique_keys_excluding_preserve": 7560,
+      "zh_keys_matching_source": 7560,
       "zh_keys_not_in_source": 0,
       "zh_key_source_match_rate": 1.0,
       "preserve_unique_keys": 0,
@@ -68,8 +68,8 @@
     }
   },
   "trilogy_denominator_unique_raw_keys_sum_no_cross_scenario_dedup": 21344,
-  "trilogy_matching_zh_keys_sum": 12741,
-  "trilogy_source_key_data_coverage_ratio": 0.5969359070464768,
+  "trilogy_matching_zh_keys_sum": 12885,
+  "trilogy_source_key_data_coverage_ratio": 0.6036825337331334,
   "trilogy_unique_preserve_keys_sum_separate": 210,
   "source_hash_validation": {
     "scenario1": "matches data/scenario1.json pinned SHA-256",
@@ -82,6 +82,7 @@
     "Letter detection is mechanical after canonical control-token removal; UI, story, names, and code are not classified separately.",
     "Preserve keys are listed separately and are excluded from zh-key counts."
   ],
-  "date": "2026-11-13",
-  "interpretation_zh_tw": "各部已啟用且匹配來源的中文key加權覆蓋；199筆第三部待套用稿另計，非全流程或交付完成率。"
+  "date": "2026-11-26",
+  "interpretation_zh_tw": "各部啟用且匹配來源的中文key加權覆蓋；第三部62筆待稿另計，非全流程或交付完成率。",
+  "current_update_scope": "Scenario 3 active translation totals refreshed; Scenario 1/2 inventory and source hash evidence retained from the previous audit."
 }

@@ -1,5 +1,6 @@
 """Conservative Scenario 3 prototype compilation without engine/name patches."""
 import hashlib
+import collections
 import json
 import re
 import struct
@@ -11,6 +12,11 @@ from .project import ROOT, manifest, sha
 from .rendering import bdf, words_for
 
 CONTROL = re.compile(r'<[0-9A-F]{2}>')
+
+
+def editable_name_record(source):
+    # Preserve the sentinel and all 60 original byte-backed editable names.
+    return source['page'] == 1 and 0x39 <= source['line'] <= 0x75
 
 
 def validate_text(raw, text):
@@ -31,7 +37,7 @@ def validate_text(raw, text):
             index += 1
 
 
-def load_rules(disc, stems):
+def load_rules(disc, stems, page1_non_names=False):
     files = {r['name']: r for r in disc.files}
     decoded = {}
     page0, sites, seen = {}, {}, set()
@@ -61,7 +67,7 @@ def load_rules(disc, stems):
             if hashlib.sha256(raw).hexdigest()[:16] != row['key']:
                 raise ValueError('Translation location/key mismatch')
             validate_text(raw, row['zh'])
-            if source['page'] == 1:
+            if source['page'] == 1 and (not page1_non_names or editable_name_record(source)):
                 raise ValueError('Name-page translation is outside this prototype')
             if stem == 'ui':
                 if source['page'] != 0:
@@ -88,7 +94,7 @@ def load_rules(disc, stems):
             raise ValueError('Binding locations must be nonempty and unique')
         for location in locations:
             name, identity, source, raw = source_at(location)
-            if source['page'] == 1:
+            if source['page'] == 1 and (not page1_non_names or editable_name_record(source)):
                 raise ValueError('Name-page binding is outside this prototype')
             if hashlib.sha256(raw).hexdigest()[:16] != binding['key']:
                 raise ValueError('Binding location/key mismatch')
@@ -109,7 +115,8 @@ def load_glyphs():
     return glyphs
 
 
-def compile_bank(name, original, page0, sites, glyphs):
+def compile_bank(name, original, page0, sites, glyphs, page1_non_names=False, optimize=False,
+                 glyph_order='frequency'):
     if u32(original, 0) != BASE + 48:
         raise ValueError('Unexpected glyph table start')
     if any(u32(original, offset) for offset in (4, 8, 16, 20, 28, 32, 40, 44)):
@@ -122,7 +129,7 @@ def compile_bank(name, original, page0, sites, glyphs):
         if text is None and row['page'] == 0:
             text = page0.get(key)
         if text is not None:
-            if row['page'] == 1:
+            if row['page'] == 1 and (not page1_non_names or editable_name_record(row)):
                 raise ValueError('Name-page edits are outside this prototype')
             chosen[row['id']] = text
     original_font = original[48:u32(original, 12) - BASE]
@@ -130,8 +137,26 @@ def compile_bank(name, original, page0, sites, glyphs):
         raise ValueError('Unexpected font stride')
     # Common UI must keep the same codes when a scene adds its own dialogue.
     shared = sorted({c for text in page0.values() for c in text if ord(c) >= 128})
+    ui_count = len(shared)
+    if page1_non_names:
+        page1_chars = {c for (_, identity), text in sites.items() if identity.startswith('01:')
+                       for c in text if ord(c) >= 128}
+        shared += sorted(page1_chars - set(shared))
     needed = {c for text in chosen.values() for c in text if ord(c) >= 128}
-    chars = shared + sorted(needed - set(shared))
+    local = sorted(needed - set(shared))
+    if optimize:
+        frequency = collections.Counter(c for text in chosen.values() for c in text if ord(c) >= 128)
+        if glyph_order in ('frequency', 'frequency_only'):
+            local.sort(key=lambda c: (-frequency[c], c))
+        elif glyph_order == 'rare_first':
+            local.sort(key=lambda c: (frequency[c], c))
+        elif glyph_order == 'first_seen':
+            first = list(dict.fromkeys(c for text in chosen.values() for c in text if ord(c) >= 128))
+            order = {c: i for i, c in enumerate(first)}
+            local.sort(key=lambda c: order[c])
+        elif glyph_order != 'alphabetic':
+            raise ValueError('Unsupported local glyph order')
+    chars = shared + local
     if set(chars) - glyphs.keys():
         raise ValueError('Missing Chinese glyphs')
     if len(original_font) != 224 * 26:
@@ -139,20 +164,40 @@ def compile_bank(name, original, page0, sites, glyphs):
     # S3 uses a separate fixed-width table for codes >= 256. Header +12 is
     # that table's base, not the end of all glyph data / start of Huffman data.
     start = 256
-    mapping = {c: start + i for i, c in enumerate(chars)}
+    mapping = {}
+    bitmaps = []
+    seen_bitmaps = {}
+    for index, char in enumerate(chars):
+        bitmap = struct.pack('>12H', *glyphs[char][1])
+        if optimize and index >= len(shared) and bitmap in seen_bitmaps:
+            mapping[char] = seen_bitmaps[bitmap]
+            continue
+        slot = start + len(bitmaps)
+        mapping[char] = slot
+        seen_bitmaps[bitmap] = slot
+        bitmaps.append(bitmap)
     if mapping and max(mapping.values()) >= 32768:
         raise ValueError('Glyph range exceeds the prototype bound')
-    high_font = bytearray(len(mapping) * 24)
-    for char, slot in mapping.items():
-        at = (slot - 256) * 24
-        high_font[at:at + 24] = struct.pack('>12H', *glyphs[char][1])
+    high_font = b''.join(bitmaps)
     revised = [dict(row, words=words_for(chosen[row['id']], mapping) if row['id'] in chosen else list(row['words']))
                for row in records]
-    compiled, statistics = build_bank(original, revised, original_font + high_font)
+    if optimize:
+        from .scenario3_codec import build_shared_bank
+        compiled, statistics = build_shared_bank(original, revised, original_font + high_font)
+    else:
+        compiled, statistics = build_bank(original, revised, original_font + high_font)
     compiled = bytearray(compiled)
     struct.pack_into('>I', compiled, 12, BASE + 48 + len(original_font))
     compiled = bytes(compiled)
     if len(compiled) > 65536:
+        if optimize and glyph_order == 'frequency':
+            for alternative in ('alphabetic', 'first_seen', 'rare_first'):
+                try:
+                    return compile_bank(name, original, page0, sites, glyphs,
+                                        page1_non_names, optimize, alternative)
+                except ValueError as error:
+                    if not str(error).startswith('Text bank exceeds 64 KiB:'):
+                        raise
         raise ValueError(f'Text bank exceeds 64 KiB: {len(compiled)}')
     if read_words(compiled) != revised:
         raise ValueError('Compiled record roundtrip mismatch')
@@ -165,7 +210,11 @@ def compile_bank(name, original, page0, sites, glyphs):
                               'cjk_glyphs': len(chars), 'new_glyph_start': start,
                               'high_glyph_stride': 24, 'high_glyph_width': 14,
                               'high_glyph_base': u32(compiled, 12),
-                              'shared_ui_glyphs': len(shared),
+                              'shared_ui_glyphs': ui_count,
+                              'shared_page1_extra_glyphs': len(shared) - ui_count,
+                              'stored_high_glyphs': len(bitmaps), 'optimized': optimize, 'glyph_order': glyph_order,
                               'original_font_preserved': True, 'unselected_records_preserved': True,
-                              'name_page_preserved': True, 'roundtrip_verified': True,
+                              'name_page_preserved': not any(k.startswith('01:') for k in chosen),
+                              'editable_names_preserved': all(a == b for a, b in zip(records, revised) if editable_name_record(a)),
+                              'roundtrip_verified': True,
                               'within_64k': True, 'max_record': statistics['max_record']}

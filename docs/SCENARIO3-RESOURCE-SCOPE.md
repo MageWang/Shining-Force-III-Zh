@@ -41,3 +41,5 @@ ABSTRACT.TXT是具日期的開發筆記，BIBLIOGR.TXT是作品清單，COPYRIGH
 來源原文、影片、預覽與反組譯證據只留在ignored build；公開[機讀摘要](../data/scenario3-resource-scope-review.json)保留雜湊、計數、短標籤位置及限制。現用映像仍是2026-11-13的同一份，雜湊`f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e`。本輪未改文字庫、容量、引擎、來源、模擬器設定或存檔，未另發正式版或上傳GitHub；完整通關、分支、一般存檔與三部曲繼承仍待驗證。
 
 同日後續：ABSTRACT七篇與BIBLIOGR十二列已另完成[中文附屬稿](SCENARIO3-TRANSLATION-WRAPUP.md)；本文清冊為當時盤點快照，原檔仍未修改，附屬稿不計入X5完成率。SU另五處呼叫局部排除後仍未定譯。
+
+同日遊戲主體整合再更正：STTL1末段實為終章，已補為「終章／光明軍團永存」，圖像共16欄已寫入測試映像。附屬日誌已依使用者要求排除後續工作；最新狀態見[整合紀錄](SCENARIO3-INTEGRATION.md)。

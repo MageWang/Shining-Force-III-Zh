@@ -2466,5 +2466,6 @@
     },
     "source_context_or_research_tools_required_to_compile": false,
     "public_tree_issues": 0
-  }
+  },
+  "superseded_by_current_integration": "data/scenario3-integration-validation.json"
 }

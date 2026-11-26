@@ -11,9 +11,11 @@ from sf3patch.disc import Disc
 from sf3patch.project import ROOT, sha
 from sf3patch.rendering import write_image
 from sf3patch.scenario3 import compile_bank, load_glyphs, load_rules
+from sf3patch.scenario3_graphics import prepare_graphics
 
 
-def prepare(source, out, banks, stems, make_image=False, audio=None, report_only=False):
+def prepare(source, out, banks, stems, make_image=False, audio=None, report_only=False, graphics=False,
+            page1_non_names=False, optimize=False):
     config = json.loads((ROOT / 'data/scenario3.json').read_text(encoding='utf-8'))
     if sha(source) != config['source_sha256']:
         raise ValueError('Unsupported Scenario 3 source SHA-256')
@@ -31,16 +33,17 @@ def prepare(source, out, banks, stems, make_image=False, audio=None, report_only
     glyphs = load_glyphs()
     disc = Disc(source)
     changes, results, failures = {}, [], []
+    graphics_report = []
     try:
         files = {r['name']: r for r in disc.files}
-        page0, sites = load_rules(disc, stems)
+        page0, sites = load_rules(disc, stems, page1_non_names)
         for name in banks:
             rec = files[name]
             original = disc.read(rec['lba'], rec['size'])
             if hashlib.sha256(original).hexdigest() != known[name]['sha256']:
                 raise ValueError('Source bank hash mismatch')
             try:
-                updated, mapping, result = compile_bank(name, original, page0, sites, glyphs)
+                updated, mapping, result = compile_bank(name, original, page0, sites, glyphs, page1_non_names, optimize)
                 results.append(result)
                 if not report_only:
                     changes[name] = updated
@@ -49,11 +52,20 @@ def prepare(source, out, banks, stems, make_image=False, audio=None, report_only
                     (out / 'banks' / (name + '.glyph-map.json')).write_text(json.dumps(mapping, ensure_ascii=False, indent=2), encoding='utf-8')
             except (ValueError, AssertionError) as error:
                 failures.append({'bank': name, 'reason': str(error)})
+        if graphics:
+            assets, graphics_report = prepare_graphics(disc, glyphs)
+            if not report_only:
+                changes.update(assets)
+                (out / 'graphics').mkdir()
+                for name, data in assets.items():
+                    (out / 'graphics' / name).write_bytes(data)
     finally:
         disc.fp.close()
     report = {'source_sha256': config['source_sha256'], 'translations': stems, 'banks': results,
+              'build_options': {'graphics': graphics, 'page1_non_names': page1_non_names, 'optimize': optimize},
               'failures': failures, 'all_checks_passed': not failures, 'engine_modified': False,
-              'end_or_graphics_modified': False, 'save_files_modified': False,
+              'end_or_graphics_modified': bool(graphics_report), 'end_modified': False,
+              'graphics': graphics_report, 'save_files_modified': False,
               'runtime_verified': False, 'image_created': False, 'release_created': False}
     if make_image and not failures:
         prefix = 'SF3-Scenario3-ZH-Prototype'
@@ -77,16 +89,31 @@ def main():
     parser.add_argument('--bank', action='append')
     parser.add_argument('--all-banks', action='store_true')
     parser.add_argument('--translation', action='append')
+    parser.add_argument('--profile', choices=['integrated'], help='Use the reviewed current integration inputs')
     parser.add_argument('--image', action='store_true')
     parser.add_argument('--audio', type=Path)
     parser.add_argument('--report-only', action='store_true')
+    parser.add_argument('--graphics', action='store_true', help='Include reviewed native S3 chapter/title captions')
+    parser.add_argument('--page1-non-names', action='store_true', help='Allow explicit page-one sites except editable names')
+    parser.add_argument('--optimize', action='store_true', help='Use lossless S3 glyph and context-tree sharing')
     args = parser.parse_args()
     try:
         if args.bank and args.all_banks:
             raise ValueError('Use --bank or --all-banks')
         config = json.loads((ROOT / 'data/scenario3.json').read_text(encoding='utf-8'))
-        banks = [r['name'] for r in config['banks']] if args.all_banks else args.bank or ['X5DREAM.BIN']
-        report = prepare(args.source, args.out, banks, args.translation or ['ui'], args.image, args.audio, args.report_only)
+        profile = None
+        if args.profile:
+            if args.translation:
+                raise ValueError('Profile translations cannot be overridden')
+            profile = json.loads((ROOT / 'data/scenario3-integration-profile.json').read_text(encoding='utf-8'))
+            if profile['source_sha256'] != config['source_sha256']:
+                raise ValueError('Integration profile source mismatch')
+        banks = [r['name'] for r in config['banks']] if args.all_banks else args.bank or (profile['banks'] if profile else ['X5DREAM.BIN'])
+        report = prepare(args.source, args.out, banks, profile['translations'] if profile else args.translation or ['ui'],
+                         args.image, args.audio, args.report_only,
+                         profile['graphics'] if profile else args.graphics,
+                         profile['page1_non_names'] if profile else args.page1_non_names,
+                         profile['optimize'] if profile else args.optimize)
         print(json.dumps({k: report[k] for k in ('all_checks_passed', 'failures', 'image_created', 'release_created')}
                          | {'banks': len(report['banks']), 'output': str(args.out)}, ensure_ascii=False))
         return 0 if report['all_checks_passed'] else 1

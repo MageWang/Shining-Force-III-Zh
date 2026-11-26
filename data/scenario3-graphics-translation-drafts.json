@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-17",
-  "status": "translated_pending_graphics",
+  "date": "2026-11-26",
+  "status": "rendered_and_integrated_in_private_test_image",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "chapters": [
     {
@@ -116,12 +116,36 @@
         "height": 96
       },
       "png_sha256": "023a8739cc1f7b0e09d353fad497a129d571d6192e790de80d380e58e7613182"
+    },
+    {
+      "file": "STTL1.SPR",
+      "file_sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "region": {
+        "id": "chapter-final",
+        "offset": 387072,
+        "width": 288,
+        "height": 96
+      },
+      "png_sha256": "fddee30b96eb2b84e905b911ac47d5762c8e46258cbe99042e0bdb1ef1d49017"
     }
   ],
-  "rendered_replacements": false,
-  "graphics_modified": false,
+  "rendered_replacements": true,
+  "graphics_modified": true,
   "runtime_verified": false,
   "main_logo_and_copyright_notice_preserved": true,
   "end_and_hardcoded_text_not_processed": true,
-  "scope": "Read-only previews of six chapter banners and title sublabels; drafts only. No resized text, replacements, End work or executable edits. Graphics fields are outside the 8047 raw-key denominator."
+  "scope": "Six chapter headings/titles, final chapter heading/title and two logo captions. End prefix, main logo, credits and embedded program labels preserved. Runtime checks tracked in integration validation.",
+  "final_chapter": {
+    "heading_zh": "終章",
+    "title_zh": "光明軍團永存",
+    "source_offset": 387072,
+    "source_size": 55296
+  },
+  "translated_field_count": 16,
+  "previous_last_region_classification_corrected": "The last 288x96 region is a final chapter, not the Scenario 1 blank-banner layout.",
+  "source_assets_modified": false,
+  "runtime_sampled_fields": [
+    "logo.scenario_zh",
+    "logo.subtitle_zh"
+  ]
 }

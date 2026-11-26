@@ -782,5 +782,6 @@
       "unselected_records_preserved": true
     }
   ],
-  "limitation": "Current selected translation set only; repeat after additions. Capacity does not prove layout or runtime coverage."
+  "limitation": "Current selected translation set only; repeat after additions. Capacity does not prove layout or runtime coverage.",
+  "superseded_by_current_integration": "data/scenario3-integration-validation.json"
 }

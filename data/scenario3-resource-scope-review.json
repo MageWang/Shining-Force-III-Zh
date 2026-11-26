@@ -758,5 +758,10 @@
     "build_inputs_changed": false,
     "bank_rebuild_repeated": false,
     "new_runtime_executed": false
+  },
+  "later_review_correction": {
+    "date": "2026-11-26",
+    "finding": "STTL1 last region is Final Chapter, not a blank banner; corrected during integration.",
+    "current_evidence": "data/scenario3-integration-validation.json"
   }
 }

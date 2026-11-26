@@ -1,5 +1,17 @@
 # 第三部原生字型測試建置
 
+## 目前整合版（2026-11-26）
+
+請優先使用45組稿／71庫的明確整合profile；自動選入非姓名第01頁、無損容量優化及16欄圖像：
+
+```powershell
+python tools/sf3_build_scenario3_prototype.py --source "PATH-TO-TRACK1" --audio "PATH-TO-TRACK2" --out build/scenario3-next --profile integrated --image
+```
+
+詳細結果、實際顯示樣本與尚未完成項目見[本輪整合](SCENARIO3-INTEGRATION.md)。不要載入舊映像即時存檔。以下43組指令及保護整頁的敘述是歷史紀錄；若要精確重現當時版，需使用整合前提交72cc42e的工具與綁定資料，不要混用目前資料。
+
+## 歷史流程
+
 目前是內部驗證工具，尚未製作第三部正式 BPS 或發佈包。它只接受 `data/scenario3.json` 固定的英文 v24 來源，輸出必須位於 ignored `build/` 下且目錄尚未存在。
 
 ## 重現方式
