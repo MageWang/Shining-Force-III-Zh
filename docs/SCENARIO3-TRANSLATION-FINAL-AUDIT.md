@@ -54,3 +54,5 @@ X003原生查表先以文字ID高byte選page、低byte選line，再逐筆跳過l
 啟用映像仍是2026-11-13的同一份translation-pass，SHA-256為`f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e`；本輪沒有新增遊玩驗收、另出正式版或上傳GitHub。End與程式內硬編碼字維持[待使用者確認](PENDING-USER-REVIEW.md)。容量、文字庫整合與最後風格／版面調整依指定順序延後。
 
 下一個語義查證需要SU的實際欄位／數值功能或完整呼叫鏈，以及es／kk的實際觸發、原作者註記或原日文對照；現有資料不足時保留原文，避免製造錯譯。原文、全模組分析、模型程式與解碼明細只留ignored build/；公開[審核摘要](../data/scenario3-translation-final-audit.json)保留計數、來源指紋、正例與限制。前輪新稿見[語義收尾](SCENARIO3-SEMANTIC-CLOSEOUT.md)，完整歷程見[進度記錄](SCENARIO3-PROGRESS.md)。
+
+2026-11-26後續另完成[文字庫外範圍盤點](SCENARIO3-RESOURCE-SCOPE.md)與17處SU未知呼叫的具體參數追查；沒有新定譯，本文2026-11-20的譯稿審核結果及證據日期保持不變。

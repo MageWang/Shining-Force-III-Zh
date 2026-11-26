@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Existing translation audit: all 7622 active/pending rows verified structurally; 16 approved Latin-token rows, three unresolved source tokens; no text-bank or wording changes",
+  "status": "Non-X5 resource inventory reviewed; existing drafts unchanged, SU/es/kk unresolved; bank and capacity adjustments deferred",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -133,7 +133,7 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Existing identifiable draft corpus checked; SU/es/kk remain unresolved without guessed translation. Keep translation/bank data unchanged; capacity, final wording and layout remain deferred."
+    "scenario3": "Identifiable X5 drafts retained. Non-X5 inventory and sampled media reviewed; End and embedded labels held. Three source tokens remain unresolved; capacity, wording and layout deferred."
   },
   "runtime": {
     "status": "Current translation-pass image freshly booted through DREAM/HNSNOP/BTL399; selected dialogue, first battle, standby, Healing Drop name/effect and no-target checked. All-bank completeness and pending drafts remain unverified.",
@@ -321,5 +321,15 @@
     "latest_new_ui_positions": 142,
     "pending_common_binding_positions": 53109,
     "common_category_complete_banks": 33
+  },
+  "resource_scope_review": {
+    "date": "2026-11-26",
+    "report": "data/scenario3-resource-scope-review.json",
+    "new_translation_keys": 0,
+    "nonx5_files": 1109,
+    "media_samples_reviewed": 138,
+    "sprite_files_previewed": 5,
+    "unresolved_source_keys": 3,
+    "bank_or_image_changes": false
   }
 }

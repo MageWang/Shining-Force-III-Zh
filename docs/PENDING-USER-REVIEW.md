@@ -31,3 +31,19 @@
 `X1ENDING.BIN` 的 Sound Direction、Sound Effects、All Music、Battle BGs、Game Design 等屬**製作名單欄位**，另列待確認；不把人名、公司名稱或這些欄位當成一般選單自動翻譯。
 
 這不是所有程式字串的完整清冊。後續若發現新候選，先補入本頁，不直接改寫。等待確認期間，既有 R2 的兩處翻頁按鍵修正維持原狀。
+
+## 三、第三部追加清單（2026-11-26）
+
+上方歷史程式offset來自第一部，不能套到第三部。本輪以第三部英文v24原盤重新核對下列候選；只列清單，沒有翻譯或寫回。完整41組程式標籤候選、46處位元組位置與檔案雜湊見[第三部資源盤點資料](../data/scenario3-resource-scope-review.json)的held_program_candidates；此為選列，非全部程式字串。
+
+| 第三部檔案 | 候選與代表位置（檔案內十六進位offset） | 待確認事項 |
+| --- | --- | --- |
+| X003.BIN | Cfg／12P／Snd／Lod／Sav／Itm／Prm／Flg／Scn | 縮寫有可讀意義；用途與正常遊戲可見性未確認，不能當亂碼排除 |
+| X014.BIN | Skill（0x5298）、No Wait、Sousa On／Off | 診斷或操作標籤候選，未追完整繪字呼叫 |
+| X018.BIN | Name／Team／Class／Level／Skill（0x3B4起）；MUSIC／JINGLE／VOICE（0xA68起）；All Item Honjin（0xD80） | 新的欄位／音訊／物品相關候選，不能只憑字面當一般選單 |
+| X032.BIN | Cleared（0x534）、UNKNOWN（0x53C）、BROKEN FILE（0xE60）、COMPLETE（0x3924）、Secret File（0x393C）、DEBUG ON（0x62F0） | 可能涉及存檔／診斷與識別資料；須先查用途及繼承相容性，不能與X5顯示名混為一談 |
+| X046.BIN | Voice OFF（0x54）、ITEM／MAGIC／ATTACK／GUARD／DAMAGE／TAIKI等（0x554起）；HANGEKI／ATTACK2等 | 動作或測試標籤候選，部分重複出現 |
+| X049.BIN | Start（0x1F4） | 播放或診斷候選，玩家可見性未確認 |
+| X1ENDING.BIN | Sound Director／Sound Effects／Music、Battle Stages／Battle Characters／Battle Scene、Game Design等 | 製作名單欄位及人名仍保留，不自動翻譯 |
+
+第三部ENDLOGO.SPR右下End及STTL1.SPR開頭55,296bytes的12份End小圖亦已唯讀核對，繼續待確認；沒有沿用第一部圖檔雜湊或直接替換。第三部NOWLOAD.SPR為英文補完署名，保留原樣。影片、圖像與候選範圍的證據及限制見[本輪盤點](SCENARIO3-RESOURCE-SCOPE.md)。
