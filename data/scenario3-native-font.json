@@ -27,5 +27,7 @@
   },
   "engine_changed": false,
   "font_source": "bundled BDF raster rows; no width word in high table",
-  "initial_failure": "Wrong table pointer and 26-byte stride read Huffman bytes as glyphs; corrected using native format."
+  "initial_failure": "Wrong table pointer and 26-byte stride read Huffman bytes as glyphs; corrected using native format.",
+  "describes": "Unmodified English v24 reader; retain historical source-format evidence.",
+  "current_integration": "data/scenario3-packed-validation.json"
 }

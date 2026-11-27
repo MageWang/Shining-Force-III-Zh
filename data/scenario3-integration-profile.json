@@ -125,5 +125,6 @@
   "page1_non_names": true,
   "optimize": true,
   "editable_names_preserved": true,
-  "formal_release": false
+  "formal_release": false,
+  "packed_font": true
 }

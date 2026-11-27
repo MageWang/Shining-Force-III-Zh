@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Integrated 144 prior draft keys and 16 graphic captions; 71-bank test image sampled in emulator. Names and complete common rollout still pending.",
+  "status": "All known deferred common bindings installed with a lossless packed-font reader; 51 names and 11 labels remain.",
   "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
   "x5_bank_count": 75,
   "record_count": 189125,
@@ -133,11 +133,11 @@
   "phase": {
     "scenario1": "B30-R3 stage handoff completed",
     "scenario2": "not started",
-    "scenario3": "Native integration underway: 140 page-one non-name keys, 4 dossier labels, 16 graphic captions and 1238 prior bindings added. 51 editable names, 11 other labels and 51871 common positions pending."
+    "scenario3": "71-bank integrated private image: 139638 translated positions, 16 graphic fields, all 51871 prior deferred bindings installed. Editable names and full runtime/save validation remain."
   },
   "runtime": {
-    "status": "Current image title/opening/flagship/first-battle and Commander class HUD sampled",
-    "evidence": "data/scenario3-integration-validation.json",
+    "status": "Packed-font final image cold-booted to first battle; class, enemy, spell and item HUD samples checked",
+    "evidence": "data/scenario3-packed-validation.json",
     "first_battle_start_verified": true,
     "all_ui_or_opening_branches_verified": false,
     "full_game_or_save_inheritance_verified": false,
@@ -219,7 +219,7 @@
       "X5SAMPLE.BIN",
       "X5Z_AS.BIN"
     ],
-    "translated_positions_in_installed_banks": 87767,
+    "translated_positions_in_installed_banks": 139638,
     "capacity_report_banks": 71,
     "capacity_report_translated_positions": 87767,
     "formal_release": false,
@@ -297,14 +297,16 @@
       "X5Z_AS.BIN"
     ],
     "latest_new_bank_names": [],
-    "all_common_text_rolled_out_across_banks": false,
-    "latest_existing_translation_rollout_positions": 1238,
-    "pending_common_binding_positions": 51871,
-    "common_category_complete_banks": 33,
-    "latest_validation": "data/scenario3-integration-validation.json",
+    "all_common_text_rolled_out_across_banks": true,
+    "latest_existing_translation_rollout_positions": 51871,
+    "pending_common_binding_positions": 0,
+    "common_category_complete_banks": 71,
+    "latest_validation": "data/scenario3-packed-validation.json",
     "historical_final_ui_positions": 142,
     "new_integration_page1_positions": 13098,
-    "new_dossier_field_positions": 4
+    "new_dossier_field_positions": 4,
+    "packed_font": true,
+    "engine_font_reader_modified": true
   },
   "resource_scope_review": {
     "date": "2026-11-26",

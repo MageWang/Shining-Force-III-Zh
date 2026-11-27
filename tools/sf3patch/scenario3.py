@@ -1,4 +1,4 @@
-"""Conservative Scenario 3 prototype compilation without engine/name patches."""
+"""Scenario 3 prototype compilation preserving byte-backed editable names."""
 import hashlib
 import collections
 import json
@@ -116,7 +116,7 @@ def load_glyphs():
 
 
 def compile_bank(name, original, page0, sites, glyphs, page1_non_names=False, optimize=False,
-                 glyph_order='frequency'):
+                 glyph_order='frequency', packed_font=False):
     if u32(original, 0) != BASE + 48:
         raise ValueError('Unexpected glyph table start')
     if any(u32(original, offset) for offset in (4, 8, 16, 20, 28, 32, 40, 44)):
@@ -178,23 +178,29 @@ def compile_bank(name, original, page0, sites, glyphs, page1_non_names=False, op
         bitmaps.append(bitmap)
     if mapping and max(mapping.values()) >= 32768:
         raise ValueError('Glyph range exceeds the prototype bound')
-    high_font = b''.join(bitmaps)
+    stub = b''
+    if packed_font:
+        from .scenario3_font import pack_rows, unpack_stub
+        stub = unpack_stub()
+        high_font = b''.join(pack_rows(struct.unpack('>12H', bitmap)) for bitmap in bitmaps)
+    else:
+        high_font = b''.join(bitmaps)
     revised = [dict(row, words=words_for(chosen[row['id']], mapping) if row['id'] in chosen else list(row['words']))
                for row in records]
     if optimize:
         from .scenario3_codec import build_shared_bank
-        compiled, statistics = build_shared_bank(original, revised, original_font + high_font)
+        compiled, statistics = build_shared_bank(original, revised, original_font + stub + high_font)
     else:
-        compiled, statistics = build_bank(original, revised, original_font + high_font)
+        compiled, statistics = build_bank(original, revised, original_font + stub + high_font)
     compiled = bytearray(compiled)
-    struct.pack_into('>I', compiled, 12, BASE + 48 + len(original_font))
+    struct.pack_into('>I', compiled, 12, BASE + 48 + len(original_font) + len(stub))
     compiled = bytes(compiled)
     if len(compiled) > 65536:
         if optimize and glyph_order == 'frequency':
             for alternative in ('alphabetic', 'first_seen', 'rare_first'):
                 try:
                     return compile_bank(name, original, page0, sites, glyphs,
-                                        page1_non_names, optimize, alternative)
+                                        page1_non_names, optimize, alternative, packed_font)
                 except ValueError as error:
                     if not str(error).startswith('Text bank exceeds 64 KiB:'):
                         raise
@@ -208,7 +214,8 @@ def compile_bank(name, original, page0, sites, glyphs, page1_non_names=False, op
     return compiled, mapping, {'bank': name, 'source_bytes': len(original), 'bytes': len(compiled),
                               'translated_positions': len(chosen), 'translated_ids': sorted(chosen),
                               'cjk_glyphs': len(chars), 'new_glyph_start': start,
-                              'high_glyph_stride': 24, 'high_glyph_width': 14,
+                              'high_glyph_stride': 18 if packed_font else 24, 'high_glyph_width': 14,
+                              'packed_font': packed_font, 'font_reader_stub_bytes': len(stub),
                               'high_glyph_base': u32(compiled, 12),
                               'shared_ui_glyphs': ui_count,
                               'shared_page1_extra_glyphs': len(shared) - ui_count,

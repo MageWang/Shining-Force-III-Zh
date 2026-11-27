@@ -1148,5 +1148,6 @@
     "issues": 0,
     "clean_rebuilt_assets": 73,
     "relative_links_checked": 100
-  }
+  },
+  "superseded_by_current_integration": "data/scenario3-packed-validation.json"
 }

@@ -15,7 +15,7 @@ from sf3patch.scenario3_graphics import prepare_graphics
 
 
 def prepare(source, out, banks, stems, make_image=False, audio=None, report_only=False, graphics=False,
-            page1_non_names=False, optimize=False):
+            page1_non_names=False, optimize=False, packed_font=False):
     config = json.loads((ROOT / 'data/scenario3.json').read_text(encoding='utf-8'))
     if sha(source) != config['source_sha256']:
         raise ValueError('Unsupported Scenario 3 source SHA-256')
@@ -34,6 +34,7 @@ def prepare(source, out, banks, stems, make_image=False, audio=None, report_only
     disc = Disc(source)
     changes, results, failures = {}, [], []
     graphics_report = []
+    engine_report = []
     try:
         files = {r['name']: r for r in disc.files}
         page0, sites = load_rules(disc, stems, page1_non_names)
@@ -43,7 +44,8 @@ def prepare(source, out, banks, stems, make_image=False, audio=None, report_only
             if hashlib.sha256(original).hexdigest() != known[name]['sha256']:
                 raise ValueError('Source bank hash mismatch')
             try:
-                updated, mapping, result = compile_bank(name, original, page0, sites, glyphs, page1_non_names, optimize)
+                updated, mapping, result = compile_bank(name, original, page0, sites, glyphs,
+                                                      page1_non_names, optimize, packed_font=packed_font)
                 results.append(result)
                 if not report_only:
                     changes[name] = updated
@@ -59,13 +61,27 @@ def prepare(source, out, banks, stems, make_image=False, audio=None, report_only
                 (out / 'graphics').mkdir()
                 for name, data in assets.items():
                     (out / 'graphics' / name).write_bytes(data)
+        if packed_font:
+            from sf3patch.scenario3_font import patch_engine
+            entry = files['X003.BIN']
+            original = disc.read(entry['lba'], entry['size'])
+            engine = patch_engine(original)
+            engine_report.append({'file': 'X003.BIN', 'source_sha256': hashlib.sha256(original).hexdigest(),
+                                  'sha256': hashlib.sha256(engine).hexdigest(), 'bytes': len(engine),
+                                  'instruction_patch_ranges': [{'offset': 0x21E0, 'size': 2},
+                                                               {'offset': 0x21F0, 'size': 10}]})
+            if not report_only:
+                changes['X003.BIN'] = engine
+                (out / 'engine').mkdir()
+                (out / 'engine/X003.BIN').write_bytes(engine)
     finally:
         disc.fp.close()
     report = {'source_sha256': config['source_sha256'], 'translations': stems, 'banks': results,
-              'build_options': {'graphics': graphics, 'page1_non_names': page1_non_names, 'optimize': optimize},
-              'failures': failures, 'all_checks_passed': not failures, 'engine_modified': False,
+              'build_options': {'graphics': graphics, 'page1_non_names': page1_non_names,
+                                'optimize': optimize, 'packed_font': packed_font},
+              'failures': failures, 'all_checks_passed': not failures, 'engine_modified': packed_font,
               'end_or_graphics_modified': bool(graphics_report), 'end_modified': False,
-              'graphics': graphics_report, 'save_files_modified': False,
+              'graphics': graphics_report, 'engine': engine_report, 'save_files_modified': False,
               'runtime_verified': False, 'image_created': False, 'release_created': False}
     if make_image and not failures:
         prefix = 'SF3-Scenario3-ZH-Prototype'
@@ -96,6 +112,7 @@ def main():
     parser.add_argument('--graphics', action='store_true', help='Include reviewed native S3 chapter/title captions')
     parser.add_argument('--page1-non-names', action='store_true', help='Allow explicit page-one sites except editable names')
     parser.add_argument('--optimize', action='store_true', help='Use lossless S3 glyph and context-tree sharing')
+    parser.add_argument('--packed-font', action='store_true', help='Use lossless 18-byte glyphs with the S3 reader patch')
     args = parser.parse_args()
     try:
         if args.bank and args.all_banks:
@@ -113,7 +130,8 @@ def main():
                          args.image, args.audio, args.report_only,
                          profile['graphics'] if profile else args.graphics,
                          profile['page1_non_names'] if profile else args.page1_non_names,
-                         profile['optimize'] if profile else args.optimize)
+                         profile['optimize'] if profile else args.optimize,
+                         profile.get('packed_font', False) if profile else args.packed_font)
         print(json.dumps({k: report[k] for k in ('all_checks_passed', 'failures', 'image_created', 'release_created')}
                          | {'banks': len(report['banks']), 'output': str(args.out)}, ensure_ascii=False))
         return 0 if report['all_checks_passed'] else 1

@@ -10,6 +10,7 @@ from sf3patch.codec import build_bank, read_words
 from sf3patch.scenario3 import compile_bank
 from sf3patch.scenario3_codec import build_shared_bank
 from sf3patch.graphics_build import chapter_panels, validate_changes
+from sf3patch.scenario3_font import unpack_rows, unpack_stub
 
 
 class IntegrationTests(unittest.TestCase):
@@ -49,6 +50,22 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual(read_words(data), self.rows)
         self.assertEqual(data[48:48 + len(self.font)], self.font)
         self.assertEqual(build_shared_bank(self.original, self.rows, self.font)[0], data)
+
+    def test_packed_font_keeps_word_codes_pixels_and_original_names(self):
+        sites = {('X5DREAM.BIN', '01:00'): '<00>甲乙<00>'}
+        old, old_map, _ = compile_bank('X5DREAM.BIN', self.original, {}, sites, self.glyphs, True, True)
+        packed, new_map, report = compile_bank('X5DREAM.BIN', self.original, {}, sites, self.glyphs,
+                                               True, True, packed_font=True)
+        self.assertEqual(old_map, new_map)
+        self.assertEqual(read_words(old), read_words(packed))
+        self.assertEqual(packed[48:48 + len(self.font)], self.font)
+        offset = report['high_glyph_base'] - 0x200000
+        self.assertEqual(packed[offset - 96:offset], unpack_stub())
+        for char, word in new_map.items():
+            start = offset + (word - 256) * 18
+            self.assertEqual(unpack_rows(packed[start:start + 18]), self.glyphs[char][1])
+        self.assertEqual(report['high_glyph_stride'], 18)
+        self.assertTrue(report['editable_names_preserved'])
 
     def test_chapter_caption_rectangles_keep_other_art_pixels(self):
         width, height = 288, 96
