@@ -1,0 +1,532 @@
+[
+  {
+    "key": "8489fc38d312f0fa",
+    "location": "X5BTL227.BIN:02:00",
+    "zh": "<00>薩拉班德監牢<00>"
+  },
+  {
+    "key": "dcc5cfe49ed27216",
+    "location": "X5BTL227.BIN:02:01",
+    "zh": "<00>總督府<00>"
+  },
+  {
+    "key": "e44e312bbbf554f1",
+    "location": "X5BTL227.BIN:02:04",
+    "zh": "<00>沼澤領濕地<00>"
+  },
+  {
+    "key": "38884124fbc244ef",
+    "location": "X5BTL227.BIN:02:05",
+    "zh": "<00>阿斯皮尼亞火山<00>"
+  },
+  {
+    "key": "bccde1156c228fc0",
+    "location": "X5BTL227.BIN:02:06",
+    "zh": "<00>斯托里奇地下遺跡<00>"
+  },
+  {
+    "key": "3dd8b64c2a01b2ca",
+    "location": "X5BTL227.BIN:02:08",
+    "zh": "<00>阿斯皮亞城門<00>"
+  },
+  {
+    "key": "cc0835c70c29ec97",
+    "location": "X5BTL227.BIN:02:09",
+    "zh": "<00>遺跡第1層<00>"
+  },
+  {
+    "key": "f98ba39f453a4a81",
+    "location": "X5BTL227.BIN:02:0A",
+    "zh": "<00>遺跡第2層<00>"
+  },
+  {
+    "key": "47ac624eaff85b48",
+    "location": "X5BTL227.BIN:02:0B",
+    "zh": "<00>遺跡第3層<00>"
+  },
+  {
+    "key": "50c416a044a76092",
+    "location": "X5BTL227.BIN:02:0C",
+    "zh": "<00>遺跡第4層<00>"
+  },
+  {
+    "key": "9a8b62fd4c5439f4",
+    "location": "X5BTL227.BIN:02:0D",
+    "zh": "<00>遺跡第5層<00>"
+  },
+  {
+    "key": "6f74596e3e9eef7c",
+    "location": "X5BTL227.BIN:02:0E",
+    "zh": "<00>遺跡第6層<00>"
+  },
+  {
+    "key": "53b30d23829f9cd9",
+    "location": "X5BTL227.BIN:02:0F",
+    "zh": "<00>遺跡第7層<00>"
+  },
+  {
+    "key": "c6594dee2dbecd9e",
+    "location": "X5BTL227.BIN:02:10",
+    "zh": "<00>遺跡底層<00>"
+  },
+  {
+    "key": "ebdcb63c4904c787",
+    "location": "X5BTL227.BIN:02:13",
+    "zh": "<00>開場標題<00>"
+  },
+  {
+    "key": "cdd19ef40c2f015e",
+    "location": "X5BTL227.BIN:02:15",
+    "zh": "<00>薩拉班德西區<00>"
+  },
+  {
+    "key": "ab6120b4e8ed6dc3",
+    "location": "X5BTL227.BIN:02:18",
+    "zh": "<00>薩拉班德西區總部<00>"
+  },
+  {
+    "key": "6869db499d1ce40f",
+    "location": "X5BTL227.BIN:02:19",
+    "zh": "<00>薩拉班德中央區<00>"
+  },
+  {
+    "key": "a166ab18af2ea967",
+    "location": "X5BTL227.BIN:02:1A",
+    "zh": "<00>薩拉班德東區<00>"
+  },
+  {
+    "key": "4059dc81bbf128cc",
+    "location": "X5BTL227.BIN:02:1C",
+    "zh": "<00>薩拉班德旅館<00>"
+  },
+  {
+    "key": "c09af47cd1b99df4",
+    "location": "X5BTL227.BIN:02:1D",
+    "zh": "<00>薩拉班德帝國指揮所<00>"
+  },
+  {
+    "key": "e0e5464b5bd6360a",
+    "location": "X5BTL227.BIN:02:1E",
+    "zh": "<00>薩拉班德室內<00>"
+  },
+  {
+    "key": "8b93998ef0f1ca2d",
+    "location": "X5BTL227.BIN:02:1F",
+    "zh": "<00>薩拉班德共和國指揮所<00>"
+  },
+  {
+    "key": "7756de5b1a317918",
+    "location": "X5BTL227.BIN:02:22",
+    "zh": "<00>薩拉班德碼頭<00>"
+  },
+  {
+    "key": "c724057b05db2122",
+    "location": "X5BTL227.BIN:02:24",
+    "zh": "<00>巴爾薩莫村長家<00>"
+  },
+  {
+    "key": "ba11cb8be0b236dd",
+    "location": "X5BTL227.BIN:02:25",
+    "zh": "<00>巴爾薩莫鄧肯家<00>"
+  },
+  {
+    "key": "f195d16f7a15f3a0",
+    "location": "X5BTL227.BIN:02:26",
+    "zh": "<00>巴爾薩莫旅舍<00>"
+  },
+  {
+    "key": "6bd43db009027e7e",
+    "location": "X5BTL227.BIN:02:27",
+    "zh": "<00>巴爾薩莫室內<00>"
+  },
+  {
+    "key": "bcedb0c2c166dde5",
+    "location": "X5BTL227.BIN:02:29",
+    "zh": "<00>巴爾薩莫神經質少女之家<00>"
+  },
+  {
+    "key": "6f4f8d50c335826a",
+    "location": "X5BTL227.BIN:02:2A",
+    "zh": "<00>巴爾薩莫共和國指揮所<00>"
+  },
+  {
+    "key": "ebcd19ed536c2590",
+    "location": "X5BTL227.BIN:02:2B",
+    "zh": "<00>巴爾薩莫帝國指揮所<00>"
+  },
+  {
+    "key": "0123d66e8bfd4489",
+    "location": "X5BTL227.BIN:02:2C",
+    "zh": "<00>巴爾薩莫商店<00>"
+  },
+  {
+    "key": "d3cfcc95e1e2fb9b",
+    "location": "X5BTL227.BIN:02:30",
+    "zh": "<00>塵土村南方平原<00>"
+  },
+  {
+    "key": "25fdc90612e15d1e",
+    "location": "X5BTL227.BIN:02:32",
+    "zh": "<00>塵土村<00>"
+  },
+  {
+    "key": "e397974c4cc20c4e",
+    "location": "X5BTL227.BIN:02:33",
+    "zh": "<00>塵土村希拉夫家<00>"
+  },
+  {
+    "key": "c9ef0a9c68096af1",
+    "location": "X5BTL227.BIN:02:34",
+    "zh": "<00>塵土村室內<00>"
+  },
+  {
+    "key": "8235b708d743cd95",
+    "location": "X5BTL227.BIN:02:35",
+    "zh": "<00>塵土村教會<00>"
+  },
+  {
+    "key": "f849d8f26a6f3d41",
+    "location": "X5BTL227.BIN:02:36",
+    "zh": "<00>塵土村總部<00>"
+  },
+  {
+    "key": "27157b96765ee7e5",
+    "location": "X5BTL227.BIN:02:38",
+    "zh": "<00>鐵路切換點<00>"
+  },
+  {
+    "key": "bc0e62cdcb238273",
+    "location": "X5BTL227.BIN:02:39",
+    "zh": "<00>鐵路切換點戰鬥<00>"
+  },
+  {
+    "key": "bfe5ad0347bf01be",
+    "location": "X5BTL227.BIN:02:3A",
+    "zh": "<00>阿納費克特村<00>"
+  },
+  {
+    "key": "85815613d7556853",
+    "location": "X5BTL227.BIN:02:3B",
+    "zh": "<00>阿納費克特<00>"
+  },
+  {
+    "key": "832807f9a18b3593",
+    "location": "X5BTL227.BIN:02:3D",
+    "zh": "<00>巴蘭德平原<00>"
+  },
+  {
+    "key": "e1ec1282b2f93ed8",
+    "location": "X5BTL227.BIN:02:45",
+    "zh": "<00>阿納費克特西方平原<00>"
+  },
+  {
+    "key": "81a8a0e79c76a356",
+    "location": "X5BTL227.BIN:02:47",
+    "zh": "<00>阿納費克特教會<00>"
+  },
+  {
+    "key": "4c235278e0478a9e",
+    "location": "X5BTL227.BIN:02:48",
+    "zh": "<00>阿納費克特總部<00>"
+  },
+  {
+    "key": "c22970f887655bb5",
+    "location": "X5BTL227.BIN:02:49",
+    "zh": "<00>艾德蒙軍營<00>"
+  },
+  {
+    "key": "a17869447f85b197",
+    "location": "X5BTL227.BIN:02:4B",
+    "zh": "<00>伏擊艾德蒙軍<00>"
+  },
+  {
+    "key": "98534ff8a9e0b399",
+    "location": "X5BTL227.BIN:02:4C",
+    "zh": "<00>吊橋會面<00>"
+  },
+  {
+    "key": "b0d09a6213005152",
+    "location": "X5BTL227.BIN:02:57",
+    "zh": "<00>巴蘭德濕地<00>"
+  },
+  {
+    "key": "5c2768e1355b02f3",
+    "location": "X5BTL227.BIN:02:59",
+    "zh": "<00>巴蘭德民宅<00>"
+  },
+  {
+    "key": "80f6698295ce830c",
+    "location": "X5BTL227.BIN:02:5A",
+    "zh": "<00>巴蘭德宅邸樓上<00>"
+  },
+  {
+    "key": "b4364647a7ede795",
+    "location": "X5BTL227.BIN:02:5B",
+    "zh": "<00>巴蘭德監牢<00>"
+  },
+  {
+    "key": "929ddfe1587622a4",
+    "location": "X5BTL227.BIN:02:5C",
+    "zh": "<00>巴蘭德教會<00>"
+  },
+  {
+    "key": "5ccde5b1468e0779",
+    "location": "X5BTL227.BIN:02:5D",
+    "zh": "<00>巴蘭德總部<00>"
+  },
+  {
+    "key": "d051be59bfb959ac",
+    "location": "X5BTL227.BIN:02:5E",
+    "zh": "<00>巴蘭德燈塔<00>"
+  },
+  {
+    "key": "8c580af8916d41e9",
+    "location": "X5BTL227.BIN:02:63",
+    "zh": "<00>艾爾貝瑟姆神殿寶庫<00>"
+  },
+  {
+    "key": "ff609cb3a98b883b",
+    "location": "X5BTL227.BIN:02:64",
+    "zh": "<00>艾爾貝瑟姆神殿頂層<00>"
+  },
+  {
+    "key": "f0dc33d2f52271b4",
+    "location": "X5BTL227.BIN:02:65",
+    "zh": "<00>艾爾貝瑟姆神殿底層<00>"
+  },
+  {
+    "key": "a7ca003ac084a73b",
+    "location": "X5BTL227.BIN:02:66",
+    "zh": "<00>艾爾貝瑟姆村<00>"
+  },
+  {
+    "key": "fabb0a374c3b388f",
+    "location": "X5BTL227.BIN:02:67",
+    "zh": "<00>艾爾貝瑟姆酒館<00>"
+  },
+  {
+    "key": "e23422dbe3a63865",
+    "location": "X5BTL227.BIN:02:68",
+    "zh": "<00>艾爾貝瑟姆長老家<00>"
+  },
+  {
+    "key": "cfbcb9bfe1c3d05d",
+    "location": "X5BTL227.BIN:02:69",
+    "zh": "<00>艾爾貝瑟姆教會<00>"
+  },
+  {
+    "key": "20e6081a197b3fa1",
+    "location": "X5BTL227.BIN:02:6A",
+    "zh": "<00>艾爾貝瑟姆總部<00>"
+  },
+  {
+    "key": "df3e4ae8c332dc73",
+    "location": "X5BTL227.BIN:02:6C",
+    "zh": "<00>海門號總部<00>"
+  },
+  {
+    "key": "6ea490c0ebb68512",
+    "location": "X5BTL227.BIN:02:6D",
+    "zh": "<00>海門號戰鬥<00>"
+  },
+  {
+    "key": "665ad376657761e4",
+    "location": "X5BTL227.BIN:02:70",
+    "zh": "<00>執行者號甲板<00>"
+  },
+  {
+    "key": "2fba1a2760d1f699",
+    "location": "X5BTL227.BIN:02:78",
+    "zh": "<00>薩拉班德西區室內<00>"
+  },
+  {
+    "key": "2d6ff9cc3fa2a1af",
+    "location": "X5BTL227.BIN:02:79",
+    "zh": "<00>薩拉班德西區室內2<00>"
+  },
+  {
+    "key": "6344f83a404a513b",
+    "location": "X5BTL227.BIN:02:7A",
+    "zh": "<00>薩拉班德東區共和國大樓<00>"
+  },
+  {
+    "key": "38bce0e91dbdff3d",
+    "location": "X5BTL227.BIN:02:7B",
+    "zh": "<00>薩拉班德東區室內<00>"
+  },
+  {
+    "key": "dfa98e85a4d23797",
+    "location": "X5BTL227.BIN:02:7C",
+    "zh": "<00>薩拉班德東區室內2<00>"
+  },
+  {
+    "key": "0e39ff0d8bdbbe33",
+    "location": "X5BTL227.BIN:02:7D",
+    "zh": "<00>總督府1層<00>"
+  },
+  {
+    "key": "cc733844b6b2251e",
+    "location": "X5BTL227.BIN:02:7E",
+    "zh": "<00>總督府2層<00>"
+  },
+  {
+    "key": "212fd359e3bba811",
+    "location": "X5BTL227.BIN:02:7F",
+    "zh": "<00>總督府通道<00>"
+  },
+  {
+    "key": "99a3d603ba69f801",
+    "location": "X5BTL227.BIN:02:80",
+    "zh": "<00>總督府酒館<00>"
+  },
+  {
+    "key": "6fd2035a291747ee",
+    "location": "X5BTL227.BIN:02:86",
+    "zh": "<00>海德蘭的薩拉班德<00>"
+  },
+  {
+    "key": "6a7ea4dbefdfbfb2",
+    "location": "X5BTL227.BIN:02:88",
+    "zh": "<00>艾羅村<00>"
+  },
+  {
+    "key": "bc75a2c34e8e2ef8",
+    "location": "X5BTL227.BIN:02:89",
+    "zh": "<00>艾羅村室內<00>"
+  },
+  {
+    "key": "21d836fbf7d4bd47",
+    "location": "X5BTL227.BIN:02:8A",
+    "zh": "<00>艾羅村教會<00>"
+  },
+  {
+    "key": "f97c08488fc49bb9",
+    "location": "X5BTL227.BIN:02:8B",
+    "zh": "<00>艾羅村總部<00>"
+  },
+  {
+    "key": "e2e2048300ac2f62",
+    "location": "X5BTL227.BIN:02:8D",
+    "zh": "<00>沼澤領城鎮<00>"
+  },
+  {
+    "key": "1a5669171eb96ae5",
+    "location": "X5BTL227.BIN:02:8E",
+    "zh": "<00>沼澤領室內<00>"
+  },
+  {
+    "key": "b995afe6de52b695",
+    "location": "X5BTL227.BIN:02:8F",
+    "zh": "<00>沼澤領教會<00>"
+  },
+  {
+    "key": "eb1022588b713162",
+    "location": "X5BTL227.BIN:02:90",
+    "zh": "<00>沼澤領總部<00>"
+  },
+  {
+    "key": "6e561d088142b4bc",
+    "location": "X5BTL227.BIN:02:91",
+    "zh": "<00>沼澤領城堡<00>"
+  },
+  {
+    "key": "d77d1b730950c3e4",
+    "location": "X5BTL227.BIN:02:92",
+    "zh": "<00>沼澤領沼澤<00>"
+  },
+  {
+    "key": "3e0f8d1698f72c75",
+    "location": "X5BTL227.BIN:02:94",
+    "zh": "<00>沼澤領沼澤2<00>"
+  },
+  {
+    "key": "d070ac6c80b3673e",
+    "location": "X5BTL227.BIN:02:95",
+    "zh": "<00>斯托里奇商業區<00>"
+  },
+  {
+    "key": "de3689ee93c64def",
+    "location": "X5BTL227.BIN:02:96",
+    "zh": "<00>斯托里奇車站1層<00>"
+  },
+  {
+    "key": "7f22f0ac09c42fd7",
+    "location": "X5BTL227.BIN:02:97",
+    "zh": "<00>斯托里奇車站2層<00>"
+  },
+  {
+    "key": "254719ad9d62644f",
+    "location": "X5BTL227.BIN:02:98",
+    "zh": "<00>斯托里奇村<00>"
+  },
+  {
+    "key": "45344a9988ac2e36",
+    "location": "X5BTL227.BIN:02:9D",
+    "zh": "<00>戰車追逐戰<00>"
+  },
+  {
+    "key": "811f65e1867c0c12",
+    "location": "X5BTL227.BIN:02:9F",
+    "zh": "<00>戰車外部<00>"
+  },
+  {
+    "key": "6784ecd8f7cfaf72",
+    "location": "X5BTL227.BIN:02:A0",
+    "zh": "<00>戰車內部<00>"
+  },
+  {
+    "key": "1bec9d035bca7064",
+    "location": "X5BTL227.BIN:02:A1",
+    "zh": "<00>斯托里奇遺跡<00>"
+  },
+  {
+    "key": "b278552904e03334",
+    "location": "X5BTL227.BIN:02:A2",
+    "zh": "<00>阿斯皮亞大門<00>"
+  },
+  {
+    "key": "e0f118cd9bb850da",
+    "location": "X5BTL227.BIN:02:A3",
+    "zh": "<00>阿斯皮亞<00>"
+  },
+  {
+    "key": "36d86b0a10e27d2c",
+    "location": "X5BTL227.BIN:02:A5",
+    "zh": "<00>結局2<00>"
+  },
+  {
+    "key": "e105dcb9cd582046",
+    "location": "X5BTL227.BIN:02:A6",
+    "zh": "<00>結局3<00>"
+  },
+  {
+    "key": "76e3dbd99bd1431c",
+    "location": "X5BTL227.BIN:02:A7",
+    "zh": "<00>尾聲<00>"
+  },
+  {
+    "key": "ea5474a05449554f",
+    "location": "X5BTL227.BIN:02:A8",
+    "zh": "<00>遺跡<00>"
+  },
+  {
+    "key": "fefd9274c2566a02",
+    "location": "X5BTL227.BIN:02:AB",
+    "zh": "<00>巴蘭德遺跡<00>"
+  },
+  {
+    "key": "9b85e2d3fd8e30af",
+    "location": "X5BTL227.BIN:02:AC",
+    "zh": "<00>邊境遺跡<00>"
+  },
+  {
+    "key": "443bd666a79932b7",
+    "location": "X5BTL227.BIN:02:AE",
+    "zh": "<00>古代迷宮階梯<00>"
+  },
+  {
+    "key": "7d6ea0ce88c8db33",
+    "location": "X5BTL227.BIN:02:AF",
+    "zh": "<00>古代迷宮底層<00>"
+  }
+]

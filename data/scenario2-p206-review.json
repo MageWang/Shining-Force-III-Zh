@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "release": "S2-P206",
+  "records": 16,
+  "new_keys": 6,
+  "scopes": [
+    {
+      "bank": "X5BTL230.BIN",
+      "page": "08",
+      "first": "E6",
+      "last": "F5"
+    }
+  ],
+  "decisions": {
+    "previously-translated": 10,
+    "translated-p206": 6
+  },
+  "entries": [
+    {
+      "key": "0d5eb47e3c0defda",
+      "location": "X5BTL230.BIN:08:E6",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ed47cfe732a82ee0",
+      "location": "X5BTL230.BIN:08:E7",
+      "decision": "translated-p206",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0205179a76ac3533",
+      "location": "X5BTL230.BIN:08:E8",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7b1db8eae1e23a13",
+      "location": "X5BTL230.BIN:08:E9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8afeb4bca8d5a15f",
+      "location": "X5BTL230.BIN:08:EA",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8a5294173b365b8a",
+      "location": "X5BTL230.BIN:08:EB",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<28>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "22308efba2fbcc6a",
+      "location": "X5BTL230.BIN:08:EC",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2993410ec73e7527",
+      "location": "X5BTL230.BIN:08:ED",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2850c3c082048e0e",
+      "location": "X5BTL230.BIN:08:EE",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7aa27af8fe4f3e08",
+      "location": "X5BTL230.BIN:08:EF",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9e91d1a7e776f202",
+      "location": "X5BTL230.BIN:08:F0",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "90c91bfac0741652",
+      "location": "X5BTL230.BIN:08:F1",
+      "decision": "translated-p206",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d544ed5c6bfead1c",
+      "location": "X5BTL230.BIN:08:F2",
+      "decision": "translated-p206",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dc4bdd51c3645a7a",
+      "location": "X5BTL230.BIN:08:F3",
+      "decision": "translated-p206",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a915f5314075c8d3",
+      "location": "X5BTL230.BIN:08:F4",
+      "decision": "translated-p206",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee8ca54ac8b5a961",
+      "location": "X5BTL230.BIN:08:F5",
+      "decision": "translated-p206",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-displays-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "古代聖所逐層首領、下一層入口、試煉訓示、雷霆魔杖與背包已滿轉送總部；另補魔獸加入結果。",
+    "古代聖所沿用既有斯托里奇遺跡書籍譯文，雷霆魔杖沿用既有道具名稱。",
+    "六個新來源鍵均僅出現於本庫；不改共用譯文或已滿庫，完整 85 庫另行量測。",
+    "保留全部變數與 1E 尾碼；開場替代顯示不驗證原招募、逐層勝利、獎勵及總部轉送旗標。"
+  ],
+  "display_previews": [
+    {
+      "location": "X5BTL230.BIN:08:E7",
+      "build_directory": "build/scenario2/P207-display-preview-0",
+      "directory": "build/scenario2/P207-display-probe-0",
+      "evidence_images": [
+        "build/scenario2/P207-display-probe-0/frame-007999.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "9f3c8f873f18f664b929c069546e07c1b3585e78ceb3da9926584bec85d3e957",
+      "visually_reviewed": true,
+      "question_harness": true,
+      "scope": "opening-display-only-original-variables-and-flags-pending"
+    },
+    {
+      "location": "X5BTL230.BIN:08:F1",
+      "build_directory": "build/scenario2/P207-display-preview-1",
+      "directory": "build/scenario2/P207-display-probe-1",
+      "evidence_images": [
+        "build/scenario2/P207-display-probe-1/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "241b73d1d3f5880595fba063852fba8aabfcb0c8afc7c4eab86b7e8e259d048d",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "opening-display-only-original-variables-and-flags-pending"
+    },
+    {
+      "location": "X5BTL230.BIN:08:F3",
+      "build_directory": "build/scenario2/P207-display-preview-2",
+      "directory": "build/scenario2/P207-display-probe-2",
+      "evidence_images": [
+        "build/scenario2/P207-display-probe-2/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "07e4982ff307973b23a9b6e69e4a14b0f27370bb543752198115bfcc5f338817",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "opening-display-only-original-variables-and-flags-pending"
+    },
+    {
+      "location": "X5BTL230.BIN:08:F4",
+      "build_directory": "build/scenario2/P207-display-preview-3",
+      "directory": "build/scenario2/P207-display-probe-3",
+      "evidence_images": [
+        "build/scenario2/P207-display-probe-3/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "d06fde022c638156ae4ae2ea5beda60768c16108b1b80fea74a4359184b64465",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "opening-display-only-original-variables-and-flags-pending"
+    },
+    {
+      "location": "X5BTL230.BIN:08:F5",
+      "build_directory": "build/scenario2/P207-display-preview-4",
+      "directory": "build/scenario2/P207-display-probe-4",
+      "evidence_images": [
+        "build/scenario2/P207-display-probe-4/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "9a9b7be186d3cf87f4437f2e40c9a0cfc205bbf0d0a2532fea63fd90ae65ca77",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "opening-display-only-original-variables-and-flags-pending"
+    }
+  ],
+  "capacity_checked_in_release": "S2-P207",
+  "compiled_bank": {
+    "bank": "X5BTL230.BIN",
+    "sha256": "5c1112213b8c70ddef44d0518ad48a783846586bb82b722196a85c4a5f2e8063",
+    "font_slots": 1140,
+    "bytes": 52224,
+    "max_record": 62,
+    "tree_pool_bytes_saved": 1279,
+    "translated_records": 1537,
+    "chinese_glyphs": 916,
+    "capacity_remaining": 13312,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "cumulative_build": {
+    "release": "S2-P207",
+    "directory": "build/scenario2/S2-P207-final",
+    "target_sha256": "79843ae718019f6a9b43977298de81446e61ff0697aae8339685ad6fc4fc525d",
+    "patch_sha256": "7e30b124c9ecb85773a410865826750f78cdc70fc6154bfebb025edb0d6c6950",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P207-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P207-smoke/frame-035400.png"
+  },
+  "layout_audit": {
+    "new_keys": 6,
+    "findings": [],
+    "editable_hero_width": 96,
+    "dynamic_value_width": 96
+  },
+  "runtime_pending": [
+    "normal-recruitment-target-and-result",
+    "original-dynamic-variable-values",
+    "trial-all-enemies-defeated-and-leader-survival",
+    "ancient-sanctuary-boss-defeat-and-next-floor-opening",
+    "thunder-wand-award-and-full-inventory-delivery-to-headquarters",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scope_note": "新鍵均只出現於目標庫，其餘 83 庫編譯結果與 P205 完全相同，滿載共用庫不變。八份預覽只驗證代表文字、控制與顯示，不驗證原事件的變數內容與招募／試煉／獎勵旗標。",
+  "preview_note": "保留來源 1E 尾碼的成功訊息依既有問答測試入口顯示；顯示的選項不代表原場景一定有問答。其餘來源末頁等待原樣保留。"
+}

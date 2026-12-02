@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "release": "S2-P210",
+  "records": 8,
+  "new_keys": 0,
+  "revised_keys": 7,
+  "removed_translation_keys": 1,
+  "net_translation_change": -1,
+  "entries": [
+    {
+      "key": "2528c39e472faf2c",
+      "location": "X5SWA_CT.BIN:01:9E",
+      "controls": [
+        "<00>",
+        "<1E>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>儲存中，請勿關閉電源。<1E><00>",
+      "after": "<00>儲存中，請不要關機。<1E><00>",
+      "reason": "儲存警告改用常用說法，保留禁止關機的操作含義。"
+    },
+    {
+      "key": "97739682295eb171",
+      "location": "X5SWA_CT.BIN:03:B3",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>巨石碾碎沿途一切<00>",
+      "after": "<00>巨石壓碎路上所有東西<00>",
+      "reason": "巨石傷害路徑說明改用壓碎、路上所有東西，保留原效果。"
+    },
+    {
+      "key": "738efc6bdb2fc86d",
+      "location": "X5SWA_CT.BIN:09:8F",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>願神恩眷顧你，我的孩子。<03>艾爾貝瑟姆啊，求祢在紛亂中<03>庇佑他們。<02><00>",
+      "after": "<00>願你得到祝福，我的孩子。<03>艾爾貝瑟姆啊，<03>請保護他們度過戰亂。<02><00>",
+      "reason": "祝福與戰亂中保護的祈禱改用常用詞，神名保留原譯。"
+    },
+    {
+      "key": "46a046f8d35edb01",
+      "location": "X5SWA_CT.BIN:08:F3",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>《共和國貧困東南部的<03>收成》帕爾西斯著<03>沼澤領為了豐收，<03>致力防治水患；<03>海德蘭則以<03>抗旱措施改善收成。<02><00>",
+      "after": "<00>《共和國東南部貧困地區的<03>收成》帕爾西斯著<03>沼澤領為了有好收成，<03>致力防止水災；<03>海德蘭則以<03>對抗缺水來改善收成。<02><00>",
+      "reason": "書名與洪水／乾旱對策改用常用詞；作者、兩地名稱與農業對照不變。"
+    },
+    {
+      "key": "584262e87cb7b0fd",
+      "location": "X5SWA_CT.BIN:08:D6",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>沼澤領貴族二十年前<03>脫離帝國，儘管必須<03>承受帝國報復，<03>仍勇敢為理念挺身而出。<02><00>",
+      "after": "<00>沼澤領貴族二十年前<03>脫離帝國，即使遭到<03>帝國報復，也勇敢<03>為自己的信念站出來。<02><00>",
+      "reason": "二十年前脫離帝國與為信念站出來的含義不變，沒有加上新的戰爭結果。"
+    },
+    {
+      "key": "e1ac7c50cbecb233",
+      "location": "X5SWA_CT.BIN:08:CD",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>前往阿斯皮亞偵察的鳥人<03>回來後，說酒館裡<03>吃到的東西非常美味，<03>有機會你也該嚐嚐。<02><00>",
+      "after": "<00>前往阿斯皮亞偵察的鳥人<03>回來後，說酒館的<03>東西非常好吃，<03>有機會你也該吃吃看。<02><00>",
+      "reason": "美味／嚐嚐改為好吃／吃吃看，偵察與酒館見聞不變。"
+    },
+    {
+      "key": "776fd80457ddae89",
+      "location": "X5SWA_CT.BIN:08:E9",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "revised-wording-p210",
+      "before": "<00>神父向來沉著，<03>不容易慌亂，如今卻為<03>共和國政局動盪憂心不已，<03>連覺都睡不著。<02><00>",
+      "after": "<00>神父向來沉著，<03>不易慌亂，如今卻為<03>共和國政情不安而擔心，<03>連覺都睡不著。<02><00>",
+      "reason": "神父沉著、政治不安與擔心得失眠的含義不變。"
+    },
+    {
+      "key": "cb60ddf42ac68bb8",
+      "location": "X5SWA_CT.BIN:01:E5",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "revert-original-technical-test-label",
+      "before": "<00>（測量測試）<00>"
+    }
+  ],
+  "decisions": {
+    "revised-wording-p210": 7,
+    "revert-original-technical-test-label": 1
+  },
+  "status": "source-controls-capacity-roundtrip-and-representative-displays-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "對照來源後改寫七筆語句，保留儲存警告、巨石效果、祈禱、農業書籍與政治對話的含義；角色、作者與地名不變。",
+    "技術測試標籤依既定保留方針恢復原文，不再計為已翻譯鍵；不回收原字型或修改引擎。",
+    "本輪有明列的舊譯修訂與一鍵恢復原文，不能宣稱先前全部譯文逐檔不變。前版完整譯文快照保留於本機。"
+  ],
+  "review_date": "2026-11-12",
+  "capacity_checked_in_release": "S2-P211",
+  "compiled_bank": {
+    "bank": "X5SWA_CT.BIN",
+    "sha256": "4f697b5040faf245650c05b5d250fc6c56c5260a822bb7bd6c6828a630c11d91",
+    "font_slots": 1408,
+    "bytes": 65320,
+    "max_record": 77,
+    "tree_pool_bytes_saved": 1258,
+    "translated_records": 1746,
+    "chinese_glyphs": 1184,
+    "capacity_remaining": 216,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "cumulative_build": {
+    "release": "S2-P211",
+    "directory": "build/scenario2/S2-P211-final",
+    "target_sha256": "0b52fdedf6e89e38fca861af7b8f5b22d8c9ef5bdc9ba644fffd4a337082518f",
+    "patch_sha256": "a3d8ded7421b6588cbfd7b6f4e681f8e50c4ab10d6e77d7e24a08da1b7a95a23",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P211-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P211-smoke-continuation/frame-003000.png",
+    "bat_label": "build/scenario2/S2-P211-smoke/frame-035400.png",
+    "continuation_frames": 3600,
+    "continuation_directory": "build/scenario2/S2-P211-smoke-continuation"
+  },
+  "display_previews": [
+    {
+      "location": "X5SWA_CT.BIN:01:9E",
+      "build_directory": "build/scenario2/P211-display-preview-0",
+      "directory": "build/scenario2/P211-display-probe-0",
+      "additional_page_directories": [],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-0/frame-007999.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "5c8c1907a3de166fc79febf3ee318c9c337645041218228ffb8e4d3c90e6dc0d",
+      "visually_reviewed": true,
+      "question_harness": true,
+      "scope": "standalone-opening-display-only"
+    },
+    {
+      "location": "X5SWA_CT.BIN:03:B3",
+      "build_directory": "build/scenario2/P211-display-preview-1",
+      "directory": "build/scenario2/P211-display-probe-1",
+      "additional_page_directories": [],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-1/frame-005399.png"
+      ],
+      "preview_footer_adapted": true,
+      "selected_translation_sha256": "af9cd030b6ab50d5db667c264b6e11ccf50d328791fa599512a0616d5634c9fb",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "standalone-opening-display-only"
+    },
+    {
+      "location": "X5SWA_CT.BIN:09:8F",
+      "build_directory": "build/scenario2/P211-display-preview-2",
+      "directory": "build/scenario2/P211-display-probe-2",
+      "additional_page_directories": [],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-2/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "33dce7b598d17ec2318215f12b026410857b74d73c8bbd8162998ee622cd12b0",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "standalone-opening-display-only"
+    },
+    {
+      "location": "X5SWA_CT.BIN:08:F3",
+      "build_directory": "build/scenario2/P211-display-preview-3",
+      "directory": "build/scenario2/P211-display-probe-3",
+      "additional_page_directories": [
+        "build/scenario2/P211-display-page-3-2"
+      ],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-3/frame-005399.png",
+        "build/scenario2/P211-display-page-3-2/frame-000599.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "d7842a2f18a3e95f5b15cf03843af6dbbaa77fa73d7046e769978fb7da7b4b56",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "standalone-opening-display-only"
+    },
+    {
+      "location": "X5SWA_CT.BIN:08:D6",
+      "build_directory": "build/scenario2/P211-display-preview-4",
+      "directory": "build/scenario2/P211-display-probe-4",
+      "additional_page_directories": [
+        "build/scenario2/P211-display-page-4-2"
+      ],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-4/frame-005399.png",
+        "build/scenario2/P211-display-page-4-2/frame-000599.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "4a6115163e31aec2785135e2b4c7f2a896e2e4a0ba0a06f7cc69e5bc5abdcf7c",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "standalone-opening-display-only"
+    },
+    {
+      "location": "X5SWA_CT.BIN:08:CD",
+      "build_directory": "build/scenario2/P211-display-preview-5",
+      "directory": "build/scenario2/P211-display-probe-5",
+      "additional_page_directories": [
+        "build/scenario2/P211-display-page-5-2"
+      ],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-5/frame-005399.png",
+        "build/scenario2/P211-display-page-5-2/frame-000599.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "bd86698b8f64e32a1ef25f49869b242950382c1ed985fe4afacc0722301d51f4",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "standalone-opening-display-only"
+    },
+    {
+      "location": "X5SWA_CT.BIN:08:E9",
+      "build_directory": "build/scenario2/P211-display-preview-6",
+      "directory": "build/scenario2/P211-display-probe-6",
+      "additional_page_directories": [
+        "build/scenario2/P211-display-page-6-2"
+      ],
+      "evidence_images": [
+        "build/scenario2/P211-display-probe-6/frame-005399.png",
+        "build/scenario2/P211-display-page-6-2/frame-000599.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "ebba0abbd483f673400127d83dc3f8e26e937a2e54bda51f66d6cd85feb520e7",
+      "visually_reviewed": true,
+      "question_harness": false,
+      "scope": "standalone-opening-display-only"
+    }
+  ],
+  "layout_audit": {
+    "records": 7,
+    "findings": [],
+    "editable_hero_width": 96
+  },
+  "runtime_pending": [
+    "normal-save-warning-and-normal-save-load",
+    "original-blessing-and-book-call-sites",
+    "normal-item-effect-panels",
+    "full-battle",
+    "inheritance"
+  ],
+  "scope_note": "七鍵修訂均對照原文且保留原控制序列；恢復一個技術標籤不計翻譯。儲存警告使用問答測試入口顯示文字，沒有驗證實際存檔流程。"
+}

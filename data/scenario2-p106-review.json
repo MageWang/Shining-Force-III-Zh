@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "release": "S2-P106",
+  "records": 17,
+  "new_keys": 17,
+  "scopes": [
+    {
+      "bank": "X5SAR_C5.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "DC"
+    }
+  ],
+  "decisions": {
+    "translated-p106": 17
+  },
+  "entries": [
+    {
+      "key": "cff7c486b1a25183",
+      "location": "X5SAR_C5.BIN:08:CC",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9cfd7815fef3790e",
+      "location": "X5SAR_C5.BIN:08:CD",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1e58df44385d936c",
+      "location": "X5SAR_C5.BIN:08:CE",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0e46e69da53a6de1",
+      "location": "X5SAR_C5.BIN:08:CF",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "50e8dc6958fe074a",
+      "location": "X5SAR_C5.BIN:08:D0",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0a721044161c75d",
+      "location": "X5SAR_C5.BIN:08:D1",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c0b0a76205f688d3",
+      "location": "X5SAR_C5.BIN:08:D2",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7465fefe46776e16",
+      "location": "X5SAR_C5.BIN:08:D3",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4766e41ed69684c9",
+      "location": "X5SAR_C5.BIN:08:D4",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3d10f197144a8a90",
+      "location": "X5SAR_C5.BIN:08:D5",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "289770b05d16d6b5",
+      "location": "X5SAR_C5.BIN:08:D6",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ae319b0b51565b40",
+      "location": "X5SAR_C5.BIN:08:D7",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "db33b017f8883945",
+      "location": "X5SAR_C5.BIN:08:D8",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "076bb9f8ed1aff23",
+      "location": "X5SAR_C5.BIN:08:D9",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<11>",
+        "<24>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "71123c9f66f89fc2",
+      "location": "X5SAR_C5.BIN:08:DA",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9988dd229348b6fb",
+      "location": "X5SAR_C5.BIN:08:DB",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2527ca880fa2b55e",
+      "location": "X5SAR_C5.BIN:08:DC",
+      "decision": "translated-p106",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "再訪政府區通行、軍艦與騎士加入問答；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SAR_C5.BIN",
+    "sha256": "d2910263c90985d5f5e47a6eba583fe2f0f4063fa732c4456400bc2c369f2984",
+    "font_slots": 1229,
+    "bytes": 58360,
+    "max_record": 69,
+    "tree_pool_bytes_saved": 1242,
+    "translated_records": 1180,
+    "chinese_glyphs": 1005,
+    "capacity_remaining": 7176,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SAR_C5.BIN:08:D9"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P106-display-preview",
+    "directory": "build/scenario2/P106-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "01718a480d9f9554ea42eb17d677be0a510e6f24455bbe07e0d45e3efe987a9d",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P106-display-probe/frame-007999.png"
+    ],
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 17,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "政府區通行、遷移與軍艦",
+      "range": "08:CC..D8"
+    },
+    {
+      "role": "騎士加入問答",
+      "range": "08:D9..DC"
+    }
+  ]
+}

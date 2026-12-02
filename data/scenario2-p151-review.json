@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "release": "S2-P151",
+  "records": 17,
+  "new_keys": 17,
+  "scopes": [
+    {
+      "bank": "X5BTL227.BIN",
+      "page": "09",
+      "first": "97",
+      "last": "A7"
+    }
+  ],
+  "decisions": {
+    "translated-p151": 17
+  },
+  "entries": [
+    {
+      "key": "dd42f5ca4c338513",
+      "location": "X5BTL227.BIN:09:97",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<07>",
+        "<03>",
+        "<11>",
+        "<2E>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5bc787a83f90b9ba",
+      "location": "X5BTL227.BIN:09:98",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<39>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2E>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "86dbcc592b92cc00",
+      "location": "X5BTL227.BIN:09:99",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<30>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4c3dde5bba62834f",
+      "location": "X5BTL227.BIN:09:9A",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<30>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4db286ae85cd66b0",
+      "location": "X5BTL227.BIN:09:9B",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<30>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "90c404f294b5da6e",
+      "location": "X5BTL227.BIN:09:9C",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "25da4ecca34b191f",
+      "location": "X5BTL227.BIN:09:9D",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fb1fdfc3bdb77b88",
+      "location": "X5BTL227.BIN:09:9E",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "af2b57b998099220",
+      "location": "X5BTL227.BIN:09:9F",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<30>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a5079c3c5f70ad4b",
+      "location": "X5BTL227.BIN:09:A0",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "65793e1b358fcd72",
+      "location": "X5BTL227.BIN:09:A1",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "01130738bb75f606",
+      "location": "X5BTL227.BIN:09:A2",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2F>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5b93e90f5bb4ab17",
+      "location": "X5BTL227.BIN:09:A3",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<2C>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<38>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "639bde5c94ab7750",
+      "location": "X5BTL227.BIN:09:A4",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<14>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c5711207ef2dcb0",
+      "location": "X5BTL227.BIN:09:A5",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6b3079a7e253a65f",
+      "location": "X5BTL227.BIN:09:A6",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<2C>",
+        "<11>",
+        "<2C>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "640aec691c405958",
+      "location": "X5BTL227.BIN:09:A7",
+      "decision": "translated-p151",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "泰伯特指控侵略、夜叉作證與共和國援軍對峙；控制序列、姓名／數值參照保留，不同結果分列；原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL227.BIN",
+    "sha256": "ad905bb4a46ca3192d561b560d549894cd085816c9d941102a5e0a448dd6edf8",
+    "font_slots": 1276,
+    "bytes": 65348,
+    "max_record": 73,
+    "tree_pool_bytes_saved": 923,
+    "translated_records": 1367,
+    "chinese_glyphs": 1052,
+    "capacity_remaining": 188,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P163",
+  "cumulative_build": {
+    "release": "S2-P163",
+    "directory": "build/scenario2/S2-P163-final",
+    "target_sha256": "c9bb25ff2542d00091ad57824742b4c9d46ee382182169594cb4721075b8682b",
+    "patch_sha256": "a5c21b7f0ec8a8af5f41d686a35fbaa4d9547eb6466bb6899ee3c952fde9bf12",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P163",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL227.BIN:09:97"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P151-display-preview",
+    "directory": "build/scenario2/P151-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P151-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "a8f261b4aaf79562e325c003eec2f9c1892635625bba30c417cbb6259bdd61bc",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 17,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P163-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P163-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "beast-recruitment-and-departure-flags",
+    "ruin-treasure-and-bandit-events",
+    "juggernaut-division-infiltration-ramming-cannon-and-explosion",
+    "garvin-transformation-and-yasha-appearance",
+    "republic-defender-roster-and-zero-sister-truce-betrayal",
+    "tybalt-defeat-and-survival-outcomes",
+    "ending-emperor-answers-melinda-hostage-and-army-consensus",
+    "ending-duel-interruption-and-mageron-julian-report",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "泰伯特指控侵略、夜叉作證與共和國援軍對峙",
+      "ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "97",
+          "last": "A7"
+        }
+      ]
+    }
+  ],
+  "layout_corrections": [
+    "X5BTL227.BIN:09:9F"
+  ],
+  "capacity_note": "中途累積稿部分超過 64 KiB，僅作量測，不提供獨立可玩版；新稿改用自然常用詞後，最終 P163 的本庫 65,348 bytes／餘 188。未修改先前 5,649 鍵、壓縮工具、引擎或容量上限。"
+}

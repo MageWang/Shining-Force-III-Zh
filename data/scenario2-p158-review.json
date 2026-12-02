@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "release": "S2-P158",
+  "records": 16,
+  "new_keys": 16,
+  "scopes": [
+    {
+      "bank": "X5ENDING.BIN",
+      "page": "08",
+      "first": "E0",
+      "last": "EF"
+    }
+  ],
+  "decisions": {
+    "translated-p158": 16
+  },
+  "entries": [
+    {
+      "key": "6ce4ddceda5c45ac",
+      "location": "X5ENDING.BIN:08:E0",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c7c34f3d8797b1fc",
+      "location": "X5ENDING.BIN:08:E1",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d1ccdbbbc51ba29c",
+      "location": "X5ENDING.BIN:08:E2",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "76c1f559f59c08c3",
+      "location": "X5ENDING.BIN:08:E3",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3db44d7d5b22ffa7",
+      "location": "X5ENDING.BIN:08:E4",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a25f01800534e06",
+      "location": "X5ENDING.BIN:08:E5",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "037ba16288bfa83c",
+      "location": "X5ENDING.BIN:08:E6",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<16>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "75f53a4e2ce1ca9e",
+      "location": "X5ENDING.BIN:08:E7",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c6d608ce0e66b66",
+      "location": "X5ENDING.BIN:08:E8",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1d12e16f6da415db",
+      "location": "X5ENDING.BIN:08:E9",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d98281d3f9bfc2ea",
+      "location": "X5ENDING.BIN:08:EA",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "377317be7247dce4",
+      "location": "X5ENDING.BIN:08:EB",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ddc100ff225396ef",
+      "location": "X5ENDING.BIN:08:EC",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12cb8c1c742c7d6d",
+      "location": "X5ENDING.BIN:08:ED",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1da84bb022463318",
+      "location": "X5ENDING.BIN:08:EE",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "29edf6e32263535f",
+      "location": "X5ENDING.BIN:08:EF",
+      "decision": "translated-p158",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "皇帝最後命令、攻城陰謀與侵略質問分支；控制序列、姓名／數值參照保留，不同結果分列；原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ENDING.BIN",
+    "sha256": "6f0cff178ac3abecfa6f1c7b1bcdcfddb416e1e11220c7e4e01d6c9068bd7f89",
+    "font_slots": 1269,
+    "bytes": 62208,
+    "max_record": 61,
+    "tree_pool_bytes_saved": 916,
+    "translated_records": 1252,
+    "chinese_glyphs": 1045,
+    "capacity_remaining": 3328,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P163",
+  "cumulative_build": {
+    "release": "S2-P163",
+    "directory": "build/scenario2/S2-P163-final",
+    "target_sha256": "c9bb25ff2542d00091ad57824742b4c9d46ee382182169594cb4721075b8682b",
+    "patch_sha256": "a5c21b7f0ec8a8af5f41d686a35fbaa4d9547eb6466bb6899ee3c952fde9bf12",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P163",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ENDING.BIN:08:EC"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P158-display-preview",
+    "directory": "build/scenario2/P158-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P158-display-question-page2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P158-display-probe/frame-007999.png",
+      "build/scenario2/P158-display-question-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "a93bcadfc9db34656fabb98a4e3a7ee99b0c81c37e8b0e54599f7809a30de273",
+    "normal_scene_gameplay_verified": false,
+    "timing_note": "第 8000 幀為敘述前頁；沿同一 P163 預覽 CUE 的狀態檔推進，末頁確認完整問句與是／否選單。"
+  },
+  "layout_audit": {
+    "new_keys": 16,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P163-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P163-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "beast-recruitment-and-departure-flags",
+    "ruin-treasure-and-bandit-events",
+    "juggernaut-division-infiltration-ramming-cannon-and-explosion",
+    "garvin-transformation-and-yasha-appearance",
+    "republic-defender-roster-and-zero-sister-truce-betrayal",
+    "tybalt-defeat-and-survival-outcomes",
+    "ending-emperor-answers-melinda-hostage-and-army-consensus",
+    "ending-duel-interruption-and-mageron-julian-report",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "皇帝最後命令、攻城陰謀與侵略質問分支",
+      "ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "EF"
+        }
+      ]
+    }
+  ],
+  "layout_corrections": [
+    "X5ENDING.BIN:08:EC"
+  ],
+  "question_layout_note": "保留原換行及主角 96-pixel 姓名預留，將敘述完整分頁，末頁問句留出是／否選單空間。"
+}

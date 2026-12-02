@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "release": "S2-P133",
+  "records": 24,
+  "new_keys": 19,
+  "scopes": [
+    {
+      "bank": "X5FTALK.BIN",
+      "page": "09",
+      "first": "06",
+      "last": "1D"
+    }
+  ],
+  "decisions": {
+    "translated-p133": 19,
+    "previously-translated": 5
+  },
+  "entries": [
+    {
+      "key": "1e1cbb85d47aba41",
+      "location": "X5FTALK.BIN:09:06",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b50f6494695a738c",
+      "location": "X5FTALK.BIN:09:07",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "699c882d28e6b8eb",
+      "location": "X5FTALK.BIN:09:08",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "01d73cdb6022f0e5",
+      "location": "X5FTALK.BIN:09:09",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b362ebd5b7735cb9",
+      "location": "X5FTALK.BIN:09:0A",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "024e57c6a1e51333",
+      "location": "X5FTALK.BIN:09:0B",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d450ea0e743107f1",
+      "location": "X5FTALK.BIN:09:0C",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6e65964ffb2e0b98",
+      "location": "X5FTALK.BIN:09:0D",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "07e9a680e8683715",
+      "location": "X5FTALK.BIN:09:0E",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f61089cdb6b74714",
+      "location": "X5FTALK.BIN:09:0F",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1e83a72eb863e95",
+      "location": "X5FTALK.BIN:09:10",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b4f6d1e6cf96fe91",
+      "location": "X5FTALK.BIN:09:11",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "02a92aefe849686a",
+      "location": "X5FTALK.BIN:09:12",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1093e1d97fe33ff5",
+      "location": "X5FTALK.BIN:09:13",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e304613e9e84d60a",
+      "location": "X5FTALK.BIN:09:14",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "984778f76215723c",
+      "location": "X5FTALK.BIN:09:15",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "988f52dc0a974337",
+      "location": "X5FTALK.BIN:09:16",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bbfbd2870b483b2e",
+      "location": "X5FTALK.BIN:09:17",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1cdc5d25bcd5e71d",
+      "location": "X5FTALK.BIN:09:18",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f8ff91fa129077ca",
+      "location": "X5FTALK.BIN:09:19",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "971f27c63b71ffa6",
+      "location": "X5FTALK.BIN:09:1A",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2b250b7a4465ca13",
+      "location": "X5FTALK.BIN:09:1B",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f2ee2f4ddcf8d604",
+      "location": "X5FTALK.BIN:09:1C",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e046f63ef53056aa",
+      "location": "X5FTALK.BIN:09:1D",
+      "decision": "translated-p133",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "過夜村落與遺跡提示補漏、幼龍之死及熔岩通路分兵對話；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5FTALK.BIN",
+    "sha256": "05e1ac143b348937a9118e30d58d563c98244e6e2093ae46f892cdb4a201d5ac",
+    "font_slots": 1230,
+    "bytes": 59000,
+    "max_record": 72,
+    "tree_pool_bytes_saved": 1215,
+    "translated_records": 1209,
+    "chinese_glyphs": 1006,
+    "capacity_remaining": 6536,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5FTALK.BIN:09:12"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P133-display-preview-v2",
+    "directory": "build/scenario2/P133-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P133-display-page2-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P133-display-probe-v2/frame-005399.png",
+      "build/scenario2/P133-display-page2-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "9a7cf0e4f8679c469afe5b3ecd8b3a9e5c7111416d9cad32eaabe3751f3d879c",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "a8e0a184853d9a45a06a6a5a099c9d9ac0ea03b72f56f51637f5494d00d8d372",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 19,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "過夜、村落與遺跡提示補漏",
+      "range": "09:06..0F"
+    },
+    {
+      "role": "幼龍之死及熔岩通路、第一組分兵對話",
+      "range": "09:10..1D"
+    }
+  ]
+}

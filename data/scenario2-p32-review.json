@@ -1,0 +1,1274 @@
+{
+  "schema_version": 1,
+  "release": "S2-P32",
+  "records": 52,
+  "new_keys": 52,
+  "scopes": [
+    {
+      "bank": "X5ELBTL.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "FF"
+    }
+  ],
+  "decisions": {
+    "translated-p32": 52
+  },
+  "entries": [
+    {
+      "key": "8d67e477467b19a0",
+      "location": "X5ELBTL.BIN:08:CC",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0acb60817c9b6aa6",
+      "location": "X5ELBTL.BIN:08:CD",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4dca87e028f1fab2",
+      "location": "X5ELBTL.BIN:08:CE",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "66e3708ca5d7e33f",
+      "location": "X5ELBTL.BIN:08:CF",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "857a85af0143da55",
+      "location": "X5ELBTL.BIN:08:D0",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "44a98329b39c4823",
+      "location": "X5ELBTL.BIN:08:D1",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<11>",
+        "<29>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "36a8714498db6a40",
+      "location": "X5ELBTL.BIN:08:D2",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6c6313f053ca202d",
+      "location": "X5ELBTL.BIN:08:D3",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac0e7ac61abe99c8",
+      "location": "X5ELBTL.BIN:08:D4",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a9a163cf2544958e",
+      "location": "X5ELBTL.BIN:08:D5",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4b360f0cf5ab1f76",
+      "location": "X5ELBTL.BIN:08:D6",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "648d7b64aaa14e7e",
+      "location": "X5ELBTL.BIN:08:D7",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac8ecd7e180df2da",
+      "location": "X5ELBTL.BIN:08:D8",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "844e21d9b5ed0b90",
+      "location": "X5ELBTL.BIN:08:D9",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b36032b2f701210c",
+      "location": "X5ELBTL.BIN:08:DA",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b702e994b6e0a7cd",
+      "location": "X5ELBTL.BIN:08:DB",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3b975c50cacc7380",
+      "location": "X5ELBTL.BIN:08:DC",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cfc89575699c6463",
+      "location": "X5ELBTL.BIN:08:DD",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<0C>",
+        "<0D>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6f262b3892987b7d",
+      "location": "X5ELBTL.BIN:08:DE",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2880475e86bc6c54",
+      "location": "X5ELBTL.BIN:08:DF",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c4b6d1bf188fe02d",
+      "location": "X5ELBTL.BIN:08:E0",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "05cd2c8e8829f91f",
+      "location": "X5ELBTL.BIN:08:E1",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "383e00ae84bf8d59",
+      "location": "X5ELBTL.BIN:08:E2",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<21>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "41995369c2e18261",
+      "location": "X5ELBTL.BIN:08:E3",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5b92d4219f24c383",
+      "location": "X5ELBTL.BIN:08:E4",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2e8b1a3ffedc04e2",
+      "location": "X5ELBTL.BIN:08:E5",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "99fa4ef944c87a5e",
+      "location": "X5ELBTL.BIN:08:E6",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a7eab777752d3d36",
+      "location": "X5ELBTL.BIN:08:E7",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9d3cc8e1be1c82e0",
+      "location": "X5ELBTL.BIN:08:E8",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1389d7f2f475d633",
+      "location": "X5ELBTL.BIN:08:E9",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6fd1ed6b1b634dba",
+      "location": "X5ELBTL.BIN:08:EA",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "01e6df76df9cba04",
+      "location": "X5ELBTL.BIN:08:EB",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ecbf4f1427f7ab52",
+      "location": "X5ELBTL.BIN:08:EC",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c406368d45fa864",
+      "location": "X5ELBTL.BIN:08:ED",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b11dbd07fafe24c2",
+      "location": "X5ELBTL.BIN:08:EE",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "eb5854808a2fb7d2",
+      "location": "X5ELBTL.BIN:08:EF",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1083b8e1d19b4c4a",
+      "location": "X5ELBTL.BIN:08:F0",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cfad4f495854e003",
+      "location": "X5ELBTL.BIN:08:F1",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "aba768105171e780",
+      "location": "X5ELBTL.BIN:08:F2",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "78e988dabd0ab8d3",
+      "location": "X5ELBTL.BIN:08:F3",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2fb28c107580112d",
+      "location": "X5ELBTL.BIN:08:F4",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c415a4a0c99a3f96",
+      "location": "X5ELBTL.BIN:08:F5",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9913f75634380156",
+      "location": "X5ELBTL.BIN:08:F6",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c2eccd53292a3d3",
+      "location": "X5ELBTL.BIN:08:F7",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1e41559bd699cddf",
+      "location": "X5ELBTL.BIN:08:F8",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "91c8440950d7e59c",
+      "location": "X5ELBTL.BIN:08:F9",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "44f91e1f6638445c",
+      "location": "X5ELBTL.BIN:08:FA",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5fd886ef5616e0a8",
+      "location": "X5ELBTL.BIN:08:FB",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "24c65848e1928d22",
+      "location": "X5ELBTL.BIN:08:FC",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<04>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a8d28ca2fb80a50b",
+      "location": "X5ELBTL.BIN:08:FD",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "72135b07e8cbdaf9",
+      "location": "X5ELBTL.BIN:08:FE",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4c6499181abd5147",
+      "location": "X5ELBTL.BIN:08:FF",
+      "decision": "translated-p32",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "神殿前半事件：教團挾持神子、核心放電、進殿決戰與血雨團介入、趁隙救援。",
+    "後段 09:00..31 的解除封印、事後對談與撤離另列後續批次。",
+    "血雨團為本批暫譯；實際戰鬥、問答分歧、放電與救援旗標尚未驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ELBTL.BIN",
+    "sha256": "3e6b43b2c6f80bbef536e1524477bf95741b1bea0059dd20abac7d40897ec77f",
+    "font_slots": 1177,
+    "bytes": 60116,
+    "max_record": 147,
+    "tree_pool_bytes_saved": 1182,
+    "translated_records": 1166,
+    "chinese_glyphs": 953,
+    "capacity_remaining": 5420,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P32-final",
+    "target_sha256": "671ed4293355391d9e9db1e99b0dd0d57b57a751594c7d069bebd8a83abeebcc",
+    "patch_sha256": "eb554b3302c05d4518b408b5ef2bfbb3d269e3454a7b4152ac3eb97649d21a8e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ELBTL.BIN:08:E3"
+    ],
+    "checks": [
+      "paging",
+      "dialogue-layout"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "callback_errors": [],
+    "scope": "opening-and-first-battle-only"
+  },
+  "layout_audit": {
+    "new_keys": 52,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "deferred_contexts": [
+    {
+      "location": "X5ELBTL.BIN:09:00",
+      "key": "7b2ed0784aee808b",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:01",
+      "key": "2e6d5926cfb3a274",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:02",
+      "key": "7f0f1c9571d4fd27",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:03",
+      "key": "06019f3edbd4cfaf",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:04",
+      "key": "a54af005ff6a89e9",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:05",
+      "key": "0577b95db286c079",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:06",
+      "key": "cccc2595a4e62d29",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:07",
+      "key": "a5ada96033b59cbc",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:08",
+      "key": "2b6a4ab0e7a201b7",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:09",
+      "key": "3a3e9a33d3ec6673",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:0A",
+      "key": "b41f343af962bf2e",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:0B",
+      "key": "fd171dcd4d0120d6",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:0C",
+      "key": "69eb1b709c171739",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:0D",
+      "key": "1e74c4080a380f48",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:0E",
+      "key": "287db7b8ca3305df",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:0F",
+      "key": "81ad509efc3d2002",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:10",
+      "key": "73dfa3ea85323229",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:11",
+      "key": "70fcb9b4716e5d6c",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:12",
+      "key": "ba99788e083edcbb",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:13",
+      "key": "413961d1343e08d0",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:14",
+      "key": "6a090b34cc002d7f",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:15",
+      "key": "f0557a18f158cb9b",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:16",
+      "key": "5afb61e2294eb395",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:17",
+      "key": "09d9401fa4296115",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:18",
+      "key": "057273bf9b1afcbc",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:19",
+      "key": "052cb905e2f40573",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:1A",
+      "key": "9faf9d51868cb610",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:1B",
+      "key": "18aba3b434126c96",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:1C",
+      "key": "1fc65f0c7c625f33",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:1D",
+      "key": "c84d405b7dd0714a",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:1E",
+      "key": "5c66176f7e47b510",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:1F",
+      "key": "791e8d45fe394ccb",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:20",
+      "key": "69e179cc80092296",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:21",
+      "key": "bd4a84370472f606",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:22",
+      "key": "adc3dee685f8651c",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:23",
+      "key": "66515d5e77385d05",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:24",
+      "key": "71892659d98517cd",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:25",
+      "key": "86bd4a319cdf3a1d",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:26",
+      "key": "0d040b9f312a598e",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:27",
+      "key": "8e09679c5a59abb1",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:28",
+      "key": "8c18b8427a5e9209",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:29",
+      "key": "55b59d341442581d",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:2A",
+      "key": "bfa36e6ae58b7769",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:2B",
+      "key": "4344d9506be52a9c",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:2C",
+      "key": "889c6d3b3afde983",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:2D",
+      "key": "60e8fab38dbe45f5",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:2E",
+      "key": "e937980c8d060f8d",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:2F",
+      "key": "8111808e0c14a4a6",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:30",
+      "key": "e7ebddfeb6696eb6",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5BTL205.BIN",
+        "X5ELBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5ELBTL.BIN:09:31",
+      "key": "1c10de8cae3d372b",
+      "decision": "defer-next-batch-seal-and-aftermath",
+      "already_translated": false,
+      "shared_banks": [
+        "X5BTL205.BIN",
+        "X5ELBTL.BIN"
+      ]
+    }
+  ]
+}

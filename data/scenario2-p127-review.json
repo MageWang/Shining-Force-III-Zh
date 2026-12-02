@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "release": "S2-P127",
+  "records": 18,
+  "new_keys": 18,
+  "scopes": [
+    {
+      "bank": "X5HNSN00.BIN",
+      "page": "09",
+      "first": "08",
+      "last": "19"
+    }
+  ],
+  "decisions": {
+    "translated-p127": 18
+  },
+  "entries": [
+    {
+      "key": "bf3a9f32a91460e2",
+      "location": "X5HNSN00.BIN:09:08",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c000c3def775c3b",
+      "location": "X5HNSN00.BIN:09:09",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1605ca3b990cc9d5",
+      "location": "X5HNSN00.BIN:09:0A",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "39eda1a6bfd80c8d",
+      "location": "X5HNSN00.BIN:09:0B",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2c22fccd133868c1",
+      "location": "X5HNSN00.BIN:09:0C",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6fd5a8446bd1954e",
+      "location": "X5HNSN00.BIN:09:0D",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c84b1f29bbff5cc",
+      "location": "X5HNSN00.BIN:09:0E",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6e380e470b4f5443",
+      "location": "X5HNSN00.BIN:09:0F",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<20>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a65c7b8263fa1d84",
+      "location": "X5HNSN00.BIN:09:10",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "773dd4987ac11320",
+      "location": "X5HNSN00.BIN:09:11",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "25dcdb1a6fa0ed67",
+      "location": "X5HNSN00.BIN:09:12",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a5e8ebb82a4f03b8",
+      "location": "X5HNSN00.BIN:09:13",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5636db89801e4470",
+      "location": "X5HNSN00.BIN:09:14",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1f6cc582d68f94e9",
+      "location": "X5HNSN00.BIN:09:15",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1ae5c7de7307c6e4",
+      "location": "X5HNSN00.BIN:09:16",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c39b293d407781a6",
+      "location": "X5HNSN00.BIN:09:17",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c427638acc0b435f",
+      "location": "X5HNSN00.BIN:09:18",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "24641a831986a752",
+      "location": "X5HNSN00.BIN:09:19",
+      "decision": "translated-p127",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "討伐凡達爾使命、同伴離隊動機及離隊問答；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HNSN00.BIN",
+    "sha256": "0a9d80a2425fd08194c8eb2e364c53b3aca28f04e00098824e2d595b98d22d0a",
+    "font_slots": 1242,
+    "bytes": 59436,
+    "max_record": 72,
+    "tree_pool_bytes_saved": 1220,
+    "translated_records": 1206,
+    "chinese_glyphs": 1018,
+    "capacity_remaining": 6100,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HNSN00.BIN:09:15"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P127-display-preview-v2",
+    "directory": "build/scenario2/P127-display-probe-v2",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P127-display-probe-v2/frame-007999.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "67049bc5c229e2f00c6b152db907f49a93db57679810d40213da7788879389f9",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "ca187f986c35aa47add1e340815658f73ab9c4ef40c1e978773f6bf60431b5e9",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 18,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "討伐凡達爾及各同伴離隊動機",
+      "range": "09:08..14"
+    },
+    {
+      "role": "請求離隊問答與答覆",
+      "range": "09:15..19"
+    }
+  ]
+}

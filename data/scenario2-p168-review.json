@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "release": "S2-P168",
+  "records": 18,
+  "new_keys": 12,
+  "scopes": [
+    {
+      "bank": "X5JINMEI.BIN",
+      "page": "04",
+      "first": "7A",
+      "last": "8B"
+    }
+  ],
+  "decisions": {
+    "translated-p168": 12,
+    "retain-original-dynamic-name-reference": 1,
+    "retain-original-keyboard-or-field-abbreviation": 5
+  },
+  "entries": [
+    {
+      "key": "2449bfeef44eaa41",
+      "location": "X5JINMEI.BIN:04:7A",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "be207c07593be286",
+      "location": "X5JINMEI.BIN:04:7B",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<16>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9c756c25331a1f5f",
+      "location": "X5JINMEI.BIN:04:7C",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a63734be2c6fa8e3",
+      "location": "X5JINMEI.BIN:04:7D",
+      "decision": "retain-original-keyboard-or-field-abbreviation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b1e64b71f179028e",
+      "location": "X5JINMEI.BIN:04:7E",
+      "decision": "retain-original-keyboard-or-field-abbreviation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ae7df5c1cf8760cf",
+      "location": "X5JINMEI.BIN:04:7F",
+      "decision": "retain-original-keyboard-or-field-abbreviation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "23a34c27e1eecec0",
+      "location": "X5JINMEI.BIN:04:80",
+      "decision": "retain-original-keyboard-or-field-abbreviation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f6935144441cf68b",
+      "location": "X5JINMEI.BIN:04:81",
+      "decision": "retain-original-keyboard-or-field-abbreviation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b3d31f83c40d679c",
+      "location": "X5JINMEI.BIN:04:82",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d985d97bac6cd345",
+      "location": "X5JINMEI.BIN:04:83",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "97774f7a9bc5cdbf",
+      "location": "X5JINMEI.BIN:04:84",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b6cad973b97205a7",
+      "location": "X5JINMEI.BIN:04:85",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b1964df437f0ff41",
+      "location": "X5JINMEI.BIN:04:86",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d9ff837831910386",
+      "location": "X5JINMEI.BIN:04:87",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84955419d8482eef",
+      "location": "X5JINMEI.BIN:04:88",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8bf04cae0804e9e4",
+      "location": "X5JINMEI.BIN:04:89",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1862150fdb8396c1",
+      "location": "X5JINMEI.BIN:04:8A",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5bcad8bf1aa567b7",
+      "location": "X5JINMEI.BIN:04:8B",
+      "decision": "translated-p168",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "命名重複提示、王族與遠東僧侶傳記；原控制序列、姓名及數值參照保留；實際事件／百科解鎖條件待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5JINMEI.BIN",
+    "sha256": "33a3056721005ef77b20502644b548597fbdffffa0cc6328daf6e23f92eadecf",
+    "font_slots": 1339,
+    "bytes": 56148,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 891,
+    "translated_records": 941,
+    "chinese_glyphs": 1115,
+    "capacity_remaining": 9388,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P183",
+  "cumulative_build": {
+    "release": "S2-P183",
+    "directory": "build/scenario2/S2-P183-final",
+    "target_sha256": "51dd24ca5e99b5a2fe9234f1743abfa190bf91bfd9090fa4dabbd07ac2e1ce98",
+    "patch_sha256": "4247a95fb468a5e850b561c8dddb668aaf8c2a94b072fa262f5812b107bc1df5",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P183",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5JINMEI.BIN:04:88"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P168-display-preview",
+    "directory": "build/scenario2/P168-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P168-display-page2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P168-display-probe/frame-005399.png",
+      "build/scenario2/P168-display-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "17da6858344b27cdbffdd4c505cfc49e60767b4d95cf21c0d471a836358fd4f8",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 12,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P183-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P183-smoke-continuation/frame-003000.png",
+    "continuation_directory": "build/scenario2/S2-P183-smoke-continuation",
+    "continuation_frames": 3600,
+    "continuation_note": "由同一普通 CUE 的 36000 幀狀態檔續跑，以較密集擷取確認傷害與中毒訊息；並非一般遊戲存讀檔驗證。"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "stella-retreat-command-transfer-truce-and-survival-flags",
+    "forge-material-selection-payment-and-delivery",
+    "treasury-guardian-and-ship-cannon-events",
+    "encyclopedia-real-panel-layout-and-page-navigation",
+    "encyclopedia-unlock-survival-death-and-inheritance-variants",
+    "normal-name-and-class-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "命名重複提示、王族與遠東僧侶傳記",
+      "ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "7A",
+          "last": "8B"
+        }
+      ]
+    }
+  ],
+  "encyclopedia_note": "百科傳記、標題、所屬與職銜／種族分開覆核。預覽若原本由外層介面等待，僅在替代顯示副本補末頁等待並移除尾端空換行；公開譯文及普通映像未採用這項預覽尾碼調整。原百科面板、翻頁與解鎖條件仍待實測。",
+  "variant_note": "來源的生還、死亡、救援、加入或不同時期傳記各自分列；不以顯示預覽推定實際旗標或繼承結果通過。"
+}

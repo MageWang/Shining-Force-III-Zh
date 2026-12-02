@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "release": "S2-P126",
+  "records": 19,
+  "new_keys": 19,
+  "scopes": [
+    {
+      "bank": "X5HNSN00.BIN",
+      "page": "08",
+      "first": "F5",
+      "last": "FF"
+    },
+    {
+      "bank": "X5HNSN00.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "07"
+    }
+  ],
+  "decisions": {
+    "translated-p126": 19
+  },
+  "entries": [
+    {
+      "key": "fcbaaae3927c3516",
+      "location": "X5HNSN00.BIN:08:F5",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ba05d9748717409a",
+      "location": "X5HNSN00.BIN:08:F6",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "adc42023414eefe5",
+      "location": "X5HNSN00.BIN:08:F7",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "335ec6e3a1db8e54",
+      "location": "X5HNSN00.BIN:08:F8",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ef282318c7da669",
+      "location": "X5HNSN00.BIN:08:F9",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "28dce95bec5f167a",
+      "location": "X5HNSN00.BIN:08:FA",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "48a51f8a429dc399",
+      "location": "X5HNSN00.BIN:08:FB",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6d52c88ebb01e7ee",
+      "location": "X5HNSN00.BIN:08:FC",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "37d546b9225deb8d",
+      "location": "X5HNSN00.BIN:08:FD",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "58729f5020bf96b7",
+      "location": "X5HNSN00.BIN:08:FE",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3b322253907ce201",
+      "location": "X5HNSN00.BIN:08:FF",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2f8c896fb2e96c2c",
+      "location": "X5HNSN00.BIN:09:00",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7fb7eff2d9e33b71",
+      "location": "X5HNSN00.BIN:09:01",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1ec7bdaa3b35774b",
+      "location": "X5HNSN00.BIN:09:02",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9bba7ff1e5a29b51",
+      "location": "X5HNSN00.BIN:09:03",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d23bae30d0d6eb60",
+      "location": "X5HNSN00.BIN:09:04",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "20b415d4115eddbb",
+      "location": "X5HNSN00.BIN:09:05",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ba90d04f5a97bb17",
+      "location": "X5HNSN00.BIN:09:06",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5380358a8f16c71d",
+      "location": "X5HNSN00.BIN:09:07",
+      "decision": "translated-p126",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "帝都危機、奪回船鑰匙提案與瓦爾庫雷古代經文；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HNSN00.BIN",
+    "sha256": "0a9d80a2425fd08194c8eb2e364c53b3aca28f04e00098824e2d595b98d22d0a",
+    "font_slots": 1242,
+    "bytes": 59436,
+    "max_record": 72,
+    "tree_pool_bytes_saved": 1220,
+    "translated_records": 1206,
+    "chinese_glyphs": 1018,
+    "capacity_remaining": 6100,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HNSN00.BIN:08:FB"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P126-display-preview-v2",
+    "directory": "build/scenario2/P126-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P126-display-question-page2-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P126-display-probe-v2/frame-007999.png",
+      "build/scenario2/P126-display-question-page2-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "12755d0645aeec61081df57f58699b4397a571cf51a6c7c4d2b665a42eb97236",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "be66439af1c6f10aa110455d0abfe6f9a0a8aafb0929efcc350b24c16527165e",
+    "v2_display_bank_binary_identical_to_v3": true,
+    "timing_note": "第 8000 幀為前頁；配對同一 v2 預覽 CUE 的狀態檔推進後，確認末頁的奪回鑰匙提案與是／否選單。"
+  },
+  "layout_audit": {
+    "new_keys": 19,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "帝都危機與船鑰匙奪回提案",
+      "range": "08:F5..FD"
+    },
+    {
+      "role": "飛行兵器與古代經文、神子使命",
+      "range": "08:FE..09:07"
+    }
+  ],
+  "layout_corrections": [
+    "X5HNSN00.BIN:08:F9"
+  ]
+}

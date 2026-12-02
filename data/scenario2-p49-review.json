@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "release": "S2-P49",
+  "records": 31,
+  "new_keys": 30,
+  "scopes": [
+    {
+      "bank": "X5SUWAN.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "EA"
+    }
+  ],
+  "decisions": {
+    "translated-p49": 30,
+    "retain-original-punctuation": 1
+  },
+  "entries": [
+    {
+      "key": "4bbddfa062ebb311",
+      "location": "X5SUWAN.BIN:08:CC",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<04>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "24aeb2caf22f1f1e",
+      "location": "X5SUWAN.BIN:08:CD",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f3b34e5276ab9a56",
+      "location": "X5SUWAN.BIN:08:CE",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<04>",
+        "<07>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "05d75ef16709ca82",
+      "location": "X5SUWAN.BIN:08:CF",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee3519ddb83473e4",
+      "location": "X5SUWAN.BIN:08:D0",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<07>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "10ac573a566b3d2f",
+      "location": "X5SUWAN.BIN:08:D1",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7437b46094c97a55",
+      "location": "X5SUWAN.BIN:08:D2",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "db9299d89362764f",
+      "location": "X5SUWAN.BIN:08:D3",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d6a91b33812f63a9",
+      "location": "X5SUWAN.BIN:08:D4",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b3b3f359c3e9a607",
+      "location": "X5SUWAN.BIN:08:D5",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e5bba87e308cb3a7",
+      "location": "X5SUWAN.BIN:08:D6",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b09054d1862b1048",
+      "location": "X5SUWAN.BIN:08:D7",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0eacc4886fe571f2",
+      "location": "X5SUWAN.BIN:08:D8",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "63d3cf2ab783d04a",
+      "location": "X5SUWAN.BIN:08:D9",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2370404d7f623c0b",
+      "location": "X5SUWAN.BIN:08:DA",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "81c29d8a52c42fae",
+      "location": "X5SUWAN.BIN:08:DB",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6f67a988ecc4013c",
+      "location": "X5SUWAN.BIN:08:DC",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2c1f64095ca01a2f",
+      "location": "X5SUWAN.BIN:08:DD",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "95f6e2d15820a879",
+      "location": "X5SUWAN.BIN:08:DE",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5SUWAN.BIN:08:DF",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "23d85a741ef713b6",
+      "location": "X5SUWAN.BIN:08:E0",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "081f290e850f4929",
+      "location": "X5SUWAN.BIN:08:E1",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<16>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "45f003565e58e2a5",
+      "location": "X5SUWAN.BIN:08:E2",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d3c27fc9528846cd",
+      "location": "X5SUWAN.BIN:08:E3",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "af33861e86db993a",
+      "location": "X5SUWAN.BIN:08:E4",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5e207d4cead66652",
+      "location": "X5SUWAN.BIN:08:E5",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4a259b6503ff6725",
+      "location": "X5SUWAN.BIN:08:E6",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9dd242590cc394b1",
+      "location": "X5SUWAN.BIN:08:E7",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bfeac4ec245de866",
+      "location": "X5SUWAN.BIN:08:E8",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "376ea635eec7cbbb",
+      "location": "X5SUWAN.BIN:08:E9",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "010047726e18366c",
+      "location": "X5SUWAN.BIN:08:EA",
+      "decision": "translated-p49",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "沼澤領城堡：賽奧斯妻兒、處決命令、反對與延後處決問答；原分歧結果均保留，實際旗標待測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SUWAN.BIN",
+    "sha256": "a942c8aa8cb5857ea1f07432eafdda454a9342d9e2461a755e68da4f231d1afd",
+    "font_slots": 1276,
+    "bytes": 60336,
+    "max_record": 92,
+    "tree_pool_bytes_saved": 889,
+    "translated_records": 1174,
+    "chinese_glyphs": 1052,
+    "capacity_remaining": 5200,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P53",
+  "cumulative_build": {
+    "release": "S2-P53",
+    "directory": "build/scenario2/S2-P53-final",
+    "target_sha256": "d8dca6cf2399918519d3b28fa0a2087c1e97f5ee8a1fe2b912795aca7b60874f",
+    "patch_sha256": "480330f8df2b89641af9f9b9892db382b47857c8af018c4d76dda036dabe1581",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P53",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SUWAN.BIN:08:D8"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P49-display-preview",
+    "directory": "build/scenario2/P49-display-probe",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 30,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "branch-and-joining-flags",
+    "item-exchange-and-transactions",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "branch_groups": [
+    {
+      "role": "領主妻兒與處決命令",
+      "range": "08:CC..DD"
+    },
+    {
+      "role": "反對、妥協及暫緩處決",
+      "range": "08:DE..EA"
+    }
+  ]
+}

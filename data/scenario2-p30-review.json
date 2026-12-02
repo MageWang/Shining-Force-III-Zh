@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "release": "S2-P30",
+  "records": 41,
+  "new_keys": 40,
+  "scopes": [
+    {
+      "bank": "X5ELTIN2.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "F4"
+    }
+  ],
+  "decisions": {
+    "translated-p30": 40,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "db8dab251110eaa8",
+      "location": "X5ELTIN2.BIN:08:CC",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7fb58148ed0c7562",
+      "location": "X5ELTIN2.BIN:08:CD",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a06cbd5be645da39",
+      "location": "X5ELTIN2.BIN:08:CE",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6f771c8f55a02a61",
+      "location": "X5ELTIN2.BIN:08:CF",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc4401d3dbc435b9",
+      "location": "X5ELTIN2.BIN:08:D0",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "552df485f8ecab4e",
+      "location": "X5ELTIN2.BIN:08:D1",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a66f5d4b1855c684",
+      "location": "X5ELTIN2.BIN:08:D2",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b2cc894073dbbb9e",
+      "location": "X5ELTIN2.BIN:08:D3",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8e3db04db0e68386",
+      "location": "X5ELTIN2.BIN:08:D4",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f9b7d65d4564758a",
+      "location": "X5ELTIN2.BIN:08:D5",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "92bd5bccc6d35933",
+      "location": "X5ELTIN2.BIN:08:D6",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c6888563c830b9fe",
+      "location": "X5ELTIN2.BIN:08:D7",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0d37d6fa3621bd7a",
+      "location": "X5ELTIN2.BIN:08:D8",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0a563d6880f2add3",
+      "location": "X5ELTIN2.BIN:08:D9",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4f8234091d063bcc",
+      "location": "X5ELTIN2.BIN:08:DA",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<23>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a4599f7d2bf5f623",
+      "location": "X5ELTIN2.BIN:08:DB",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2e8ef4371cc3969b",
+      "location": "X5ELTIN2.BIN:08:DC",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<23>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ee602b849cf0d5a",
+      "location": "X5ELTIN2.BIN:08:DD",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4c4fc35bcce535ec",
+      "location": "X5ELTIN2.BIN:08:DE",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<23>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "599f78aeb13694ee",
+      "location": "X5ELTIN2.BIN:08:DF",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "943c77a655814d4c",
+      "location": "X5ELTIN2.BIN:08:E0",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7b5e6534afa3e946",
+      "location": "X5ELTIN2.BIN:08:E1",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5c01091aa4a01fd1",
+      "location": "X5ELTIN2.BIN:08:E2",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "389ed49298da70d1",
+      "location": "X5ELTIN2.BIN:08:E3",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<23>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "aaf4f66325bb0d76",
+      "location": "X5ELTIN2.BIN:08:E4",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "613199fa83f91258",
+      "location": "X5ELTIN2.BIN:08:E5",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<23>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "eed4709ff6f5ec4e",
+      "location": "X5ELTIN2.BIN:08:E6",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<23>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5d87b2f5f868e337",
+      "location": "X5ELTIN2.BIN:08:E7",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<23>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a442d917b9bd6352",
+      "location": "X5ELTIN2.BIN:08:E8",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b5f7694ffe4e23ee",
+      "location": "X5ELTIN2.BIN:08:E9",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<23>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc097df90555e709",
+      "location": "X5ELTIN2.BIN:08:EA",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "799877e1e100e44c",
+      "location": "X5ELTIN2.BIN:08:EB",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "72511c9be99b140e",
+      "location": "X5ELTIN2.BIN:08:EC",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<23>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c34ba97586f795c",
+      "location": "X5ELTIN2.BIN:08:ED",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4545ea1d091e0e69",
+      "location": "X5ELTIN2.BIN:08:EE",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7ad62585b583dda",
+      "location": "X5ELTIN2.BIN:08:EF",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ddd60d0d50c00ae",
+      "location": "X5ELTIN2.BIN:08:F0",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "62abfca635ac15eb",
+      "location": "X5ELTIN2.BIN:08:F1",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "61b7f425bc5410d1",
+      "location": "X5ELTIN2.BIN:08:F2",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<22>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "195849852f132e28",
+      "location": "X5ELTIN2.BIN:08:F3",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<1A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0754cdaa796d6f3f",
+      "location": "X5ELTIN2.BIN:08:F4",
+      "decision": "translated-p30",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "艾爾貝瑟姆教會與村長、神殿占領、機械守衛啟動問答、機械眼的生還／死亡取得線索與書籍。",
+    "保留問答及分支控制；寶庫地圖、機械眼、守衛啟動與加入條件未經正常遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ELTIN2.BIN",
+    "sha256": "77f77f1f54db1ab23388842e51ac55ea6a70d49959b4eae4e278be2f01ce6255",
+    "font_slots": 1237,
+    "bytes": 60112,
+    "max_record": 84,
+    "tree_pool_bytes_saved": 1247,
+    "translated_records": 1242,
+    "chinese_glyphs": 1013,
+    "capacity_remaining": 5424,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P30-final",
+    "target_sha256": "cf626e8f38109ee636a8f283948f2e103aeaf0bb94a76d73f731320debc9804d",
+    "patch_sha256": "a13cb3f0a957a0a5a73359d7678536f2207905bd7b528a080bcb3aa43eddee28",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ELTIN2.BIN:08:E0"
+    ],
+    "checks": [
+      "paging",
+      "question-menu",
+      "name-reference"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  },
+  "layout_audit": {
+    "new_keys": 40,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "retained_non_dialogue": [
+    {
+      "location": "X5ELTIN2.BIN:08:F5",
+      "key": "eaf452437654e5c2",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    },
+    {
+      "location": "X5ELTIN2.BIN:08:F7",
+      "key": "987a4576a960d81c",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    },
+    {
+      "location": "X5ELTIN2.BIN:08:F9",
+      "key": "987a4576a960d81c",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    }
+  ],
+  "layout_revision": {
+    "location": "X5ELTIN2.BIN:08:D6",
+    "reason": "在保留原暫停與換行順序下縮短句尾，避免「軍。」獨立成頁；正式建置已採修正版。"
+  }
+}

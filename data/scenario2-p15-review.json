@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "release": "S2-P15",
+  "records": 27,
+  "new_keys": 25,
+  "scopes": [
+    {
+      "bank": "X5ANA.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E6"
+    }
+  ],
+  "decisions": {
+    "translated-p15": 25,
+    "retain-original-punctuation": 1,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "645615ba67ec19e3",
+      "location": "X5ANA.BIN:08:CC",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "af92ca22df6cf6b6",
+      "location": "X5ANA.BIN:08:CD",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "018789f701ce242e",
+      "location": "X5ANA.BIN:08:CE",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8a258916dfd38dda",
+      "location": "X5ANA.BIN:08:CF",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "08eef59b638bd798",
+      "location": "X5ANA.BIN:08:D0",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4316166cdc2c769d",
+      "location": "X5ANA.BIN:08:D1",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8d88c22bb0afa647",
+      "location": "X5ANA.BIN:08:D2",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "380925f988f04049",
+      "location": "X5ANA.BIN:08:D3",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "85b17f9fbb42046c",
+      "location": "X5ANA.BIN:08:D4",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "653b3244d834fa73",
+      "location": "X5ANA.BIN:08:D5",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bc4c0999588588df",
+      "location": "X5ANA.BIN:08:D6",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f254665ac8537ab5",
+      "location": "X5ANA.BIN:08:D7",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<33>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fd82356e2c6f8d0b",
+      "location": "X5ANA.BIN:08:D8",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d0ae1fb5932a2ec6",
+      "location": "X5ANA.BIN:08:D9",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<36>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cb00661b0b55ffde",
+      "location": "X5ANA.BIN:08:DA",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<36>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0d87eb56e62eb6c7",
+      "location": "X5ANA.BIN:08:DB",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "62bb2adf00a823b9",
+      "location": "X5ANA.BIN:08:DC",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<36>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b1c68198ca643522",
+      "location": "X5ANA.BIN:08:DD",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<33>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "869576326fdc1367",
+      "location": "X5ANA.BIN:08:DE",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "797f440c9fee25af",
+      "location": "X5ANA.BIN:08:DF",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "93a04eba2600c3fd",
+      "location": "X5ANA.BIN:08:E0",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<33>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ca1019445a3674da",
+      "location": "X5ANA.BIN:08:E1",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<36>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5ANA.BIN:08:E2",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fe34ca6b234cda8a",
+      "location": "X5ANA.BIN:08:E3",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b34ef8408ca03f0d",
+      "location": "X5ANA.BIN:08:E4",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1bdea302e940c2e8",
+      "location": "X5ANA.BIN:08:E5",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ebac0eaaf06de4c",
+      "location": "X5ANA.BIN:08:E6",
+      "decision": "translated-p15",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-and-capacity-verified-gameplay-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": "阿納費克特居民、運河潮流、戰場見聞與白騎士被俘線索、向村長借船及地點提示；正常前後狀態與借船條件尚待遊玩驗證。",
+  "compiled_banks": [
+    {
+      "bank": "X5ANA.BIN",
+      "sha256": "23dc6dfba188c0d0d08cb6f244521a875f2ef5074e43a30242be35d97521c408",
+      "bytes": 54828,
+      "capacity_remaining": 10708
+    }
+  ],
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ANA.BIN:08:D1"
+    ],
+    "checks": [
+      "paging"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  }
+}

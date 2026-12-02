@@ -1,0 +1,5264 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "source_sha256": "895aef77644cf7209b11b788cbf8e252a2263754165c4836038917661cee4b14",
+  "source_files": 1278,
+  "non_x5_files_scanned": 1193,
+  "file_types": {
+    "BIN": 711,
+    "TXT": 3,
+    "TON": 12,
+    "SEQ": 20,
+    "MPD": 119,
+    "DAT": 128,
+    "CHP": 62,
+    "CDDA2": 1,
+    "FNT": 1,
+    "SPR": 4,
+    "CPK": 2,
+    "ENV": 1,
+    "CHR": 129
+  },
+  "retained_context_candidates": 523,
+  "entries": [
+    {
+      "file": "1ST.BIN",
+      "offset": 40696,
+      "key": "986c91e6d11b2bd4",
+      "encoding": "ascii",
+      "byte_length": 7,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 40776,
+      "key": "eb56bbd60543505e",
+      "encoding": "ascii",
+      "byte_length": 7,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 51512,
+      "key": "9fa04066cf965114",
+      "encoding": "ascii",
+      "byte_length": 13,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 56552,
+      "key": "4b0907b0305c5f72",
+      "encoding": "ascii",
+      "byte_length": 17,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 56572,
+      "key": "0f4f980e40b5da21",
+      "encoding": "ascii",
+      "byte_length": 16,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 56868,
+      "key": "965742bbc802aa97",
+      "encoding": "ascii",
+      "byte_length": 32,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 57312,
+      "key": "25a4b5feab45ec92",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 57324,
+      "key": "9ac2d8f8b7a9c253",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 78340,
+      "key": "9ec1174ff324fc79",
+      "encoding": "ascii",
+      "byte_length": 19,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 78360,
+      "key": "c694d3557fd2bd6f",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 88000,
+      "key": "d432302357ab06b5",
+      "encoding": "ascii",
+      "byte_length": 31,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "1ST.BIN",
+      "offset": 120580,
+      "key": "46705d53c1b27912",
+      "encoding": "ascii",
+      "byte_length": 58,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X002.BIN",
+      "offset": 936,
+      "key": "9c3fefcc6d42ee3c",
+      "encoding": "ascii",
+      "byte_length": 7,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X004.BIN",
+      "offset": 5258,
+      "key": "b322d148ed9bfc1e",
+      "encoding": "ascii",
+      "byte_length": 28,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X005.BIN",
+      "offset": 2560,
+      "key": "f32fe03509e3ff56",
+      "encoding": "ascii",
+      "byte_length": 17,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X005.BIN",
+      "offset": 4804,
+      "key": "ce7328aa167fb561",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X007.BIN",
+      "offset": 23580,
+      "key": "f8c410bfe0cb9d19",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X008.BIN",
+      "offset": 17980,
+      "key": "f90321ca29782e94",
+      "encoding": "ascii",
+      "byte_length": 14,
+      "category": "compact-stat-or-debug-heading",
+      "decision": "retain-established-abbreviation",
+      "reason_zh": "能力縮寫／診斷欄位沿用保留方針，原介面是否呼叫不作未使用斷言。"
+    },
+    {
+      "file": "X014.BIN",
+      "offset": 11120,
+      "key": "4744d1c081c47480",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X014.BIN",
+      "offset": 64892,
+      "key": "9e8b79ac3d651b1f",
+      "encoding": "ascii",
+      "byte_length": 15,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 472,
+      "key": "eb5d8a146ff27edf",
+      "encoding": "ascii",
+      "byte_length": 22,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 496,
+      "key": "292f3f52d48a97e3",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 520,
+      "key": "493dc8ead509c9cb",
+      "encoding": "ascii",
+      "byte_length": 28,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 552,
+      "key": "90b8e60bb9296604",
+      "encoding": "ascii",
+      "byte_length": 28,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 3228,
+      "key": "c1cbc866b03b4c93",
+      "encoding": "ascii",
+      "byte_length": 6,
+      "category": "compact-stat-or-debug-heading",
+      "decision": "retain-established-abbreviation",
+      "reason_zh": "能力縮寫／診斷欄位沿用保留方針，原介面是否呼叫不作未使用斷言。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 3236,
+      "key": "cb9376ffe38624c3",
+      "encoding": "ascii",
+      "byte_length": 6,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X017.BIN",
+      "offset": 20556,
+      "key": "bd6c9242569563da",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 6196,
+      "key": "7f2b1dd46e91ad70",
+      "encoding": "ascii",
+      "byte_length": 26,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 17928,
+      "key": "8278419367ada0a9",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 17952,
+      "key": "afc6f9e8f846e297",
+      "encoding": "ascii",
+      "byte_length": 19,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 17972,
+      "key": "be9552974c63b229",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18008,
+      "key": "11b06afe21ed94b0",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18044,
+      "key": "a679222b020d3648",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18068,
+      "key": "5b513a2979399cd2",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18080,
+      "key": "a5009488abdd2af7",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18104,
+      "key": "c45ed9fc61c38155",
+      "encoding": "ascii",
+      "byte_length": 39,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18144,
+      "key": "3b0014da0656e7f0",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X022.BIN",
+      "offset": 18156,
+      "key": "9452e256a9b757e6",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X026.BIN",
+      "offset": 588,
+      "key": "7c7bbf9b390b1310",
+      "encoding": "ascii",
+      "byte_length": 26,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X026.BIN",
+      "offset": 1680,
+      "key": "eaebc2d2858ebb2e",
+      "encoding": "ascii",
+      "byte_length": 40,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X026.BIN",
+      "offset": 4040,
+      "key": "9437df01792b43b2",
+      "encoding": "ascii",
+      "byte_length": 33,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X026.BIN",
+      "offset": 4076,
+      "key": "e057f0b878a21187",
+      "encoding": "ascii",
+      "byte_length": 32,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X032.BIN",
+      "offset": 14200,
+      "key": "79daec804040abda",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X032.BIN",
+      "offset": 22528,
+      "key": "7c7bbf9b390b1310",
+      "encoding": "ascii",
+      "byte_length": 26,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X032.BIN",
+      "offset": 24856,
+      "key": "a401130d21fd892c",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X046.BIN",
+      "offset": 2468,
+      "key": "b2700452167a3f7e",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X046.BIN",
+      "offset": 5788,
+      "key": "3c9c15ccdf386328",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X046.BIN",
+      "offset": 5800,
+      "key": "214298d1e550cc9d",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X046.BIN",
+      "offset": 7644,
+      "key": "188dcd76b0139f73",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X046.BIN",
+      "offset": 8512,
+      "key": "d2159eaeaae88013",
+      "encoding": "ascii",
+      "byte_length": 6,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X046.BIN",
+      "offset": 8536,
+      "key": "d30fca8b3e455c44",
+      "encoding": "ascii",
+      "byte_length": 7,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X048.BIN",
+      "offset": 576,
+      "key": "4c15eaddb47ed39f",
+      "encoding": "ascii",
+      "byte_length": 39,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X049.BIN",
+      "offset": 620,
+      "key": "0844afc2b19de927",
+      "encoding": "ascii",
+      "byte_length": 15,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X12BAL.BIN",
+      "offset": 7808,
+      "key": "8c497ae15b86f08e",
+      "encoding": "ascii",
+      "byte_length": 27,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X12BAL.BIN",
+      "offset": 12352,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X12BAL.BIN",
+      "offset": 12364,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AIRO.BIN",
+      "offset": 14792,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AIRO.BIN",
+      "offset": 14804,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AIROIN.BIN",
+      "offset": 13416,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AIROIN.BIN",
+      "offset": 13428,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AMIDA.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AMIDA.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ANA.BIN",
+      "offset": 13440,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ANA.BIN",
+      "offset": 13452,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AS_BRK.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1AS_BRK.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ATBTL2.BIN",
+      "offset": 12632,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ATBTL2.BIN",
+      "offset": 12644,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B4_DAS.BIN",
+      "offset": 896,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B4_DAS.BIN",
+      "offset": 8316,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B4_DAS.BIN",
+      "offset": 8328,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL201.BIN",
+      "offset": 1660,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL201.BIN",
+      "offset": 9080,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL201.BIN",
+      "offset": 9092,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL202.BIN",
+      "offset": 15228,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL202.BIN",
+      "offset": 15240,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL204.BIN",
+      "offset": 5132,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL204.BIN",
+      "offset": 12552,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL204.BIN",
+      "offset": 12564,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL205.BIN",
+      "offset": 9872,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL205.BIN",
+      "offset": 9884,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL206.BIN",
+      "offset": 14208,
+      "key": "8c497ae15b86f08e",
+      "encoding": "ascii",
+      "byte_length": 27,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL207.BIN",
+      "offset": 8655,
+      "key": "667ed7432f10ed25",
+      "encoding": "ascii",
+      "byte_length": 28,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL208.BIN",
+      "offset": 10640,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL208.BIN",
+      "offset": 10652,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL210.BIN",
+      "offset": 9368,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL210.BIN",
+      "offset": 9380,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL212.BIN",
+      "offset": 3760,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL212.BIN",
+      "offset": 11144,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL212.BIN",
+      "offset": 11156,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL213.BIN",
+      "offset": 9576,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL213.BIN",
+      "offset": 9588,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL215.BIN",
+      "offset": 21292,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL215.BIN",
+      "offset": 21316,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL215.BIN",
+      "offset": 24784,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL215.BIN",
+      "offset": 24796,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL216.BIN",
+      "offset": 11440,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL216.BIN",
+      "offset": 11452,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL217.BIN",
+      "offset": 1524,
+      "key": "d4b853372a9dcdf4",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1BTL219.BIN",
+      "offset": 13096,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL220.BIN",
+      "offset": 5188,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL220.BIN",
+      "offset": 11136,
+      "key": "8c497ae15b86f08e",
+      "encoding": "ascii",
+      "byte_length": 27,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL221.BIN",
+      "offset": 11812,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL221.BIN",
+      "offset": 11824,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL222.BIN",
+      "offset": 9012,
+      "key": "d4b853372a9dcdf4",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1BTL222.BIN",
+      "offset": 9024,
+      "key": "25c09e14eaed8a48",
+      "encoding": "ascii",
+      "byte_length": 14,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL223.BIN",
+      "offset": 9212,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL223.BIN",
+      "offset": 9224,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL224.BIN",
+      "offset": 1420,
+      "key": "c7e08e02b9854638",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1BTL225.BIN",
+      "offset": 1372,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL225.BIN",
+      "offset": 8792,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL225.BIN",
+      "offset": 8804,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL226.BIN",
+      "offset": 8684,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL227.BIN",
+      "offset": 752,
+      "key": "d4b853372a9dcdf4",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1BTL229.BIN",
+      "offset": 12644,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL229.BIN",
+      "offset": 12656,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL230.BIN",
+      "offset": 9760,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL230.BIN",
+      "offset": 9772,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL237.BIN",
+      "offset": 11452,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL237.BIN",
+      "offset": 11464,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL42.BIN",
+      "offset": 8216,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL42.BIN",
+      "offset": 8228,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL43.BIN",
+      "offset": 8564,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL43.BIN",
+      "offset": 8576,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL45.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL45.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL47.BIN",
+      "offset": 12420,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL47.BIN",
+      "offset": 12432,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL47.BIN",
+      "offset": 13268,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL47.BIN",
+      "offset": 13292,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL49.BIN",
+      "offset": 9864,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL49.BIN",
+      "offset": 9876,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL51A.BIN",
+      "offset": 12444,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL51A.BIN",
+      "offset": 12456,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL51B.BIN",
+      "offset": 9448,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL51B.BIN",
+      "offset": 9460,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL53.BIN",
+      "offset": 10988,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL53.BIN",
+      "offset": 11000,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL54.BIN",
+      "offset": 8656,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL54.BIN",
+      "offset": 8668,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL56.BIN",
+      "offset": 15608,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL56.BIN",
+      "offset": 15620,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL63.BIN",
+      "offset": 15972,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL63.BIN",
+      "offset": 15984,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL65.BIN",
+      "offset": 7020,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL65.BIN",
+      "offset": 14780,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL65.BIN",
+      "offset": 14792,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1BTL99.BIN",
+      "offset": 2304,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_RM01.BIN",
+      "offset": 10568,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_RM01.BIN",
+      "offset": 10580,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_ROYA.BIN",
+      "offset": 18452,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_ROYA.BIN",
+      "offset": 18464,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_SANB.BIN",
+      "offset": 8660,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_SANB.BIN",
+      "offset": 8672,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_YAKA.BIN",
+      "offset": 7040,
+      "key": "8c497ae15b86f08e",
+      "encoding": "ascii",
+      "byte_length": 27,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_YAKA.BIN",
+      "offset": 11584,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1B_YAKA.BIN",
+      "offset": 11596,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1CHIKA.BIN",
+      "offset": 7252,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1DUIN1.BIN",
+      "offset": 12616,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1DUIN1.BIN",
+      "offset": 12628,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1DUIN2.BIN",
+      "offset": 10192,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1DUIN2.BIN",
+      "offset": 10204,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELBECH.BIN",
+      "offset": 12372,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELBECH.BIN",
+      "offset": 12384,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELT.BIN",
+      "offset": 5180,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELT.BIN",
+      "offset": 10464,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELT.BIN",
+      "offset": 10488,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELT.BIN",
+      "offset": 13956,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELT.BIN",
+      "offset": 13968,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELTIN.BIN",
+      "offset": 12508,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELTIN.BIN",
+      "offset": 12520,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELTIN2.BIN",
+      "offset": 11788,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ELTIN2.BIN",
+      "offset": 11800,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 140,
+      "key": "dea0f0994477df21",
+      "encoding": "ascii",
+      "byte_length": 26,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 168,
+      "key": "760d1789cfca7396",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 192,
+      "key": "b2603d9246a1773c",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 216,
+      "key": "c38fe75b3920cdc1",
+      "encoding": "ascii",
+      "byte_length": 13,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 232,
+      "key": "415dec62f6121ae9",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 256,
+      "key": "70e636c568dcb732",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 280,
+      "key": "128a99662ef0fa78",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 304,
+      "key": "0e90f2428972e524",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 328,
+      "key": "452c9a29c9a21689",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 352,
+      "key": "9207969215405b65",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 376,
+      "key": "2424207077db6d20",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 400,
+      "key": "022c7aeb62e8c217",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 424,
+      "key": "43d71de5f0489b46",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 448,
+      "key": "d5d99db251aa2776",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 476,
+      "key": "67a53cfb43fae557",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 500,
+      "key": "825f6eafb8d37c65",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 524,
+      "key": "9e22f80acd5acfa4",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 548,
+      "key": "d20ddc7a420e8f9a",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 576,
+      "key": "4e1aa36c965d3531",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 604,
+      "key": "7faca1f948e2ff1b",
+      "encoding": "ascii",
+      "byte_length": 17,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 624,
+      "key": "fd12e640927249a3",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 648,
+      "key": "7dadb2cd1c2ad863",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 672,
+      "key": "73de5ece740078d4",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 696,
+      "key": "d06e92bcb4d7f09e",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 720,
+      "key": "3dfbd8e5ec03ab17",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 744,
+      "key": "678c082c3b4234a3",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 768,
+      "key": "8e4bf1a737a58e3f",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 792,
+      "key": "177cc924bddaff40",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 816,
+      "key": "ef4ebfef6eb5684b",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 840,
+      "key": "5fa085c7ab54af34",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 864,
+      "key": "a201334a7a917296",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 888,
+      "key": "103c189a14eb5c63",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 912,
+      "key": "766bee1cf8394e1b",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 936,
+      "key": "d642ca3b17fc803e",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 960,
+      "key": "1288629aa1a0be6d",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 984,
+      "key": "767e29f73e729c27",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1008,
+      "key": "abd12e69800a7470",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1032,
+      "key": "f5fdf72ba4eb5187",
+      "encoding": "ascii",
+      "byte_length": 12,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1048,
+      "key": "8e0e8029fea793fe",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1072,
+      "key": "abd649d9aac1c595",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1096,
+      "key": "6e069c0d504e1d6a",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1120,
+      "key": "cd088e17027a0a10",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1144,
+      "key": "2cbeae09f7ec10a2",
+      "encoding": "ascii",
+      "byte_length": 15,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1160,
+      "key": "728dd257cbf6b747",
+      "encoding": "ascii",
+      "byte_length": 13,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1176,
+      "key": "7ab963be4a4a53ac",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1196,
+      "key": "5cacfffa5bd1e680",
+      "encoding": "ascii",
+      "byte_length": 16,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1216,
+      "key": "7865e1d505b7aae1",
+      "encoding": "ascii",
+      "byte_length": 17,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1236,
+      "key": "1d3181b839c9944f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1248,
+      "key": "73a57718a842d362",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1260,
+      "key": "e00337b1df59641d",
+      "encoding": "ascii",
+      "byte_length": 14,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1276,
+      "key": "af563052c89a9c99",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1300,
+      "key": "8efba617112c735e",
+      "encoding": "ascii",
+      "byte_length": 17,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1320,
+      "key": "fccd3d0a86189a62",
+      "encoding": "ascii",
+      "byte_length": 30,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1352,
+      "key": "8b2a7a47da087fc1",
+      "encoding": "ascii",
+      "byte_length": 12,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1368,
+      "key": "2d3b48143ed2b921",
+      "encoding": "ascii",
+      "byte_length": 12,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1384,
+      "key": "901bee474c752370",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1404,
+      "key": "631cb69702362ab7",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1428,
+      "key": "2b7a4eb1600bce2c",
+      "encoding": "ascii",
+      "byte_length": 17,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1448,
+      "key": "98ee4021c6f1b0e4",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1460,
+      "key": "93f64d6d8c567604",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1480,
+      "key": "c149bc14e45c0d92",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1492,
+      "key": "fd17ef3b01f83e0c",
+      "encoding": "ascii",
+      "byte_length": 25,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1520,
+      "key": "818f067422d931ca",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1544,
+      "key": "8bfdc45e6238eb0e",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1568,
+      "key": "d7a0c8cd22a29e1b",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1592,
+      "key": "52d7fff952690297",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1616,
+      "key": "810e0951116b1de4",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1640,
+      "key": "d7a8e5a39fe57f23",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1664,
+      "key": "45cd2fe2c0d6ebd6",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1688,
+      "key": "7cdb13479e35337a",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1712,
+      "key": "09a2508642034503",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1736,
+      "key": "98e2cde27c4bd726",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1760,
+      "key": "11bbe684bc5b4edd",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1784,
+      "key": "8491b2f42c686461",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1808,
+      "key": "c3a8ef1c82e53a52",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1832,
+      "key": "870bbf4935ab1a6b",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1856,
+      "key": "080c4f491f6117d0",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1880,
+      "key": "fc687e04dcfc89ed",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1904,
+      "key": "a62de449485fce4b",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1928,
+      "key": "1c0d89aea4c1fe24",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1952,
+      "key": "3882c31c69c307e7",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 1976,
+      "key": "b74f5fb04ee949b9",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2000,
+      "key": "bb2b6504acb9c9e7",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2024,
+      "key": "e04832169116eecf",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2048,
+      "key": "5b3fbd6fe21c196f",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2072,
+      "key": "f4f1bddcf7e2abf0",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2096,
+      "key": "30f1cc0c4b869305",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2120,
+      "key": "c001ffb6cbd2ac8d",
+      "encoding": "ascii",
+      "byte_length": 12,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2136,
+      "key": "e13c64fd8a3781f6",
+      "encoding": "ascii",
+      "byte_length": 7,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2156,
+      "key": "7b637c6a9bdaf882",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2180,
+      "key": "bee4cb89a28038f2",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2204,
+      "key": "c3c18133d0207d23",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2228,
+      "key": "677c56f5124d664e",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2252,
+      "key": "85b2ddc9bc8e7921",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2276,
+      "key": "cb878bc765b2add5",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2300,
+      "key": "5c6642e5db592a06",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2324,
+      "key": "746d41fab2149fa4",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2348,
+      "key": "deb1f84674493183",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2372,
+      "key": "48ca1f7398cbd556",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2396,
+      "key": "6bc72f513f41d0a7",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2420,
+      "key": "be24863ae5e5e64d",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2444,
+      "key": "15052936180e52a4",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2468,
+      "key": "c7b9debdf720f042",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2492,
+      "key": "1cd29fa5a6a9db18",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2516,
+      "key": "75f4eaf4401e59ff",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2540,
+      "key": "c8ae46895073845a",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2564,
+      "key": "dcac4189ba0bef60",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2588,
+      "key": "d667326d480d3257",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2612,
+      "key": "e4e19bcb62d212be",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2636,
+      "key": "d52c9d39b0684ad8",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2660,
+      "key": "59832a9c26728197",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2684,
+      "key": "1c145e6528c9a7fe",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2708,
+      "key": "146e4cf5ac1a2c48",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2732,
+      "key": "149024cbcba21818",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2756,
+      "key": "767fbe4efe0896ef",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2780,
+      "key": "67b4fa3eae339068",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2828,
+      "key": "faf51ab86fa6ed18",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2852,
+      "key": "4df53b5f7163c35d",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2876,
+      "key": "a6db9baebf79521d",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2900,
+      "key": "82beaa059dd2d95d",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2924,
+      "key": "311b1d36a5636d15",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2948,
+      "key": "0d317ff5d1d09113",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2972,
+      "key": "12a1679e9a6b624b",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 2996,
+      "key": "609d42673272e0bb",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3020,
+      "key": "71af27b478d9a222",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3044,
+      "key": "4d5b78637b1abc46",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3068,
+      "key": "2d4c72ebf483dcec",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3092,
+      "key": "f9b0e6cb2c823b69",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3116,
+      "key": "3da2f1132b9e19c0",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3144,
+      "key": "d731e7693bb01ec3",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3172,
+      "key": "9555d13b786069ba",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3196,
+      "key": "fcef9bd8a74f6bbe",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3220,
+      "key": "9457c86ab80adcef",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3244,
+      "key": "40bd639b7d70a8a3",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3268,
+      "key": "e68b36b17cbd9908",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3280,
+      "key": "22574d7f624e1b50",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3292,
+      "key": "8cbfc8ce0dc751cc",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3316,
+      "key": "22ab74bb177304c7",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3340,
+      "key": "f8c0f2ef6e0683e9",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3364,
+      "key": "f70d2002af165595",
+      "encoding": "ascii",
+      "byte_length": 13,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3380,
+      "key": "05f74acca1d2daf2",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3404,
+      "key": "274cacf330f9fb71",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3428,
+      "key": "8757baceb71a04e3",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3452,
+      "key": "9bcb0654b1fbb721",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3476,
+      "key": "b07632e2bad809fd",
+      "encoding": "ascii",
+      "byte_length": 23,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3500,
+      "key": "fc5ba913a38f730c",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3528,
+      "key": "8476749a2ec3ce24",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1ENDING.BIN",
+      "offset": 3556,
+      "key": "e8aa1d3e5a0d10f5",
+      "encoding": "ascii",
+      "byte_length": 27,
+      "category": "credit-and-ending-label-or-identifier",
+      "decision": "retain-per-credit-or-technical-policy",
+      "reason_zh": "片尾職務、署名、品牌與周邊識別資料依既定方針保留；不改寫程式字串。"
+    },
+    {
+      "file": "X1EV210.BIN",
+      "offset": 12440,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1EV210.BIN",
+      "offset": 12464,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1EV210.BIN",
+      "offset": 16272,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1EV210.BIN",
+      "offset": 16284,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED45.BIN",
+      "offset": 740,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED45.BIN",
+      "offset": 764,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED45.BIN",
+      "offset": 20516,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED45.BIN",
+      "offset": 20528,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED50.BIN",
+      "offset": 8396,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED50.BIN",
+      "offset": 8408,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED63.BIN",
+      "offset": 400,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED63.BIN",
+      "offset": 424,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED68.BIN",
+      "offset": 10968,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FED68.BIN",
+      "offset": 10980,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FIELD.BIN",
+      "offset": 8140,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FIELD.BIN",
+      "offset": 8152,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FNJIN.BIN",
+      "offset": 10592,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FNJIN.BIN",
+      "offset": 10604,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FTIN_A.BIN",
+      "offset": 11144,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FTIN_A.BIN",
+      "offset": 11156,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FUNE_T.BIN",
+      "offset": 9728,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1FUNE_T.BIN",
+      "offset": 9740,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1GURABI.BIN",
+      "offset": 17516,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1GURABI.BIN",
+      "offset": 17528,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HASBTL.BIN",
+      "offset": 24712,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HASBTL.BIN",
+      "offset": 24724,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNEND.BIN",
+      "offset": 14100,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNEND.BIN",
+      "offset": 14112,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN00.BIN",
+      "offset": 6820,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN00.BIN",
+      "offset": 10588,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN00.BIN",
+      "offset": 17092,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN00.BIN",
+      "offset": 17104,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN01.BIN",
+      "offset": 7612,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN02.BIN",
+      "offset": 248,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN02.BIN",
+      "offset": 9540,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HNSN02.BIN",
+      "offset": 9552,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HOR.BIN",
+      "offset": 7724,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1HOR.BIN",
+      "offset": 7736,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1LINE.BIN",
+      "offset": 1696,
+      "key": "7e833f4b0d511e23",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1LINE.BIN",
+      "offset": 10784,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1LINE.BIN",
+      "offset": 10796,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1LVD_A.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1LVD_A.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1LVD_B.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1LVD_B.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1L_HON.BIN",
+      "offset": 8772,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1L_HON.BIN",
+      "offset": 8784,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1L_RM01.BIN",
+      "offset": 10648,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1L_RM01.BIN",
+      "offset": 10660,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MGMA02.BIN",
+      "offset": 6456,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MGMA02.BIN",
+      "offset": 15252,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MGMA02.BIN",
+      "offset": 15264,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MITI00.BIN",
+      "offset": 9484,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MITI00.BIN",
+      "offset": 9496,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MUBAR2.BIN",
+      "offset": 8104,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1MUBAR2.BIN",
+      "offset": 8116,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OP201.BIN",
+      "offset": 7020,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OP201.BIN",
+      "offset": 7044,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OP202.BIN",
+      "offset": 12420,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OP202.BIN",
+      "offset": 12432,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OP202.BIN",
+      "offset": 16364,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OP202.BIN",
+      "offset": 16388,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OPMOV.BIN",
+      "offset": 848,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OPMOV.BIN",
+      "offset": 4936,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1OPMOV.BIN",
+      "offset": 4960,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S2SRM1.BIN",
+      "offset": 19236,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S2SRM1.BIN",
+      "offset": 19248,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S2SRM2.BIN",
+      "offset": 9744,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S2SRM2.BIN",
+      "offset": 9756,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARA21.BIN",
+      "offset": 16452,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARA21.BIN",
+      "offset": 16464,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARA22.BIN",
+      "offset": 10860,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARA22.BIN",
+      "offset": 10872,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARA23.BIN",
+      "offset": 13380,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARA23.BIN",
+      "offset": 13392,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARBR5.BIN",
+      "offset": 8548,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SARBR5.BIN",
+      "offset": 8560,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SAR_E5.BIN",
+      "offset": 17536,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SAR_E5.BIN",
+      "offset": 17548,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SAR_W.BIN",
+      "offset": 21240,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SAR_W.BIN",
+      "offset": 21252,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SAR_W5.BIN",
+      "offset": 12984,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SAR_W5.BIN",
+      "offset": 12996,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SENNAI.BIN",
+      "offset": 11636,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SENNAI.BIN",
+      "offset": 11648,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SERM21.BIN",
+      "offset": 11836,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SERM21.BIN",
+      "offset": 11848,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SERM22.BIN",
+      "offset": 10852,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SERM22.BIN",
+      "offset": 10864,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SERM23.BIN",
+      "offset": 9932,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SERM23.BIN",
+      "offset": 9944,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SHASI5.BIN",
+      "offset": 8308,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SHASI5.BIN",
+      "offset": 8320,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SHOP_T.BIN",
+      "offset": 22100,
+      "key": "63c23c254148cf39",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SHOP_T.BIN",
+      "offset": 22112,
+      "key": "a2c123ce9d07ddf5",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1SHOP_T.BIN",
+      "offset": 22136,
+      "key": "47411b0e19f396a5",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SHOP_T.BIN",
+      "offset": 22148,
+      "key": "165a566151cd6b59",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SNIOKI.BIN",
+      "offset": 17640,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SNIOKI.BIN",
+      "offset": 17652,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SOGEST.BIN",
+      "offset": 8348,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SOGEST.BIN",
+      "offset": 8360,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_1FA.BIN",
+      "offset": 8667,
+      "key": "2a4f16e72ac15008",
+      "encoding": "ascii",
+      "byte_length": 28,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_1FA.BIN",
+      "offset": 13212,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_1FA.BIN",
+      "offset": 13224,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_2FA.BIN",
+      "offset": 9800,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_2FA.BIN",
+      "offset": 9812,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_B1A.BIN",
+      "offset": 12344,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SO_B1A.BIN",
+      "offset": 12356,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2.BIN",
+      "offset": 10128,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2.BIN",
+      "offset": 10140,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2IN.BIN",
+      "offset": 12528,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2IN.BIN",
+      "offset": 12540,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2IN2.BIN",
+      "offset": 14056,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2IN2.BIN",
+      "offset": 14068,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2OLD.BIN",
+      "offset": 10764,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ST2OLD.BIN",
+      "offset": 10776,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STACH.BIN",
+      "offset": 12448,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STACH.BIN",
+      "offset": 12460,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAIN.BIN",
+      "offset": 15764,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAIN.BIN",
+      "offset": 15776,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMP.BIN",
+      "offset": 14840,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMP.BIN",
+      "offset": 14852,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMP2.BIN",
+      "offset": 12008,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMP2.BIN",
+      "offset": 12020,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMP3.BIN",
+      "offset": 10732,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMP3.BIN",
+      "offset": 10744,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMPN.BIN",
+      "offset": 13996,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMPN.BIN",
+      "offset": 14020,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMPN.BIN",
+      "offset": 17488,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STAMPN.BIN",
+      "offset": 17500,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STIN.BIN",
+      "offset": 11088,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STIN.BIN",
+      "offset": 11100,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STIN.BIN",
+      "offset": 13468,
+      "key": "63c23c254148cf39",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STIN.BIN",
+      "offset": 13480,
+      "key": "a2c123ce9d07ddf5",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1STIN.BIN",
+      "offset": 13504,
+      "key": "47411b0e19f396a5",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STIN.BIN",
+      "offset": 13516,
+      "key": "165a566151cd6b59",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STJI.BIN",
+      "offset": 15052,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1STJI.BIN",
+      "offset": 15076,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SUWAN.BIN",
+      "offset": 11996,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SUWAN.BIN",
+      "offset": 12020,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SUWAN.BIN",
+      "offset": 16572,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SUWAN.BIN",
+      "offset": 16584,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWA_CT.BIN",
+      "offset": 11088,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWA_CT.BIN",
+      "offset": 11100,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWA_RM.BIN",
+      "offset": 11872,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWA_RM.BIN",
+      "offset": 11884,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWND.BIN",
+      "offset": 12024,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWND.BIN",
+      "offset": 12048,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWND.BIN",
+      "offset": 15516,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWND.BIN",
+      "offset": 15528,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWRM51.BIN",
+      "offset": 10700,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWRM51.BIN",
+      "offset": 10712,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWRM52.BIN",
+      "offset": 10280,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1SWRM52.BIN",
+      "offset": 10292,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_DECK.BIN",
+      "offset": 3788,
+      "key": "e9d4104377b8ac6d",
+      "encoding": "ascii",
+      "byte_length": 20,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_DECK.BIN",
+      "offset": 14916,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_DECK.BIN",
+      "offset": 14928,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_HASI.BIN",
+      "offset": 9956,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_HASI.BIN",
+      "offset": 9968,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM51.BIN",
+      "offset": 10844,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM51.BIN",
+      "offset": 10856,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM51.BIN",
+      "offset": 14308,
+      "key": "63c23c254148cf39",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM51.BIN",
+      "offset": 14320,
+      "key": "a2c123ce9d07ddf5",
+      "encoding": "ascii",
+      "byte_length": 11,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X1S_RM51.BIN",
+      "offset": 14344,
+      "key": "47411b0e19f396a5",
+      "encoding": "ascii",
+      "byte_length": 10,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM51.BIN",
+      "offset": 14356,
+      "key": "165a566151cd6b59",
+      "encoding": "ascii",
+      "byte_length": 9,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM52.BIN",
+      "offset": 9740,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM52.BIN",
+      "offset": 9752,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM53.BIN",
+      "offset": 9420,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_RM53.BIN",
+      "offset": 9432,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_ROYA.BIN",
+      "offset": 11932,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_ROYA.BIN",
+      "offset": 11944,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_SOTO.BIN",
+      "offset": 10084,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1S_SOTO.BIN",
+      "offset": 10096,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TAID00.BIN",
+      "offset": 16156,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TAID00.BIN",
+      "offset": 16168,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TEST01.BIN",
+      "offset": 9384,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TEST01.BIN",
+      "offset": 9396,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TMAP01.BIN",
+      "offset": 7724,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TMAP01.BIN",
+      "offset": 7736,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TM_OC.BIN",
+      "offset": 8076,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TM_OC.BIN",
+      "offset": 8088,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TURI21.BIN",
+      "offset": 8736,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TURI21.BIN",
+      "offset": 8748,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TURIHA.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1TURIHA.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1T_KABE.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1T_KABE.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1T_MIZU.BIN",
+      "offset": 9152,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1T_MIZU.BIN",
+      "offset": 9164,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1UMI.BIN",
+      "offset": 3460,
+      "key": "ae327933770f6356",
+      "encoding": "ascii",
+      "byte_length": 18,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1UMI.BIN",
+      "offset": 8744,
+      "key": "b0c945fddcb20543",
+      "encoding": "ascii",
+      "byte_length": 21,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1UMI.BIN",
+      "offset": 8768,
+      "key": "e363cc6042754041",
+      "encoding": "ascii",
+      "byte_length": 24,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1UMI.BIN",
+      "offset": 12236,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1UMI.BIN",
+      "offset": 12248,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1YSKI00.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1YSKI00.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ZOKU01.BIN",
+      "offset": 8064,
+      "key": "a1a02e9a0268cf7f",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X1ZOKU01.BIN",
+      "offset": 8076,
+      "key": "319483ccc8af136e",
+      "encoding": "ascii",
+      "byte_length": 8,
+      "category": "technical-or-opaque-candidate",
+      "decision": "retain-no-automatic-patch",
+      "reason_zh": "此為可讀位元組篩選結果，不能直接當作遊玩文字或自動替換。"
+    },
+    {
+      "file": "X3FREEZE.BIN",
+      "offset": 14728,
+      "key": "cb200ef53b085e27",
+      "encoding": "ascii",
+      "byte_length": 15,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X3TEXT.BIN",
+      "offset": 12028,
+      "key": "d23544c893a0da8a",
+      "encoding": "ascii",
+      "byte_length": 29,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X4SF3WK.BIN",
+      "offset": 22384,
+      "key": "c88df77cd1a56a06",
+      "encoding": "utf-16-be",
+      "byte_length": 32,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    },
+    {
+      "file": "X4SF3WK.BIN",
+      "offset": 28028,
+      "key": "c88df77cd1a56a06",
+      "encoding": "utf-16-be",
+      "byte_length": 32,
+      "category": "technical-context-or-binary-pattern",
+      "decision": "retain-pending-callsite",
+      "reason_zh": "程式識別、診斷或位元組型樣候選，保留原資料；若後續於玩家介面出現，再查原呼叫。"
+    }
+  ],
+  "all_spr_resources_identified": 4,
+  "embedded_prompt_exact_matches": 1,
+  "asset_textures_fully_decoded": false,
+  "notes": [
+    "原始字串、檔案內容與所有圖像只留本機 build。",
+    "已逐檔盤點所有非 X5 檔案並做可讀字串篩選；模型與壓縮圖形的隨機位元組會造成大量假陽性，不當成英文待翻鍵數。",
+    "四份 SPR 與一份內嵌提示已定位；MPD、CHR、CHP、DAT 與其它 BIN 內的所有材質仍未逐張完整解碼，不能宣稱沒有其它圖片文字。",
+    "沒有自動翻譯 credit 職務／署名、硬體錯誤、開發診斷或資源識別碼。"
+  ]
+}

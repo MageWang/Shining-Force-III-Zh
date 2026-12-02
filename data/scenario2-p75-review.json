@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "release": "S2-P75",
+  "records": 27,
+  "new_keys": 27,
+  "scopes": [
+    {
+      "bank": "X5ST2IN2.BIN",
+      "page": "08",
+      "first": "DC",
+      "last": "F6"
+    }
+  ],
+  "decisions": {
+    "translated-p75": 27
+  },
+  "entries": [
+    {
+      "key": "957a0533d4d88632",
+      "location": "X5ST2IN2.BIN:08:DC",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "be3bd13667202dcd",
+      "location": "X5ST2IN2.BIN:08:DD",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b8a32b3206e09283",
+      "location": "X5ST2IN2.BIN:08:DE",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ce12f8510e51e705",
+      "location": "X5ST2IN2.BIN:08:DF",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a7784b2551df1388",
+      "location": "X5ST2IN2.BIN:08:E0",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "93dab5dbdef78a49",
+      "location": "X5ST2IN2.BIN:08:E1",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0385d14e7cc2e1db",
+      "location": "X5ST2IN2.BIN:08:E2",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ce39e48fe6deefb5",
+      "location": "X5ST2IN2.BIN:08:E3",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1b2449b9a892a504",
+      "location": "X5ST2IN2.BIN:08:E4",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4c89bb92cca3adf4",
+      "location": "X5ST2IN2.BIN:08:E5",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fbd1ef9ed88ef0f1",
+      "location": "X5ST2IN2.BIN:08:E6",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "58916c7eee3c9a00",
+      "location": "X5ST2IN2.BIN:08:E7",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e33ba98c29ab31c1",
+      "location": "X5ST2IN2.BIN:08:E8",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "75e64e171ed144f4",
+      "location": "X5ST2IN2.BIN:08:E9",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "672e0cf1d9a2c168",
+      "location": "X5ST2IN2.BIN:08:EA",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a26c16ae94ae613c",
+      "location": "X5ST2IN2.BIN:08:EB",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5390a8e4f2528e4b",
+      "location": "X5ST2IN2.BIN:08:EC",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "98939bd4a463171d",
+      "location": "X5ST2IN2.BIN:08:ED",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "76b6a9e3b335e8d7",
+      "location": "X5ST2IN2.BIN:08:EE",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c45f8c30d73d10a",
+      "location": "X5ST2IN2.BIN:08:EF",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "11de631abe86b84f",
+      "location": "X5ST2IN2.BIN:08:F0",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f7c91c8540eb18fe",
+      "location": "X5ST2IN2.BIN:08:F1",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "411800ffd7ad116d",
+      "location": "X5ST2IN2.BIN:08:F2",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "564d8a63a5ed82ce",
+      "location": "X5ST2IN2.BIN:08:F3",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "819d064319e951bb",
+      "location": "X5ST2IN2.BIN:08:F4",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e296e1bf52404139",
+      "location": "X5ST2IN2.BIN:08:F5",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "032a74c0c064804a",
+      "location": "X5ST2IN2.BIN:08:F6",
+      "decision": "translated-p75",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "皇帝要求護衛、攻打首都與為阿朗特復仇的問答；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ST2IN2.BIN",
+    "sha256": "231bf2e7fc392d982d5b8bc1c70ebf899eb4a7c32deaabaaf601f3728b89eb32",
+    "font_slots": 1288,
+    "bytes": 61344,
+    "max_record": 76,
+    "tree_pool_bytes_saved": 938,
+    "translated_records": 1193,
+    "chinese_glyphs": 1064,
+    "capacity_remaining": 4192,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ST2IN2.BIN:08:EA"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P75-display-preview",
+    "directory": "build/scenario2/P75-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P75-display-page2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "b20bbf1413bd3a71d934019bcd06bc3389693145ca81fa81936f063d0555c32c",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 27,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "branch_groups": [
+    {
+      "role": "護衛、收復領土的問答",
+      "range": "08:DC..EC"
+    },
+    {
+      "role": "攻打首都與復仇的問答",
+      "range": "08:ED..F6"
+    }
+  ],
+  "layout_corrections": [
+    "X5ST2IN2.BIN:08:DE",
+    "X5ST2IN2.BIN:08:EF"
+  ],
+  "layout_fix_preview": {
+    "location": "X5ST2IN2.BIN:08:EF",
+    "build_directory": "build/scenario2/P75-layout-fix-preview",
+    "directory": "build/scenario2/P75-layout-fix-probe",
+    "additional_page_directories": [],
+    "normal_scene_gameplay_verified": false
+  }
+}

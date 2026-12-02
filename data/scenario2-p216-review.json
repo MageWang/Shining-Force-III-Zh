@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "release": "S2-P216",
+  "previous_release": "S2-P215",
+  "translated_keys": 6881,
+  "new_translation_keys": 0,
+  "revised_translation_keys": 11,
+  "revised_source_records": 924,
+  "entries": [
+    {
+      "key": "5309a11846aa28db",
+      "location": "X52BAL2.BIN:04:04",
+      "before": "<00>戒指：四屬性抗性 +5；每回合恢復 10 MP（使用時）<00>",
+      "after": "<00>戒指：四屬性抗性+5（使用：每回合MP+10）<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 328,
+      "after_width": 278,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "79d76c4c9947e013",
+      "location": "X52BAL2.BIN:04:0D",
+      "before": "<00>戒指：攻擊力 +15；使用時可施展雷電 Lv.2；遭到詛咒<00>",
+      "after": "<00>戒指：攻擊+15；使用雷電2級；詛咒<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 338,
+      "after_width": 227,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "0cfaa5a1f9e4b6f0",
+      "location": "X52BAL2.BIN:04:36",
+      "before": "<00>劍：火、雷與風屬性抗性 +30；使用時可召喚鳳凰 Lv.2<00>",
+      "after": "<00>劍：火、雷、風抗性+30；使用鳳凰2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 338,
+      "after_width": 241,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "f8d0196996026fd8",
+      "location": "X52BAL2.BIN:04:51",
+      "before": "<00>斧：特殊攻擊；使用時可施展靈氣 Lv.1；每回合恢復 2 HP<00>",
+      "after": "<00>斧：特殊攻擊；使用靈氣1級；每回合HP+2<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 357,
+      "after_width": 262,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "6bdd94c4b853bd27",
+      "location": "X52BAL2.BIN:04:60",
+      "before": "<00>手套：必殺 +5；反擊 +5；特殊攻擊；使用時可施展攻擊 Lv.1<00>",
+      "after": "<00>手套：必殺+5、反擊+5；特殊攻擊；使用攻擊1級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 378,
+      "after_width": 304,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "da6ff02362112281",
+      "location": "X52BAL2.BIN:04:61",
+      "before": "<00>手套：必殺 +5；反擊 +5；雷屬性抗性 +40；使用時可施展雷電 Lv.2<00>",
+      "after": "<00>手套：必殺+5、反擊+5、雷抗性+40；用雷電2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 420,
+      "after_width": 299,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "91b68257d4569358",
+      "location": "X52BAL2.BIN:04:69",
+      "before": "<00>法杖：特殊攻擊；附帶睡眠 Lv.1；每回合恢復 2 MP<00>",
+      "after": "<00>法杖：特殊攻擊、附帶睡眠1級；每回合MP+2<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 316,
+      "after_width": 277,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "4bed7d5bbd62ede7",
+      "location": "X52BAL2.BIN:04:6A",
+      "before": "<00>法杖：特殊攻擊；使用時可施展奪魂 Lv.2；每回合恢復 3 HP<00>",
+      "after": "<00>法杖：特殊攻擊；使用奪魂2級；每回合HP+3<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 371,
+      "after_width": 276,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "3b634a467905e1fa",
+      "location": "X52BAL2.BIN:04:76",
+      "before": "<00>箭：特殊攻擊；使用時可施展狂暴 Lv.1；每回合恢復 3 HP<00>",
+      "after": "<00>箭：特殊攻擊；使用狂暴1級；每回合HP+3<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 357,
+      "after_width": 262,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "37d77ffa787f4d37",
+      "location": "X52BAL2.BIN:04:A2",
+      "before": "<00>安卡：光屬性抗性 +20；暗屬性抗性 +10；使用時可召喚塔納托斯 Lv.2<00>",
+      "after": "<00>安卡：光抗性+20、暗抗性+10；用塔納托斯2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 436,
+      "after_width": 292,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "46aeeb40b0755eae",
+      "location": "X5BTL227.BIN:04:0C",
+      "before": "<00>戒指：攻擊+10、必殺+10；使用烈焰2級，受詛咒<00>",
+      "after": "<00>戒指：攻擊+10、必殺+10；使用烈焰2級；詛咒<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 306,
+      "after_width": 292,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    }
+  ],
+  "full_payload_audit": "build/scenario2/P216-payload-audit.json",
+  "all_other_text_controls_and_glyph_bitmaps_unchanged": true,
+  "glyph_orders_byte_identical_to_p215": true,
+  "controls_and_numbers_preserved": true,
+  "description_width_range": [
+    227,
+    304
+  ],
+  "description_ui_proof": {
+    "before": {
+      "directory": "build/scenario2/P216-ui-before-fixture",
+      "native_directory": "build/scenario2/P216-ui-before-panels",
+      "equipment": "step-0018.png",
+      "item": "step-0032.png",
+      "equipment_pixels": 436,
+      "item_pixels": 420,
+      "result": "visually-confirmed-clipping"
+    },
+    "after": {
+      "directory": "build/scenario2/P216-ui-after-fixture",
+      "native_directory": "build/scenario2/P216-ui-after-panels",
+      "equipment": "step-0018.png",
+      "item": "step-0032.png",
+      "equipment_pixels": 304,
+      "item_pixels": 299,
+      "result": "visually-confirmed-complete-text"
+    },
+    "scope": "same-ui-renderer-substitute-description-boundary-tests",
+    "intermediate_fixture_displayed_text_matches_final": true,
+    "individual_original_item_acquisition_verified": false
+  },
+  "public_ui_preview": {
+    "directory": "build/scenario2/P216-ui-public-preview",
+    "arguments": [
+      "equipment-description=X52BAL2.BIN:04:60",
+      "item-description=X52BAL2.BIN:04:61"
+    ],
+    "only_battle202_bank_overridden": true,
+    "static_controls_only": true
+  },
+  "short_tail_reviews": [
+    {
+      "key": "df8b4810668920ec",
+      "location": "X52BAL2.BIN:08:06",
+      "decision": "literal-only-screen-false-positive-dynamic-fields",
+      "reason_zh": "末頁含人物與物品欄位，不能只按交換的三個固定字判斷短尾頁；保留原兩句交換語意。",
+      "original_caller_verified": false,
+      "substitute_dialogue_evidence": []
+    },
+    {
+      "key": "491aeaa34065bdfa",
+      "location": "X52BAL2.BIN:08:1F",
+      "decision": "literal-only-screen-false-positive-dynamic-fields",
+      "reason_zh": "末頁含人物與物品欄位，不能只按交換的三個固定字判斷短尾頁；保留原兩句交換語意。",
+      "original_caller_verified": false,
+      "substitute_dialogue_evidence": []
+    },
+    {
+      "key": "4ad8b8cee299322b",
+      "location": "X5BTL227.BIN:09:D4",
+      "decision": "intentional-paused-complete-clause",
+      "reason_zh": "人民……唔……是完整停頓尾句，原停頓控制保留；兩頁替代顯示已確認。",
+      "original_caller_verified": false,
+      "substitute_dialogue_evidence": [
+        "build/scenario2/P216-tail-probe/frame-005399.png",
+        "build/scenario2/P216-tail-next/frame-000599.png"
+      ]
+    }
+  ],
+  "raw_short_tail_screen_flags": 3,
+  "unresolved_short_tail_screen_candidates": 0,
+  "remaining_dynamic_width_candidates": 9,
+  "additional_original_exchange_callers_pending": 2,
+  "normal_cue": "build/scenario2/S2-P216-final-v3/SF3-Scenario2-ZH-S2-P216.cue",
+  "normal_smoke": {
+    "directory": "build/scenario2/S2-P216-smoke",
+    "frames": 30721
+  },
+  "original_ui": {
+    "directory": "build/scenario2/P216-ui-reviewed",
+    "frames": 1533,
+    "evidence": [
+      "build/scenario2/P216-ui-reviewed/step-0012.png",
+      "build/scenario2/P216-ui-reviewed/step-0014.png",
+      "build/scenario2/P216-ui-reviewed/step-0016.png",
+      "build/scenario2/P216-ui-reviewed/step-0018.png",
+      "build/scenario2/P216-ui-reviewed/step-0032.png",
+      "build/scenario2/P216-ui-reviewed/step-0040.png"
+    ],
+    "prior_same_cue_continuation_directory": "build/scenario2/P216-ui-final",
+    "prior_frames": 1548
+  },
+  "unit_tests": 50,
+  "reproducible": true,
+  "all_85_banks_fit": true,
+  "minimum_remaining_bytes": 284,
+  "graphics_resources_identical_to_p215": true,
+  "sf1_fixed_r2_unchanged": true,
+  "cumulative_build": {
+    "entries": 6881,
+    "target_sha256": "3d84e03f3fbccf8210113369a6c6d7796962d209bcfef8649b28ececd02f6be6",
+    "patch_sha256": "0374e63ca99db778521ec088dd6824a65ca09d5a715866559443f822013654a2",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "appended_sectors": 2574,
+    "bps_roundtrip": true,
+    "fits_capacity": true
+  },
+  "all_original_dynamic_callers_verified": false,
+  "normal_chapter_transitions_verified": false,
+  "normal_ending_verified": false,
+  "all_other_asset_textures_decoded": false,
+  "full_gameplay_verified": false,
+  "normal_save_load_verified": false,
+  "inheritance_verified": false
+}

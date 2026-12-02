@@ -1,0 +1,652 @@
+[
+  {
+    "key": "eee9471dc8416a3f",
+    "location": "X52BAL2.BIN:00:A0",
+    "zh": "<00><08><07>移動<08><08><00>"
+  },
+  {
+    "key": "f5b1d0d92666c1a0",
+    "location": "X52BAL2.BIN:00:A9",
+    "zh": "<00><08><04>火<00>"
+  },
+  {
+    "key": "db46ac8152364b0a",
+    "location": "X52BAL2.BIN:00:AA",
+    "zh": "<00><08><02>冰<00>"
+  },
+  {
+    "key": "87728ea2a6376d7b",
+    "location": "X52BAL2.BIN:00:AB",
+    "zh": "<00><08><07>雷<00>"
+  },
+  {
+    "key": "0c346c3699487833",
+    "location": "X52BAL2.BIN:00:AC",
+    "zh": "<00><08><05>風<00>"
+  },
+  {
+    "key": "90bfeefd3d7b25f3",
+    "location": "X52BAL2.BIN:00:AD",
+    "zh": "<00><08><08>光<00>"
+  },
+  {
+    "key": "319e0a61c87a0f70",
+    "location": "X52BAL2.BIN:00:AE",
+    "zh": "<00><08><0F>暗<08><08><00>"
+  },
+  {
+    "key": "85c47c87ae4699fd",
+    "location": "X52BAL2.BIN:00:B0",
+    "zh": "<00><08><07>等級<08><08><00>"
+  },
+  {
+    "key": "c28c7a83a4192bd2",
+    "location": "X52BAL2.BIN:01:E7",
+    "zh": "<00>開場影片<00>"
+  },
+  {
+    "key": "fc1b5d5821ece419",
+    "location": "X52BAL2.BIN:01:E8",
+    "zh": "<00>標誌畫面<00>"
+  },
+  {
+    "key": "23780ee3916c91de",
+    "location": "X52BAL2.BIN:01:E9",
+    "zh": "<00>沉睡的智者<00>"
+  },
+  {
+    "key": "9082bfdbe12dd7ec",
+    "location": "X52BAL2.BIN:01:EB",
+    "zh": "<00>結局<00>"
+  },
+  {
+    "key": "0a86302e515ecb7d",
+    "location": "X52BAL2.BIN:01:EC",
+    "zh": "<00>薩拉班德碼頭<00>"
+  },
+  {
+    "key": "149ab0d88990672d",
+    "location": "X52BAL2.BIN:01:EE",
+    "zh": "<00>塵土村西方平原<00>"
+  },
+  {
+    "key": "66f898def71d3b18",
+    "location": "X52BAL2.BIN:01:EF",
+    "zh": "<00>塵土村山徑<00>"
+  },
+  {
+    "key": "a6904479dd368ee2",
+    "location": "X52BAL2.BIN:01:F0",
+    "zh": "<00>鐵路切換點<00>"
+  },
+  {
+    "key": "bf4423530c271ecb",
+    "location": "X52BAL2.BIN:01:F1",
+    "zh": "<00>阿納費克特碼頭<00>"
+  },
+  {
+    "key": "c93f7eff68f5f7aa",
+    "location": "X52BAL2.BIN:01:F2",
+    "zh": "<00>阿納費克特北方<00>"
+  },
+  {
+    "key": "93e4a268b5ee9cf9",
+    "location": "X52BAL2.BIN:01:F3",
+    "zh": "<00>瀑布洞窟<00>"
+  },
+  {
+    "key": "ecdd1f2265d1b9f8",
+    "location": "X52BAL2.BIN:01:F4",
+    "zh": "<00>河畔村北方平原<00>"
+  },
+  {
+    "key": "dc7af11ad651f4a5",
+    "location": "X52BAL2.BIN:01:F6",
+    "zh": "<00>史坦普村空中步道<00>"
+  },
+  {
+    "key": "2ef806fa69699f2d",
+    "location": "X52BAL2.BIN:01:F7",
+    "zh": "<00>史坦普村樹頂<00>"
+  },
+  {
+    "key": "47c3c9303ca96cbd",
+    "location": "X52BAL2.BIN:01:F8",
+    "zh": "<00>巴蘭德西方平原<00>"
+  },
+  {
+    "key": "4350c599cae38f01",
+    "location": "X52BAL2.BIN:01:F9",
+    "zh": "<00>巴蘭德海灘<00>"
+  },
+  {
+    "key": "3276a46cbba17beb",
+    "location": "X52BAL2.BIN:01:FA",
+    "zh": "<00>艾爾貝瑟姆之路<00>"
+  },
+  {
+    "key": "0ad9f6a1aa5d4d2f",
+    "location": "X52BAL2.BIN:01:FB",
+    "zh": "<00>艾爾貝瑟姆平原<00>"
+  },
+  {
+    "key": "c6ab92109321e6f3",
+    "location": "X52BAL2.BIN:01:FC",
+    "zh": "<00>艾爾貝瑟姆神殿庭院<00>"
+  },
+  {
+    "key": "dbfbf96209aef3c2",
+    "location": "X52BAL2.BIN:01:FD",
+    "zh": "<00>艾爾貝瑟姆神殿<00>"
+  },
+  {
+    "key": "36d932ca728be75e",
+    "location": "X52BAL2.BIN:01:FE",
+    "zh": "<00>海門號<00>"
+  },
+  {
+    "key": "201796d3b710c2b9",
+    "location": "X52BAL2.BIN:01:FF",
+    "zh": "<00>海門號與執行者號<00>"
+  },
+  {
+    "key": "8cb789334ab7da8a",
+    "location": "X52BAL2.BIN:04:01",
+    "zh": "<00>戒指：暗屬性抗性 -30，消除詛咒效果<00>"
+  },
+  {
+    "key": "77fa789e18aadf92",
+    "location": "X52BAL2.BIN:04:A8",
+    "zh": "<00>遺跡地圖：河畔村北方平原<00>"
+  },
+  {
+    "key": "e31527593585f35c",
+    "location": "X52BAL2.BIN:04:AB",
+    "zh": "<00>遺跡地圖：沼澤領洞窟<00>"
+  },
+  {
+    "key": "94b5bc4e9ede1532",
+    "location": "X52BAL2.BIN:04:B1",
+    "zh": "<00>冰凍 Lv.2 的效果，僅可使用一次<00>"
+  },
+  {
+    "key": "184e3dfcfbb9ebba",
+    "location": "X52BAL2.BIN:04:B8",
+    "zh": "<00>鞭：攻擊／支援／扣減 HP；使用時恢復 2 HP<00>"
+  },
+  {
+    "key": "52a66a69c09db713",
+    "location": "X52BAL2.BIN:04:D5",
+    "zh": "<00>恢復<00>"
+  },
+  {
+    "key": "64b6e0c3220c5e87",
+    "location": "X52BAL2.BIN:04:D8",
+    "zh": "<00>復活 1<00>"
+  },
+  {
+    "key": "96a2b7ec9dce00ac",
+    "location": "X52BAL2.BIN:04:D9",
+    "zh": "<00>復活 2<00>"
+  },
+  {
+    "key": "642525404359badc",
+    "location": "X52BAL2.BIN:04:DA",
+    "zh": "<00>復活 3<00>"
+  },
+  {
+    "key": "b2d1ccb263de6de5",
+    "location": "X52BAL2.BIN:05:E4",
+    "zh": "<00>湖畔遺跡地圖<00>"
+  },
+  {
+    "key": "e532f876d39c8867",
+    "location": "X52BAL2.BIN:05:E5",
+    "zh": "<00>河流地圖<00>"
+  },
+  {
+    "key": "11227eea672caa3a",
+    "location": "X52BAL2.BIN:06:3E",
+    "zh": "<00>普羅登士兵<00>"
+  },
+  {
+    "key": "e9b9a83e23c42639",
+    "location": "X52BAL2.BIN:06:DF",
+    "zh": "<00>終焉<00>"
+  },
+  {
+    "key": "f6925cf5e1388454",
+    "location": "X52BAL2.BIN:07:78",
+    "zh": "<00>奴隸之舞<00>"
+  },
+  {
+    "key": "1b65f9e1fac201e0",
+    "location": "X52BAL2.BIN:07:7B",
+    "zh": "<00>潘可嘉年華<00>"
+  },
+  {
+    "key": "ed5cf9e6ba013c9c",
+    "location": "X52BAL2.BIN:08:8A",
+    "zh": "<00><09><05>唔！<01><07>……<1D>……<1D>……<1D>味道怪怪的。<02><00>"
+  },
+  {
+    "key": "db8b8a410dad2170",
+    "location": "X52BAL2.BIN:08:8B",
+    "zh": "<00>——嗅、嗅——<01>好香的味道！<02><00>"
+  },
+  {
+    "key": "734a3acb9bc8b4a5",
+    "location": "X52BAL2.BIN:08:8C",
+    "zh": "<00>裡面濕濕的。<02><00>"
+  },
+  {
+    "key": "3170d69dfd1c90a2",
+    "location": "X52BAL2.BIN:08:8D",
+    "zh": "<00><08><03>——臉紅——<08><08><01>裡面有<03>性感內衣！<02><00>"
+  },
+  {
+    "key": "46ebe32478ab01bd",
+    "location": "X52BAL2.BIN:08:8E",
+    "zh": "<00><0C><15>哇！<01><0C><0B>裡面發霉了！<02><00>"
+  },
+  {
+    "key": "fae00ef89421ee65",
+    "location": "X52BAL2.BIN:08:8F",
+    "zh": "<00>整理得很整齊。<02><00>"
+  },
+  {
+    "key": "c61054c540a0bd52",
+    "location": "X52BAL2.BIN:08:90",
+    "zh": "<00>嗯？……<1D>……<1D>……<01>不知為何，這裡有<03>蠟燭和鞭子。<02><00>"
+  },
+  {
+    "key": "98c19eb062c9cf09",
+    "location": "X52BAL2.BIN:08:91",
+    "zh": "<00>哦！<01>有甜點！<02><00>"
+  },
+  {
+    "key": "24a27dfb08205847",
+    "location": "X52BAL2.BIN:08:92",
+    "zh": "<00>啊！<01>之前丟掉的物品……<1D>……<1D>……<03>怎麼偏偏在這裡？<02><00>"
+  },
+  {
+    "key": "5171e4e354836f65",
+    "location": "X52BAL2.BIN:08:93",
+    "zh": "<00>——嚇一跳——<0F><05><01>是布爾佐姆僧侶的面具！<02><00>"
+  },
+  {
+    "key": "d2c08fbbc4fc1742",
+    "location": "X52BAL2.BIN:08:94",
+    "zh": "<00>關得緊緊的……<02><00>"
+  },
+  {
+    "key": "9a30bed086f2f1e1",
+    "location": "X5BTL202.BIN:08:97",
+    "zh": "<00>……嗯……結束了……大概吧？<00>"
+  },
+  {
+    "key": "8fb65556b21978bc",
+    "location": "X5BTL202.BIN:08:99",
+    "zh": "<00>你們這些軍師，只會耍嘴皮子吧！？<00>"
+  },
+  {
+    "key": "ee66a88bfffcfada",
+    "location": "X5BTL202.BIN:08:9A",
+    "zh": "<00><12>說溜了嘴。<00>"
+  },
+  {
+    "key": "341c9e74fd4bddfb",
+    "location": "X5BTL202.BIN:08:9B",
+    "zh": "<00>Mishaela 在、在哪裡！？<00>"
+  },
+  {
+    "key": "7cffb5ed15510b2f",
+    "location": "X5BTL202.BIN:08:9D",
+    "zh": "<00>喂！注意你的長槍往哪裡放！<00>"
+  },
+  {
+    "key": "90ce369ae59daacc",
+    "location": "X5BTL202.BIN:08:9E",
+    "zh": "<00>一陣寒風吹過戰場。<00>"
+  },
+  {
+    "key": "d346b8eea616e265",
+    "location": "X5BTL202.BIN:08:9F",
+    "zh": "<00>我原以為帝國是正義的，可是……<00>"
+  },
+  {
+    "key": "d4619e4d666a9956",
+    "location": "X5BTL202.BIN:08:A0",
+    "zh": "<00><12>似乎悶悶不樂。<00>"
+  },
+  {
+    "key": "ef123ff9e7cd82a1",
+    "location": "X5BTL202.BIN:08:A3",
+    "zh": "<00>那個<11><15>……<05>真是遜斃了。<00>"
+  },
+  {
+    "key": "598446b56fb417a5",
+    "location": "X5BTL202.BIN:08:A4",
+    "zh": "<00><11><15>深受打擊。<00>"
+  },
+  {
+    "key": "02f4938cbb37165a",
+    "location": "X5BTL202.BIN:08:B1",
+    "zh": "<00>你……你打倒了我……啊！<00>"
+  },
+  {
+    "key": "c9870ec7faa22193",
+    "location": "X5BTL202.BIN:08:B3",
+    "zh": "<00><11><15>！快把那條內褲脫掉！<00>"
+  },
+  {
+    "key": "32eea82805d26634",
+    "location": "X5BTL202.BIN:08:B4",
+    "zh": "<00><12>嘲弄地模仿指揮官。<00>"
+  },
+  {
+    "key": "4e7184c393aec37a",
+    "location": "X5BTL202.BIN:08:B5",
+    "zh": "<00><12>的右臂骨折了。<00>"
+  },
+  {
+    "key": "11128da84c0a0420",
+    "location": "X5BTL202.BIN:08:B6",
+    "zh": "<00><12>的左臂骨折了。<00>"
+  },
+  {
+    "key": "8b5135d40f68b059",
+    "location": "X5BTL227.BIN:02:03",
+    "zh": "<00>沼澤領洞窟<00>"
+  },
+  {
+    "key": "8c347270fc812be3",
+    "location": "X5BTL227.BIN:02:31",
+    "zh": "<00>湖畔遺跡<00>"
+  },
+  {
+    "key": "db939d391202db1f",
+    "location": "X5BTL227.BIN:02:3F",
+    "zh": "<00>河畔村平原<00>"
+  },
+  {
+    "key": "a66adb003c09f4d8",
+    "location": "X5BTL227.BIN:02:40",
+    "zh": "<00>河畔村<00>"
+  },
+  {
+    "key": "9fb305ea5d22c062",
+    "location": "X5BTL227.BIN:02:41",
+    "zh": "<00>河畔村總部<00>"
+  },
+  {
+    "key": "027a47025cd20064",
+    "location": "X5BTL227.BIN:02:42",
+    "zh": "<00>河畔村教會<00>"
+  },
+  {
+    "key": "491b39b4079c8b69",
+    "location": "X5BTL227.BIN:02:43",
+    "zh": "<00>河畔村室內<00>"
+  },
+  {
+    "key": "3d2fb6c815ba6664",
+    "location": "X5BTL227.BIN:02:44",
+    "zh": "<00>河畔村共和國指揮所<00>"
+  },
+  {
+    "key": "c55aa9bf689ea3b3",
+    "location": "X5BTL227.BIN:02:4D",
+    "zh": "<00>史坦普村地面<00>"
+  },
+  {
+    "key": "03b767af8f2c3183",
+    "location": "X5BTL227.BIN:02:4E",
+    "zh": "<00>史坦普村入口<00>"
+  },
+  {
+    "key": "357070c736d91579",
+    "location": "X5BTL227.BIN:02:4F",
+    "zh": "<00>史坦普村樹冠上方<00>"
+  },
+  {
+    "key": "742dcfcbf5982dd4",
+    "location": "X5BTL227.BIN:02:51",
+    "zh": "<00>領袖居所<00>"
+  },
+  {
+    "key": "a87181ff3ae3f8a8",
+    "location": "X5BTL227.BIN:02:52",
+    "zh": "<00>史坦普村總部<00>"
+  },
+  {
+    "key": "3c2c78f0996100f8",
+    "location": "X5BTL227.BIN:02:53",
+    "zh": "<00>史坦普村教會<00>"
+  },
+  {
+    "key": "808589e7f2cc1694",
+    "location": "X5BTL227.BIN:02:54",
+    "zh": "<00>精靈森林空中步道<00>"
+  },
+  {
+    "key": "7b3c435ad1d1554a",
+    "location": "X5BTL227.BIN:02:83",
+    "zh": "<00>總督府庭園<00>"
+  },
+  {
+    "key": "56093374bf21837d",
+    "location": "X5BTL227.BIN:02:B0",
+    "zh": "<00>城鎮<00>"
+  },
+  {
+    "key": "d296e2bce078db2b",
+    "location": "X5BTL227.BIN:02:B1",
+    "zh": "<00>城鎮2<00>"
+  },
+  {
+    "key": "d31ebdd885c466fe",
+    "location": "X5BTL227.BIN:02:B2",
+    "zh": "<00>城鎮3<00>"
+  },
+  {
+    "key": "9e58e563b07aedf7",
+    "location": "X5BTL227.BIN:05:71",
+    "zh": "<00>利維坦<00>"
+  },
+  {
+    "key": "96ff78d5fca004a0",
+    "location": "X5BTL227.BIN:05:81",
+    "zh": "<00>岡格尼爾<00>"
+  },
+  {
+    "key": "7860efbdd4fdd5fb",
+    "location": "X5BTL227.BIN:05:8E",
+    "zh": "<00>蓋亞斧<00>"
+  },
+  {
+    "key": "0289c123976fee41",
+    "location": "X5BTL227.BIN:05:9D",
+    "zh": "<00>肌肉手套<00>"
+  },
+  {
+    "key": "fc87cb8273304578",
+    "location": "X5BTL227.BIN:05:A5",
+    "zh": "<00>酷刑法杖<00>"
+  },
+  {
+    "key": "de3af38b0e749191",
+    "location": "X5BTL227.BIN:05:B6",
+    "zh": "<00>坎特蕾拉<00>"
+  },
+  {
+    "key": "a516271b286ac3bd",
+    "location": "X5BTL227.BIN:05:B7",
+    "zh": "<00>穆吉箭<00>"
+  },
+  {
+    "key": "69e0dbf872d79106",
+    "location": "X5BTL227.BIN:05:D0",
+    "zh": "<00>宇宙翼<00>"
+  },
+  {
+    "key": "62a45d9c4f1c0d20",
+    "location": "X5BTL227.BIN:05:DA",
+    "zh": "<00>雞飼料<00>"
+  },
+  {
+    "key": "174a47caf9196d73",
+    "location": "X5BTL227.BIN:06:04",
+    "zh": "<00>凱撒守衛<00>"
+  },
+  {
+    "key": "dbef19e638ad1767",
+    "location": "X5BTL227.BIN:06:0D",
+    "zh": "<00>刻耳柏洛斯<00>"
+  },
+  {
+    "key": "8b8e89b176369799",
+    "location": "X5BTL227.BIN:06:0E",
+    "zh": "<00>食腐獸<00>"
+  },
+  {
+    "key": "70a0febb50eb8bc5",
+    "location": "X5BTL227.BIN:06:15",
+    "zh": "<00>蠕蟲<00>"
+  },
+  {
+    "key": "a14a4f2056959645",
+    "location": "X5BTL227.BIN:06:16",
+    "zh": "<00>杜拉漢<00>"
+  },
+  {
+    "key": "cb59773e76cf3816",
+    "location": "X5BTL227.BIN:06:29",
+    "zh": "<00>獅鷲<00>"
+  },
+  {
+    "key": "db752ccc6d23998c",
+    "location": "X5BTL227.BIN:06:53",
+    "zh": "<00>冒牌者<00>"
+  },
+  {
+    "key": "e70bdb9eb4753867",
+    "location": "X5BTL227.BIN:06:62",
+    "zh": "<00>毒刺蠕蟲<00>"
+  },
+  {
+    "key": "f22f53b4f6eefcf7",
+    "location": "X5BTL227.BIN:06:63",
+    "zh": "<00>蠕蟲女王<00>"
+  },
+  {
+    "key": "c8c4506032fd4b45",
+    "location": "X5BTL227.BIN:06:92",
+    "zh": "<00>剪刀蟹<00>"
+  },
+  {
+    "key": "c64f7dd964125ded",
+    "location": "X5BTL227.BIN:06:A0",
+    "zh": "<00>克拉肯之臂<00>"
+  },
+  {
+    "key": "f9770c0a6006468f",
+    "location": "X5BTL227.BIN:06:A6",
+    "zh": "<00>寄居蟹<00>"
+  },
+  {
+    "key": "ae3bfd3ea4b8ecbc",
+    "location": "X5BTL227.BIN:06:CA",
+    "zh": "<00>悔恨一擊<00>"
+  },
+  {
+    "key": "7c475b4530eb1e1d",
+    "location": "X5BTL227.BIN:06:D0",
+    "zh": "<00>彩虹之刃<00>"
+  },
+  {
+    "key": "91bbecbe911bdc1e",
+    "location": "X5BTL227.BIN:06:D9",
+    "zh": "<00>三角攻擊<00>"
+  },
+  {
+    "key": "2c810e07e1f34f99",
+    "location": "X5BTL227.BIN:06:DA",
+    "zh": "<00>五芒星<00>"
+  },
+  {
+    "key": "4aa14d15f656c3ee",
+    "location": "X5BTL227.BIN:06:E2",
+    "zh": "<00>次元<00>"
+  },
+  {
+    "key": "c561357a2a503f1f",
+    "location": "X5BTL227.BIN:06:F1",
+    "zh": "<00>隕石<00>"
+  },
+  {
+    "key": "443f2c252cbb0bf8",
+    "location": "X5BTL227.BIN:06:FB",
+    "zh": "<00>諸神黃昏<00>"
+  },
+  {
+    "key": "f847e9adcb65ae0f",
+    "location": "X5BTL227.BIN:06:FE",
+    "zh": "<00>強力投擲<00>"
+  },
+  {
+    "key": "2613c0a0b029fb40",
+    "location": "X5BTL227.BIN:07:22",
+    "zh": "<00>海市蜃樓<00>"
+  },
+  {
+    "key": "ef0393e392cdd498",
+    "location": "X5BTL227.BIN:07:25",
+    "zh": "<00>罪之封印<00>"
+  },
+  {
+    "key": "60fbcd3ba06dc9cd",
+    "location": "X5BTL227.BIN:07:26",
+    "zh": "<00>審判<00>"
+  },
+  {
+    "key": "b960a9437ff6d96a",
+    "location": "X5BTL227.BIN:07:3C",
+    "zh": "<00>沙漠風暴<00>"
+  },
+  {
+    "key": "126de397ca20a8f2",
+    "location": "X5BTL227.BIN:07:40",
+    "zh": "<00>飯綱落<00>"
+  },
+  {
+    "key": "33b42ce77ae3c2cb",
+    "location": "X5BTL227.BIN:07:42",
+    "zh": "<00>鎌鼬<00>"
+  },
+  {
+    "key": "946afc3579756dc0",
+    "location": "X5BTL227.BIN:07:47",
+    "zh": "<00>暗影織網<00>"
+  },
+  {
+    "key": "cad2c1ffe57650d4",
+    "location": "X5BTL227.BIN:07:48",
+    "zh": "<00>暗黑渡鴉<00>"
+  },
+  {
+    "key": "79a66da71575b5e6",
+    "location": "X5BTL227.BIN:07:57",
+    "zh": "<00>鐵鎚投擲<00>"
+  },
+  {
+    "key": "4f409fde2045b71b",
+    "location": "X5BTL227.BIN:07:5D",
+    "zh": "<00>衝上雲霄<00>"
+  },
+  {
+    "key": "b7da52897b0eb174",
+    "location": "X5SAMPLE.BIN:08:CD",
+    "zh": "<00>世界的救世主是<1A>。<02><00>"
+  }
+]

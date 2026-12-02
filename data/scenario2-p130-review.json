@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "release": "S2-P130",
+  "records": 18,
+  "new_keys": 18,
+  "scopes": [
+    {
+      "bank": "X5HASBTL.BIN",
+      "page": "09",
+      "first": "49",
+      "last": "5A"
+    }
+  ],
+  "decisions": {
+    "translated-p130": 18
+  },
+  "entries": [
+    {
+      "key": "9b377776ded0161f",
+      "location": "X5HASBTL.BIN:09:49",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fb08f77073c427fd",
+      "location": "X5HASBTL.BIN:09:4A",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ca4144278b0f3642",
+      "location": "X5HASBTL.BIN:09:4B",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a2caaa7026efd8f",
+      "location": "X5HASBTL.BIN:09:4C",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "21a329b86697c52e",
+      "location": "X5HASBTL.BIN:09:4D",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "44f574d581a51652",
+      "location": "X5HASBTL.BIN:09:4E",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2e2eaa3e91d3d11e",
+      "location": "X5HASBTL.BIN:09:4F",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d6c5335ce823d219",
+      "location": "X5HASBTL.BIN:09:50",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a398634c7b03356b",
+      "location": "X5HASBTL.BIN:09:51",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9f4bb450f5348505",
+      "location": "X5HASBTL.BIN:09:52",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "81ec0fbd012de934",
+      "location": "X5HASBTL.BIN:09:53",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a950f224729ca30c",
+      "location": "X5HASBTL.BIN:09:54",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<04>",
+        "<11>",
+        "<3C>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "becfda7705251fe9",
+      "location": "X5HASBTL.BIN:09:55",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1d419e34ad7ae487",
+      "location": "X5HASBTL.BIN:09:56",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d3857579b7bd5214",
+      "location": "X5HASBTL.BIN:09:57",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12023f9648ec471b",
+      "location": "X5HASBTL.BIN:09:58",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ee8811b97b24941",
+      "location": "X5HASBTL.BIN:09:59",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bc86e8896a5a440f",
+      "location": "X5HASBTL.BIN:09:5A",
+      "decision": "translated-p130",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<3C>",
+        "<01>",
+        "<11>",
+        "<3C>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "戰車出動、德謝倫敗退與神秘姊妹的黑暗力量；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HASBTL.BIN",
+    "sha256": "f804651d706983b040b49a1885c06ab7cc935a38a98f1581c45afd0eb2a55ce3",
+    "font_slots": 1320,
+    "bytes": 64120,
+    "max_record": 65,
+    "tree_pool_bytes_saved": 948,
+    "translated_records": 1278,
+    "chinese_glyphs": 1096,
+    "capacity_remaining": 1416,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HASBTL.BIN:09:54"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-colour-title"
+    ],
+    "build_directory": "build/scenario2/P130-display-preview-v2",
+    "directory": "build/scenario2/P130-display-probe-v2",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P130-display-probe-v2/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "9b08058ce9408f21857bbcf6dc6b3821a54b654bef9003e6c29ed01bcaedbb08",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "9cfed44e4b404508fd32b30c4e21f1e6642d0264fc1fe71b2164bac884d1d561",
+    "v2_display_bank_binary_identical_to_v3": true,
+    "name_display_status": "opening-context-name-id-3c-runtime-pending",
+    "name_display_note": "開場替代位置中的姓名 ID 3C 顯示原有單一假名字形；未改姓名資料與參照，不能用這個預覽確認原場景角色姓名，待實際場景核對。"
+  },
+  "layout_audit": {
+    "new_keys": 18,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "拖延與戰車出動、德謝倫敗退",
+      "range": "09:49..50"
+    },
+    {
+      "role": "姊妹現身與黑暗力量",
+      "range": "09:51..5A"
+    }
+  ],
+  "layout_corrections": [
+    "X5HASBTL.BIN:09:4D"
+  ]
+}

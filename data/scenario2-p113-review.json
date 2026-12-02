@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "release": "S2-P113",
+  "records": 24,
+  "new_keys": 20,
+  "scopes": [
+    {
+      "bank": "X5SAR_W5.BIN",
+      "page": "08",
+      "first": "E3",
+      "last": "FA"
+    }
+  ],
+  "decisions": {
+    "translated-p113": 20,
+    "previously-translated": 4
+  },
+  "entries": [
+    {
+      "key": "ce8b7c40701ce3a8",
+      "location": "X5SAR_W5.BIN:08:E3",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8da92a02ad94db99",
+      "location": "X5SAR_W5.BIN:08:E4",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "082bb8185e93089c",
+      "location": "X5SAR_W5.BIN:08:E5",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b5857c1aa43bd49f",
+      "location": "X5SAR_W5.BIN:08:E6",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1c968f83f86a1695",
+      "location": "X5SAR_W5.BIN:08:E7",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<16>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "72929e5f2950add9",
+      "location": "X5SAR_W5.BIN:08:E8",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1113674b0aec1f23",
+      "location": "X5SAR_W5.BIN:08:E9",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6a98d9b42fae7210",
+      "location": "X5SAR_W5.BIN:08:EA",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c920e1e597cd1fd2",
+      "location": "X5SAR_W5.BIN:08:EB",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60d6f49db4c1f773",
+      "location": "X5SAR_W5.BIN:08:EC",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "44c773e00068a4ad",
+      "location": "X5SAR_W5.BIN:08:ED",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9171dc7c711cee7e",
+      "location": "X5SAR_W5.BIN:08:EE",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "884c6978167e8a02",
+      "location": "X5SAR_W5.BIN:08:EF",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4c3872b96b2db95d",
+      "location": "X5SAR_W5.BIN:08:F0",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a4dc22c5e00e270",
+      "location": "X5SAR_W5.BIN:08:F1",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "68d83667bad9bbd1",
+      "location": "X5SAR_W5.BIN:08:F2",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fe065809adaf1d17",
+      "location": "X5SAR_W5.BIN:08:F3",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4a49cef6f17c2bc1",
+      "location": "X5SAR_W5.BIN:08:F4",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "83a3ea62cdec2dd4",
+      "location": "X5SAR_W5.BIN:08:F5",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0a3d7968ed5ab7d4",
+      "location": "X5SAR_W5.BIN:08:F6",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b60ef4dbf5b9b336",
+      "location": "X5SAR_W5.BIN:08:F7",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ef1bf93af4b93fb",
+      "location": "X5SAR_W5.BIN:08:F8",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0cf538903a433e65",
+      "location": "X5SAR_W5.BIN:08:F9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0f002807b339a4b8",
+      "location": "X5SAR_W5.BIN:08:FA",
+      "decision": "translated-p113",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "西區逮捕後的嘲弄、救援與戰敗真相、密道調查；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SAR_W5.BIN",
+    "sha256": "7733a7d61c77ba344512bed9fa49fb4f2b676881ec2ed626fcac60513210a980",
+    "font_slots": 1222,
+    "bytes": 58008,
+    "max_record": 79,
+    "tree_pool_bytes_saved": 1190,
+    "translated_records": 1162,
+    "chinese_glyphs": 998,
+    "capacity_remaining": 7528,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SAR_W5.BIN:08:EB"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P113-display-preview",
+    "directory": "build/scenario2/P113-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P113-display-page2"
+    ],
+    "selected_translation_sha256": "49a263766fdb995a1d0c2c8b109dec9a9b18e4a07c73a894e7ce86634ba34a6b",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P113-display-probe/frame-005399.png",
+      "build/scenario2/P113-display-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 20,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "被捕後嘲弄與逃脫同伴",
+      "range": "08:E3..EB"
+    },
+    {
+      "role": "皇帝消息、戰敗及軍隊不抵抗真相",
+      "range": "08:EC..F5"
+    },
+    {
+      "role": "密道與共通調查",
+      "range": "08:F6..FA"
+    }
+  ],
+  "layout_corrections": [
+    "X5SAR_W5.BIN:08:E6",
+    "X5SAR_W5.BIN:08:EB",
+    "X5SAR_W5.BIN:08:EF"
+  ]
+}

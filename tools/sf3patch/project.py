@@ -28,7 +28,7 @@ def manifest():
 def translation_rows(config):
     seen = set()
     for stem in config['translation_stems']:
-        rows = json.loads((ROOT / 'translations/scenario1' / (stem + '.json')).read_text(encoding='utf-8'))
+        rows = json.loads((ROOT / config.get('translation_dir', 'translations/scenario1') / (stem + '.json')).read_text(encoding='utf-8'))
         for row in rows:
             fields = {'key', 'location', 'preserve'} if row.get('preserve') is True else {'key', 'location', 'zh'}
             if set(row) != fields:

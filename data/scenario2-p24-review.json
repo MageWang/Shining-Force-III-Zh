@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "release": "S2-P24",
+  "records": 15,
+  "new_keys": 15,
+  "scopes": [
+    {
+      "bank": "X5BLANJI.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "DA"
+    }
+  ],
+  "decisions": {
+    "translated-p24": 15
+  },
+  "entries": [
+    {
+      "key": "a1f4ea7770837a9f",
+      "location": "X5BLANJI.BIN:08:CC",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "46b5421a392c5fab",
+      "location": "X5BLANJI.BIN:08:CD",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "00ed78080def06c1",
+      "location": "X5BLANJI.BIN:08:CE",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<20>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e1f29e0239e9f6eb",
+      "location": "X5BLANJI.BIN:08:CF",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<20>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bdd6cd6c381168fb",
+      "location": "X5BLANJI.BIN:08:D0",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1d2eaac1479e3e00",
+      "location": "X5BLANJI.BIN:08:D1",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ed31ea701876045",
+      "location": "X5BLANJI.BIN:08:D2",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "19e798d35efb7fed",
+      "location": "X5BLANJI.BIN:08:D3",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "41cc389a0d063eeb",
+      "location": "X5BLANJI.BIN:08:D4",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b3cbff8996a68167",
+      "location": "X5BLANJI.BIN:08:D5",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dd6aa4de21657b9e",
+      "location": "X5BLANJI.BIN:08:D6",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "261012d5e7002798",
+      "location": "X5BLANJI.BIN:08:D7",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "04de4ae9adca2304",
+      "location": "X5BLANJI.BIN:08:D8",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0d9443c6d5d2e87c",
+      "location": "X5BLANJI.BIN:08:D9",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "17237a1897db6aea",
+      "location": "X5BLANJI.BIN:08:DA",
+      "decision": "translated-p24",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "巴蘭德總部同伴、海門號出航、落水生還、蓋爾姆與神子安危及動物對話。",
+    "後續技術縮寫與既有寄存／百科提示不納入本批新劇情。",
+    "姓名變數保留原始儲存；正常總部、加入狀態與後續事件仍待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BLANJI.BIN",
+    "sha256": "fee868433b39cfeb385c5e03bd0ab5f2c9b373cbd4197f2006990180a4dd8d86",
+    "font_slots": 1128,
+    "bytes": 54336,
+    "max_record": 81,
+    "tree_pool_bytes_saved": 1072,
+    "translated_records": 1154,
+    "chinese_glyphs": 904,
+    "capacity_remaining": 11200,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P24-final",
+    "target_sha256": "faeea77a7dbe35a191cad60fdaca40e65bdf2dc4a49e294ca4c1825611942de7",
+    "patch_sha256": "5f62a94204501ab072761b466faf938994428389efc4a68bb2487db44bbafacd",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BLANJI.BIN:08:CC"
+    ],
+    "checks": [
+      "name-reference",
+      "dialogue-layout"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  },
+  "layout_audit": {
+    "new_keys": 15,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "retained_non_dialogue": [
+    {
+      "location": "X5BLANJI.BIN:08:DB",
+      "key": "5bea894eaa9d3564",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    },
+    {
+      "location": "X5BLANJI.BIN:08:E2",
+      "key": "3e6a7a07d2a87c16",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    },
+    {
+      "location": "X5BLANJI.BIN:08:E3",
+      "key": "d4ad5d39921deb3c",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    }
+  ]
+}

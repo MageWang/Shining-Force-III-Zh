@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "release": "S2-P96",
+  "records": 20,
+  "new_keys": 20,
+  "scopes": [
+    {
+      "bank": "X5SOUTO.BIN",
+      "page": "09",
+      "first": "02",
+      "last": "15"
+    }
+  ],
+  "decisions": {
+    "translated-p96": 20
+  },
+  "entries": [
+    {
+      "key": "87d1d915915b053c",
+      "location": "X5SOUTO.BIN:09:02",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5530ad5083a7b0ad",
+      "location": "X5SOUTO.BIN:09:03",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3932ea9cdc4b69cd",
+      "location": "X5SOUTO.BIN:09:04",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4d69cc7e12a1123d",
+      "location": "X5SOUTO.BIN:09:05",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "57362b4130a0afd9",
+      "location": "X5SOUTO.BIN:09:06",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4e99a8426620f86b",
+      "location": "X5SOUTO.BIN:09:07",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "501bdb4166b7e9fd",
+      "location": "X5SOUTO.BIN:09:08",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "43ee183b9b92b550",
+      "location": "X5SOUTO.BIN:09:09",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d7a513c099bc36d9",
+      "location": "X5SOUTO.BIN:09:0A",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8bbe2d96b4763570",
+      "location": "X5SOUTO.BIN:09:0B",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "46e6ae47a0cadb8f",
+      "location": "X5SOUTO.BIN:09:0C",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1ebec33ff3a85b9d",
+      "location": "X5SOUTO.BIN:09:0D",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b8e78fff2a5d9718",
+      "location": "X5SOUTO.BIN:09:0E",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4562df405a11a947",
+      "location": "X5SOUTO.BIN:09:0F",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a01952a46602856c",
+      "location": "X5SOUTO.BIN:09:10",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "da04a5f225c07207",
+      "location": "X5SOUTO.BIN:09:11",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0bf88eeb5f597ab1",
+      "location": "X5SOUTO.BIN:09:12",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "92421a19eba5b5bf",
+      "location": "X5SOUTO.BIN:09:13",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "028400e7238dcec8",
+      "location": "X5SOUTO.BIN:09:14",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fb95b9a5afb6a4fa",
+      "location": "X5SOUTO.BIN:09:15",
+      "decision": "translated-p96",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "皇帝與阿朗特、加爾文的綁架與皇位陰謀；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SOUTO.BIN",
+    "sha256": "39a83f8299247ac17245d0750e7152d03041be97f3185aea3503af341caaa313",
+    "font_slots": 1363,
+    "bytes": 65300,
+    "max_record": 85,
+    "tree_pool_bytes_saved": 976,
+    "translated_records": 1250,
+    "chinese_glyphs": 1139,
+    "capacity_remaining": 236,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SOUTO.BIN:09:02"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P96-display-preview",
+    "directory": "build/scenario2/P96-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "6ca788ecf9a24ed9016c02f489cce6d1d3f64fa58f1d63e29ebad35d7ac5a7a8",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 20,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

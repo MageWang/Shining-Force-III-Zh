@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "release": "S2-P191",
+  "records": 14,
+  "new_keys": 12,
+  "scopes": [
+    {
+      "bank": "X5BTL227.BIN",
+      "page": "05",
+      "first": "CB",
+      "last": "D8"
+    }
+  ],
+  "decisions": {
+    "translated-p191": 12,
+    "defer-common-label-for-capacity": 2
+  },
+  "entries": [
+    {
+      "key": "0833c968e11bf387",
+      "location": "X5BTL227.BIN:05:CB",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4de95d5726c2c97e",
+      "location": "X5BTL227.BIN:05:CC",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "474ef95fee9b4da0",
+      "location": "X5BTL227.BIN:05:CD",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b7461abe02c3c703",
+      "location": "X5BTL227.BIN:05:CE",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "24c16a8ad100f681",
+      "location": "X5BTL227.BIN:05:CF",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "69e0dbf872d79106",
+      "location": "X5BTL227.BIN:05:D0",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6b55efff1808b1e5",
+      "location": "X5BTL227.BIN:05:D1",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e20674bb615b7634",
+      "location": "X5BTL227.BIN:05:D2",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a4b518a9efa900af",
+      "location": "X5BTL227.BIN:05:D3",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "15663dbb7dd34c7f",
+      "location": "X5BTL227.BIN:05:D4",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "03243745a3270f97",
+      "location": "X5BTL227.BIN:05:D5",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "79212e531aaace4c",
+      "location": "X5BTL227.BIN:05:D6",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ae7215b12437a3c",
+      "location": "X5BTL227.BIN:05:D7",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "06a97ff683b080de",
+      "location": "X5BTL227.BIN:05:D8",
+      "decision": "translated-p191",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "後期翼與船錨武器；原控制碼與姓名儲存保留，選定譯文採累積容量量測，實際裝備／技能介面待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL227.BIN",
+    "sha256": "49200945d90c646c0c44f8ba741f4724102006a79f31cf2c13af977d13993678",
+    "font_slots": 1338,
+    "bytes": 65228,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 994,
+    "translated_records": 1733,
+    "chinese_glyphs": 1114,
+    "capacity_remaining": 308,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P203",
+  "cumulative_build": {
+    "release": "S2-P203",
+    "directory": "build/scenario2/S2-P203-final",
+    "target_sha256": "f207133ab4fc3528c1b9f2bcf0025c2c70d3acf35a957a3fefc5c0ab5f3ce4e1",
+    "patch_sha256": "db2ac976125b63deaeda48287a63de80dec6195d58c93756331cdec59a2dcab0",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P203",
+    "mode": "opening-display-harness",
+    "coverage": "representative-label-or-description-only",
+    "locations": [
+      "X5BTL227.BIN:05:D3"
+    ],
+    "checks": [
+      "standalone-label-or-description",
+      "native-font",
+      "preview-only-terminal-wait"
+    ],
+    "build_directory": "build/scenario2/P191-display-preview",
+    "directory": "build/scenario2/P191-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P191-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "b77ddc0627e0a4c9d18e72f4200809c45985e8dd4e111cf2d6ee951f7e8109af",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 12,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96,
+    "scope": "standalone-display-preview-only"
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P203-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P203-smoke-continuation/frame-003599.png",
+    "continuation_frames": 3600,
+    "continuation_directory": "build/scenario2/S2-P203-smoke-continuation"
+  },
+  "runtime_pending": [
+    "normal-equipment-list-and-item-description-panels",
+    "normal-battle-enemy-labels-and-skill-name-panels",
+    "item-variable-references-and-all-weapon-families",
+    "summon-and-critical-technique-activation-and-effects",
+    "story-key-map-orb-use-and-guardian-events",
+    "capacity-deferred-common-labels",
+    "normal-scene-events",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "後期翼與船錨武器",
+      "ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "CB",
+          "last": "D8"
+        }
+      ]
+    }
+  ],
+  "capacity_deferred": [
+    {
+      "key": "69e0dbf872d79106",
+      "location": "X5BTL227.BIN:05:D0",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "e20674bb615b7634",
+      "location": "X5BTL227.BIN:05:D2",
+      "decision": "defer-common-label-for-capacity"
+    }
+  ],
+  "scope_note": "共用文字會套用至所有含同一來源鍵的文字庫；最終 85 庫皆量測通過。預覽只確認代表標籤／說明字型與換頁，實際裝備欄、敵兵名稱欄與技能介面仍待實測。保留與容量暫緩項目不計已完成翻譯。",
+  "preview_wait_note": "標籤與道具說明原由外層介面等待，僅開場預覽副本補末頁等待；公開譯文與普通映像保留來源尾碼。",
+  "wording_review": "輕型錨依同組輕／重錨對照修正；沒有沿用重用稿中易誤認為光屬性的寫法。"
+}

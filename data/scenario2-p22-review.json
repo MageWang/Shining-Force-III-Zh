@@ -1,0 +1,1328 @@
+{
+  "schema_version": 1,
+  "release": "S2-P22",
+  "records": 58,
+  "new_keys": 47,
+  "scopes": [
+    {
+      "bank": "X5FTALK.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "FF"
+    },
+    {
+      "bank": "X5FTALK.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "05"
+    }
+  ],
+  "decisions": {
+    "translated-p22": 49,
+    "retain-original-punctuation": 9
+  },
+  "entries": [
+    {
+      "key": "48b49afa1262d255",
+      "location": "X5FTALK.BIN:08:CC",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a68f865e6c9e0dd1",
+      "location": "X5FTALK.BIN:08:CD",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a942424080545873",
+      "location": "X5FTALK.BIN:08:CE",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "27b0d97865628a38",
+      "location": "X5FTALK.BIN:08:CF",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<0C>",
+        "<0E>",
+        "<05>",
+        "<0F>",
+        "<06>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2279b4f76b476151",
+      "location": "X5FTALK.BIN:08:D0",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "92bad9c2c8f061d5",
+      "location": "X5FTALK.BIN:08:D1",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<0C>",
+        "<0E>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e07c9c0b410b51ea",
+      "location": "X5FTALK.BIN:08:D2",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8a9a78f41e7f9200",
+      "location": "X5FTALK.BIN:08:D3",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<04>",
+        "<11>",
+        "<1D>",
+        "<07>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "13f074f200771880",
+      "location": "X5FTALK.BIN:08:D4",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4d276d0de4365bac",
+      "location": "X5FTALK.BIN:08:D5",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "257799cbe9b3fc64",
+      "location": "X5FTALK.BIN:08:D6",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d56243c1c25dbdb8",
+      "location": "X5FTALK.BIN:08:D7",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:D8",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84d6d8a7b736391e",
+      "location": "X5FTALK.BIN:08:D9",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fff857cdbc59d85e",
+      "location": "X5FTALK.BIN:08:DA",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "83d681cbcb40f65a",
+      "location": "X5FTALK.BIN:08:DB",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:DC",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "30ba5d1524c44eac",
+      "location": "X5FTALK.BIN:08:DD",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "470a66c019c7daca",
+      "location": "X5FTALK.BIN:08:DE",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "94e46e7a45da723a",
+      "location": "X5FTALK.BIN:08:DF",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1D>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d5a90bd596c278e3",
+      "location": "X5FTALK.BIN:08:E0",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9807c1a01d4334c2",
+      "location": "X5FTALK.BIN:08:E1",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:E2",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60662f6e4c5feacf",
+      "location": "X5FTALK.BIN:08:E3",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "35100fba40eded71",
+      "location": "X5FTALK.BIN:08:E4",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "824b64b57a488784",
+      "location": "X5FTALK.BIN:08:E5",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<1D>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c7437137fd176224",
+      "location": "X5FTALK.BIN:08:E6",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8f0ceb74df311d0c",
+      "location": "X5FTALK.BIN:08:E7",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<1D>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0bde3af6bb360804",
+      "location": "X5FTALK.BIN:08:E8",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a00b0e15a322f1b9",
+      "location": "X5FTALK.BIN:08:E9",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<06>",
+        "<11>",
+        "<1D>",
+        "<06>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ae1d4b9e51c3c86",
+      "location": "X5FTALK.BIN:08:EA",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:EB",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60f38e759ba804be",
+      "location": "X5FTALK.BIN:08:EC",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1D>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7bf802bfd912af10",
+      "location": "X5FTALK.BIN:08:ED",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5cef48519b218678",
+      "location": "X5FTALK.BIN:08:EE",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:EF",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fcf014f085e53d94",
+      "location": "X5FTALK.BIN:08:F0",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1780d3dcf724e30",
+      "location": "X5FTALK.BIN:08:F1",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1D>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6982d2de4a0d6d20",
+      "location": "X5FTALK.BIN:08:F2",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<1D>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "efda81ecd093ec20",
+      "location": "X5FTALK.BIN:08:F3",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc185b9dbf5c8765",
+      "location": "X5FTALK.BIN:08:F4",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d5a90bd596c278e3",
+      "location": "X5FTALK.BIN:08:F5",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "755bcf45f868471f",
+      "location": "X5FTALK.BIN:08:F6",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:F7",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60662f6e4c5feacf",
+      "location": "X5FTALK.BIN:08:F8",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d4bd6090e505203d",
+      "location": "X5FTALK.BIN:08:F9",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1D>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "313580fc8ccd4b09",
+      "location": "X5FTALK.BIN:08:FA",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<1D>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f43b626673fb8b5b",
+      "location": "X5FTALK.BIN:08:FB",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2afd7a1656e14bf",
+      "location": "X5FTALK.BIN:08:FC",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0de32434d014ad8d",
+      "location": "X5FTALK.BIN:08:FD",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<06>",
+        "<03>",
+        "<06>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:08:FE",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f99858cec834ba3f",
+      "location": "X5FTALK.BIN:08:FF",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<1D>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cb624cdc7990736e",
+      "location": "X5FTALK.BIN:09:00",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "05552e0a5c0f7464",
+      "location": "X5FTALK.BIN:09:01",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "37c2df2fc6a94036",
+      "location": "X5FTALK.BIN:09:02",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6c80fda34ca0c5f6",
+      "location": "X5FTALK.BIN:09:03",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5FTALK.BIN:09:04",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "da0f36117b72c4c7",
+      "location": "X5FTALK.BIN:09:05",
+      "decision": "translated-p22",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<16>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "瀑布洞窟、落水父女與野獸救援、生還／死亡分支、夜叉線索及離開洞窟的對話。",
+    "本庫後段另有過夜、遺跡與後期熔岩／帝都內容，分開列待查。",
+    "姓名參照、聲音／顏色及暫停控制沿用原始序列；正常救援、加入與分歧旗標仍待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5FTALK.BIN",
+    "sha256": "498e891126e19cf77a4ff017e47bd49cb3094a30a6b1427ea2b41040e95dcfd4",
+    "font_slots": 1170,
+    "bytes": 58804,
+    "max_record": 129,
+    "tree_pool_bytes_saved": 1189,
+    "translated_records": 1167,
+    "chinese_glyphs": 946,
+    "capacity_remaining": 6732,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P22-final",
+    "target_sha256": "f48087345de24e1d14b6cea0c7a3434f2ee0474dfafe6fbea1799230c4f66a42",
+    "patch_sha256": "baa0512081216e764821f4702e4e9ed827baf7b69add2cb0f8c6eb9391db778a",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5FTALK.BIN:08:E5",
+      "X5FTALK.BIN:08:F9",
+      "X5FTALK.BIN:08:D3"
+    ],
+    "checks": [
+      "multi-page-dialogue",
+      "name-reference",
+      "colored-heading"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "callback_errors": [],
+    "scope": "opening-and-first-battle-only"
+  },
+  "layout_audit": {
+    "new_keys": 47,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "branches": [
+    {
+      "role": "洞窟、落水與野獸救援開端",
+      "range": "08:CC..DA"
+    },
+    {
+      "role": "女兒生還、父親託付與同行",
+      "range": "08:DB..F1"
+    },
+    {
+      "role": "女兒死亡、父親遺言與離開洞窟",
+      "range": "08:F2..09:05"
+    }
+  ],
+  "deferred_contexts": [
+    {
+      "location": "X5FTALK.BIN:09:06",
+      "key": "1e1cbb85d47aba41",
+      "decision": "defer-context-review",
+      "group": "camping-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:07",
+      "key": "b50f6494695a738c",
+      "decision": "defer-context-review",
+      "group": "camping-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:08",
+      "key": "699c882d28e6b8eb",
+      "decision": "defer-context-review",
+      "group": "camping-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:09",
+      "key": "01d73cdb6022f0e5",
+      "decision": "defer-context-review",
+      "group": "camping-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:0A",
+      "key": "b362ebd5b7735cb9",
+      "decision": "defer-context-review",
+      "group": "camping-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:0B",
+      "key": "024e57c6a1e51333",
+      "decision": "defer-context-review",
+      "group": "ruins-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5BTL209.BIN",
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:0C",
+      "key": "d450ea0e743107f1",
+      "decision": "defer-context-review",
+      "group": "ruins-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:0D",
+      "key": "6e65964ffb2e0b98",
+      "decision": "defer-context-review",
+      "group": "ruins-context-review",
+      "already_translated": true,
+      "shared_banks": [
+        "X5BTL202.BIN",
+        "X5BTL203.BIN",
+        "X5BTL209.BIN",
+        "X5BTL214.BIN",
+        "X5BTL224.BIN",
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:0E",
+      "key": "07e9a680e8683715",
+      "decision": "defer-context-review",
+      "group": "ruins-context-review",
+      "already_translated": true,
+      "shared_banks": [
+        "X5BTL202.BIN",
+        "X5BTL203.BIN",
+        "X5BTL209.BIN",
+        "X5BTL224.BIN",
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:0F",
+      "key": "f61089cdb6b74714",
+      "decision": "defer-context-review",
+      "group": "ruins-context-review",
+      "already_translated": true,
+      "shared_banks": [
+        "X5BTL202.BIN",
+        "X5BTL203.BIN",
+        "X5BTL209.BIN",
+        "X5BTL214.BIN",
+        "X5BTL224.BIN",
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:10",
+      "key": "a1e83a72eb863e95",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:11",
+      "key": "b4f6d1e6cf96fe91",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": true,
+      "shared_banks": [
+        "X5BTL227.BIN",
+        "X5BTL56.BIN",
+        "X5FTALK.BIN",
+        "X5JUKAI.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:12",
+      "key": "02a92aefe849686a",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:13",
+      "key": "1093e1d97fe33ff5",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:14",
+      "key": "e304613e9e84d60a",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:15",
+      "key": "984778f76215723c",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:16",
+      "key": "988f52dc0a974337",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:17",
+      "key": "bbfbd2870b483b2e",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:18",
+      "key": "1cdc5d25bcd5e71d",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:19",
+      "key": "f8ff91fa129077ca",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:1A",
+      "key": "971f27c63b71ffa6",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:1B",
+      "key": "2b250b7a4465ca13",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:1C",
+      "key": "f2ee2f4ddcf8d604",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:1D",
+      "key": "e046f63ef53056aa",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:1E",
+      "key": "521a8c7edb852e49",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:1F",
+      "key": "6b2818a86c8fce49",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:20",
+      "key": "e4dbae2c6c95fffd",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:21",
+      "key": "e8d0740f17bc3c69",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:22",
+      "key": "43651d45a6c460a0",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:23",
+      "key": "743f707a1a18caec",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:24",
+      "key": "84ad0f4272f26f8f",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:25",
+      "key": "bbfbd2870b483b2e",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:26",
+      "key": "09550515e0cd7d31",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:27",
+      "key": "6e6002705f1d2f3c",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:28",
+      "key": "f42ce250834e7bb7",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:29",
+      "key": "4eac737213a860a7",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:2A",
+      "key": "c2583e22c0ade822",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:2B",
+      "key": "3ddcac95de0b03fb",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:2C",
+      "key": "acfa0efac790cd81",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:2D",
+      "key": "5311e977649e466f",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:2E",
+      "key": "51aea8a5985d7580",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:2F",
+      "key": "f76fc17f00cab69b",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:30",
+      "key": "e5a060daa8522dc5",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:31",
+      "key": "bd6b12ccf09e5157",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:32",
+      "key": "4f51efc9bebee8ba",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    },
+    {
+      "location": "X5FTALK.BIN:09:33",
+      "key": "bf3775731db67dd1",
+      "decision": "defer-context-review",
+      "group": "later-lava-and-capital-scene-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5FTALK.BIN"
+      ]
+    }
+  ],
+  "deferred_scope_notes": [
+    "09:06..0A 為過夜／村落轉場，實際使用情境待查。",
+    "09:0B..0F 為遺跡通用提示，部分已有共用譯文，仍保留場景覆核。",
+    "09:10..33 為熔岩、龍與帝都相關後期混合事件，不納入本批洞窟範圍。"
+  ]
+}

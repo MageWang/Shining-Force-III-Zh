@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "release": "S2-P103",
+  "records": 14,
+  "new_keys": 12,
+  "scopes": [
+    {
+      "bank": "X5B210EV.BIN",
+      "page": "09",
+      "first": "31",
+      "last": "3E"
+    }
+  ],
+  "decisions": {
+    "translated-p103": 12,
+    "retain-original-punctuation": 2
+  },
+  "entries": [
+    {
+      "key": "2ede5f2484dbd685",
+      "location": "X5B210EV.BIN:09:31",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b516c940a466239a",
+      "location": "X5B210EV.BIN:09:32",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7f143b5d334bc766",
+      "location": "X5B210EV.BIN:09:33",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8d6c43e95cfb5ec0",
+      "location": "X5B210EV.BIN:09:34",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<1C>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5B210EV.BIN:09:35",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bdae2a14962256f2",
+      "location": "X5B210EV.BIN:09:36",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "97dbc96e51e2b276",
+      "location": "X5B210EV.BIN:09:37",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fc5e8dcc79335d1f",
+      "location": "X5B210EV.BIN:09:38",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ded2e836b9c4aad3",
+      "location": "X5B210EV.BIN:09:39",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2a421393387c5f5e",
+      "location": "X5B210EV.BIN:09:3A",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c17b86b0c5d5d868",
+      "location": "X5B210EV.BIN:09:3B",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5B210EV.BIN:09:3C",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a035fe6d7453c539",
+      "location": "X5B210EV.BIN:09:3D",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e8a1a03141aeab52",
+      "location": "X5B210EV.BIN:09:3E",
+      "decision": "translated-p103",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2C>",
+        "<11>",
+        "<2D>",
+        "<03>",
+        "<11>",
+        "<2B>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<06>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<11>",
+        "<38>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "橋戰離別、共和國經濟困境與章節敘述；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5B210EV.BIN",
+    "sha256": "1ef8be301ee6bf482d8d4c7a16f6154e8c304218f834bd5bcb2c3403dbd3bdcb",
+    "font_slots": 1270,
+    "bytes": 61020,
+    "max_record": 98,
+    "tree_pool_bytes_saved": 910,
+    "translated_records": 1219,
+    "chinese_glyphs": 1046,
+    "capacity_remaining": 4516,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5B210EV.BIN:09:31"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P103-display-preview",
+    "directory": "build/scenario2/P103-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P103-display-page2",
+      "build/scenario2/P103-display-page3"
+    ],
+    "selected_translation_sha256": "0c83eb9b7de16080f558ea8420e368eb997c37b0a7eb40b2625138666f2d8932",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 12,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "intentional_source_pages": "09:31 的三段祝福／和平希望／保重，各段沿用原 <01> 換頁；最後一頁為完整告別語，並非斷詞孤頁。"
+}

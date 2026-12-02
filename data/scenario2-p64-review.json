@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "release": "S2-P64",
+  "records": 24,
+  "new_keys": 22,
+  "scopes": [
+    {
+      "bank": "X5JUKAI.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E3"
+    }
+  ],
+  "decisions": {
+    "translated-p64": 22,
+    "retain-original-punctuation": 2
+  },
+  "entries": [
+    {
+      "key": "06836080b93d8617",
+      "location": "X5JUKAI.BIN:08:CC",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<0C>",
+        "<10>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "164a2888ebe90b5a",
+      "location": "X5JUKAI.BIN:08:CD",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5c102ec11137253a",
+      "location": "X5JUKAI.BIN:08:CE",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<1F>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0486e8fa77bde991",
+      "location": "X5JUKAI.BIN:08:CF",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<11>",
+        "<1E>",
+        "<07>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4d9796695d361c9b",
+      "location": "X5JUKAI.BIN:08:D0",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ca56496ea45387d",
+      "location": "X5JUKAI.BIN:08:D1",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "083cc023de08470a",
+      "location": "X5JUKAI.BIN:08:D2",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<1F>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dc3e1acd4a90fad4",
+      "location": "X5JUKAI.BIN:08:D3",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "23cb72ec329d1dbb",
+      "location": "X5JUKAI.BIN:08:D4",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "18228de82f14f37d",
+      "location": "X5JUKAI.BIN:08:D5",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5cf6051fa63d8c31",
+      "location": "X5JUKAI.BIN:08:D6",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5JUKAI.BIN:08:D7",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3da41c8cd253d385",
+      "location": "X5JUKAI.BIN:08:D8",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "37d4664015caa29a",
+      "location": "X5JUKAI.BIN:08:D9",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b4b77045dce89dd6",
+      "location": "X5JUKAI.BIN:08:DA",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "465613b09f234987",
+      "location": "X5JUKAI.BIN:08:DB",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ada4728767ee866",
+      "location": "X5JUKAI.BIN:08:DC",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5JUKAI.BIN:08:DD",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac7b4781d56a9e93",
+      "location": "X5JUKAI.BIN:08:DE",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "87fb1971b23fbdf9",
+      "location": "X5JUKAI.BIN:08:DF",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f9dcada52e0effab",
+      "location": "X5JUKAI.BIN:08:E0",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "80051a83d0ccb751",
+      "location": "X5JUKAI.BIN:08:E1",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "270f70ffbd3cfb46",
+      "location": "X5JUKAI.BIN:08:E2",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9ed8469406a923fa",
+      "location": "X5JUKAI.BIN:08:E3",
+      "decision": "translated-p64",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<1E>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "森林呼救、暫時結盟與不死軍交戰；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5JUKAI.BIN",
+    "sha256": "ee27278f6570b269607e09e1849201ac55b8f78387ec019264bee9f764f209d9",
+    "font_slots": 1284,
+    "bytes": 63552,
+    "max_record": 86,
+    "tree_pool_bytes_saved": 944,
+    "translated_records": 1284,
+    "chinese_glyphs": 1060,
+    "capacity_remaining": 1984,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5JUKAI.BIN:08:CF"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P64-display-preview",
+    "directory": "build/scenario2/P64-display-probe",
+    "additional_page_directories": [],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "0040f414f7c301b009462f07cb588c01fe47381fcd8f83d63c039cc5a8fab262",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 22,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "release": "S2-P89",
+  "records": 15,
+  "new_keys": 15,
+  "scopes": [
+    {
+      "bank": "X5DUIN1.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "DA"
+    }
+  ],
+  "decisions": {
+    "translated-p89": 15
+  },
+  "entries": [
+    {
+      "key": "b42bf9568be79243",
+      "location": "X5DUIN1.BIN:08:CC",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "54e47ca4f6548a43",
+      "location": "X5DUIN1.BIN:08:CD",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2d7925c0e69dd47d",
+      "location": "X5DUIN1.BIN:08:CE",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ab3971590a4090d",
+      "location": "X5DUIN1.BIN:08:CF",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5080c7fb49203d9d",
+      "location": "X5DUIN1.BIN:08:D0",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c0c88850b9472b96",
+      "location": "X5DUIN1.BIN:08:D1",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6fd0346d202ae92f",
+      "location": "X5DUIN1.BIN:08:D2",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "18bbe2f08e4d0a26",
+      "location": "X5DUIN1.BIN:08:D3",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e576b696772e279a",
+      "location": "X5DUIN1.BIN:08:D4",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e81b9f3eb5c9ce1e",
+      "location": "X5DUIN1.BIN:08:D5",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f2c2dd7874a44c57",
+      "location": "X5DUIN1.BIN:08:D6",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3485f047b63fcc68",
+      "location": "X5DUIN1.BIN:08:D7",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0dd5cee5b4992247",
+      "location": "X5DUIN1.BIN:08:D8",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1be0d5a39243818f",
+      "location": "X5DUIN1.BIN:08:D9",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c913bf8f3aac21c8",
+      "location": "X5DUIN1.BIN:08:DA",
+      "decision": "translated-p89",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "塵土村室內、建築師家庭與希拉夫勢力；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5DUIN1.BIN",
+    "sha256": "0dee1040df2f3564469f5ed09ee2bd7a4e037dfbc34994a1e56cb272f87599a9",
+    "font_slots": 1310,
+    "bytes": 63772,
+    "max_record": 80,
+    "tree_pool_bytes_saved": 928,
+    "translated_records": 1291,
+    "chinese_glyphs": 1086,
+    "capacity_remaining": 1764,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5DUIN1.BIN:08:CE"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P89-display-preview",
+    "directory": "build/scenario2/P89-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P89-display-page2",
+      "build/scenario2/P89-display-page3"
+    ],
+    "selected_translation_sha256": "b75be60e1e19aee84524cba89ddefdd4f3ec40f08ecd7a37e21a300b210706eb",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 15,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5DUIN1.BIN:08:CE"
+  ]
+}

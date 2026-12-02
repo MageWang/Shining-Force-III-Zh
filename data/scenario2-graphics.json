@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "status": "prototype-lettering-parameters-fixed",
+  "pixel_format": "big-endian RGB555; preserve bit 15",
+  "resources": {
+    "NOWLOAD.SPR": {
+      "bytes": 12288,
+      "sha256": "c63193deedbe57fa698c9bc629b90cea4334c5ce2973f1d9178e99aa342914cf",
+      "width": 192,
+      "height": 32
+    },
+    "LOGO.SPR": {
+      "bytes": 143360,
+      "sha256": "ab5cd965491d01cacd272dbed66862bdce9a65dc82164a889e693aeada819bf8",
+      "width": 320,
+      "height": 224
+    },
+    "ENDLOGO.SPR": {
+      "bytes": 153600,
+      "sha256": "ee3c39c053e8bbf66b156adc63db1460a92f7fe86cc97de43d5800efa3e03afb",
+      "width": 320,
+      "height": 240
+    },
+    "STTL1.SPR": {
+      "bytes": 442368,
+      "sha256": "6969d504746d94ff72d6d44bc0716f4511ebf04cb25879fa2dc59aeff6b85b25"
+    },
+    "X1OPMOV.BIN": {
+      "bytes": 7840,
+      "sha256": "a4c566ca946145bb19d16cf073a3cf129400ff6f68da0681bb8c4dc031dfa5e3"
+    }
+  },
+  "chapter_layout": {
+    "end_count": 12,
+    "end_width": 48,
+    "end_height": 48,
+    "cards_offset": 55296,
+    "card_width": 288,
+    "card_height": 96,
+    "chapter_count": 6,
+    "blank_card_index": 6
+  },
+  "chapters_draft": [
+    {
+      "number": 1,
+      "lines": [
+        "第三皇子的旅程啟幕"
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        "叛徒的計謀"
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        "朝聖之路"
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        "遭到褻瀆的聖地"
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        "第三皇子軍被俘"
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        "多馬里克皇帝的野心"
+      ]
+    }
+  ],
+  "notes": [
+    "四份 SPR 的尺寸與 RGB555 配置已核對；章節從同檔空白卷軸繪字，保留空白卷軸原資料。",
+    "開始提示在第二部 X1OPMOV.BIN +0x16BC，壓縮資料與第一部完全相同，保留原 1968-byte 區域與程式前後內容。",
+    "S2 結尾為 320×240，使用自己的第二部及完字面板；不套用 SF1 的固定 224 列配置。",
+    "章節與結尾的替代位置預覽只驗證字形／尺寸／色彩，後期實際轉場與結尾呼叫仍待存檔或完整流程驗證。",
+    "全光碟檔案與非 X5 可讀字串另行盤點，未辨識資料不得宣稱沒有其它圖片文字。"
+  ],
+  "compressed_prompts": {
+    "X1OPMOV.BIN": {
+      "offset": 5820,
+      "compressed_bytes": 1968
+    }
+  },
+  "prompt_layout": {
+    "width": 192,
+    "height": 32,
+    "decoded_bytes": 12288,
+    "decoded_sha256": "1f8670d8f89bfc5dc2e7d7d519f00298d56ced68c0900d59f19c6f85082f3b56",
+    "editable_top": 8,
+    "editable_bottom": 24
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "heading": "第一章",
+      "lines": [
+        "第三皇子的旅程啟幕"
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "第二章",
+      "lines": [
+        "叛徒的計謀"
+      ]
+    },
+    {
+      "number": 3,
+      "heading": "第三章",
+      "lines": [
+        "朝聖之路"
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "第四章",
+      "lines": [
+        "遭到褻瀆的聖地"
+      ]
+    },
+    {
+      "number": 5,
+      "heading": "第五章",
+      "lines": [
+        "第三皇子軍被俘"
+      ]
+    },
+    {
+      "number": 6,
+      "heading": "第六章",
+      "lines": [
+        "多馬里克皇帝的野心"
+      ]
+    }
+  ],
+  "end_label": "完",
+  "loading_label": "讀取中…",
+  "title_heading": "第二部",
+  "title_subtitle": "被盯上的神子",
+  "title_panels": [
+    [
+      90,
+      111,
+      88,
+      232
+    ],
+    [
+      112,
+      159,
+      72,
+      248
+    ]
+  ],
+  "title_heading_y": 94,
+  "title_subtitle_y": 122,
+  "start_label": "請按開始鈕",
+  "ending_label": "完",
+  "ending_extra_panels": [
+    {
+      "left": 96,
+      "top": 115,
+      "width": 128,
+      "height": 30,
+      "radius": 8,
+      "text_y": 8,
+      "scale": 1,
+      "text": "第二部"
+    }
+  ],
+  "ending_label_panel": {
+    "left": 108,
+    "top": 148,
+    "width": 104,
+    "height": 62,
+    "radius": 16,
+    "text_y": 18
+  },
+  "translation_note": "部別及章名沿用既有草稿；副標暫譯被盯上的神子，神子與劇情用語一致。保留原作字標、背景面板以外像素、版權與讀取網址，credit 職務與署名不變。"
+}

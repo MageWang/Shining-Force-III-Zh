@@ -1,0 +1,4081 @@
+{
+  "schema_version": 1,
+  "status": "source-context-reviewed-runtime-order-pending",
+  "notes": "依本機來源對話判讀場景，不把檔名字尾直接當作章節或遊玩順序；後續須以實際遊玩／讀取紀錄確認。此表不含英文原文。",
+  "next_batches": [
+    {
+      "bank": "X5SAR_W.BIN",
+      "role": "碼頭戰後，西區追查面具僧侶與市民對話",
+      "scene_key_candidates": 121,
+      "translation_status": "translated-p03",
+      "new_translation_keys": 122,
+      "source_records_in_scope": 129,
+      "runtime_status": "pending",
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5SARA23.BIN",
+      "role": "和平會議衝突後的城市、市民與分歧結果",
+      "scene_key_candidates": 21,
+      "translation_status": "translated-p04",
+      "new_translation_keys_anchored": 31,
+      "display_preview": "rescue-and-casualty-opening-harness",
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5SARA24.BIN",
+      "role": "軍隊出征、同伴歸隊與編制相關事件",
+      "scene_key_candidates": 64,
+      "translation_status": "translated-p04",
+      "new_translation_keys_anchored": 65,
+      "display_preview": "rejoin-opening-harness",
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5S2SRM1.BIN",
+      "role": "帝國指揮所、兩位皇子與將軍會議",
+      "scene_key_candidates": 112,
+      "translation_status": "translated-p05",
+      "runtime_status": "pending",
+      "source_records_in_scope": 116,
+      "new_translation_keys": 112,
+      "display_preview": "name-reference-paging-and-colored-heading-opening-harness"
+    },
+    {
+      "bank": "X5S2SRM2.BIN",
+      "role": "指揮所內士兵、階級與警備制度對話",
+      "scene_key_candidates": 46,
+      "translation_status": "translated-p05",
+      "runtime_status": "pending",
+      "source_records_in_scope": 46,
+      "new_translation_keys": 46,
+      "display_preview": "healer-question-opening-harness"
+    },
+    {
+      "bank": "X5S_WJI.BIN",
+      "role": "前期總部同伴對話與人物百科提示；銜接城市調查及軍議後狀態",
+      "scene_key_candidates": 16,
+      "translation_status": "translated-p06",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 45,
+      "display_preview": "encyclopedia-description-paging-and-question-opening-harness"
+    },
+    {
+      "bank": "X52BAL2.BIN",
+      "role": "巴爾薩莫城鎮、爆炸調查與居民對話；依來源脈絡銜接薩拉班德之後",
+      "scene_key_candidates": 94,
+      "translation_status": "translated-p07",
+      "runtime_status": "pending",
+      "new_translation_keys": 94,
+      "source_records_in_scope": 101,
+      "display_preview": "poisoned-companion-paging-and-prince-question-opening-harness"
+    },
+    {
+      "bank": "X52BALJI.BIN",
+      "role": "巴爾薩莫總部同伴及居民對話，含調查前後狀態；實際切換條件待驗證",
+      "scene_key_candidates": 47,
+      "translation_status": "selected-contexts-translated-p07",
+      "runtime_status": "pending",
+      "new_translation_keys": 17,
+      "source_records_in_scope": 19,
+      "deferred_context_records": 40
+    },
+    {
+      "bank": "X5BTL202.BIN",
+      "role": "前期戰鬥事件文字，包含箱子戰術提示與村民救援；混有技術標籤，各段實際使用場合待核對",
+      "scene_key_candidates": 64,
+      "translation_status": "translated-p08",
+      "runtime_status": "pending",
+      "new_translation_keys": 60,
+      "source_records_in_scope": 74,
+      "display_preview": "rescue-dialogue-opening-harness"
+    },
+    {
+      "bank": "X5BTL203.BIN",
+      "role": "巴爾薩莫外與克魯沃特軍、薩拉班德騎士的衝突；混有技術標籤，事件順序待遊玩確認",
+      "scene_key_candidates": 54,
+      "translation_status": "translated-p09",
+      "runtime_status": "pending",
+      "new_translation_keys": 43,
+      "source_records_in_scope": 64,
+      "display_preview": "tactics-dialogue-opening-harness"
+    },
+    {
+      "bank": "X5DUSTY.BIN",
+      "role": "塵土村的巴桑達／希拉夫事件、居民、伯納德調查與加入及前往鐵路切換點",
+      "translation_status": "translated-p10",
+      "new_translation_keys": 92,
+      "source_records_in_scope": 102,
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5DUSJI.BIN",
+      "role": "塵土村總部同伴對話與相關功能提示；下一批先核對場景及容量",
+      "translation_status": "translated-p11-with-p13-layout-revision",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 16
+    },
+    {
+      "bank": "X5BTL205.BIN",
+      "release": "S2-P12",
+      "role": "鐵路切換點戰前與交戰、瓦蘭特敗北、難民救援的三組結果文字",
+      "source_range": "08:F1..09:23",
+      "translation_status": "translated-p12",
+      "new_translation_keys": 44,
+      "source_records_in_scope": 51,
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5BTL205.BIN",
+      "release": "S2-P13",
+      "role": "切換點戰後真相對談、皇帝下落與前往巴蘭德的安排及旁白",
+      "source_range": "09:24..09:41",
+      "translation_status": "translated-p13",
+      "new_translation_keys": 24,
+      "source_records_in_scope": 30,
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5OP202.BIN",
+      "role": "切換點後，前往阿納費克特途中的戰場調查與巴桑達施咒線索；依來源脈絡接續，正常順序待驗證",
+      "scene_key_candidates": 29,
+      "translation_status": "translated-p14",
+      "runtime_status": "pending",
+      "new_translation_keys": 29,
+      "source_records_in_scope": 32
+    },
+    {
+      "bank": "X5ANA.BIN",
+      "role": "阿納費克特村民、借船與前往巴蘭德的事件；先量測容量與核對對話範圍",
+      "scene_key_candidates": 25,
+      "translation_status": "selected-contexts-translated-p15",
+      "runtime_status": "pending",
+      "new_translation_keys": 25,
+      "source_records_in_scope": 27
+    },
+    {
+      "bank": "X5ANAJI.BIN",
+      "role": "阿納費克特總部同伴對話與相關提示；先核對角色與調查前後狀態",
+      "scene_key_candidates": 12,
+      "translation_status": "selected-contexts-translated-p16",
+      "runtime_status": "pending",
+      "new_translation_keys": 11,
+      "source_records_in_scope": 11,
+      "deferred_context_records": 8
+    },
+    {
+      "bank": "X5FTIN_A.BIN",
+      "role": "阿納費克特室內居民、村長船位置與秘密洞窟來歷",
+      "scene_key_candidates": 36,
+      "translation_status": "selected-contexts-translated-p17",
+      "runtime_status": "pending",
+      "release": "S2-P17",
+      "new_translation_keys": 36,
+      "source_records_in_scope": 36,
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5HASBTL.BIN",
+      "role": "徵船與斯黛拉生還／死亡分支，撤離後前往巴蘭德的困境",
+      "scene_key_candidates": 162,
+      "translation_status": "selected-contexts-translated-p18",
+      "runtime_status": "pending",
+      "release": "S2-P18",
+      "new_translation_keys": 71,
+      "source_records_in_scope": 75,
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5HASBTL.BIN",
+      "role": "村長與女兒指引瀑布洞窟，銜接前往巴蘭德",
+      "release": "S2-P19",
+      "translation_status": "selected-contexts-translated-p19",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 26,
+      "deferred_context_records": 72,
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5B_LAND.BIN",
+      "role": "巴蘭德城鎮抵達、居民與重訪、海門號出航、封路及秘密通道線索",
+      "scene_key_candidates": 58,
+      "translation_status": "selected-contexts-translated-p20",
+      "runtime_status": "pending",
+      "release": "S2-P20",
+      "new_translation_keys": 66,
+      "source_records_in_scope": 84,
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5B_YAKA.BIN",
+      "role": "巴蘭德宅邸監牢、老騎士、秘密出口、鑰匙與書籍調查",
+      "release": "S2-P21",
+      "translation_status": "selected-contexts-translated-p21",
+      "runtime_status": "pending",
+      "new_translation_keys": 81,
+      "source_records_in_scope": 84,
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5FTALK.BIN",
+      "role": "瀑布洞窟、落水父女、野獸救援的生還／死亡分支及離開洞窟；後段過夜、遺跡與熔岩／帝都事件另列",
+      "scene_key_candidates": 88,
+      "translation_status": "selected-contexts-translated-p22",
+      "runtime_status": "pending",
+      "release": "S2-P22",
+      "new_translation_keys": 47,
+      "source_records_in_scope": 58,
+      "deferred_context_records": 46,
+      "source_range": "08:CC..09:05",
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5BLANIN.BIN",
+      "role": "巴蘭德室內、船隻見聞、監牢線索與書籍",
+      "scene_key_candidates": 20,
+      "translation_status": "selected-contexts-translated-p23",
+      "runtime_status": "pending",
+      "release": "S2-P23",
+      "new_translation_keys": 8,
+      "source_records_in_scope": 26,
+      "source_ranges": [
+        {
+          "bank": "X5BLANIN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E5"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5BLANJI.BIN",
+      "role": "巴蘭德總部、落水生還與蓋爾姆、神子安危及動物對話",
+      "scene_key_candidates": 15,
+      "translation_status": "selected-contexts-translated-p24",
+      "runtime_status": "pending",
+      "release": "S2-P24",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 15,
+      "source_ranges": [
+        {
+          "bank": "X5BLANJI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5EV213.BIN",
+      "role": "巴蘭德外低潮聖道、教團阻路與海門號出港",
+      "scene_key_candidates": 23,
+      "translation_status": "selected-contexts-translated-p25",
+      "runtime_status": "pending",
+      "release": "S2-P25",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 26,
+      "source_ranges": [
+        {
+          "bank": "X5EV213.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E5"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5BTL207.BIN",
+      "role": "補回共和國使者、加澤爾軍衝突、推岩入洞及女忍者救援／加入與戰術",
+      "scene_key_candidates": 46,
+      "translation_status": "selected-contexts-translated-p26",
+      "runtime_status": "pending",
+      "release": "S2-P26",
+      "new_translation_keys": 46,
+      "source_records_in_scope": 52,
+      "source_ranges": [
+        {
+          "bank": "X5BTL207.BIN",
+          "page": "08",
+          "first": "F1",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL207.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "24"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness",
+      "scene_order_note": "來源包含較早的使者／洞窟事件，需以實際遊玩確認呼叫順序。"
+    },
+    {
+      "bank": "X5BTL209.BIN",
+      "role": "橋梁支援、野獸異變、庇佑減弱與窄橋／遺跡戰術",
+      "release": "S2-P27",
+      "translation_status": "selected-contexts-translated-p27",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 44,
+      "source_ranges": [
+        {
+          "bank": "X5BTL209.BIN",
+          "page": "08",
+          "first": "E6",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL209.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "11"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5ELBESM.BIN",
+      "role": "艾爾貝瑟姆村民、神殿爆炸與前後信任對話",
+      "scene_key_candidates": 23,
+      "translation_status": "selected-contexts-translated-p28",
+      "runtime_status": "pending",
+      "release": "S2-P28",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 25,
+      "source_ranges": [
+        {
+          "bank": "X5ELBESM.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E4"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5ELBEIN.BIN",
+      "role": "艾爾貝瑟姆室內、村民救援結果、機械眼與書籍",
+      "scene_key_candidates": 47,
+      "translation_status": "selected-contexts-translated-p29",
+      "runtime_status": "pending",
+      "release": "S2-P29",
+      "new_translation_keys": 47,
+      "source_records_in_scope": 49,
+      "source_ranges": [
+        {
+          "bank": "X5ELBEIN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FC"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5ELTIN2.BIN",
+      "role": "教會與村長、機械守衛啟動問答及機械眼線索",
+      "scene_key_candidates": 41,
+      "translation_status": "selected-contexts-translated-p30",
+      "runtime_status": "pending",
+      "release": "S2-P30",
+      "new_translation_keys": 40,
+      "source_records_in_scope": 41,
+      "source_ranges": [
+        {
+          "bank": "X5ELTIN2.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "F4"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5ELBEJI.BIN",
+      "role": "艾爾貝瑟姆軍議、出擊問答與同伴特殊對話",
+      "scene_key_candidates": 58,
+      "translation_status": "selected-contexts-translated-p31",
+      "runtime_status": "pending",
+      "release": "S2-P31",
+      "new_translation_keys": 58,
+      "source_records_in_scope": 60,
+      "source_ranges": [
+        {
+          "bank": "X5ELBEJI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5ELBEJI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "07"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5ELBTL.BIN",
+      "role": "神殿前半事件、核心放電與血雨團介入、趁隙救援",
+      "scene_key_candidates": 102,
+      "translation_status": "selected-contexts-translated-p32",
+      "runtime_status": "pending",
+      "release": "S2-P32",
+      "new_translation_keys": 52,
+      "source_records_in_scope": 52,
+      "source_ranges": [
+        {
+          "bank": "X5ELBTL.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness",
+      "deferred_context_records": 0,
+      "deferred_resolved_by": "S2-P33"
+    },
+    {
+      "bank": "X5ELBTL.BIN",
+      "planned_batch": "P33",
+      "role": "神殿後半：解除封印、事後與將軍對話、撤往東側海灣及機械守衛；逐段核對範圍",
+      "source_range": "09:00..31",
+      "source_records_in_scope": 50,
+      "translation_status": "selected-contexts-translated-p33",
+      "runtime_status": "pending",
+      "release": "S2-P33",
+      "new_translation_keys": 50,
+      "source_ranges": [
+        {
+          "bank": "X5ELBTL.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "31"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness"
+    },
+    {
+      "bank": "X5S_GATE.BIN",
+      "release": "S2-P34",
+      "role": "海門號軍議、皇帝／教團疑點、將軍與船員",
+      "translation_status": "selected-contexts-translated-p34",
+      "runtime_status": "pending",
+      "new_translation_keys": 60,
+      "source_records_in_scope": 60,
+      "source_ranges": [
+        {
+          "bank": "X5S_GATE.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5S_GATE.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "07"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5BTL211.BIN",
+      "release": "S2-P35",
+      "role": "同庫的生死、監牢、熔岩與船上攻擊提示，跨階段補漏",
+      "translation_status": "selected-contexts-translated-p35",
+      "runtime_status": "pending",
+      "new_translation_keys": 29,
+      "source_records_in_scope": 32,
+      "source_ranges": [
+        {
+          "bank": "X5BTL211.BIN",
+          "page": "08",
+          "first": "F1",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL211.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "10"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STORI.BIN",
+      "release": "S2-P36",
+      "role": "斯托里奇居民、通行證、火山結果與倉庫線索",
+      "translation_status": "selected-contexts-translated-p36",
+      "runtime_status": "pending",
+      "new_translation_keys": 40,
+      "source_records_in_scope": 40,
+      "source_ranges": [
+        {
+          "bank": "X5STORI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "F3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STORI.BIN",
+      "release": "S2-P37",
+      "role": "斯托里奇戰車出動前後、鐵路及地點標籤",
+      "translation_status": "selected-contexts-translated-p37",
+      "runtime_status": "pending",
+      "new_translation_keys": 37,
+      "source_records_in_scope": 39,
+      "source_ranges": [
+        {
+          "bank": "X5STORI.BIN",
+          "page": "08",
+          "first": "F4",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STORI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "1A"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STOIN.BIN",
+      "release": "S2-P38",
+      "role": "斯托里奇室內居民、酒館、古代兵器與馴獸說明",
+      "translation_status": "selected-contexts-translated-p38",
+      "runtime_status": "pending",
+      "new_translation_keys": 42,
+      "source_records_in_scope": 42,
+      "source_ranges": [
+        {
+          "bank": "X5STOIN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "F5"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STOIN.BIN",
+      "release": "S2-P39",
+      "role": "鐵匠訂製、鍛鍊、費用、交付與裝備問答",
+      "translation_status": "selected-contexts-translated-p39",
+      "runtime_status": "pending",
+      "new_translation_keys": 37,
+      "source_records_in_scope": 47,
+      "source_ranges": [
+        {
+          "bank": "X5STOIN.BIN",
+          "page": "08",
+          "first": "F6",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STOIN.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "24"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STOIN.BIN",
+      "release": "S2-P40",
+      "role": "烏諾瑪問答、三本書與商店共用文字覆核",
+      "translation_status": "selected-contexts-translated-p40",
+      "runtime_status": "pending",
+      "new_translation_keys": 8,
+      "source_records_in_scope": 108,
+      "source_ranges": [
+        {
+          "bank": "X5STOIN.BIN",
+          "page": "09",
+          "first": "25",
+          "last": "90"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STOJI.BIN",
+      "release": "S2-P41",
+      "role": "總部皇帝疑點、忠誠衝突與問答",
+      "translation_status": "selected-contexts-translated-p41",
+      "runtime_status": "pending",
+      "new_translation_keys": 28,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5STOJI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E7"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STOJI.BIN",
+      "release": "S2-P42",
+      "role": "巨神戰車軍議、誘餌與內部第二部隊作戰",
+      "translation_status": "selected-contexts-translated-p42",
+      "runtime_status": "pending",
+      "new_translation_keys": 50,
+      "source_records_in_scope": 51,
+      "source_ranges": [
+        {
+          "bank": "X5STOJI.BIN",
+          "page": "08",
+          "first": "E8",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STOJI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "1A"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5STOJI.BIN",
+      "release": "S2-P43",
+      "role": "總部同伴的戰車、復仇與皇帝命令各階段、機械與野獸對話",
+      "translation_status": "selected-contexts-translated-p43",
+      "runtime_status": "pending",
+      "new_translation_keys": 53,
+      "source_records_in_scope": 86,
+      "source_ranges": [
+        {
+          "bank": "X5STOJI.BIN",
+          "page": "09",
+          "first": "1B",
+          "last": "70"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p43"
+    },
+    {
+      "bank": "X5AIRO.BIN",
+      "release": "S2-P44",
+      "role": "艾羅村、家屬生死、送花換地圖與大蛋",
+      "translation_status": "selected-contexts-translated-p44",
+      "runtime_status": "pending",
+      "new_translation_keys": 34,
+      "source_records_in_scope": 36,
+      "source_ranges": [
+        {
+          "bank": "X5AIRO.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "EF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5AIROIN.BIN",
+      "release": "S2-P45",
+      "role": "艾羅室內、家屬各結果、護衛皇帝、復甦與書籍；共用功能文字覆核",
+      "translation_status": "selected-contexts-translated-p45",
+      "runtime_status": "pending",
+      "new_translation_keys": 42,
+      "source_records_in_scope": 223,
+      "source_ranges": [
+        {
+          "bank": "X5AIROIN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5AIROIN.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "AA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5AIROJI.BIN",
+      "release": "S2-P46",
+      "role": "艾羅總部、洞窟伏擊軍議、機械與野獸特殊台詞",
+      "translation_status": "selected-contexts-translated-p46",
+      "runtime_status": "pending",
+      "new_translation_keys": 24,
+      "source_records_in_scope": 68,
+      "source_ranges": [
+        {
+          "bank": "X5AIROJI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5AIROJI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5BTL213.BIN",
+      "release": "S2-P47",
+      "role": "混合戰鬥補漏：瀑布來客與加入、皇帝護衛、兄弟交戰",
+      "translation_status": "selected-contexts-translated-p47",
+      "runtime_status": "pending",
+      "new_translation_keys": 28,
+      "source_records_in_scope": 66,
+      "source_ranges": [
+        {
+          "bank": "X5BTL213.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL213.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0D"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5BTL214.BIN",
+      "release": "S2-P48",
+      "role": "混合戰鬥補漏：同盟邀請、神像異變、退潮與遺跡",
+      "translation_status": "selected-contexts-translated-p48",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 64,
+      "source_ranges": [
+        {
+          "bank": "X5BTL214.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL214.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0B"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5SUWAN.BIN",
+      "release": "S2-P49",
+      "role": "沼澤領城堡：領主妻兒、處決與暫緩問答",
+      "translation_status": "selected-contexts-translated-p49",
+      "runtime_status": "pending",
+      "new_translation_keys": 30,
+      "source_records_in_scope": 31,
+      "source_ranges": [
+        {
+          "bank": "X5SUWAN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "EA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5SUWAN.BIN",
+      "release": "S2-P50",
+      "role": "沼澤領城堡事後：居民、家屬、皇帝威權、徵兵與出城",
+      "translation_status": "selected-contexts-translated-p50",
+      "runtime_status": "pending",
+      "new_translation_keys": 30,
+      "source_records_in_scope": 30,
+      "source_ranges": [
+        {
+          "bank": "X5SUWAN.BIN",
+          "page": "08",
+          "first": "EB",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SUWAN.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "08"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5SWA_CT.BIN",
+      "release": "S2-P51",
+      "role": "沼澤領城鎮：居民、幼龍結果、共和國情勢與書籍",
+      "translation_status": "selected-contexts-translated-p51",
+      "runtime_status": "pending",
+      "new_translation_keys": 35,
+      "source_records_in_scope": 40,
+      "source_ranges": [
+        {
+          "bank": "X5SWA_CT.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "F3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5SWA_CT.BIN",
+      "release": "S2-P52",
+      "role": "沼澤領商店買賣／修理／珍品、秘銀書籍與共用文字",
+      "translation_status": "selected-contexts-translated-p52",
+      "runtime_status": "pending",
+      "new_translation_keys": 43,
+      "source_records_in_scope": 185,
+      "source_ranges": [
+        {
+          "bank": "X5SWA_CT.BIN",
+          "page": "08",
+          "first": "F4",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SWA_CT.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "AC"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5SWND.BIN",
+      "release": "S2-P53",
+      "role": "兩領主與皇帝交戰、戰敗處置、是否服從皇命及戰後敘述",
+      "translation_status": "selected-contexts-translated-p53",
+      "runtime_status": "pending",
+      "new_translation_keys": 58,
+      "source_records_in_scope": 59,
+      "source_ranges": [
+        {
+          "bank": "X5SWND.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SWND.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "06"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p53"
+    },
+    {
+      "bank": "X5BTL215.BIN",
+      "release": "S2-P54",
+      "role": "聖道退潮、克拉肯護盾與寶珠、借用道具與章節敘述",
+      "translation_status": "selected-contexts-translated-p54",
+      "runtime_status": "pending",
+      "new_translation_keys": 43,
+      "source_records_in_scope": 85,
+      "source_ranges": [
+        {
+          "bank": "X5BTL215.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL215.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "20"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5BTL216.BIN",
+      "release": "S2-P55",
+      "role": "村長與親子死亡結果、僧侶加入及村民救援戰術",
+      "translation_status": "selected-contexts-translated-p55",
+      "runtime_status": "pending",
+      "new_translation_keys": 24,
+      "source_records_in_scope": 61,
+      "source_ranges": [
+        {
+          "bank": "X5BTL216.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL216.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "08"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5BTL218.BIN",
+      "release": "S2-P56",
+      "role": "神殿防線、大祭司與血雨團交戰／撤退、神子與神杖",
+      "translation_status": "selected-contexts-translated-p56",
+      "runtime_status": "pending",
+      "new_translation_keys": 28,
+      "source_records_in_scope": 65,
+      "source_ranges": [
+        {
+          "bank": "X5BTL218.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL218.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0C"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5BTL218.BIN",
+      "release": "S2-P57",
+      "role": "船砲／登船戰、介面標籤、砲擊狀態及監牢伏擊等混合事件",
+      "translation_status": "selected-contexts-translated-p57",
+      "runtime_status": "pending",
+      "new_translation_keys": 47,
+      "source_records_in_scope": 70,
+      "source_ranges": [
+        {
+          "bank": "X5BTL218.BIN",
+          "page": "09",
+          "first": "0D",
+          "last": "52"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5BTL222.BIN",
+      "release": "S2-P58",
+      "role": "皇帝救援、阿朗特與費德里特、綁架真相及德謝倫",
+      "translation_status": "selected-contexts-translated-p58",
+      "runtime_status": "pending",
+      "new_translation_keys": 67,
+      "source_records_in_scope": 106,
+      "source_ranges": [
+        {
+          "bank": "X5BTL222.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL222.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "35"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5BTL224.BIN",
+      "release": "S2-P59",
+      "role": "兩領主各戰敗／求饒、護衛戰術及盜賊提示",
+      "translation_status": "selected-contexts-translated-p59",
+      "runtime_status": "pending",
+      "new_translation_keys": 13,
+      "source_records_in_scope": 57,
+      "source_ranges": [
+        {
+          "bank": "X5BTL224.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL224.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "04"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5STAMP.BIN",
+      "release": "S2-P60",
+      "role": "史坦普夜間抵達、無人村與戈利亞特、創新者線索",
+      "translation_status": "selected-contexts-translated-p60",
+      "runtime_status": "pending",
+      "new_translation_keys": 38,
+      "source_records_in_scope": 44,
+      "source_ranges": [
+        {
+          "bank": "X5STAMP.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "F7"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5STAMP.BIN",
+      "release": "S2-P61",
+      "role": "史坦普白天精靈村落、休息／離村與後期告別",
+      "translation_status": "selected-contexts-translated-p61",
+      "runtime_status": "pending",
+      "new_translation_keys": 44,
+      "source_records_in_scope": 59,
+      "source_ranges": [
+        {
+          "bank": "X5STAMP.BIN",
+          "page": "08",
+          "first": "F8",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STAMP.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "32"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5STAIN.BIN",
+      "release": "S2-P62",
+      "role": "史坦普室內、精靈／矮人文化、神像／通道與書籍及共用功能覆核",
+      "translation_status": "selected-contexts-translated-p62",
+      "runtime_status": "pending",
+      "new_translation_keys": 34,
+      "source_records_in_scope": 215,
+      "source_ranges": [
+        {
+          "bank": "X5STAIN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STAIN.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "A2"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5STAJI.BIN",
+      "release": "S2-P63",
+      "role": "史坦普總部、居民調查、巴蘭德行程與教團／創新者討論",
+      "translation_status": "selected-contexts-translated-p63",
+      "runtime_status": "pending",
+      "new_translation_keys": 32,
+      "source_records_in_scope": 63,
+      "source_ranges": [
+        {
+          "bank": "X5STAJI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STAJI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0A"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p63"
+    },
+    {
+      "bank": "X5JUKAI.BIN",
+      "release": "S2-P64",
+      "role": "森林呼救、暫時結盟與不死軍交戰",
+      "translation_status": "selected-contexts-translated-p64",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5JUKAI.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN.BIN",
+      "release": "S2-P70",
+      "role": "斯托里奇餐館、皇帝來訪與難民平安抵達",
+      "translation_status": "selected-contexts-translated-p70",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E0"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN2.BIN",
+      "release": "S2-P74",
+      "role": "領事館佔領後說明與飯店迎客",
+      "translation_status": "selected-contexts-translated-p74",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN2.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DB"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5JUKAI.BIN",
+      "release": "S2-P65",
+      "role": "森林結界減弱、神子行蹤與人質脅迫",
+      "translation_status": "selected-contexts-translated-p65",
+      "runtime_status": "pending",
+      "new_translation_keys": 25,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5JUKAI.BIN",
+          "page": "08",
+          "first": "E4",
+          "last": "FF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5JUKAI.BIN",
+      "release": "S2-P66",
+      "role": "人質逼供、混亂魔法與救援戰術",
+      "translation_status": "selected-contexts-translated-p66",
+      "runtime_status": "pending",
+      "new_translation_keys": 33,
+      "source_records_in_scope": 37,
+      "source_ranges": [
+        {
+          "bank": "X5JUKAI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "24"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5JUKAI.BIN",
+      "release": "S2-P67",
+      "role": "女孩死亡、解除魔法與大祭司再臨的不同結果",
+      "translation_status": "selected-contexts-translated-p67",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 27,
+      "source_ranges": [
+        {
+          "bank": "X5JUKAI.BIN",
+          "page": "09",
+          "first": "25",
+          "last": "3F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5JUKAI.BIN",
+      "release": "S2-P68",
+      "role": "蓋爾姆壓制大祭司與貝瑟姆之杖線索",
+      "translation_status": "selected-contexts-translated-p68",
+      "runtime_status": "pending",
+      "new_translation_keys": 40,
+      "source_records_in_scope": 42,
+      "source_ranges": [
+        {
+          "bank": "X5JUKAI.BIN",
+          "page": "09",
+          "first": "40",
+          "last": "69"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5JUKAI.BIN",
+      "release": "S2-P69",
+      "role": "森林離別、救援生還／死亡分歧與其它混合調查文字",
+      "translation_status": "selected-contexts-translated-p69",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 29,
+      "source_ranges": [
+        {
+          "bank": "X5JUKAI.BIN",
+          "page": "09",
+          "first": "6A",
+          "last": "86"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN.BIN",
+      "release": "S2-P71",
+      "role": "難民親屬與領隊死亡、倖存者自責的不同結果",
+      "translation_status": "selected-contexts-translated-p71",
+      "runtime_status": "pending",
+      "new_translation_keys": 17,
+      "source_records_in_scope": 17,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN.BIN",
+          "page": "08",
+          "first": "E1",
+          "last": "F1"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN.BIN",
+      "release": "S2-P72",
+      "role": "車站停駛、遺跡工作與餐館前後版本",
+      "translation_status": "selected-contexts-translated-p72",
+      "runtime_status": "pending",
+      "new_translation_keys": 34,
+      "source_records_in_scope": 34,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN.BIN",
+          "page": "08",
+          "first": "F2",
+          "last": "FF"
+        },
+        {
+          "bank": "X5ST2IN.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "13"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN.BIN",
+      "release": "S2-P73",
+      "role": "巨神戰車啟動後的車站、遺跡與書籍",
+      "translation_status": "selected-contexts-translated-p73",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN.BIN",
+          "page": "09",
+          "first": "14",
+          "last": "26"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN2.BIN",
+      "release": "S2-P75",
+      "role": "皇帝要求護衛、攻打首都與為阿朗特復仇的問答",
+      "translation_status": "selected-contexts-translated-p75",
+      "runtime_status": "pending",
+      "new_translation_keys": 27,
+      "source_records_in_scope": 27,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN2.BIN",
+          "page": "08",
+          "first": "DC",
+          "last": "F6"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5ST2IN2.BIN",
+      "release": "S2-P76",
+      "role": "夜叉偵查、戰車出動後居民與飯店、外交書籍",
+      "translation_status": "selected-contexts-translated-p76",
+      "runtime_status": "pending",
+      "new_translation_keys": 35,
+      "source_records_in_scope": 35,
+      "source_ranges": [
+        {
+          "bank": "X5ST2IN2.BIN",
+          "page": "08",
+          "first": "F7",
+          "last": "FF"
+        },
+        {
+          "bank": "X5ST2IN2.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "19"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNKA.BIN",
+      "release": "S2-P77",
+      "role": "船艙乘員、海上商店、神杖與海德蘭情報",
+      "translation_status": "selected-contexts-translated-p77",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 15,
+      "source_ranges": [
+        {
+          "bank": "X5FNKA.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNKA.BIN",
+      "release": "S2-P78",
+      "role": "警笛、菲亞雷甦醒與逃出牢房",
+      "translation_status": "selected-contexts-translated-p78",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 23,
+      "source_ranges": [
+        {
+          "bank": "X5FNKA.BIN",
+          "page": "08",
+          "first": "DB",
+          "last": "F1"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNKA.BIN",
+      "release": "S2-P79",
+      "role": "緊急汽笛、乘員反應與船艙地點標籤",
+      "translation_status": "selected-contexts-translated-p79",
+      "runtime_status": "pending",
+      "new_translation_keys": 13,
+      "source_records_in_scope": 13,
+      "source_ranges": [
+        {
+          "bank": "X5FNKA.BIN",
+          "page": "08",
+          "first": "F2",
+          "last": "FE"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNKA.BIN",
+      "release": "S2-P80",
+      "role": "執行者號人質、變身陷阱與封印傷勢",
+      "translation_status": "selected-contexts-translated-p80",
+      "runtime_status": "pending",
+      "new_translation_keys": 17,
+      "source_records_in_scope": 17,
+      "source_ranges": [
+        {
+          "bank": "X5FNKA.BIN",
+          "page": "08",
+          "first": "FF",
+          "last": "FF"
+        },
+        {
+          "bank": "X5FNKA.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNKA.BIN",
+      "release": "S2-P81",
+      "role": "追索鑰匙、救援期限、暈船書籍與商店教會共用文字覆核",
+      "translation_status": "selected-contexts-translated-p81",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 191,
+      "source_ranges": [
+        {
+          "bank": "X5FNKA.BIN",
+          "page": "09",
+          "first": "10",
+          "last": "CE"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNJIN.BIN",
+      "release": "S2-P82",
+      "role": "船上總部、皇位陰謀與航海反應",
+      "translation_status": "selected-contexts-translated-p82",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 18,
+      "source_ranges": [
+        {
+          "bank": "X5FNJIN.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DD"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5FNJIN.BIN",
+      "release": "S2-P83",
+      "role": "船上總部後期、領主家屬處刑與沼澤、寄存共用文字覆核",
+      "translation_status": "selected-contexts-translated-p83",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 48,
+      "source_ranges": [
+        {
+          "bank": "X5FNJIN.BIN",
+          "page": "08",
+          "first": "DE",
+          "last": "FF"
+        },
+        {
+          "bank": "X5FNJIN.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0D"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p83"
+    },
+    {
+      "bank": "X5LINE.BIN",
+      "release": "S2-P84",
+      "role": "河畔村迎客、雞舍與糧荒、帝共和軍消息",
+      "translation_status": "selected-contexts-translated-p84",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5LINE.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5LINE_H.BIN",
+      "release": "S2-P87",
+      "role": "河畔村翌晨、敵軍動向與暗殺陰謀",
+      "translation_status": "selected-contexts-translated-p87",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 22,
+      "source_ranges": [
+        {
+          "bank": "X5LINE_H.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E1"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5LINE.BIN",
+      "release": "S2-P85",
+      "role": "河畔村駐軍、工匠、糧食與聖地不安",
+      "translation_status": "selected-contexts-translated-p85",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5LINE.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "F2"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5LINE.BIN",
+      "release": "S2-P86",
+      "role": "河畔村搬運、地點與書籍、商店教會共用文字覆核",
+      "translation_status": "selected-contexts-translated-p86",
+      "runtime_status": "pending",
+      "new_translation_keys": 9,
+      "source_records_in_scope": 191,
+      "source_ranges": [
+        {
+          "bank": "X5LINE.BIN",
+          "page": "08",
+          "first": "F3",
+          "last": "FF"
+        },
+        {
+          "bank": "X5LINE.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "B1"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5LINE_H.BIN",
+      "release": "S2-P88",
+      "role": "河畔村援軍決定與同伴感想、寄存共用文字覆核",
+      "translation_status": "selected-contexts-translated-p88",
+      "runtime_status": "pending",
+      "new_translation_keys": 13,
+      "source_records_in_scope": 42,
+      "source_ranges": [
+        {
+          "bank": "X5LINE_H.BIN",
+          "page": "08",
+          "first": "E2",
+          "last": "FF"
+        },
+        {
+          "bank": "X5LINE_H.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0B"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5DUIN1.BIN",
+      "release": "S2-P89",
+      "role": "塵土村室內、建築師家庭與希拉夫勢力",
+      "translation_status": "selected-contexts-translated-p89",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 15,
+      "source_ranges": [
+        {
+          "bank": "X5DUIN1.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5DUIN1.BIN",
+      "release": "S2-P90",
+      "role": "塵土村酒館、希拉夫家屬與巴桑達來訪",
+      "translation_status": "selected-contexts-translated-p90",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5DUIN1.BIN",
+          "page": "08",
+          "first": "DB",
+          "last": "EF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5DUIN1.BIN",
+      "release": "S2-P91",
+      "role": "塵土村書籍與商店教會共用文字覆核",
+      "translation_status": "selected-contexts-translated-p91",
+      "runtime_status": "pending",
+      "new_translation_keys": 7,
+      "source_records_in_scope": 188,
+      "source_ranges": [
+        {
+          "bank": "X5DUIN1.BIN",
+          "page": "08",
+          "first": "F0",
+          "last": "FF"
+        },
+        {
+          "bank": "X5DUIN1.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "AB"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5ROYA.BIN",
+      "release": "S2-P92",
+      "role": "監牢位置、綁架陰謀與救援現身",
+      "translation_status": "selected-contexts-translated-p92",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5ROYA.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5ROYA.BIN",
+      "release": "S2-P93",
+      "role": "監牢交戰、取回裝備鑰匙與救援事後問答",
+      "translation_status": "selected-contexts-translated-p93",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5ROYA.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "F4"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5SOUTO.BIN",
+      "release": "S2-P94",
+      "role": "總督府出入限制與外交官前後反應",
+      "translation_status": "selected-contexts-translated-p94",
+      "runtime_status": "pending",
+      "new_translation_keys": 24,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5SOUTO.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5SOUTO.BIN",
+      "release": "S2-P95",
+      "role": "總督府守衛、蒸汽技術與凡達爾、監牢巡邏",
+      "translation_status": "selected-contexts-translated-p95",
+      "runtime_status": "pending",
+      "new_translation_keys": 26,
+      "source_records_in_scope": 30,
+      "source_ranges": [
+        {
+          "bank": "X5SOUTO.BIN",
+          "page": "08",
+          "first": "E4",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SOUTO.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "01"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5SOUTO.BIN",
+      "release": "S2-P96",
+      "role": "皇帝與阿朗特、加爾文的綁架與皇位陰謀",
+      "translation_status": "selected-contexts-translated-p96",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5SOUTO.BIN",
+          "page": "09",
+          "first": "02",
+          "last": "15"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5SOUTO.BIN",
+      "release": "S2-P97",
+      "role": "大祭司敗退與夜叉、帝都危機和皇帝進軍問答",
+      "translation_status": "selected-contexts-translated-p97",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 23,
+      "source_ranges": [
+        {
+          "bank": "X5SOUTO.BIN",
+          "page": "09",
+          "first": "16",
+          "last": "2C"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5SOUTO.BIN",
+      "release": "S2-P98",
+      "role": "羅根受困、帝都書信、神杖問答與靈魂傳承書籍",
+      "translation_status": "selected-contexts-translated-p98",
+      "runtime_status": "pending",
+      "new_translation_keys": 38,
+      "source_records_in_scope": 38,
+      "source_ranges": [
+        {
+          "bank": "X5SOUTO.BIN",
+          "page": "09",
+          "first": "2D",
+          "last": "52"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5B210EV.BIN",
+      "release": "S2-P99",
+      "role": "橋樑伏擊部署、叛軍與分兵救援",
+      "translation_status": "selected-contexts-translated-p99",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 26,
+      "source_ranges": [
+        {
+          "bank": "X5B210EV.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E5"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5B210EV.BIN",
+      "release": "S2-P100",
+      "role": "橋上對峙、共和國理念與拒絕交出國王",
+      "translation_status": "selected-contexts-translated-p100",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5B210EV.BIN",
+          "page": "08",
+          "first": "E6",
+          "last": "FA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5B210EV.BIN",
+      "release": "S2-P101",
+      "role": "援軍突入、斷橋衝突與背叛、殘軍拒降",
+      "translation_status": "selected-contexts-translated-p101",
+      "runtime_status": "pending",
+      "new_translation_keys": 32,
+      "source_records_in_scope": 35,
+      "source_ranges": [
+        {
+          "bank": "X5B210EV.BIN",
+          "page": "08",
+          "first": "FB",
+          "last": "FF"
+        },
+        {
+          "bank": "X5B210EV.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "1D"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5B210EV.BIN",
+      "release": "S2-P102",
+      "role": "橋戰後致謝、飛行同伴去留與聖地調查託付",
+      "translation_status": "selected-contexts-translated-p102",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5B210EV.BIN",
+          "page": "09",
+          "first": "1E",
+          "last": "30"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5B210EV.BIN",
+      "release": "S2-P103",
+      "role": "橋戰離別、共和國經濟困境與章節敘述",
+      "translation_status": "selected-contexts-translated-p103",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 14,
+      "source_ranges": [
+        {
+          "bank": "X5B210EV.BIN",
+          "page": "09",
+          "first": "31",
+          "last": "3E"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p103"
+    },
+    {
+      "bank": "X5STCH.BIN",
+      "release": "S2-P104",
+      "role": "斯托里奇教會、古代兵器與皇帝出戰、共用教會文字覆核",
+      "translation_status": "selected-contexts-translated-p104",
+      "runtime_status": "pending",
+      "new_translation_keys": 11,
+      "source_records_in_scope": 192,
+      "source_ranges": [
+        {
+          "bank": "X5STCH.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5STCH.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "8B"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SARBR5.BIN",
+      "release": "S2-P105",
+      "role": "再訪酒館、遷移與帝國佔領、兄弟生死與復仇",
+      "translation_status": "selected-contexts-translated-p105",
+      "runtime_status": "pending",
+      "new_translation_keys": 27,
+      "source_records_in_scope": 27,
+      "source_ranges": [
+        {
+          "bank": "X5SARBR5.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E6"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_C5.BIN",
+      "release": "S2-P106",
+      "role": "再訪政府區通行、軍艦與騎士加入問答",
+      "translation_status": "selected-contexts-translated-p106",
+      "runtime_status": "pending",
+      "new_translation_keys": 17,
+      "source_records_in_scope": 17,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_C5.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DC"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_E5.BIN",
+      "release": "S2-P109",
+      "role": "東區總部遭襲、金屬鑰匙與密道救援計畫",
+      "translation_status": "selected-contexts-translated-p109",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_E5.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DE"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_W5.BIN",
+      "release": "S2-P112",
+      "role": "西區重逢、逮捕部署與總部遭襲後居民反應",
+      "translation_status": "selected-contexts-translated-p112",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 23,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_W5.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E2"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_C5.BIN",
+      "release": "S2-P107",
+      "role": "碼頭生還與死亡結果、兄弟各自的加入動機",
+      "translation_status": "selected-contexts-translated-p107",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_C5.BIN",
+          "page": "08",
+          "first": "DD",
+          "last": "EC"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_C5.BIN",
+      "release": "S2-P108",
+      "role": "政府區帝國佔領前後、重複加入台詞與皇帝密函",
+      "translation_status": "selected-contexts-translated-p108",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 32,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_C5.BIN",
+          "page": "08",
+          "first": "ED",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SAR_C5.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0C"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_E5.BIN",
+      "release": "S2-P110",
+      "role": "東區近衛隊疑點、碼頭生死結果、鮮花與軍情",
+      "translation_status": "selected-contexts-translated-p110",
+      "runtime_status": "pending",
+      "new_translation_keys": 13,
+      "source_records_in_scope": 13,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_E5.BIN",
+          "page": "08",
+          "first": "DF",
+          "last": "EB"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_E5.BIN",
+      "release": "S2-P111",
+      "role": "東區戰後佔領、殖民問答與遺物交付、滿欄寄送",
+      "translation_status": "selected-contexts-translated-p111",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 26,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_E5.BIN",
+          "page": "08",
+          "first": "EC",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SAR_E5.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "05"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SAR_W5.BIN",
+      "release": "S2-P113",
+      "role": "西區逮捕後的嘲弄、救援與戰敗真相、密道調查",
+      "translation_status": "selected-contexts-translated-p113",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5SAR_W5.BIN",
+          "page": "08",
+          "first": "E3",
+          "last": "FA"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SWRM5.BIN",
+      "release": "S2-P114",
+      "role": "再訪室內家庭、祭司學徒、騎士傳聞與逮捕緣由問答",
+      "translation_status": "selected-contexts-translated-p114",
+      "runtime_status": "pending",
+      "new_translation_keys": 25,
+      "source_records_in_scope": 25,
+      "source_ranges": [
+        {
+          "bank": "X5SWRM5.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E4"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SWRM5.BIN",
+      "release": "S2-P115",
+      "role": "室內逮捕公告與異議、騎士重複問答、武器贈送分支",
+      "translation_status": "selected-contexts-translated-p115",
+      "runtime_status": "pending",
+      "new_translation_keys": 25,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5SWRM5.BIN",
+          "page": "08",
+          "first": "E5",
+          "last": "FF"
+        },
+        {
+          "bank": "X5SWRM5.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "00"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5SWRM5.BIN",
+      "release": "S2-P116",
+      "role": "室內戰後真相、逃難路線、加爾文背叛與贈物滿欄",
+      "translation_status": "selected-contexts-translated-p116",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 26,
+      "source_ranges": [
+        {
+          "bank": "X5SWRM5.BIN",
+          "page": "09",
+          "first": "01",
+          "last": "1A"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_WJI5.BIN",
+      "release": "S2-P117",
+      "role": "總部調查會議、監視與包圍情報、王子單獨調查問答",
+      "translation_status": "selected-contexts-translated-p117",
+      "runtime_status": "pending",
+      "new_translation_keys": 28,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5S_WJI5.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E7"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_WJI5.BIN",
+      "release": "S2-P118",
+      "role": "總部調查留守、秘密入口救援、救出皇帝後的出征及羅根生還版本",
+      "translation_status": "selected-contexts-translated-p118",
+      "runtime_status": "pending",
+      "new_translation_keys": 40,
+      "source_records_in_scope": 40,
+      "source_ranges": [
+        {
+          "bank": "X5S_WJI5.BIN",
+          "page": "08",
+          "first": "E8",
+          "last": "FF"
+        },
+        {
+          "bank": "X5S_WJI5.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_WJI5.BIN",
+      "release": "S2-P119",
+      "role": "羅根未獲救版本、戰後同伴與兄弟分支、雞的反應及共通調查",
+      "translation_status": "selected-contexts-translated-p119",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 41,
+      "source_ranges": [
+        {
+          "bank": "X5S_WJI5.BIN",
+          "page": "09",
+          "first": "10",
+          "last": "38"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_RM51.BIN",
+      "release": "S2-P120",
+      "role": "商店新貨、海德蘭鐵匠特訂、材料與鍛造交付問答",
+      "translation_status": "selected-contexts-translated-p120",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5S_RM51.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E0"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_RM51.BIN",
+      "release": "S2-P121",
+      "role": "鍛造滿欄與強化分支、教會祈禱、戰後貿易及共通內容",
+      "translation_status": "selected-contexts-translated-p121",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 223,
+      "source_ranges": [
+        {
+          "bank": "X5S_RM51.BIN",
+          "page": "08",
+          "first": "E1",
+          "last": "FF"
+        },
+        {
+          "bank": "X5S_RM51.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "BF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_RM52.BIN",
+      "release": "S2-P122",
+      "role": "蒸汽引擎總鑰匙、遺跡探索提示、難民與碼頭死者家屬",
+      "translation_status": "selected-contexts-translated-p122",
+      "runtime_status": "pending",
+      "new_translation_keys": 30,
+      "source_records_in_scope": 37,
+      "source_ranges": [
+        {
+          "bank": "X5S_RM52.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "F0"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5S_RM53.BIN",
+      "release": "S2-P123",
+      "role": "交易所糧食與撤離、警備隊出身、戀人及兄弟生死版本",
+      "translation_status": "selected-contexts-translated-p123",
+      "runtime_status": "pending",
+      "new_translation_keys": 27,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5S_RM53.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E7"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p123"
+    },
+    {
+      "bank": "X5HNSN00.BIN",
+      "release": "S2-P124",
+      "role": "執行者號追擊、蒸汽引擎過熱警告與開砲",
+      "translation_status": "selected-contexts-translated-p124",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5HNSN00.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HNSN00.BIN",
+      "release": "S2-P125",
+      "role": "海門號反擊砲火、砲手受傷、戰後引擎爆炸與救援",
+      "translation_status": "selected-contexts-translated-p125",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5HNSN00.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "F4"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HNSN00.BIN",
+      "release": "S2-P126",
+      "role": "帝都危機、奪回船鑰匙提案與瓦爾庫雷古代經文",
+      "translation_status": "selected-contexts-translated-p126",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5HNSN00.BIN",
+          "page": "08",
+          "first": "F5",
+          "last": "FF"
+        },
+        {
+          "bank": "X5HNSN00.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "07"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HNSN00.BIN",
+      "release": "S2-P127",
+      "role": "討伐凡達爾使命、同伴離隊動機及離隊問答",
+      "translation_status": "selected-contexts-translated-p127",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 18,
+      "source_ranges": [
+        {
+          "bank": "X5HNSN00.BIN",
+          "page": "09",
+          "first": "08",
+          "last": "19"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HNSN00.BIN",
+      "release": "S2-P128",
+      "role": "船鑰匙與寶珠交還託付、轉往薩拉班德及離別",
+      "translation_status": "selected-contexts-translated-p128",
+      "runtime_status": "pending",
+      "new_translation_keys": 14,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5HNSN00.BIN",
+          "page": "09",
+          "first": "1A",
+          "last": "29"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HASBTL.BIN",
+      "release": "S2-P129",
+      "role": "古代戰車通往地表的開口、德謝倫迎戰與攻城威脅",
+      "translation_status": "selected-contexts-translated-p129",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5HASBTL.BIN",
+          "page": "09",
+          "first": "31",
+          "last": "48"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HASBTL.BIN",
+      "release": "S2-P130",
+      "role": "戰車出動、德謝倫敗退與神秘姊妹的黑暗力量",
+      "translation_status": "selected-contexts-translated-p130",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 18,
+      "source_ranges": [
+        {
+          "bank": "X5HASBTL.BIN",
+          "page": "09",
+          "first": "49",
+          "last": "5A"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HASBTL.BIN",
+      "release": "S2-P131",
+      "role": "放行姊妹問答、無法逃離的命運與返回總部商議戰術",
+      "translation_status": "selected-contexts-translated-p131",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 18,
+      "source_ranges": [
+        {
+          "bank": "X5HASBTL.BIN",
+          "page": "09",
+          "first": "5B",
+          "last": "6C"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5HASBTL.BIN",
+      "release": "S2-P132",
+      "role": "另段航海事件、燈塔與帝都陸地、腐敗觀感",
+      "translation_status": "selected-contexts-translated-p132",
+      "runtime_status": "pending",
+      "new_translation_keys": 11,
+      "source_records_in_scope": 12,
+      "source_ranges": [
+        {
+          "bank": "X5HASBTL.BIN",
+          "page": "09",
+          "first": "6D",
+          "last": "78"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5FTALK.BIN",
+      "release": "S2-P133",
+      "role": "過夜村落與遺跡提示補漏、幼龍之死及熔岩通路分兵對話",
+      "translation_status": "selected-contexts-translated-p133",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5FTALK.BIN",
+          "page": "09",
+          "first": "06",
+          "last": "1D"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5FTALK.BIN",
+      "release": "S2-P134",
+      "role": "火山通路另一組分兵對話、戰後及返回帝都問答",
+      "translation_status": "selected-contexts-translated-p134",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 22,
+      "source_ranges": [
+        {
+          "bank": "X5FTALK.BIN",
+          "page": "09",
+          "first": "1E",
+          "last": "33"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL63.BIN",
+      "release": "S2-P135",
+      "role": "羅根獲救、船長室秘密、康拉德死訊與皇帝進軍部署",
+      "translation_status": "selected-contexts-translated-p135",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5BTL63.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL63.BIN",
+      "release": "S2-P136",
+      "role": "羅根未獲救版本、重複政局對話、護衛皇帝及兄弟對陣",
+      "translation_status": "selected-contexts-translated-p136",
+      "runtime_status": "pending",
+      "new_translation_keys": 26,
+      "source_records_in_scope": 35,
+      "source_ranges": [
+        {
+          "bank": "X5BTL63.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL63.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "02"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL63.BIN",
+      "release": "S2-P137",
+      "role": "海德蘭兄弟訣別與另一組敗軍結果、洞穴伏兵及共和國理念",
+      "translation_status": "selected-contexts-translated-p137",
+      "runtime_status": "pending",
+      "new_translation_keys": 28,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5BTL63.BIN",
+          "page": "09",
+          "first": "03",
+          "last": "1E"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL65.BIN",
+      "release": "S2-P138",
+      "role": "沼澤蠕蟲、巴桑達攔截、幼龍生死的洞穴提示及進軍",
+      "translation_status": "selected-contexts-translated-p138",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5BTL65.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL65.BIN",
+      "release": "S2-P139",
+      "role": "沼澤領整備與入侵抉擇、教團召回及夜叉傳喚",
+      "translation_status": "selected-contexts-translated-p139",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5BTL65.BIN",
+          "page": "08",
+          "first": "E4",
+          "last": "F8"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL65.BIN",
+      "release": "S2-P140",
+      "role": "夜叉回報阿斯皮亞與巨神敗亡、帕爾西斯戰略及前往斯托里奇",
+      "translation_status": "selected-contexts-translated-p140",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 15,
+      "source_ranges": [
+        {
+          "bank": "X5BTL65.BIN",
+          "page": "08",
+          "first": "F9",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL65.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "07"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL56.BIN",
+      "release": "S2-P141",
+      "role": "神殿前攔截、神子被捕消息與帶孩子逃亡的僧侶",
+      "translation_status": "selected-contexts-translated-p141",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5BTL56.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL56.BIN",
+      "release": "S2-P142",
+      "role": "村民人質處決威脅、交戰與誘敵撤離問答",
+      "translation_status": "selected-contexts-translated-p142",
+      "runtime_status": "pending",
+      "new_translation_keys": 11,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5BTL56.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "EF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL56.BIN",
+      "release": "S2-P143",
+      "role": "村民全部生還／部分死亡／全滅結果、進攻或回村問答及登船",
+      "translation_status": "selected-contexts-translated-p143",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5BTL56.BIN",
+          "page": "08",
+          "first": "F0",
+          "last": "FF"
+        },
+        {
+          "bank": "X5BTL56.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "04"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p143"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P144",
+      "role": "特殊加入與離去提示、遺跡盜賊",
+      "translation_status": "selected-contexts-translated-p144",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "08",
+          "first": "E6",
+          "last": "F0"
+        },
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "0B",
+          "last": "12"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P157",
+      "role": "戰後檢討、夜叉同時現身疑點與皇帝稱許",
+      "translation_status": "selected-contexts-translated-p157",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P145",
+      "role": "戰車正面誘敵與潛入分隊、加爾文抵近阿斯皮亞",
+      "translation_status": "selected-contexts-translated-p145",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 18,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "13",
+          "last": "24"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P146",
+      "role": "戰車前對峙、守軍戒備與潛入部隊登車",
+      "translation_status": "selected-contexts-translated-p146",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 20,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "25",
+          "last": "38"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P147",
+      "role": "戰車撞擊警告、加爾文拒降變身與布爾佐姆契約",
+      "translation_status": "selected-contexts-translated-p147",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "source_records_in_scope": 23,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "39",
+          "last": "4F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P148",
+      "role": "加爾文敗退、戰車停止、玉石俱焚企圖與夜叉介入",
+      "translation_status": "selected-contexts-translated-p148",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 22,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "50",
+          "last": "65"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P149",
+      "role": "戰車重啟與巨砲、同歸於盡及皇帝圖謀揭露",
+      "translation_status": "selected-contexts-translated-p149",
+      "runtime_status": "pending",
+      "new_translation_keys": 22,
+      "source_records_in_scope": 26,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "66",
+          "last": "7F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P150",
+      "role": "巨砲爆炸後生還、潛入分隊失蹤與同伴反應",
+      "translation_status": "selected-contexts-translated-p150",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 23,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "80",
+          "last": "96"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P151",
+      "role": "泰伯特指控侵略、夜叉作證與共和國援軍對峙",
+      "translation_status": "selected-contexts-translated-p151",
+      "runtime_status": "pending",
+      "new_translation_keys": 17,
+      "source_records_in_scope": 17,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "97",
+          "last": "A7"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P152",
+      "role": "守城同伴的友情指責、姊弟對陣與陽忍欺敵說法",
+      "translation_status": "selected-contexts-translated-p152",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 17,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "A8",
+          "last": "B8"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P153",
+      "role": "停戰請求、姊弟勸說及泰伯特背叛警告",
+      "translation_status": "selected-contexts-translated-p153",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 17,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "B9",
+          "last": "C9"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P154",
+      "role": "泰伯特敗退、放棄共和國理念及夜叉身份疑點",
+      "translation_status": "selected-contexts-translated-p154",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "CA",
+          "last": "D9"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P155",
+      "role": "皇帝稱許與間諜疑雲、搜救與戰鬥目標提示",
+      "translation_status": "selected-contexts-translated-p155",
+      "runtime_status": "pending",
+      "new_translation_keys": 13,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "DA",
+          "last": "E9"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P156",
+      "role": "守城同伴敗退、平等理念與友情的遺憾台詞",
+      "translation_status": "selected-contexts-translated-p156",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "EA",
+          "last": "F9"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P158",
+      "role": "皇帝最後命令、攻城陰謀與侵略質問分支",
+      "translation_status": "selected-contexts-translated-p158",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "08",
+          "first": "E0",
+          "last": "EF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P159",
+      "role": "馬傑隆書信與梅琳達人質要脅、進軍問答",
+      "translation_status": "selected-contexts-translated-p159",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "08",
+          "first": "F0",
+          "last": "FF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P160",
+      "role": "救母與配合皇帝的軍中共識、多組問答結果",
+      "translation_status": "selected-contexts-translated-p160",
+      "runtime_status": "pending",
+      "new_translation_keys": 16,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "0F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P161",
+      "role": "廢墟村民、孩童與母親的反應及最後進軍",
+      "translation_status": "selected-contexts-translated-p161",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 19,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "09",
+          "first": "10",
+          "last": "22"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P162",
+      "role": "阿斯皮亞城前對峙、綁架真相與被迫出戰",
+      "translation_status": "selected-contexts-translated-p162",
+      "runtime_status": "pending",
+      "new_translation_keys": 25,
+      "source_records_in_scope": 29,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "09",
+          "first": "23",
+          "last": "3F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5ENDING.BIN",
+      "release": "S2-P163",
+      "role": "決鬥命令與母親威脅、歐妮絲蒂阻戰及夜叉回報",
+      "translation_status": "selected-contexts-translated-p163",
+      "runtime_status": "pending",
+      "new_translation_keys": 24,
+      "source_records_in_scope": 27,
+      "source_ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "09",
+          "first": "40",
+          "last": "5A"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p163"
+    },
+    {
+      "bank": "X5BTL205.BIN",
+      "release": "S2-P164",
+      "role": "斯黛拉退船、斷後與暫代指揮",
+      "translation_status": "selected-contexts-reviewed-p164",
+      "runtime_status": "pending",
+      "new_translation_keys": 9,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5BTL205.BIN",
+          "page": "09",
+          "first": "42",
+          "last": "4B"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5SHOP_T.BIN",
+      "release": "S2-P166",
+      "role": "鍛造特別訂製、材料不足及成品交付補漏",
+      "translation_status": "selected-contexts-reviewed-p166",
+      "runtime_status": "pending",
+      "new_translation_keys": 6,
+      "source_records_in_scope": 24,
+      "source_ranges": [
+        {
+          "bank": "X5SHOP_T.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "E3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X52BALJI.BIN",
+      "role": "08:DC～09:03 已完成字面補譯與人名保留，實際呼叫／說話者及其它欄位用途仍待查",
+      "translation_status": "pending",
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5SAMPLE.BIN",
+      "role": "219 個樣本編號已保留覆核；其餘兩個有意義文字與實際呼叫待查，片尾職務／署名不翻",
+      "translation_status": "pending",
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5BTL205.BIN",
+      "release": "S2-P165",
+      "role": "斯黛拉停戰／續攻問答、船砲與遺跡戰術補漏",
+      "translation_status": "selected-contexts-reviewed-p165",
+      "runtime_status": "pending",
+      "new_translation_keys": 15,
+      "source_records_in_scope": 21,
+      "source_ranges": [
+        {
+          "bank": "X5BTL205.BIN",
+          "page": "09",
+          "first": "4C",
+          "last": "60"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5SHOP_T.BIN",
+      "release": "S2-P167",
+      "role": "鍛造品質、精煉材料與裝備選擇補漏",
+      "translation_status": "selected-contexts-reviewed-p167",
+      "runtime_status": "pending",
+      "new_translation_keys": 5,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5SHOP_T.BIN",
+          "page": "08",
+          "first": "E4",
+          "last": "F3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P168",
+      "role": "命名重複提示、王族與遠東僧侶傳記",
+      "translation_status": "selected-contexts-reviewed-p168",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 18,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "7A",
+          "last": "8B"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P169",
+      "role": "沼澤領家屬、軍師、弓騎士與偵察兵傳記",
+      "translation_status": "selected-contexts-reviewed-p169",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "8C",
+          "last": "95"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P170",
+      "role": "僧侶、凡達爾與碼頭弓箭手生死傳記",
+      "translation_status": "selected-contexts-reviewed-p170",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "96",
+          "last": "9F"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P171",
+      "role": "神子、總督、龍人軍師與共和國創建者傳記",
+      "translation_status": "selected-contexts-reviewed-p171",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "A0",
+          "last": "A9"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P172",
+      "role": "神祕少女、砲手兄弟、神像與盜賊傳記",
+      "translation_status": "selected-contexts-reviewed-p172",
+      "runtime_status": "pending",
+      "new_translation_keys": 9,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "AA",
+          "last": "B3"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P173",
+      "role": "副將、鳥人姊弟、領主與村長傳記",
+      "translation_status": "selected-contexts-reviewed-p173",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "B4",
+          "last": "BD"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P174",
+      "role": "精英騎士、四祭司、皇帝與資深騎士傳記",
+      "translation_status": "selected-contexts-reviewed-p174",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "BE",
+          "last": "C7"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P175",
+      "role": "法師、忍者、父女救援及森林戰士傳記",
+      "translation_status": "selected-contexts-reviewed-p175",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "C8",
+          "last": "D1"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P176",
+      "role": "共和國將軍、學者與教團相關人物傳記",
+      "translation_status": "selected-contexts-reviewed-p176",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "D2",
+          "last": "DB"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P177",
+      "role": "流浪獸人、帝國將軍、傭兵與巫女生死傳記",
+      "translation_status": "selected-contexts-reviewed-p177",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "DC",
+          "last": "E5"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P178",
+      "role": "國王、神殿人質生死、企鵝與王族傳記",
+      "translation_status": "selected-contexts-reviewed-p178",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "E6",
+          "last": "EF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P179",
+      "role": "工程師、忍者、血雨團與羅根生死傳記",
+      "translation_status": "selected-contexts-reviewed-p179",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "F0",
+          "last": "F9"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P180",
+      "role": "照護同伴、機械守衛、領主之女與古代兵器傳記",
+      "translation_status": "selected-contexts-reviewed-p180",
+      "runtime_status": "pending",
+      "new_translation_keys": 6,
+      "source_records_in_scope": 6,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "FA",
+          "last": "FF"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P181",
+      "role": "人物百科原名／動態參照保留覆核與神像標題",
+      "translation_status": "selected-contexts-reviewed-p181",
+      "runtime_status": "pending",
+      "new_translation_keys": 1,
+      "source_records_in_scope": 58,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "05",
+          "first": "00",
+          "last": "39"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P182",
+      "role": "人物百科出身與所屬、原組織欄位及佔位碼覆核",
+      "translation_status": "selected-contexts-reviewed-p182",
+      "runtime_status": "pending",
+      "new_translation_keys": 18,
+      "source_records_in_scope": 197,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "05",
+          "first": "3A",
+          "last": "FE"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "release": "S2-P183",
+      "role": "人物百科職銜／身分與種族欄位",
+      "translation_status": "selected-contexts-reviewed-p183",
+      "runtime_status": "pending",
+      "new_translation_keys": 33,
+      "source_records_in_scope": 189,
+      "source_ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "05",
+          "first": "FF",
+          "last": "FF"
+        },
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "06",
+          "first": "00",
+          "last": "BB"
+        }
+      ],
+      "display_preview": "representative-only-opening-harness-in-cumulative-p183"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P184",
+      "role": "後期長劍、細劍與刀刃",
+      "translation_status": "selected-contexts-reviewed-p184",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 14,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "70",
+          "last": "7D"
+        }
+      ],
+      "capacity_deferred_records": 2,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5JINMEI.BIN",
+      "role": "P181 人名保留已與盤點對齊；實際百科面板、翻頁、解鎖與其餘技術欄位仍待查",
+      "translation_status": "pending",
+      "runtime_status": "pending"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P185",
+      "role": "後期長槍、長矛與戟",
+      "translation_status": "selected-contexts-reviewed-p185",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 13,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "7E",
+          "last": "8A"
+        }
+      ],
+      "capacity_deferred_records": 1,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P186",
+      "role": "後期斧、投斧、戰鎚與釘頭鎚",
+      "translation_status": "selected-contexts-reviewed-p186",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 13,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "8B",
+          "last": "97"
+        }
+      ],
+      "capacity_deferred_records": 1,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P187",
+      "role": "後期爪、手套與拳套",
+      "translation_status": "selected-contexts-reviewed-p187",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 13,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "98",
+          "last": "A4"
+        }
+      ],
+      "capacity_deferred_records": 1,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P188",
+      "role": "後期法杖、魔杖與安卡",
+      "translation_status": "selected-contexts-reviewed-p188",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 14,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "A5",
+          "last": "B2"
+        }
+      ],
+      "capacity_deferred_records": 4,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P189",
+      "role": "後期箭、弩箭、砲彈與冷血飾品",
+      "translation_status": "selected-contexts-reviewed-p189",
+      "runtime_status": "pending",
+      "new_translation_keys": 11,
+      "source_records_in_scope": 13,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "B3",
+          "last": "BF"
+        }
+      ],
+      "capacity_deferred_records": 2,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P190",
+      "role": "飛刀、忍刀與手裏劍",
+      "translation_status": "selected-contexts-reviewed-p190",
+      "runtime_status": "pending",
+      "new_translation_keys": 9,
+      "source_records_in_scope": 11,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "C0",
+          "last": "CA"
+        }
+      ],
+      "capacity_deferred_records": 2,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P191",
+      "role": "後期翼與船錨武器",
+      "translation_status": "selected-contexts-reviewed-p191",
+      "runtime_status": "pending",
+      "new_translation_keys": 12,
+      "source_records_in_scope": 14,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "CB",
+          "last": "D8"
+        }
+      ],
+      "capacity_deferred_records": 2,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P192",
+      "role": "劇情道具、鑰匙、寶珠與遺跡地圖",
+      "translation_status": "selected-contexts-reviewed-p192",
+      "runtime_status": "pending",
+      "new_translation_keys": 14,
+      "source_records_in_scope": 23,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "D9",
+          "last": "EF"
+        }
+      ],
+      "capacity_deferred_records": 8,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P193",
+      "role": "後期杖、鞭與鳥喙武器",
+      "translation_status": "selected-contexts-reviewed-p193",
+      "runtime_status": "pending",
+      "new_translation_keys": 10,
+      "source_records_in_scope": 10,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "F0",
+          "last": "F9"
+        }
+      ],
+      "capacity_deferred_records": 0,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P194",
+      "role": "前衛敵兵、巨人、野獸與飛行敵兵",
+      "translation_status": "selected-contexts-reviewed-p194",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 48,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "06",
+          "first": "00",
+          "last": "2F"
+        }
+      ],
+      "capacity_deferred_records": 16,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P195",
+      "role": "敵方法師、祭司、守衛與神殿核心",
+      "translation_status": "selected-contexts-reviewed-p195",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 48,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "06",
+          "first": "30",
+          "last": "5F"
+        }
+      ],
+      "capacity_deferred_records": 11,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P196",
+      "role": "後期敵兵、血雨團、兵器與首領標籤",
+      "translation_status": "selected-contexts-reviewed-p196",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 90,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "06",
+          "first": "60",
+          "last": "B9"
+        }
+      ],
+      "capacity_deferred_records": 15,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P197",
+      "role": "必殺狀態與劍技第一組",
+      "translation_status": "selected-contexts-reviewed-p197",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 37,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "06",
+          "first": "BA",
+          "last": "DE"
+        }
+      ],
+      "capacity_deferred_records": 7,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P198",
+      "role": "突擊、槍技與近戰必殺技",
+      "translation_status": "selected-contexts-reviewed-p198",
+      "runtime_status": "pending",
+      "new_translation_keys": 23,
+      "source_records_in_scope": 32,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "06",
+          "first": "DF",
+          "last": "FE"
+        }
+      ],
+      "capacity_deferred_records": 8,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P199",
+      "role": "魔法、祈禱、弓箭與射擊必殺技",
+      "translation_status": "selected-contexts-reviewed-p199",
+      "runtime_status": "pending",
+      "new_translation_keys": 27,
+      "source_records_in_scope": 32,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "07",
+          "first": "20",
+          "last": "3F"
+        }
+      ],
+      "capacity_deferred_records": 5,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P200",
+      "role": "忍術、飛行、機械與企鵝必殺技",
+      "translation_status": "selected-contexts-reviewed-p200",
+      "runtime_status": "pending",
+      "new_translation_keys": 19,
+      "source_records_in_scope": 28,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "07",
+          "first": "40",
+          "last": "5B"
+        }
+      ],
+      "capacity_deferred_records": 9,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P201",
+      "role": "特殊武器、靈魂與後期必殺技",
+      "translation_status": "selected-contexts-reviewed-p201",
+      "runtime_status": "pending",
+      "new_translation_keys": 25,
+      "source_records_in_scope": 35,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "07",
+          "first": "5C",
+          "last": "7E"
+        }
+      ],
+      "capacity_deferred_records": 7,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P202",
+      "role": "吐息、武器分類與預留符號槽覆核",
+      "translation_status": "selected-contexts-reviewed-p202",
+      "runtime_status": "pending",
+      "new_translation_keys": 11,
+      "source_records_in_scope": 124,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "07",
+          "first": "80",
+          "last": "FB"
+        }
+      ],
+      "capacity_deferred_records": 0,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P203",
+      "role": "戒指、道具效果、遺跡說明與召喚標籤",
+      "translation_status": "selected-contexts-reviewed-p203",
+      "runtime_status": "pending",
+      "new_translation_keys": 21,
+      "source_records_in_scope": 37,
+      "source_ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "04",
+          "first": "01",
+          "last": "01"
+        },
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "04",
+          "first": "0C",
+          "last": "0C"
+        },
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "04",
+          "first": "82",
+          "last": "82"
+        },
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "04",
+          "first": "A3",
+          "last": "BB"
+        },
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "04",
+          "first": "F2",
+          "last": "FA"
+        }
+      ],
+      "capacity_deferred_records": 8,
+      "display_preview": "representative-label-or-description-only-opening-harness-in-cumulative-p203"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "role": "舊容量待辦已併入 P213 全部草稿與保留覆核，待最後統一整合；不再逐鍵以容量篩掉譯文",
+      "translation_status": "drafted-or-explicitly-preserved-p213",
+      "runtime_status": "pending",
+      "integration_status": "integrated-or-preserved-p214",
+      "integration_review": "data/scenario2-p214-review.json"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P204",
+      "role": "容量待辦重新量測，補入三項道具／武器與兩項必殺技",
+      "translation_status": "selected-contexts-reviewed-p204",
+      "runtime_status": "pending",
+      "new_translation_keys": 5,
+      "source_records_in_scope": 102,
+      "capacity_deferred_records": 97,
+      "display_preview": "all-five-new-labels-in-opening-harness"
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P205",
+      "role": "壓縮表重疊配置與 14 個共用敵兵／道具／必殺技容量補漏",
+      "translation_status": "selected-contexts-reviewed-p205",
+      "runtime_status": "pending",
+      "new_translation_keys": 14,
+      "source_records_in_scope": 97,
+      "capacity_deferred_records": 83,
+      "display_preview": "eight-representative-labels-and-descriptions-in-opening-harness"
+    },
+    {
+      "bank": "X5BTL230.BIN",
+      "release": "S2-P206",
+      "role": "古代聖所逐層首領、入口、訓示、魔獸加入與獎勵／總部轉送",
+      "translation_status": "selected-contexts-reviewed-p206",
+      "runtime_status": "pending",
+      "new_translation_keys": 6,
+      "source_records_in_scope": 16,
+      "source_ranges": [
+        {
+          "bank": "X5BTL230.BIN",
+          "page": "08",
+          "first": "E6",
+          "last": "F5"
+        }
+      ],
+      "display_preview": "representative-opening-harness-in-cumulative-p207"
+    },
+    {
+      "bank": "X5BTL99.BIN",
+      "release": "S2-P207",
+      "role": "試煉勝敗／領隊行動、特殊加入與動態角色參照",
+      "translation_status": "selected-contexts-reviewed-p207",
+      "runtime_status": "pending",
+      "new_translation_keys": 7,
+      "source_records_in_scope": 14,
+      "source_ranges": [
+        {
+          "bank": "X5BTL99.BIN",
+          "page": "08",
+          "first": "E6",
+          "last": "F3"
+        }
+      ],
+      "display_preview": "representative-opening-harness-in-cumulative-p207"
+    },
+    {
+      "bank": "X52BAL2.BIN",
+      "release": "S2-P208",
+      "role": "地圖代碼資產對應及既有人名保留分類覆核",
+      "translation_status": "preserve-reviewed-p208",
+      "runtime_status": "pending",
+      "new_translation_keys": 0,
+      "source_records_in_scope": 206,
+      "source_ranges": [
+        {
+          "bank": "X52BAL2.BIN",
+          "page": "02",
+          "first": "B3",
+          "last": "FF"
+        },
+        {
+          "bank": "X52BAL2.BIN",
+          "page": "03",
+          "first": "00",
+          "last": "80"
+        }
+      ],
+      "display_preview": "not-needed-preserve-only"
+    },
+    {
+      "bank": "X52BALJI.BIN",
+      "release": "S2-P209",
+      "role": "用途未明短句的字面補譯、原名保留與停頓",
+      "translation_status": "selected-contexts-reviewed-p209",
+      "runtime_status": "pending",
+      "new_translation_keys": 24,
+      "source_records_in_scope": 40,
+      "source_ranges": [
+        {
+          "bank": "X52BALJI.BIN",
+          "page": "08",
+          "first": "DC",
+          "last": "FF"
+        },
+        {
+          "bank": "X52BALJI.BIN",
+          "page": "09",
+          "first": "00",
+          "last": "03"
+        }
+      ],
+      "display_preview": "eight-representative-short-lines"
+    },
+    {
+      "bank": "X5SWA_CT.BIN",
+      "release": "S2-P210",
+      "role": "七筆用語修訂與技術測試標籤恢復原文",
+      "translation_status": "selected-contexts-reviewed-p210",
+      "runtime_status": "pending",
+      "new_translation_keys": 0,
+      "revised_translation_keys": 7,
+      "removed_translation_keys": 1,
+      "source_records_in_scope": 8
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P211",
+      "role": "恢復容量後補入二十個共用敵兵／武器／技能鍵",
+      "translation_status": "selected-contexts-reviewed-p211",
+      "runtime_status": "pending",
+      "new_translation_keys": 20,
+      "revised_translation_keys": 0,
+      "removed_translation_keys": 0,
+      "source_records_in_scope": 83
+    },
+    {
+      "bank": "X5BTL227.BIN",
+      "release": "S2-P212",
+      "role": "可讀地點／場景標籤與共用技能、效果、裝備補漏",
+      "translation_status": "selected-contexts-reviewed-p212",
+      "runtime_status": "pending",
+      "new_translation_keys": 135,
+      "revised_translation_keys": 0,
+      "removed_translation_keys": 0,
+      "source_records_in_scope": 135,
+      "capacity_deferred_records": 69
+    },
+    {
+      "work_batch": "P213",
+      "base_playable_release": "S2-P212",
+      "bank": "all-inventoried-x5-banks",
+      "role": "全部剩餘候選中文草稿與明列保留；統一文字庫整合待辦",
+      "translation_status": "draft-writing-complete-p213",
+      "runtime_status": "pending",
+      "new_translation_draft_keys": 130,
+      "new_preserved_keys": 53,
+      "new_integrated_translation_keys": 0,
+      "source_unique_keys_in_scope": 183,
+      "undrafted_text_candidate_keys": 0,
+      "integration_status": "integrated-or-preserved-p214",
+      "review": "data/scenario2-p213-review.json",
+      "integration_review": "data/scenario2-p214-review.json"
+    },
+    {
+      "release": "S2-P214",
+      "bank": "all-85-banks",
+      "role": "P213 全部文稿原樣整合與無損中文字碼配置",
+      "translation_status": "integrated-p214",
+      "runtime_status": "pending-original-scenes",
+      "new_translation_keys": 130,
+      "new_written_keys": 0,
+      "source_unique_keys_in_scope": 130,
+      "capacity_overflow_banks": 0,
+      "optimized_banks": 20,
+      "review": "data/scenario2-p214-review.json"
+    },
+    {
+      "release": "S2-P215",
+      "bank": "all-85-banks-and-five-graphics-resources",
+      "role": "圖片整合、原介面代表測試與自動短尾頁校對",
+      "new_translation_keys": 0,
+      "revised_translation_keys": 2,
+      "runtime_status": "representative-tests-passed-original-full-scenes-pending",
+      "review": "data/scenario2-p215-review.json"
+    },
+    {
+      "release": "S2-P216",
+      "bank": "shared-equipment-description-ui",
+      "role": "11 筆長說明修訂、短尾頁覆核與原介面邊界預覽",
+      "new_translation_keys": 0,
+      "revised_translation_keys": 11,
+      "runtime_status": "representative-native-description-ui-passed-individual-items-and-dynamic-callers-pending",
+      "review": "data/scenario2-p216-review.json"
+    }
+  ],
+  "later_revisit_candidates": [
+    {
+      "bank": "X5SARBR5.BIN",
+      "role": "再訪時居民與城市遷移後的情況"
+    },
+    {
+      "bank": "X5SAR_C5.BIN",
+      "role": "再訪政府區、限制通行及接待事件"
+    },
+    {
+      "bank": "X5SAR_E5.BIN",
+      "role": "總部遭襲、同伴被捕後的事件"
+    },
+    {
+      "bank": "X5SAR_W5.BIN",
+      "role": "軍隊返回薩拉班德後的西區對話"
+    }
+  ],
+  "count_rule": "scene_key_candidates 為出現在最多兩個文字庫、且在該庫第 8 頁以後的去重來源鍵候選；仍須分辨支線與重複，不代表全部待翻譯句數。",
+  "later_scene_candidates": [
+    {
+      "bank": "X5HASBTL.BIN",
+      "range": "09:31..78",
+      "source_records": 72,
+      "role": "德謝倫、巨型戰艦與返回帝都等較後期混合事件，另待來源脈絡與實際呼叫確認",
+      "translation_status": "source-contexts-reviewed-and-selected-ranges-translated-p124-p143",
+      "runtime_status": "pending",
+      "review_releases": [
+        "S2-P129",
+        "S2-P130",
+        "S2-P131",
+        "S2-P132"
+      ],
+      "context_note": "按古代戰車／航海或火山／過夜等來源群組分列；同庫相鄰位置不代表連續遊玩順序，實際呼叫待驗證。"
+    },
+    {
+      "bank": "X5FTALK.BIN",
+      "range": "09:10..33",
+      "source_records": 36,
+      "role": "熔岩中的龍、軍隊分散與是否返回帝都等後期混合事件；另外十個過夜／遺跡記錄見 P22 覆核",
+      "translation_status": "source-contexts-reviewed-and-selected-ranges-translated-p124-p143",
+      "runtime_status": "pending",
+      "review_releases": [
+        "S2-P133",
+        "S2-P134"
+      ],
+      "context_note": "按古代戰車／航海或火山／過夜等來源群組分列；同庫相鄰位置不代表連續遊玩順序，實際呼叫待驗證。"
+    }
+  ],
+  "scope_note": "檔名沿用第一章初始工作表；後續批次已包含跨章與後期事件，工作編號不代表遊玩順序。",
+  "translation_workflow": "translation-first-bank-adjustment-last",
+  "workflow_file": "data/scenario2-translation-workflow.json"
+}

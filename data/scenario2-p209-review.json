@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "release": "S2-P209",
+  "records": 40,
+  "new_keys": 24,
+  "unique_source_keys": 30,
+  "scopes": [
+    {
+      "bank": "X52BALJI.BIN",
+      "page": "08",
+      "first": "DC",
+      "last": "FF"
+    },
+    {
+      "bank": "X52BALJI.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "03"
+    }
+  ],
+  "decisions": {
+    "translated-p209": 34,
+    "retain-original-name-only-utterance": 6
+  },
+  "entries": [
+    {
+      "key": "ed2074b2c3253db6",
+      "location": "X52BALJI.BIN:08:DC",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "81a9771caa2a4f04",
+      "location": "X52BALJI.BIN:08:DD",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "1aba6d1a6badd996",
+      "location": "X52BALJI.BIN:08:DE",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "895dd957e87b07e4",
+      "location": "X52BALJI.BIN:08:DF",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "7adda1a392d1255c",
+      "location": "X52BALJI.BIN:08:E0",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "1728e98b066c54f2",
+      "location": "X52BALJI.BIN:08:E1",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "b275df3e42111ff7",
+      "location": "X52BALJI.BIN:08:E2",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "a9a1ed6d94b6b4a3",
+      "location": "X52BALJI.BIN:08:E3",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-name-only-utterance"
+    },
+    {
+      "key": "4a2ad1732b202c41",
+      "location": "X52BALJI.BIN:08:E4",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-name-only-utterance"
+    },
+    {
+      "key": "c0b695503f553744",
+      "location": "X52BALJI.BIN:08:E5",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-name-only-utterance"
+    },
+    {
+      "key": "43fa7deae5c8984b",
+      "location": "X52BALJI.BIN:08:E6",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "71e03d72f6d2af1f",
+      "location": "X52BALJI.BIN:08:E7",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "c76dd2f042901bc1",
+      "location": "X52BALJI.BIN:08:E8",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "8ab4d91045923bee",
+      "location": "X52BALJI.BIN:08:E9",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "d936a1190c898d31",
+      "location": "X52BALJI.BIN:08:EA",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "c3cffa5aa9634bc2",
+      "location": "X52BALJI.BIN:08:EB",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "a1f5ec52eada0ba9",
+      "location": "X52BALJI.BIN:08:EC",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "ec6b53df0e35275e",
+      "location": "X52BALJI.BIN:08:ED",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "5c33ff7cf3f7074d",
+      "location": "X52BALJI.BIN:08:EE",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "332499d40e443d5b",
+      "location": "X52BALJI.BIN:08:EF",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "fd6a81f584e6f15c",
+      "location": "X52BALJI.BIN:08:F0",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "4fbd18717365475e",
+      "location": "X52BALJI.BIN:08:F1",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "1aba6d1a6badd996",
+      "location": "X52BALJI.BIN:08:F2",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "68999a99ae4baa59",
+      "location": "X52BALJI.BIN:08:F3",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "697cd31058afd0c3",
+      "location": "X52BALJI.BIN:08:F4",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "9c9ebb506a975cf5",
+      "location": "X52BALJI.BIN:08:F5",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "b275df3e42111ff7",
+      "location": "X52BALJI.BIN:08:F6",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "19f688709af7d18f",
+      "location": "X52BALJI.BIN:08:F7",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-name-only-utterance"
+    },
+    {
+      "key": "d91bf2a4b13dd2be",
+      "location": "X52BALJI.BIN:08:F8",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-name-only-utterance"
+    },
+    {
+      "key": "df613a6574436ce9",
+      "location": "X52BALJI.BIN:08:F9",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-name-only-utterance"
+    },
+    {
+      "key": "43fa7deae5c8984b",
+      "location": "X52BALJI.BIN:08:FA",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "71e03d72f6d2af1f",
+      "location": "X52BALJI.BIN:08:FB",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "2d5e7a50b2b4c4e7",
+      "location": "X52BALJI.BIN:08:FC",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "8ab4d91045923bee",
+      "location": "X52BALJI.BIN:08:FD",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "09b4e369373a951c",
+      "location": "X52BALJI.BIN:08:FE",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "c3cffa5aa9634bc2",
+      "location": "X52BALJI.BIN:08:FF",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "a1f5ec52eada0ba9",
+      "location": "X52BALJI.BIN:09:00",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "ec6b53df0e35275e",
+      "location": "X52BALJI.BIN:09:01",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "5c33ff7cf3f7074d",
+      "location": "X52BALJI.BIN:09:02",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    },
+    {
+      "key": "332499d40e443d5b",
+      "location": "X52BALJI.BIN:09:03",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "translated-p209"
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-displays-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "接續 P07 以來用途未明的 40 筆短句，按原文字面補譯；不把相鄰記錄當作連續劇情，也不宣稱這些文字未使用。",
+    "24 個新鍵對應 34 筆記錄，十組同鍵重用；6 筆只含名字的感嘆句保留原寫法，不計翻譯。混合句中的人名亦保留原拼寫。",
+    "棉花氣球、神祕繩索為字面暫譯，原用途待查；bike 尚未辨明車種，暫用車子，沒有自行判定為機車或腳踏車。",
+    "原換行、停頓與末頁控制均保留，所有新鍵只影響 X52BALJI；實際呼叫、說話者與互動用途仍待驗證。"
+  ],
+  "capacity_checked_in_release": "S2-P209",
+  "compiled_bank": {
+    "bank": "X52BALJI.BIN",
+    "sha256": "88a7348b6b28a3d06584c16c29b40f02fc9aabc58e652339ac153a5993fdf924",
+    "font_slots": 1334,
+    "bytes": 62156,
+    "max_record": 90,
+    "tree_pool_bytes_saved": 1219,
+    "translated_records": 1715,
+    "chinese_glyphs": 1110,
+    "capacity_remaining": 3380,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "cumulative_build": {
+    "release": "S2-P209",
+    "directory": "build/scenario2/S2-P209-final",
+    "target_sha256": "ccacd199ca44e11cf01668cfed601e33d4b22a8a7b4af3bc4a7fb7b123ebcc2f",
+    "patch_sha256": "a9f06380ea35f1188acbd190f1b02cab387d7b6b94bc6f6149ceffa69ac15d43",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P209-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P209-smoke/frame-035400.png"
+  },
+  "display_previews": [
+    {
+      "location": "X52BALJI.BIN:08:DC",
+      "build_directory": "build/scenario2/P209-display-preview-0",
+      "directory": "build/scenario2/P209-display-probe-0",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-0/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "df81b134e5dfd388f1834bbe09fa13a2bb32c02561ea38826fc0d0e06da0aa3e",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:E0",
+      "build_directory": "build/scenario2/P209-display-preview-1",
+      "directory": "build/scenario2/P209-display-probe-1",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-1/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "a20244402eaab83493e70a2afc225ffb55cd774328623965bdbbbceb0ed0e1d3",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:E1",
+      "build_directory": "build/scenario2/P209-display-preview-2",
+      "directory": "build/scenario2/P209-display-probe-2",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-2/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "c2c02389646a8734a1f7aa3de30980c54b479d6eafbdd96b68a0ac75e4f5db34",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:EB",
+      "build_directory": "build/scenario2/P209-display-preview-3",
+      "directory": "build/scenario2/P209-display-probe-3",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-3/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "bf1da0dd9f11058527e531bc3710cb576f4486900f2dac26331253fec1f3e09b",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:ED",
+      "build_directory": "build/scenario2/P209-display-preview-4",
+      "directory": "build/scenario2/P209-display-probe-4",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-4/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "6bd90c0b3487428ebcffd736ea0ddc7a4ee72d0c9f59d16ffa17e0c5916e5f1b",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:F0",
+      "build_directory": "build/scenario2/P209-display-preview-5",
+      "directory": "build/scenario2/P209-display-probe-5",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-5/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "62a6a62c28a424cc818ca2dd5543cb828dd9196ede0007e1090e9bea0c524e9c",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:EA",
+      "build_directory": "build/scenario2/P209-display-preview-6",
+      "directory": "build/scenario2/P209-display-probe-6",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-6/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "354be24f3f142379b972864ff7f2f2cc693b0ebbbc3d3a259a5cd44f820dca2c",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    },
+    {
+      "location": "X52BALJI.BIN:08:E9",
+      "build_directory": "build/scenario2/P209-display-preview-7",
+      "directory": "build/scenario2/P209-display-probe-7",
+      "evidence_images": [
+        "build/scenario2/P209-display-probe-7/frame-005399.png"
+      ],
+      "preview_footer_adapted": false,
+      "selected_translation_sha256": "5dcaac5db96d0cc2f2676f660baa8af3869ae9c6dec8b2fc003f1a5517fe2a35",
+      "visually_reviewed": true,
+      "scope": "standalone-opening-harness-original-use-pending"
+    }
+  ],
+  "runtime_pending": [
+    "original-short-line-call-sites-and-speakers",
+    "original-map-identifier-use",
+    "remaining-unmatched-identifiers",
+    "normal-city-events",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_audit": {
+    "new_keys": 24,
+    "findings": [],
+    "scope": "standalone-display-only"
+  },
+  "scope_note": "40 記錄是用途待查的短句集合，並非已確認的連續遊玩場景。24 新鍵只影響本庫，其餘 84 庫與 P207 完全相同；混合句中的原名與原控制碼保留。"
+}

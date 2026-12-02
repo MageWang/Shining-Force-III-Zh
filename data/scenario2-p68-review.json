@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "release": "S2-P68",
+  "records": 42,
+  "new_keys": 40,
+  "scopes": [
+    {
+      "bank": "X5JUKAI.BIN",
+      "page": "09",
+      "first": "40",
+      "last": "69"
+    }
+  ],
+  "decisions": {
+    "translated-p68": 40,
+    "retain-original-punctuation": 2
+  },
+  "entries": [
+    {
+      "key": "51394d6c967cc4d4",
+      "location": "X5JUKAI.BIN:09:40",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b9ef800d21a42848",
+      "location": "X5JUKAI.BIN:09:41",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ce5523268ab97af",
+      "location": "X5JUKAI.BIN:09:42",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0498a3677f50f8d",
+      "location": "X5JUKAI.BIN:09:43",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60b04ca9b91e7c1e",
+      "location": "X5JUKAI.BIN:09:44",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "00b7da43af6aaa7f",
+      "location": "X5JUKAI.BIN:09:45",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<08>",
+        "<18>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7cada90214561124",
+      "location": "X5JUKAI.BIN:09:46",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a69cb9d08b268d7f",
+      "location": "X5JUKAI.BIN:09:47",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ece014e1ef8de822",
+      "location": "X5JUKAI.BIN:09:48",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "85073067d79ec0b4",
+      "location": "X5JUKAI.BIN:09:49",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac076c770c433b8b",
+      "location": "X5JUKAI.BIN:09:4A",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a86c22659b866ba2",
+      "location": "X5JUKAI.BIN:09:4B",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<09>",
+        "<02>",
+        "<09>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c400aeb95696431b",
+      "location": "X5JUKAI.BIN:09:4C",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "366b315b10bf02ec",
+      "location": "X5JUKAI.BIN:09:4D",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "63da63e99fcde6ed",
+      "location": "X5JUKAI.BIN:09:4E",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "74764feb3d6595c9",
+      "location": "X5JUKAI.BIN:09:4F",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8b27234dbe45ca59",
+      "location": "X5JUKAI.BIN:09:50",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cfa61635e60f6680",
+      "location": "X5JUKAI.BIN:09:51",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "74b9b045ed250284",
+      "location": "X5JUKAI.BIN:09:52",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "afe94eeb64a57265",
+      "location": "X5JUKAI.BIN:09:53",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "08fe83aa796c25b7",
+      "location": "X5JUKAI.BIN:09:54",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d6ba5a2ed7ee3995",
+      "location": "X5JUKAI.BIN:09:55",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cdb1a0caeb3d4658",
+      "location": "X5JUKAI.BIN:09:56",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d28c7f8f83e27db0",
+      "location": "X5JUKAI.BIN:09:57",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4f3b4e4759869e2f",
+      "location": "X5JUKAI.BIN:09:58",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "19c62189cfa39f13",
+      "location": "X5JUKAI.BIN:09:59",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bef36209e6800a27",
+      "location": "X5JUKAI.BIN:09:5A",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e4390921defd9ebb",
+      "location": "X5JUKAI.BIN:09:5B",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5JUKAI.BIN:09:5C",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c2107dd64bfea966",
+      "location": "X5JUKAI.BIN:09:5D",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "381b9e80f8c1d871",
+      "location": "X5JUKAI.BIN:09:5E",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d0bdb7688b79a500",
+      "location": "X5JUKAI.BIN:09:5F",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1c1ebf202d61f165",
+      "location": "X5JUKAI.BIN:09:60",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c8b0b008617d91b1",
+      "location": "X5JUKAI.BIN:09:61",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9e12d6e553e65987",
+      "location": "X5JUKAI.BIN:09:62",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e577fbdc4e6672dc",
+      "location": "X5JUKAI.BIN:09:63",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5a4d9d0c01e3f69e",
+      "location": "X5JUKAI.BIN:09:64",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60903885a16cca8a",
+      "location": "X5JUKAI.BIN:09:65",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "17bf0004c76a542b",
+      "location": "X5JUKAI.BIN:09:66",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<29>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1b3e7bf3d1a7d3b",
+      "location": "X5JUKAI.BIN:09:67",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5JUKAI.BIN:09:68",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9eba87c69f1973a0",
+      "location": "X5JUKAI.BIN:09:69",
+      "decision": "translated-p68",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "蓋爾姆壓制大祭司與貝瑟姆之杖線索；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5JUKAI.BIN",
+    "sha256": "ee27278f6570b269607e09e1849201ac55b8f78387ec019264bee9f764f209d9",
+    "font_slots": 1284,
+    "bytes": 63552,
+    "max_record": 86,
+    "tree_pool_bytes_saved": 944,
+    "translated_records": 1284,
+    "chinese_glyphs": 1060,
+    "capacity_remaining": 1984,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5JUKAI.BIN:09:4B"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P68-display-preview",
+    "directory": "build/scenario2/P68-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P68-display-page2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "3d10a455c7bbacd81833a753585afc752caa47f3707bb90b421b98246e9b0a9f",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 40,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

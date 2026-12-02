@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "release": "S2-P16",
+  "records": 11,
+  "new_keys": 11,
+  "scopes": [
+    {
+      "bank": "X5ANAJI.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "D6"
+    }
+  ],
+  "decisions": {
+    "translated-p16": 11
+  },
+  "entries": [
+    {
+      "key": "7a221e49b7e6e7ee",
+      "location": "X5ANAJI.BIN:08:CC",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "52076ec0a0581424",
+      "location": "X5ANAJI.BIN:08:CD",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<36>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "921cea0501a55a8d",
+      "location": "X5ANAJI.BIN:08:CE",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ae56b57ad766b22a",
+      "location": "X5ANAJI.BIN:08:CF",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d0ec05d65301b56c",
+      "location": "X5ANAJI.BIN:08:D0",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<36>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1e9184051ca09127",
+      "location": "X5ANAJI.BIN:08:D1",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<33>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "75c1d06967896ecb",
+      "location": "X5ANAJI.BIN:08:D2",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "38b781f1e08562ca",
+      "location": "X5ANAJI.BIN:08:D3",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7bdb882ce56260ff",
+      "location": "X5ANAJI.BIN:08:D4",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "68a403466a1cbf31",
+      "location": "X5ANAJI.BIN:08:D5",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4a521f96b32d098f",
+      "location": "X5ANAJI.BIN:08:D6",
+      "decision": "translated-p16",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-and-capacity-verified-gameplay-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": "阿納費克特總部的尋找皇帝、借船、陣營疑點與兵力提醒及動物對話；後方加入／特殊台詞另列，正常同伴狀態與事件條件尚待遊玩驗證。",
+  "compiled_banks": [
+    {
+      "bank": "X5ANAJI.BIN",
+      "sha256": "43f8f30d80e33cbec19ba74532d2e56b871d4fcb9dca78b72b11fd0fc6919580",
+      "bytes": 53652,
+      "capacity_remaining": 11884
+    }
+  ],
+  "deferred_contexts": [
+    {
+      "location": "X5ANAJI.BIN:08:F5",
+      "key": "868e8753a813c303",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:F6",
+      "key": "8afeb4bca8d5a15f",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL227.BIN",
+        "X5BTL230.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:F7",
+      "key": "8a5294173b365b8a",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL230.BIN",
+        "X5BTL99.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:F8",
+      "key": "22308efba2fbcc6a",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL227.BIN",
+        "X5BTL230.BIN",
+        "X5BTL99.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:F9",
+      "key": "2993410ec73e7527",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL227.BIN",
+        "X5BTL230.BIN",
+        "X5BTL99.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:FA",
+      "key": "2850c3c082048e0e",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL227.BIN",
+        "X5BTL230.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:FB",
+      "key": "7aa27af8fe4f3e08",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL227.BIN",
+        "X5BTL230.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    },
+    {
+      "location": "X5ANAJI.BIN:08:FC",
+      "key": "9e91d1a7e776f202",
+      "decision": "defer-context-and-capacity-review",
+      "shared_banks": [
+        "X5ANAJI.BIN",
+        "X5BTL227.BIN",
+        "X5BTL230.BIN",
+        "X5BTL99.BIN",
+        "X5STOJI.BIN"
+      ],
+      "already_translated": false
+    }
+  ],
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ANAJI.BIN:08:CC"
+    ],
+    "checks": [
+      "paging",
+      "name-reference"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "callback_errors": [],
+    "scope": "opening-and-first-battle-only"
+  }
+}

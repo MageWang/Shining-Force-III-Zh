@@ -17,4 +17,5 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python tools/check_public_tree.py
       - run: python tools/sf3_patch.py verify
+      - run: python tools/sf3_scenario2.py verify
       - run: python -m unittest discover -s tests -v

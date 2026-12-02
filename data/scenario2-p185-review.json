@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "release": "S2-P185",
+  "records": 13,
+  "new_keys": 12,
+  "scopes": [
+    {
+      "bank": "X5BTL227.BIN",
+      "page": "05",
+      "first": "7E",
+      "last": "8A"
+    }
+  ],
+  "decisions": {
+    "translated-p185": 12,
+    "defer-common-label-for-capacity": 1
+  },
+  "entries": [
+    {
+      "key": "c1908b729497d6aa",
+      "location": "X5BTL227.BIN:05:7E",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b97e92b88e19df6b",
+      "location": "X5BTL227.BIN:05:7F",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8e9a50c5ebeca69a",
+      "location": "X5BTL227.BIN:05:80",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "96ff78d5fca004a0",
+      "location": "X5BTL227.BIN:05:81",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e62f42fb2c926254",
+      "location": "X5BTL227.BIN:05:82",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cb696592cdadbc5e",
+      "location": "X5BTL227.BIN:05:83",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a35dc6222efeed1b",
+      "location": "X5BTL227.BIN:05:84",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2134125cff05b567",
+      "location": "X5BTL227.BIN:05:85",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c6d12103a93cf99c",
+      "location": "X5BTL227.BIN:05:86",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fb118808d35f38c0",
+      "location": "X5BTL227.BIN:05:87",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "43bb2dda5c35b7c9",
+      "location": "X5BTL227.BIN:05:88",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e65d4fd238aceaf4",
+      "location": "X5BTL227.BIN:05:89",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6326782f71396a37",
+      "location": "X5BTL227.BIN:05:8A",
+      "decision": "translated-p185",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "後期長槍、長矛與戟；原控制碼與姓名儲存保留，選定譯文採累積容量量測，實際裝備／技能介面待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL227.BIN",
+    "sha256": "49200945d90c646c0c44f8ba741f4724102006a79f31cf2c13af977d13993678",
+    "font_slots": 1338,
+    "bytes": 65228,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 994,
+    "translated_records": 1733,
+    "chinese_glyphs": 1114,
+    "capacity_remaining": 308,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P203",
+  "cumulative_build": {
+    "release": "S2-P203",
+    "directory": "build/scenario2/S2-P203-final",
+    "target_sha256": "f207133ab4fc3528c1b9f2bcf0025c2c70d3acf35a957a3fefc5c0ab5f3ce4e1",
+    "patch_sha256": "db2ac976125b63deaeda48287a63de80dec6195d58c93756331cdec59a2dcab0",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P203",
+    "mode": "opening-display-harness",
+    "coverage": "representative-label-or-description-only",
+    "locations": [
+      "X5BTL227.BIN:05:7F"
+    ],
+    "checks": [
+      "standalone-label-or-description",
+      "native-font",
+      "preview-only-terminal-wait"
+    ],
+    "build_directory": "build/scenario2/P185-display-preview",
+    "directory": "build/scenario2/P185-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P185-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "c307e084fb41f4cb11c2baa565ccef38a6d2b27d1f097a11579df25c2e4b9c9f",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 12,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96,
+    "scope": "standalone-display-preview-only"
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P203-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P203-smoke-continuation/frame-003599.png",
+    "continuation_frames": 3600,
+    "continuation_directory": "build/scenario2/S2-P203-smoke-continuation"
+  },
+  "runtime_pending": [
+    "normal-equipment-list-and-item-description-panels",
+    "normal-battle-enemy-labels-and-skill-name-panels",
+    "item-variable-references-and-all-weapon-families",
+    "summon-and-critical-technique-activation-and-effects",
+    "story-key-map-orb-use-and-guardian-events",
+    "capacity-deferred-common-labels",
+    "normal-scene-events",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "後期長槍、長矛與戟",
+      "ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "05",
+          "first": "7E",
+          "last": "8A"
+        }
+      ]
+    }
+  ],
+  "capacity_deferred": [
+    {
+      "key": "96ff78d5fca004a0",
+      "location": "X5BTL227.BIN:05:81",
+      "decision": "defer-common-label-for-capacity"
+    }
+  ],
+  "scope_note": "共用文字會套用至所有含同一來源鍵的文字庫；最終 85 庫皆量測通過。預覽只確認代表標籤／說明字型與換頁，實際裝備欄、敵兵名稱欄與技能介面仍待實測。保留與容量暫緩項目不計已完成翻譯。",
+  "preview_wait_note": "標籤與道具說明原由外層介面等待，僅開場預覽副本補末頁等待；公開譯文與普通映像保留來源尾碼。"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "workflow": "translation-first-bank-adjustment-last",
+  "playable_manifest": "data/scenario2.json",
+  "playable_release": "S2-P216",
+  "draft_review": "data/scenario2-p213-review.json",
+  "draft_stems": [],
+  "undrafted_text_candidate_keys": 0,
+  "pending_integration_keys": 0,
+  "steps": [
+    {
+      "id": "write-all-text",
+      "status": "complete",
+      "note_zh": "所有已盤點文字候選已寫成中文草稿或依既定範圍明列保留。"
+    },
+    {
+      "id": "review-controls-and-terminology",
+      "status": "complete",
+      "note_zh": "逐鍵控制碼與既有名詞核對；語意與實際效果仍有明列的遊戲驗證待辦。"
+    },
+    {
+      "id": "adjust-and-integrate-text-banks",
+      "status": "complete",
+      "note_zh": "P214 已原樣整合 130 鍵，85 庫符合 64 KiB；採字碼重排保留完整文字與字形，不修改引擎。"
+    },
+    {
+      "id": "build-and-verify-gameplay",
+      "status": "in-progress",
+      "note_zh": "P216 原介面長說明邊界與代表畫面通過；9 筆動態長訊息、原交換呼叫、完整流程及存讀檔／繼承仍待測。"
+    }
+  ],
+  "integrated_draft_stem": "complete-text-p214",
+  "archived_draft_stems": [
+    "complete-text-draft-p213"
+  ],
+  "integration_review": "data/scenario2-p214-review.json",
+  "normal_prototype_smoke": "S2-P216-opening-first-battle-and-description-ui-boundary-tests-passed",
+  "latest_review": "data/scenario2-p216-review.json",
+  "graphics_review": "docs/SCENARIO2_GRAPHICS_UI.md"
+}

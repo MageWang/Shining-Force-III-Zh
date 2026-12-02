@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "release": "S2-P76",
+  "records": 35,
+  "new_keys": 35,
+  "scopes": [
+    {
+      "bank": "X5ST2IN2.BIN",
+      "page": "08",
+      "first": "F7",
+      "last": "FF"
+    },
+    {
+      "bank": "X5ST2IN2.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "19"
+    }
+  ],
+  "decisions": {
+    "translated-p76": 35
+  },
+  "entries": [
+    {
+      "key": "cde9b4a5a9ae9e78",
+      "location": "X5ST2IN2.BIN:08:F7",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7d568219fff2f599",
+      "location": "X5ST2IN2.BIN:08:F8",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "35b3bf17c40018a6",
+      "location": "X5ST2IN2.BIN:08:F9",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0f41ec264d2ad871",
+      "location": "X5ST2IN2.BIN:08:FA",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0abec2048fd15890",
+      "location": "X5ST2IN2.BIN:08:FB",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a220d31b3ed70e0c",
+      "location": "X5ST2IN2.BIN:08:FC",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ea5840bea9cf9a59",
+      "location": "X5ST2IN2.BIN:08:FD",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a545e5b7884c4505",
+      "location": "X5ST2IN2.BIN:08:FE",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f1a471b41706456e",
+      "location": "X5ST2IN2.BIN:08:FF",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c2975849aa784f1d",
+      "location": "X5ST2IN2.BIN:09:00",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<16>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c09243f54a9edb67",
+      "location": "X5ST2IN2.BIN:09:01",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a085f2ad14edc2f1",
+      "location": "X5ST2IN2.BIN:09:02",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f8ad7095f25c60e7",
+      "location": "X5ST2IN2.BIN:09:03",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "db8278f30c986a0b",
+      "location": "X5ST2IN2.BIN:09:04",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "56b15228c3f8a1f5",
+      "location": "X5ST2IN2.BIN:09:05",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c525999f90b42e87",
+      "location": "X5ST2IN2.BIN:09:06",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c59712e2cc8ab5cb",
+      "location": "X5ST2IN2.BIN:09:07",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc2c5bdb0c2b69af",
+      "location": "X5ST2IN2.BIN:09:08",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dc7c73e8d30b908e",
+      "location": "X5ST2IN2.BIN:09:09",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "929031a235364ee2",
+      "location": "X5ST2IN2.BIN:09:0A",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<11>",
+        "<01>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "642cd50b29db480e",
+      "location": "X5ST2IN2.BIN:09:0B",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a525c2cb1acc6702",
+      "location": "X5ST2IN2.BIN:09:0C",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3cb24e093545af3b",
+      "location": "X5ST2IN2.BIN:09:0D",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b1a5119f83614c06",
+      "location": "X5ST2IN2.BIN:09:0E",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d23516187140cc38",
+      "location": "X5ST2IN2.BIN:09:0F",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f8e3197f6de03937",
+      "location": "X5ST2IN2.BIN:09:10",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc74793d5cd3f5ee",
+      "location": "X5ST2IN2.BIN:09:11",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "31d50bd598468967",
+      "location": "X5ST2IN2.BIN:09:12",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "662fd0ac38e83fd9",
+      "location": "X5ST2IN2.BIN:09:13",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "403ad62d24b4dcac",
+      "location": "X5ST2IN2.BIN:09:14",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ac6dd5977ef98e8",
+      "location": "X5ST2IN2.BIN:09:15",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "356d0191f39cb8ba",
+      "location": "X5ST2IN2.BIN:09:16",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f5f854afeba55200",
+      "location": "X5ST2IN2.BIN:09:17",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1e46ea23521fa4b",
+      "location": "X5ST2IN2.BIN:09:18",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fa31eb4ac3de772c",
+      "location": "X5ST2IN2.BIN:09:19",
+      "decision": "translated-p76",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "夜叉偵查、戰車出動後居民與飯店、外交書籍；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ST2IN2.BIN",
+    "sha256": "231bf2e7fc392d982d5b8bc1c70ebf899eb4a7c32deaabaaf601f3728b89eb32",
+    "font_slots": 1288,
+    "bytes": 61344,
+    "max_record": 76,
+    "tree_pool_bytes_saved": 938,
+    "translated_records": 1193,
+    "chinese_glyphs": 1064,
+    "capacity_remaining": 4192,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ST2IN2.BIN:08:F7"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P76-display-preview",
+    "directory": "build/scenario2/P76-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P76-display-page2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "924e8da3f9caecf8230a88dc4a1d682f9c755b168fd9a95e8019f6d10622f0a2",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 35,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

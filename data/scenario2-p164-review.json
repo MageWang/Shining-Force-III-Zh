@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "release": "S2-P164",
+  "records": 10,
+  "new_keys": 9,
+  "scopes": [
+    {
+      "bank": "X5BTL205.BIN",
+      "page": "09",
+      "first": "42",
+      "last": "4B"
+    }
+  ],
+  "decisions": {
+    "translated-p164": 9,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "a51ada601f3d52a7",
+      "location": "X5BTL205.BIN:09:42",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<33>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "64ac75a5ff7c8667",
+      "location": "X5BTL205.BIN:09:43",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "aa34db8b902ced77",
+      "location": "X5BTL205.BIN:09:44",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1e61fb74426a4fb5",
+      "location": "X5BTL205.BIN:09:45",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d9374e467b4fee57",
+      "location": "X5BTL205.BIN:09:46",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c35893b2d5dbbecb",
+      "location": "X5BTL205.BIN:09:47",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bc486928d49af61e",
+      "location": "X5BTL205.BIN:09:48",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "daad5a3fec9cc794",
+      "location": "X5BTL205.BIN:09:49",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<0F>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9937fd5dce90c78c",
+      "location": "X5BTL205.BIN:09:4A",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<33>",
+        "<06>",
+        "<11>",
+        "<33>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bccc1cb40c8ec881",
+      "location": "X5BTL205.BIN:09:4B",
+      "decision": "translated-p164",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<33>",
+        "<03>",
+        "<11>",
+        "<33>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "斯黛拉退船、斷後與暫代指揮；原控制序列、姓名及數值參照保留；實際事件／百科解鎖條件待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL205.BIN",
+    "sha256": "ee368b6dc2df8b49007471f40b0ea1c97e9afb64869ad2c6c51b42b7a7912723",
+    "font_slots": 1265,
+    "bytes": 61824,
+    "max_record": 113,
+    "tree_pool_bytes_saved": 940,
+    "translated_records": 1237,
+    "chinese_glyphs": 1041,
+    "capacity_remaining": 3712,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P183",
+  "cumulative_build": {
+    "release": "S2-P183",
+    "directory": "build/scenario2/S2-P183-final",
+    "target_sha256": "51dd24ca5e99b5a2fe9234f1743abfa190bf91bfd9090fa4dabbd07ac2e1ce98",
+    "patch_sha256": "4247a95fb468a5e850b561c8dddb668aaf8c2a94b072fa262f5812b107bc1df5",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P183",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL205.BIN:09:4A"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P164-display-preview",
+    "directory": "build/scenario2/P164-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P164-display-page2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P164-display-probe/frame-005399.png",
+      "build/scenario2/P164-display-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "722a225b6d3cf8eeda3f63cbffaede785c005f100b8a9f5014af6dbdc77c7532",
+    "preview_footer_adapted": false,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 9,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P183-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P183-smoke-continuation/frame-003000.png",
+    "continuation_directory": "build/scenario2/S2-P183-smoke-continuation",
+    "continuation_frames": 3600,
+    "continuation_note": "由同一普通 CUE 的 36000 幀狀態檔續跑，以較密集擷取確認傷害與中毒訊息；並非一般遊戲存讀檔驗證。"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "stella-retreat-command-transfer-truce-and-survival-flags",
+    "forge-material-selection-payment-and-delivery",
+    "treasury-guardian-and-ship-cannon-events",
+    "encyclopedia-real-panel-layout-and-page-navigation",
+    "encyclopedia-unlock-survival-death-and-inheritance-variants",
+    "normal-name-and-class-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "斯黛拉退船、斷後與暫代指揮",
+      "ranges": [
+        {
+          "bank": "X5BTL205.BIN",
+          "page": "09",
+          "first": "42",
+          "last": "4B"
+        }
+      ]
+    }
+  ],
+  "intentional_source_page": "09:49 原有明確換頁後獨立呼喊斯黛拉，保留完整驚呼；並非斷字孤頁。"
+}

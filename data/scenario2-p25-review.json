@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "release": "S2-P25",
+  "records": 26,
+  "new_keys": 23,
+  "scopes": [
+    {
+      "bank": "X5EV213.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E5"
+    }
+  ],
+  "decisions": {
+    "translated-p25": 23,
+    "retain-original-punctuation": 3
+  },
+  "entries": [
+    {
+      "key": "1447a13d6414ef4c",
+      "location": "X5EV213.BIN:08:CC",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "53fdf6f6d169efbf",
+      "location": "X5EV213.BIN:08:CD",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7dfe1614410a03f3",
+      "location": "X5EV213.BIN:08:CE",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ce56e9bc4d12c2fe",
+      "location": "X5EV213.BIN:08:CF",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4468072d37efd683",
+      "location": "X5EV213.BIN:08:D0",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2e29321ac6fad506",
+      "location": "X5EV213.BIN:08:D1",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a568d335ca3a3e9",
+      "location": "X5EV213.BIN:08:D2",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5EV213.BIN:08:D3",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12d7b3d89d2bdf3b",
+      "location": "X5EV213.BIN:08:D4",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8336d156e95cb738",
+      "location": "X5EV213.BIN:08:D5",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5EV213.BIN:08:D6",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ab4424460a4e08f",
+      "location": "X5EV213.BIN:08:D7",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e42e95ce58611661",
+      "location": "X5EV213.BIN:08:D8",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f9d6b672d8adc680",
+      "location": "X5EV213.BIN:08:D9",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6c3aaa5c30444c0c",
+      "location": "X5EV213.BIN:08:DA",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b88e4edddcce7cf2",
+      "location": "X5EV213.BIN:08:DB",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "733e33ff5581cc32",
+      "location": "X5EV213.BIN:08:DC",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a4f90df966342354",
+      "location": "X5EV213.BIN:08:DD",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5EV213.BIN:08:DE",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "339c93364158d11c",
+      "location": "X5EV213.BIN:08:DF",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f071b25f82062223",
+      "location": "X5EV213.BIN:08:E0",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "29ab64a0786c4ca0",
+      "location": "X5EV213.BIN:08:E1",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f6b00618755cb640",
+      "location": "X5EV213.BIN:08:E2",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1ee25933676a3fc4",
+      "location": "X5EV213.BIN:08:E3",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "046744744e3b88c7",
+      "location": "X5EV213.BIN:08:E4",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9cfce5bf6a536b79",
+      "location": "X5EV213.BIN:08:E5",
+      "decision": "translated-p25",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "巴蘭德外的低潮聖道、教團阻路、海門號出港及進城後路線安排。",
+    "省略號保留；實際抵達順序、戰鬥及出港／退潮事件尚未實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5EV213.BIN",
+    "sha256": "4638f994f8fc4ce7acd1bc99bfcf7c7b706da061efc1ed654619f5aff467c445",
+    "font_slots": 1088,
+    "bytes": 52860,
+    "max_record": 61,
+    "tree_pool_bytes_saved": 1076,
+    "translated_records": 1137,
+    "chinese_glyphs": 864,
+    "capacity_remaining": 12676,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P25-final",
+    "target_sha256": "8f0625271dd813be6c5d7fa58e6c4b45956db6d591382e6069ecff740b0cf603",
+    "patch_sha256": "c9aeac0ebc0774653a40b8e487c31d36f0d538a97e7f48a5340c479e8f65e31c",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5EV213.BIN:08:D4"
+    ],
+    "checks": [
+      "name-reference",
+      "dialogue-layout"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  },
+  "layout_audit": {
+    "new_keys": 23,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  }
+}

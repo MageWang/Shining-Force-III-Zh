@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "release": "S2-P97",
+  "records": 23,
+  "new_keys": 23,
+  "scopes": [
+    {
+      "bank": "X5SOUTO.BIN",
+      "page": "09",
+      "first": "16",
+      "last": "2C"
+    }
+  ],
+  "decisions": {
+    "translated-p97": 23
+  },
+  "entries": [
+    {
+      "key": "11e6335c4f8938a5",
+      "location": "X5SOUTO.BIN:09:16",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d6a6d40718b0f45e",
+      "location": "X5SOUTO.BIN:09:17",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c859a4d0362cf171",
+      "location": "X5SOUTO.BIN:09:18",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ccd19a88f0df2afd",
+      "location": "X5SOUTO.BIN:09:19",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "904ada9f0ac8585c",
+      "location": "X5SOUTO.BIN:09:1A",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "93470a5327ab9190",
+      "location": "X5SOUTO.BIN:09:1B",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f0dd4b1e032355a2",
+      "location": "X5SOUTO.BIN:09:1C",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ec25b9954cb3b2a1",
+      "location": "X5SOUTO.BIN:09:1D",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12c0d32a88311c45",
+      "location": "X5SOUTO.BIN:09:1E",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c30ca1415b06aad",
+      "location": "X5SOUTO.BIN:09:1F",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3f583feb7a5ed310",
+      "location": "X5SOUTO.BIN:09:20",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c2434ae96f684dba",
+      "location": "X5SOUTO.BIN:09:21",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "56bde57adfb5ca2e",
+      "location": "X5SOUTO.BIN:09:22",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a3be53a5e6b63232",
+      "location": "X5SOUTO.BIN:09:23",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ca847fb9a8e2a02f",
+      "location": "X5SOUTO.BIN:09:24",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<16>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fad637a2a1ccf161",
+      "location": "X5SOUTO.BIN:09:25",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "52ad54f9fd90e308",
+      "location": "X5SOUTO.BIN:09:26",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f584da7ec6303e84",
+      "location": "X5SOUTO.BIN:09:27",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2120c3d61686f945",
+      "location": "X5SOUTO.BIN:09:28",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "46fb4fa423399dde",
+      "location": "X5SOUTO.BIN:09:29",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "eff3a182bfca6fac",
+      "location": "X5SOUTO.BIN:09:2A",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "169f0a6a0993d79d",
+      "location": "X5SOUTO.BIN:09:2B",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "39d67782d20b65af",
+      "location": "X5SOUTO.BIN:09:2C",
+      "decision": "translated-p97",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "大祭司敗退與夜叉、帝都危機和皇帝進軍問答；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SOUTO.BIN",
+    "sha256": "39a83f8299247ac17245d0750e7152d03041be97f3185aea3503af341caaa313",
+    "font_slots": 1363,
+    "bytes": 65300,
+    "max_record": 85,
+    "tree_pool_bytes_saved": 976,
+    "translated_records": 1250,
+    "chinese_glyphs": 1139,
+    "capacity_remaining": 236,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SOUTO.BIN:09:29"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P97-display-preview",
+    "directory": "build/scenario2/P97-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "cdd3de805887b6dfa80ac33cb2bce2476ffd92172305e8b9937334e6b0231197",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 23,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "德謝倫敗退與夜叉救援",
+      "range": "09:16..1C"
+    },
+    {
+      "role": "皇帝進軍、帝都危機與問答",
+      "range": "09:1D..2C"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "release": "S2-P161",
+  "records": 19,
+  "new_keys": 18,
+  "scopes": [
+    {
+      "bank": "X5ENDING.BIN",
+      "page": "09",
+      "first": "10",
+      "last": "22"
+    }
+  ],
+  "decisions": {
+    "translated-p161": 18,
+    "retain-original-punctuation": 1
+  },
+  "entries": [
+    {
+      "key": "bcd7ca82440a9b7a",
+      "location": "X5ENDING.BIN:09:10",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2c1bacfe033380b1",
+      "location": "X5ENDING.BIN:09:11",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b5d54d03be300beb",
+      "location": "X5ENDING.BIN:09:12",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ecbd41722d662d44",
+      "location": "X5ENDING.BIN:09:13",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a4224683fb2efcbb",
+      "location": "X5ENDING.BIN:09:14",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ad7a07544fcf8340",
+      "location": "X5ENDING.BIN:09:15",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c6715ab1b510c2c",
+      "location": "X5ENDING.BIN:09:16",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ab5499b8ed6b3a47",
+      "location": "X5ENDING.BIN:09:17",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "80a1835a469c5858",
+      "location": "X5ENDING.BIN:09:18",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "debacad47bf45d6c",
+      "location": "X5ENDING.BIN:09:19",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d7315bbc84b54db5",
+      "location": "X5ENDING.BIN:09:1A",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "31f32e774b7d96d7",
+      "location": "X5ENDING.BIN:09:1B",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "10362cff7e15512b",
+      "location": "X5ENDING.BIN:09:1C",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c30284e66059794a",
+      "location": "X5ENDING.BIN:09:1D",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5ENDING.BIN:09:1E",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "02fd317c087d850f",
+      "location": "X5ENDING.BIN:09:1F",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b1f965690d15067a",
+      "location": "X5ENDING.BIN:09:20",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5321b225c9f2d94e",
+      "location": "X5ENDING.BIN:09:21",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1003792a13ed0b5f",
+      "location": "X5ENDING.BIN:09:22",
+      "decision": "translated-p161",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "廢墟村民、孩童與母親的反應及最後進軍；控制序列、姓名／數值參照保留，不同結果分列；原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ENDING.BIN",
+    "sha256": "6f0cff178ac3abecfa6f1c7b1bcdcfddb416e1e11220c7e4e01d6c9068bd7f89",
+    "font_slots": 1269,
+    "bytes": 62208,
+    "max_record": 61,
+    "tree_pool_bytes_saved": 916,
+    "translated_records": 1252,
+    "chinese_glyphs": 1045,
+    "capacity_remaining": 3328,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P163",
+  "cumulative_build": {
+    "release": "S2-P163",
+    "directory": "build/scenario2/S2-P163-final",
+    "target_sha256": "c9bb25ff2542d00091ad57824742b4c9d46ee382182169594cb4721075b8682b",
+    "patch_sha256": "a5c21b7f0ec8a8af5f41d686a35fbaa4d9547eb6466bb6899ee3c952fde9bf12",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P163",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ENDING.BIN:09:1B"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P161-display-preview",
+    "directory": "build/scenario2/P161-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P161-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "76214bb85ab37e485ab1a8546cd8acf442276942034d476ca63a35b7fbb37ae9",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 18,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P163-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P163-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "beast-recruitment-and-departure-flags",
+    "ruin-treasure-and-bandit-events",
+    "juggernaut-division-infiltration-ramming-cannon-and-explosion",
+    "garvin-transformation-and-yasha-appearance",
+    "republic-defender-roster-and-zero-sister-truce-betrayal",
+    "tybalt-defeat-and-survival-outcomes",
+    "ending-emperor-answers-melinda-hostage-and-army-consensus",
+    "ending-duel-interruption-and-mageron-julian-report",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "廢墟村民、孩童與母親的反應及最後進軍",
+      "ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "09",
+          "first": "10",
+          "last": "22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "release": "S2-P128",
+  "records": 16,
+  "new_keys": 14,
+  "scopes": [
+    {
+      "bank": "X5HNSN00.BIN",
+      "page": "09",
+      "first": "1A",
+      "last": "29"
+    }
+  ],
+  "decisions": {
+    "translated-p128": 14,
+    "retain-original-punctuation": 2
+  },
+  "entries": [
+    {
+      "key": "084488abadaef500",
+      "location": "X5HNSN00.BIN:09:1A",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d9fff5e184f27607",
+      "location": "X5HNSN00.BIN:09:1B",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d8de45933782376e",
+      "location": "X5HNSN00.BIN:09:1C",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b3c182a066a9ef08",
+      "location": "X5HNSN00.BIN:09:1D",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12b7096ab6712731",
+      "location": "X5HNSN00.BIN:09:1E",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7cc9a4d6ead1f51c",
+      "location": "X5HNSN00.BIN:09:1F",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a305946017a3b693",
+      "location": "X5HNSN00.BIN:09:20",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5HNSN00.BIN:09:21",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3221577d3547e212",
+      "location": "X5HNSN00.BIN:09:22",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "20d9fc7a269a782c",
+      "location": "X5HNSN00.BIN:09:23",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d685c2ba25aa241f",
+      "location": "X5HNSN00.BIN:09:24",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "37a8aa30daaed1c9",
+      "location": "X5HNSN00.BIN:09:25",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<20>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cd27eaf78f2957ef",
+      "location": "X5HNSN00.BIN:09:26",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<11>",
+        "<18>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ac135317488acdb",
+      "location": "X5HNSN00.BIN:09:27",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<06>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e07c9c0b410b51ea",
+      "location": "X5HNSN00.BIN:09:28",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4de422b0ae7f96c2",
+      "location": "X5HNSN00.BIN:09:29",
+      "decision": "translated-p128",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "船鑰匙與寶珠交還託付、轉往薩拉班德及離別；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HNSN00.BIN",
+    "sha256": "0a9d80a2425fd08194c8eb2e364c53b3aca28f04e00098824e2d595b98d22d0a",
+    "font_slots": 1242,
+    "bytes": 59436,
+    "max_record": 72,
+    "tree_pool_bytes_saved": 1220,
+    "translated_records": 1206,
+    "chinese_glyphs": 1018,
+    "capacity_remaining": 6100,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HNSN00.BIN:09:20"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P128-display-preview-v2",
+    "directory": "build/scenario2/P128-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P128-display-page2-v2",
+      "build/scenario2/P128-display-page3-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P128-display-probe-v2/frame-005399.png",
+      "build/scenario2/P128-display-page2-v2/frame-000599.png",
+      "build/scenario2/P128-display-page3-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "f82f011fbdff0a11c82b6d7f2ad8c4b2fb677eb4c3967023bea2a049a5d938a0",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "4291760f95ecf62a6835245747a8a939b66b597c0957f9143595a43ac7dd02c4",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 14,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "船鑰匙與寶珠託付、分隊目的地",
+      "range": "09:1A..1F"
+    },
+    {
+      "role": "告別與留下者反應",
+      "range": "09:20..29"
+    }
+  ],
+  "layout_corrections": [
+    "X5HNSN00.BIN:09:1B"
+  ]
+}

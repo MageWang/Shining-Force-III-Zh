@@ -1,10 +1,20 @@
-﻿# Shining Force III Scenario 1 繁體中文補丁
+﻿# Shining Force III 繁體中文補丁
 
-這是 **Shining Force III Scenario 1** 的繁體中文補丁專案。公開內容以補丁、中文翻譯資料、建置工具與文件為限；不提供遊戲映像、BIOS、模擬器或英文原始文字。
+這是 **Shining Force III** 的繁體中文補丁專案。第一部以 B30-R2 為基準；第二部已整合盤點文字與已知圖片，持續驗證原介面及遊玩流程。公開內容以補丁、中文翻譯資料、建置工具與文件為限；不提供遊戲映像、BIOS、模擬器或英文原始文字。
 
 ## 狀態
 
-目前標記為 **B30-R2**。這是仍在驗證中的版本，並非已完整驗證的三部曲翻譯。已知限制與工作狀態見[狀態頁](docs/STATUS.md)。
+進度整理日期：**2026-12-02**。遊戲測試版仍為 S2-P216（2026-11-17）；本次同步第一部測試工具、第二部翻譯／圖片工具與累積覆核紀錄，最新待辦見[狀態頁](docs/STATUS.md)。
+
+第一部公開基準為 **B30-R2**，第二部目前為 **S2-P216 局部原型**。`P07`、`P08` 等是原型工作批次編號；第二部已盤點文字與容量整合完成，圖片及原流程驗證仍在進行。專案仍在驗證中，並非已完整驗證的三部曲翻譯。已知限制與工作狀態見[狀態頁](docs/STATUS.md)。
+
+第一部的圖像中文化已另開[工作清單](docs/GRAPHICS_WORKLIST.md)與[試作工具](docs/GRAPHICS.md)：六章圖片、章末「完」、讀取提示、標題副標及開始按鈕提示已有本機試作，尚未併入 B30-R2。第一章正常開場、開始操作與閃爍，以及其餘圖片的替代位置顯示已測試；後續章節實際轉場待取得對應存檔後驗證。
+
+[後續中文化進度](docs/LOCALIZATION_WORKLIST.md)記錄結尾圖片、753 檔非 X5 掃描與 210 筆保留項目覆核。結尾「完」已納入最新本機整合試作；片尾 credit 職務依使用者決定保留原文，先前草稿不套入遊戲。
+
+2026-11-01 已建好第一部本機可玩測試包：`dist/scenario1-test-20261101/`。載入其中的 `SF3-Scenario1-ZH-Test-20261101.cue` 即可試玩，兩份 BIN 請保持同目錄。這份測試包整合上述圖片，已從封裝後的 CUE 開機至第一章開場；完整通關與普通存檔仍待試玩確認。重建與版本識別見[第一部測試版說明](docs/PLAYTEST_SCENARIO1.md)。
+
+第二部普通測試版已更新為 **S2-P216，6,881 鍵**，整合章節、章末、讀取、標題、開始及結尾圖片。本輪修訂 11 筆長說明，原裝備欄／物品提示的代表邊界測試通過；50 項測試、85 庫容量、兩次重現建置及普通版開場／第一場戰鬥片段通過，最緊庫餘 284 bytes。最新 CUE：`build/scenario2/S2-P216-final-v3/SF3-Scenario2-ZH-S2-P216.cue`。已盤點文字待寫與待整合皆為 0；尚有 9 筆動態長訊息、原交換呼叫、其它貼圖格式、實際章節轉場及完整流程／一般存讀檔／繼承待驗證。詳見[工作清單](docs/SCENARIO2_WORKLIST.md)及[圖片與介面校對](docs/SCENARIO2_GRAPHICS_UI.md)。
 
 ## 使用方式
 
@@ -47,6 +57,8 @@ python tools/sf3_patch.py context --source PATH --out build/context.json
 
 ```sh
 python -m unittest discover -s tests -v
+python tools/sf3_patch.py verify
+python tools/sf3_scenario2.py verify
 python tools/check_public_tree.py
 ```
 

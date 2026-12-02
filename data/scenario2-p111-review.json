@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "release": "S2-P111",
+  "records": 26,
+  "new_keys": 16,
+  "scopes": [
+    {
+      "bank": "X5SAR_E5.BIN",
+      "page": "08",
+      "first": "EC",
+      "last": "FF"
+    },
+    {
+      "bank": "X5SAR_E5.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "05"
+    }
+  ],
+  "decisions": {
+    "translated-p111": 16,
+    "previously-translated": 10
+  },
+  "entries": [
+    {
+      "key": "76fc37f2845e5b3a",
+      "location": "X5SAR_E5.BIN:08:EC",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "03d3df90f9a318e9",
+      "location": "X5SAR_E5.BIN:08:ED",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "83ba9c4d9e2c5589",
+      "location": "X5SAR_E5.BIN:08:EE",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60e9429dfaa42d37",
+      "location": "X5SAR_E5.BIN:08:EF",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7e4e4d9f69a7a528",
+      "location": "X5SAR_E5.BIN:08:F0",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3e899576cdbb3ea8",
+      "location": "X5SAR_E5.BIN:08:F1",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7296c3653a6b77d8",
+      "location": "X5SAR_E5.BIN:08:F2",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "66bfaee07b540eba",
+      "location": "X5SAR_E5.BIN:08:F3",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b88ac9b76de587d8",
+      "location": "X5SAR_E5.BIN:08:F4",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "394a3e3cfd06f8ad",
+      "location": "X5SAR_E5.BIN:08:F5",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "446c42ce7de5dbda",
+      "location": "X5SAR_E5.BIN:08:F6",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9a7081aab169f8f9",
+      "location": "X5SAR_E5.BIN:08:F7",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fcd79b0faa048406",
+      "location": "X5SAR_E5.BIN:08:F8",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0cf538903a433e65",
+      "location": "X5SAR_E5.BIN:08:F9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d01a3ff1f3728e56",
+      "location": "X5SAR_E5.BIN:08:FA",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c56e4150add62df",
+      "location": "X5SAR_E5.BIN:08:FB",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d5a8838c90a4b2bb",
+      "location": "X5SAR_E5.BIN:08:FC",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9508d9aab86d884b",
+      "location": "X5SAR_E5.BIN:08:FD",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ec3c5b61918ffba",
+      "location": "X5SAR_E5.BIN:08:FE",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ef1bf93af4b93fb",
+      "location": "X5SAR_E5.BIN:08:FF",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5b1fb4a1e64b8dbb",
+      "location": "X5SAR_E5.BIN:09:00",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5fe350b853d5e936",
+      "location": "X5SAR_E5.BIN:09:01",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1543f865c1a17f81",
+      "location": "X5SAR_E5.BIN:09:02",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5a6013dd84dab435",
+      "location": "X5SAR_E5.BIN:09:03",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "638e11b186a05be7",
+      "location": "X5SAR_E5.BIN:09:04",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c03b7c74416c845f",
+      "location": "X5SAR_E5.BIN:09:05",
+      "decision": "translated-p111",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "東區戰後佔領、殖民問答與遺物交付、滿欄寄送；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SAR_E5.BIN",
+    "sha256": "d626740481baaad70543629f10106ba07f153da057db12ca5835698719ff9991",
+    "font_slots": 1210,
+    "bytes": 57600,
+    "max_record": 82,
+    "tree_pool_bytes_saved": 1190,
+    "translated_records": 1172,
+    "chinese_glyphs": 986,
+    "capacity_remaining": 7936,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SAR_E5.BIN:08:F7"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P111-display-preview",
+    "directory": "build/scenario2/P111-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P111-display-page2",
+      "build/scenario2/P111-display-page3"
+    ],
+    "selected_translation_sha256": "3213dd84df5d16650345191262c8eb06722dc8e2c9a5a39a0ecf0d4397c7222f",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P111-display-probe/frame-005399.png",
+      "build/scenario2/P111-display-page2/frame-000599.png",
+      "build/scenario2/P111-display-page3/frame-000599.png"
+    ],
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 16,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "戰後佔領與生死版本",
+      "range": "08:EC..F2"
+    },
+    {
+      "role": "殖民問答與遺物交付",
+      "range": "08:F3..F8"
+    },
+    {
+      "role": "既有贈物、滿欄寄送與取得訊息",
+      "range": "08:F9..09:05"
+    }
+  ],
+  "layout_corrections": [
+    "X5SAR_E5.BIN:08:EE",
+    "X5SAR_E5.BIN:08:F7"
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "release": "S2-P131",
+  "records": 18,
+  "new_keys": 18,
+  "scopes": [
+    {
+      "bank": "X5HASBTL.BIN",
+      "page": "09",
+      "first": "5B",
+      "last": "6C"
+    }
+  ],
+  "decisions": {
+    "translated-p131": 18
+  },
+  "entries": [
+    {
+      "key": "b07c11979913b162",
+      "location": "X5HASBTL.BIN:09:5B",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c0e6fa1c60401fb",
+      "location": "X5HASBTL.BIN:09:5C",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2cad760297b64edb",
+      "location": "X5HASBTL.BIN:09:5D",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b0a96b82096fb049",
+      "location": "X5HASBTL.BIN:09:5E",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bfcc6ef20ab3cbdb",
+      "location": "X5HASBTL.BIN:09:5F",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<3C>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9b136ac073e6ee83",
+      "location": "X5HASBTL.BIN:09:60",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "227a998633173fb1",
+      "location": "X5HASBTL.BIN:09:61",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b60b572b98573e4c",
+      "location": "X5HASBTL.BIN:09:62",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0aa349364d6c1c0f",
+      "location": "X5HASBTL.BIN:09:63",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cafc2e9458fdc497",
+      "location": "X5HASBTL.BIN:09:64",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "92874a265e96d30f",
+      "location": "X5HASBTL.BIN:09:65",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ab8bcc67be88568",
+      "location": "X5HASBTL.BIN:09:66",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<17>",
+        "<01>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c87eea3cc80f1e3d",
+      "location": "X5HASBTL.BIN:09:67",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c46369da0ec0da17",
+      "location": "X5HASBTL.BIN:09:68",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f1b52a97aa7eceb2",
+      "location": "X5HASBTL.BIN:09:69",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2082dec3daedbd4",
+      "location": "X5HASBTL.BIN:09:6A",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "709030c471f35d5a",
+      "location": "X5HASBTL.BIN:09:6B",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4518fd3c44a79d96",
+      "location": "X5HASBTL.BIN:09:6C",
+      "decision": "translated-p131",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "放行姊妹問答、無法逃離的命運與返回總部商議戰術；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HASBTL.BIN",
+    "sha256": "f804651d706983b040b49a1885c06ab7cc935a38a98f1581c45afd0eb2a55ce3",
+    "font_slots": 1320,
+    "bytes": 64120,
+    "max_record": 65,
+    "tree_pool_bytes_saved": 948,
+    "translated_records": 1278,
+    "chinese_glyphs": 1096,
+    "capacity_remaining": 1416,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HASBTL.BIN:09:5D"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P131-display-preview-v2",
+    "directory": "build/scenario2/P131-display-probe-v2",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P131-display-probe-v2/frame-007999.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "dafe882dd3468c74e991f53765ae238138d7c7cc991ceab7fa9e98ed5c5a15af",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "6651e78b2e1fff8583b6191195fa2831ea646a4d03159c70c68b084f5e39986a",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 18,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "放行姊妹問答與離開",
+      "range": "09:5B..61"
+    },
+    {
+      "role": "少女命運與返回總部商議戰術",
+      "range": "09:62..6C"
+    }
+  ]
+}

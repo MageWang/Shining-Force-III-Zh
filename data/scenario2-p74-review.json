@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "release": "S2-P74",
+  "records": 16,
+  "new_keys": 16,
+  "scopes": [
+    {
+      "bank": "X5ST2IN2.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "DB"
+    }
+  ],
+  "decisions": {
+    "translated-p74": 16
+  },
+  "entries": [
+    {
+      "key": "9f0c55288d0714f4",
+      "location": "X5ST2IN2.BIN:08:CC",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "78d1e7844cac1012",
+      "location": "X5ST2IN2.BIN:08:CD",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "99dcc93e728c6896",
+      "location": "X5ST2IN2.BIN:08:CE",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1539d9a522cac36a",
+      "location": "X5ST2IN2.BIN:08:CF",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "03fb7f5752209cdf",
+      "location": "X5ST2IN2.BIN:08:D0",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "43e7950c80945417",
+      "location": "X5ST2IN2.BIN:08:D1",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "38937aeddd8642f7",
+      "location": "X5ST2IN2.BIN:08:D2",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "690ff65b1f89a4ed",
+      "location": "X5ST2IN2.BIN:08:D3",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d323e4094deca40d",
+      "location": "X5ST2IN2.BIN:08:D4",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4fdda855f06331c2",
+      "location": "X5ST2IN2.BIN:08:D5",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "45b96226290db677",
+      "location": "X5ST2IN2.BIN:08:D6",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "19b5d0b41f9ca8f3",
+      "location": "X5ST2IN2.BIN:08:D7",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "66b7aba2ab4aad64",
+      "location": "X5ST2IN2.BIN:08:D8",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d17668197aff3a65",
+      "location": "X5ST2IN2.BIN:08:D9",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e8438a89463431f6",
+      "location": "X5ST2IN2.BIN:08:DA",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5455efc79037a1e0",
+      "location": "X5ST2IN2.BIN:08:DB",
+      "decision": "translated-p74",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "領事館佔領後說明與飯店迎客；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ST2IN2.BIN",
+    "sha256": "231bf2e7fc392d982d5b8bc1c70ebf899eb4a7c32deaabaaf601f3728b89eb32",
+    "font_slots": 1288,
+    "bytes": 61344,
+    "max_record": 76,
+    "tree_pool_bytes_saved": 938,
+    "translated_records": 1193,
+    "chinese_glyphs": 1064,
+    "capacity_remaining": 4192,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ST2IN2.BIN:08:CC"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P74-display-preview",
+    "directory": "build/scenario2/P74-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P74-display-page2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "158434d4c67e0fa7cd71593bd8fb3d5e56ced374dc5e2423df79026c1dad5140",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 16,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5ST2IN2.BIN:08:CF"
+  ]
+}

@@ -72,7 +72,54 @@ def tree_bytes(tree):
     packed=''.join(bits);packed+='0'*(-len(packed)%8)
     return bytes(symbols),bytes(int(packed[i:i+8],2) for i in range(0,len(packed),8)),codes
 
-def build_bank(original,records,font):
+def pack_tree_components(components):
+    """Pack byte-addressed tree components, preserving every component exactly."""
+    ordered = sorted(set(components), key=lambda part: (-len(part), part))
+    baseline = bytearray()
+    fragments = []
+    for part in ordered:
+        if part not in baseline:
+            baseline.extend(part)
+        if not any(part in other for other in fragments):
+            fragments.append(part)
+    active = dict(enumerate(fragments))
+    candidates = []
+    next_id = len(active)
+
+    def link(left, right):
+        a, b = active[left], active[right]
+        overlap = next((n for n in range(min(len(a), len(b)), 0, -1)
+                        if a[-n:] == b[:n]), 0)
+        if overlap:
+            # Byte strings make equal-overlap choices deterministic.
+            heapq.heappush(candidates, (-overlap, a, b, left, right))
+
+    for left in active:
+        for right in active:
+            if left != right:
+                link(left, right)
+    while candidates:
+        negative_overlap, a, b, left, right = heapq.heappop(candidates)
+        if left not in active or right not in active:
+            continue
+        del active[left]
+        del active[right]
+        merged = a + b[-negative_overlap:]
+        for index in list(active):
+            if active[index] in merged:
+                del active[index]
+        active[next_id] = merged
+        for index in active:
+            if index != next_id:
+                link(index, next_id)
+                link(next_id, index)
+        next_id += 1
+    overlapping = b''.join(sorted(active.values(), key=lambda part: (-len(part), part)))
+    # Greedy overlap packing need not be optimal; never exceed the old pool.
+    return min((bytes(baseline), overlapping), key=lambda pool: (len(pool), pool))
+
+
+def build_bank(original,records,font,*,share_trees=False):
     counts=[collections.Counter() for _ in range(256)]
     for record in records:
         context=0
@@ -80,10 +127,27 @@ def build_bank(original,records,font):
             for b in (value>>8,value&255):counts[context][b]+=1;context=b
     content=bytearray(b'\0'*0x30)+font
     tree_start=len(content);pointers=[];maps=[]
-    for count in counts:
-        symbols,bits,codes=tree_bytes(huffman_tree(count));maps.append(codes)
-        a=len(content);content.extend(symbols);b=len(content);content.extend(bits)
-        pointers.append((a+BASE,b+BASE))
+    encoded=[tree_bytes(huffman_tree(count)) for count in counts]
+    if share_trees:
+        # Symbols and tree-shape bitstreams are independently addressed by the
+        # native decoder. Intern identical/contained components without changing
+        # any Huffman code or message bits. Components can also share overlapping
+        # suffix/prefix bytes; only their independently stored addresses move.
+        components=sorted({part for symbols,bits,_ in encoded for part in (symbols,bits)},
+                          key=lambda part:(-len(part),part))
+        pool=pack_tree_components(components);offsets={}
+        for part in components:
+            at=pool.find(part)
+            assert at >= 0
+            offsets[part]=tree_start+at+BASE
+        content.extend(pool)
+        for symbols,bits,codes in encoded:
+            maps.append(codes);pointers.append((offsets[symbols],offsets[bits]))
+    else:
+        for symbols,bits,codes in encoded:
+            maps.append(codes)
+            a=len(content);content.extend(symbols);b=len(content);content.extend(bits)
+            pointers.append((a+BASE,b+BASE))
     while len(content)%4:content.append(0)
     table=len(content)
     for a,b in pointers:content.extend(struct.pack('>II',a,b))
@@ -106,4 +170,7 @@ def build_bank(original,records,font):
     # Decode using the same context/16-bit sequence used by the game's reader.
     actual=read_words(content)
     assert [r['words'] for r in actual]==[r['words'] for r in records]
-    return bytes(content),dict(font_slots=len(font)//26,bytes=len(content),max_record=max_record)
+    stats=dict(font_slots=len(font)//26,bytes=len(content),max_record=max_record)
+    if share_trees:
+        stats['tree_pool_bytes_saved']=sum(len(a)+len(b) for a,b,_ in encoded)-len(pool)
+    return bytes(content),stats

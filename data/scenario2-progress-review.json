@@ -1,0 +1,163 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-17",
+  "release": "S2-P216",
+  "source_sha256": "895aef77644cf7209b11b788cbf8e252a2263754165c4836038917661cee4b14",
+  "total_source_keys": 7747,
+  "translated_keys": 6881,
+  "untranslated_keys": 866,
+  "classification_counts": {
+    "punctuation": 25,
+    "known-technical-short-label": 4,
+    "blank-or-control-only": 16,
+    "name-storage": 52,
+    "reviewed-restored-technical-label": 1,
+    "reviewed-map-identifier": 123,
+    "technical-BTL-label": 117,
+    "reviewed-character-title": 31,
+    "reviewed-name-only-utterance": 6,
+    "reviewed-numbered-placeholder": 438,
+    "text-candidate": 0,
+    "translated-draft-awaiting-integration": 0,
+    "reviewed-p213-preserved-label": 53
+  },
+  "non_text_or_name_candidate_keys": 866,
+  "pending_text_candidate_keys": 0,
+  "classification_is_heuristic": true,
+  "classification_notes": [
+    "6881 個已寫譯文皆納入 S2-P216；本輪修訂 11 筆長說明，沒有新增文字鍵。",
+    "未有草稿與待文字庫整合的已盤點 X5 候選均為 0；仍不代表所有圖片或完整遊戲已完成。",
+    "原有 866 個名稱／非文字／保留分類沿用，保留不算翻譯，部分原分類仍屬啟發式判斷。",
+    "18 個原超限庫全部在 64 KiB 內，20 個字碼重排庫合計節省 42760 bytes；控制碼、字形圖案、原姓名與引擎不變。",
+    "P216 修訂長說明並通過原介面代表邊界測試；9 筆動態長訊息、原交換呼叫、其餘貼圖及完整流程仍待測。"
+  ],
+  "preserve_reviews": [
+    "data/scenario2-preserve-review.json",
+    "data/scenario2-p208-review.json",
+    "data/scenario2-p209-review.json",
+    "data/scenario2-p210-review.json"
+  ],
+  "reviewed_preserve_unique_keys": 706,
+  "newly_excluded_candidate_keys": 0,
+  "restored_technical_translation_keys": 0,
+  "revised_translation_keys": 11,
+  "new_translation_keys": 0,
+  "net_translated_key_change": 0,
+  "capacity_deferred_keys": 0,
+  "capacity_preserve_reconciliation_keys": 0,
+  "recent_parts": [
+    {
+      "part": "P193",
+      "new_keys": 10
+    },
+    {
+      "part": "P194",
+      "new_keys": 21
+    },
+    {
+      "part": "P195",
+      "new_keys": 19
+    },
+    {
+      "part": "P196",
+      "new_keys": 23
+    },
+    {
+      "part": "P197",
+      "new_keys": 19
+    },
+    {
+      "part": "P198",
+      "new_keys": 23
+    },
+    {
+      "part": "P199",
+      "new_keys": 27
+    },
+    {
+      "part": "P200",
+      "new_keys": 19
+    },
+    {
+      "part": "P201",
+      "new_keys": 25
+    },
+    {
+      "part": "P202",
+      "new_keys": 11
+    },
+    {
+      "part": "P203",
+      "new_keys": 21
+    },
+    {
+      "part": "P204",
+      "new_keys": 5
+    },
+    {
+      "part": "P205",
+      "new_keys": 14
+    },
+    {
+      "part": "P206",
+      "new_keys": 6
+    },
+    {
+      "part": "P207",
+      "new_keys": 7
+    },
+    {
+      "part": "P208",
+      "new_keys": 0
+    },
+    {
+      "part": "P209",
+      "new_keys": 24
+    },
+    {
+      "part": "P210",
+      "new_keys": 0
+    },
+    {
+      "part": "P211",
+      "new_keys": 20
+    },
+    {
+      "part": "P212",
+      "new_keys": 135
+    }
+  ],
+  "recent_median_new_keys": 19.0,
+  "remaining_text_parts_estimate": {
+    "scope": "undrafted-and-unintegrated-inventoried-x5-text-only",
+    "computed_min": 0,
+    "computed_max": 0,
+    "fixed_total_parts": false,
+    "notes": [
+      "已盤點文字初稿與文字庫容量整合完成；圖片、校對與原流程實測另計。"
+    ]
+  },
+  "previous_common_deferred_keys": 0,
+  "playable_release": "S2-P216",
+  "text_review_batch": "P216",
+  "translation_workflow": "translation-first-bank-adjustment-last",
+  "integrated_translation_keys": 6881,
+  "draft_translation_keys": 0,
+  "new_draft_translation_keys": 0,
+  "total_written_translation_keys": 6881,
+  "undrafted_text_candidate_keys": 0,
+  "pending_text_candidate_definition": "未有中文草稿的已盤點 X5 文字候選；自 schema 2 起與待整合譯文分開。",
+  "pending_integration_keys": 0,
+  "net_written_key_change": 0,
+  "capacity_deferred_reference_release": "S2-P214",
+  "capacity_fit_verified_for_drafts": true,
+  "capacity_adjustment_started": true,
+  "text_completion_review": "data/scenario2-p214-review.json",
+  "workflow_file": "data/scenario2-translation-workflow.json",
+  "capacity_fit_verified": true,
+  "latest_review": "data/scenario2-p216-review.json",
+  "graphics_review": "docs/SCENARIO2_GRAPHICS_UI.md",
+  "ui_review": "data/scenario2-ui-review.json",
+  "normal_scene_gameplay_verified": false,
+  "full_gameplay_verified": false
+}

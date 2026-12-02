@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "release": "S2-P171",
+  "records": 10,
+  "new_keys": 10,
+  "scopes": [
+    {
+      "bank": "X5JINMEI.BIN",
+      "page": "04",
+      "first": "A0",
+      "last": "A9"
+    }
+  ],
+  "decisions": {
+    "translated-p171": 10
+  },
+  "entries": [
+    {
+      "key": "136d19c4d140cbdb",
+      "location": "X5JINMEI.BIN:04:A0",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ab23af8be602687",
+      "location": "X5JINMEI.BIN:04:A1",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "33e3a9c3daa5c2e0",
+      "location": "X5JINMEI.BIN:04:A2",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a382bbba14da22e4",
+      "location": "X5JINMEI.BIN:04:A3",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ad9888085743e6ba",
+      "location": "X5JINMEI.BIN:04:A4",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c30f8366dc4a2cbf",
+      "location": "X5JINMEI.BIN:04:A5",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "76b2dcee2105e435",
+      "location": "X5JINMEI.BIN:04:A6",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "47da5bce5e8442c0",
+      "location": "X5JINMEI.BIN:04:A7",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4cc32f9986b25901",
+      "location": "X5JINMEI.BIN:04:A8",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ff19cdcf1ef4f4a",
+      "location": "X5JINMEI.BIN:04:A9",
+      "decision": "translated-p171",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "神子、總督、龍人軍師與共和國創建者傳記；原控制序列、姓名及數值參照保留；實際事件／百科解鎖條件待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5JINMEI.BIN",
+    "sha256": "33a3056721005ef77b20502644b548597fbdffffa0cc6328daf6e23f92eadecf",
+    "font_slots": 1339,
+    "bytes": 56148,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 891,
+    "translated_records": 941,
+    "chinese_glyphs": 1115,
+    "capacity_remaining": 9388,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P183",
+  "cumulative_build": {
+    "release": "S2-P183",
+    "directory": "build/scenario2/S2-P183-final",
+    "target_sha256": "51dd24ca5e99b5a2fe9234f1743abfa190bf91bfd9090fa4dabbd07ac2e1ce98",
+    "patch_sha256": "4247a95fb468a5e850b561c8dddb668aaf8c2a94b072fa262f5812b107bc1df5",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P183",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5JINMEI.BIN:04:A3"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P171-display-preview",
+    "directory": "build/scenario2/P171-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P171-display-page2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P171-display-probe/frame-005399.png",
+      "build/scenario2/P171-display-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "e6aa750acdee0dc0dde2722a70dd116bd2f5543ac11f52d7ab5cbde4b57309eb",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 10,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P183-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P183-smoke-continuation/frame-003000.png",
+    "continuation_directory": "build/scenario2/S2-P183-smoke-continuation",
+    "continuation_frames": 3600,
+    "continuation_note": "由同一普通 CUE 的 36000 幀狀態檔續跑，以較密集擷取確認傷害與中毒訊息；並非一般遊戲存讀檔驗證。"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "stella-retreat-command-transfer-truce-and-survival-flags",
+    "forge-material-selection-payment-and-delivery",
+    "treasury-guardian-and-ship-cannon-events",
+    "encyclopedia-real-panel-layout-and-page-navigation",
+    "encyclopedia-unlock-survival-death-and-inheritance-variants",
+    "normal-name-and-class-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "神子、總督、龍人軍師與共和國創建者傳記",
+      "ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "04",
+          "first": "A0",
+          "last": "A9"
+        }
+      ]
+    }
+  ],
+  "encyclopedia_note": "百科傳記、標題、所屬與職銜／種族分開覆核。預覽若原本由外層介面等待，僅在替代顯示副本補末頁等待並移除尾端空換行；公開譯文及普通映像未採用這項預覽尾碼調整。原百科面板、翻頁與解鎖條件仍待實測。",
+  "intentional_source_page": "04:A3 來源最後一行為動態主角姓名與王子稱謂，預覽依原段落獨立顯示；原百科面板的段落布局仍待實測。"
+}

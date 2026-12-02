@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "release": "S2-P140",
+  "records": 15,
+  "new_keys": 15,
+  "scopes": [
+    {
+      "bank": "X5BTL65.BIN",
+      "page": "08",
+      "first": "F9",
+      "last": "FF"
+    },
+    {
+      "bank": "X5BTL65.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "07"
+    }
+  ],
+  "decisions": {
+    "translated-p140": 15
+  },
+  "entries": [
+    {
+      "key": "90ba4d8f43e081ec",
+      "location": "X5BTL65.BIN:08:F9",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2299c01b91108579",
+      "location": "X5BTL65.BIN:08:FA",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc91ba53b2d0da10",
+      "location": "X5BTL65.BIN:08:FB",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "52ababba93fa3d4b",
+      "location": "X5BTL65.BIN:08:FC",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ff6469b4a41f25ca",
+      "location": "X5BTL65.BIN:08:FD",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "53314759a44b36be",
+      "location": "X5BTL65.BIN:08:FE",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<06>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dc9dfcd7b9d9ae03",
+      "location": "X5BTL65.BIN:08:FF",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "de1c75b8c2e759ca",
+      "location": "X5BTL65.BIN:09:00",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ca4fd66b00741b0",
+      "location": "X5BTL65.BIN:09:01",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6eefd017ac78ede7",
+      "location": "X5BTL65.BIN:09:02",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a37a95d6314cc8ca",
+      "location": "X5BTL65.BIN:09:03",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "def631b49f5e3240",
+      "location": "X5BTL65.BIN:09:04",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5622784f3aedc86b",
+      "location": "X5BTL65.BIN:09:05",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d0cd29351b511ae4",
+      "location": "X5BTL65.BIN:09:06",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8df69a9b80a06d5a",
+      "location": "X5BTL65.BIN:09:07",
+      "decision": "translated-p140",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "夜叉回報阿斯皮亞與巨神敗亡、帕爾西斯戰略及前往斯托里奇；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL65.BIN",
+    "sha256": "967c20f79bd903417d4cc9939cb69a1f90cda5b0e0e9401f2838be9f8388ee3d",
+    "font_slots": 1184,
+    "bytes": 56548,
+    "max_record": 79,
+    "tree_pool_bytes_saved": 1197,
+    "translated_records": 1173,
+    "chinese_glyphs": 960,
+    "capacity_remaining": 8988,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL65.BIN:08:FF"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P140-display-preview-v2",
+    "directory": "build/scenario2/P140-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P140-display-page2-v2",
+      "build/scenario2/P140-display-page3-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P140-display-probe-v2/frame-005399.png",
+      "build/scenario2/P140-display-page2-v2/frame-000599.png",
+      "build/scenario2/P140-display-page3-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "e75205fcb74c874a959edafb90881b14c277c640b42fd69b6264caa816945368",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "4923cf72fed43fe571a2f0845af05323dd870281f2736272a35a1c3706af0766",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 15,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "夜叉回報阿斯皮亞與巨神敗亡",
+      "range": "08:F9..FF"
+    },
+    {
+      "role": "帕爾西斯與人質、加爾文及前往斯托里奇",
+      "range": "09:00..07"
+    }
+  ],
+  "layout_corrections": [
+    "X5BTL65.BIN:08:F9"
+  ],
+  "grammar_corrections": [
+    "X5BTL65.BIN:08:FF"
+  ],
+  "revision_note": "先補上缺字並重建 v2；其後 P142 精簡問句，最新普通版為 v3。本批代表顯示庫用 v3 譯文重新編譯，與已目視的 v2 逐位元組一致。"
+}

@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "release": "S2-P70",
+  "records": 21,
+  "new_keys": 21,
+  "scopes": [
+    {
+      "bank": "X5ST2IN.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E0"
+    }
+  ],
+  "decisions": {
+    "translated-p70": 21
+  },
+  "entries": [
+    {
+      "key": "d9bbcb2c65b5320a",
+      "location": "X5ST2IN.BIN:08:CC",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d5586d6508cba1f4",
+      "location": "X5ST2IN.BIN:08:CD",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dca6017022d3b6f2",
+      "location": "X5ST2IN.BIN:08:CE",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0b3dacbee4f9b61c",
+      "location": "X5ST2IN.BIN:08:CF",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ddbfd1aa129c1113",
+      "location": "X5ST2IN.BIN:08:D0",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1d875103e61899a4",
+      "location": "X5ST2IN.BIN:08:D1",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ea9fdc536f68df80",
+      "location": "X5ST2IN.BIN:08:D2",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fd56f3d8cf28121e",
+      "location": "X5ST2IN.BIN:08:D3",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8c0d26eb747aa867",
+      "location": "X5ST2IN.BIN:08:D4",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0fb4bc6efac44335",
+      "location": "X5ST2IN.BIN:08:D5",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "21303acf63179633",
+      "location": "X5ST2IN.BIN:08:D6",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1ef0b7e6a537c93",
+      "location": "X5ST2IN.BIN:08:D7",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "33ffa67b86b13a45",
+      "location": "X5ST2IN.BIN:08:D8",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "95d6008e5bfc738b",
+      "location": "X5ST2IN.BIN:08:D9",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2145a608bf79d175",
+      "location": "X5ST2IN.BIN:08:DA",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e6b571ac53e06825",
+      "location": "X5ST2IN.BIN:08:DB",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b28799d8ce21ade5",
+      "location": "X5ST2IN.BIN:08:DC",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "254140048b259e8e",
+      "location": "X5ST2IN.BIN:08:DD",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "65c9ca63a4e9ea81",
+      "location": "X5ST2IN.BIN:08:DE",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "91b0eac83c9b5c4c",
+      "location": "X5ST2IN.BIN:08:DF",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fe1e65ef52aaf184",
+      "location": "X5ST2IN.BIN:08:E0",
+      "decision": "translated-p70",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "斯托里奇餐館、皇帝來訪與難民平安抵達；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ST2IN.BIN",
+    "sha256": "9f263110c25a76dcbfd11eb66f618dded7a48edff84046ad96e18d2a875368b3",
+    "font_slots": 1352,
+    "bytes": 63724,
+    "max_record": 80,
+    "tree_pool_bytes_saved": 946,
+    "translated_records": 1206,
+    "chinese_glyphs": 1128,
+    "capacity_remaining": 1812,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ST2IN.BIN:08:D1"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P70-display-preview-v2",
+    "directory": "build/scenario2/P70-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P70-display-page2-v2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "8407e6ac739aa7f7046f57a961038c79952492ced81624d2101ca4555bfbbbbc",
+    "translation_revision": "post-P70-reflow"
+  },
+  "layout_audit": {
+    "new_keys": 21,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5ST2IN.BIN:08:D1"
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "release": "S2-P115",
+  "records": 28,
+  "new_keys": 25,
+  "scopes": [
+    {
+      "bank": "X5SWRM5.BIN",
+      "page": "08",
+      "first": "E5",
+      "last": "FF"
+    },
+    {
+      "bank": "X5SWRM5.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "00"
+    }
+  ],
+  "decisions": {
+    "translated-p115": 25,
+    "previously-translated": 3
+  },
+  "entries": [
+    {
+      "key": "0893a0a5489b8e96",
+      "location": "X5SWRM5.BIN:08:E5",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0a1432edf67e1929",
+      "location": "X5SWRM5.BIN:08:E6",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7b569d71871cd05",
+      "location": "X5SWRM5.BIN:08:E7",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7d023b2ae263fa76",
+      "location": "X5SWRM5.BIN:08:E8",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "53207164a2c291be",
+      "location": "X5SWRM5.BIN:08:E9",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c3018f3d781f9f1d",
+      "location": "X5SWRM5.BIN:08:EA",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "990b12d3aa7371c3",
+      "location": "X5SWRM5.BIN:08:EB",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e38760b9cedc4d72",
+      "location": "X5SWRM5.BIN:08:EC",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c6a0f37b206207d",
+      "location": "X5SWRM5.BIN:08:ED",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "30acab6739bfcf62",
+      "location": "X5SWRM5.BIN:08:EE",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f3d66bf2f8d5dfe6",
+      "location": "X5SWRM5.BIN:08:EF",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6ab6c56772232d44",
+      "location": "X5SWRM5.BIN:08:F0",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b2d644762c9e45f8",
+      "location": "X5SWRM5.BIN:08:F1",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "800aa52c23cc1e21",
+      "location": "X5SWRM5.BIN:08:F2",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "df1a2d4fbcb75d93",
+      "location": "X5SWRM5.BIN:08:F3",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c59b1fd0a79ded93",
+      "location": "X5SWRM5.BIN:08:F4",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "10783de9e43c432b",
+      "location": "X5SWRM5.BIN:08:F5",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6e21051eda70da84",
+      "location": "X5SWRM5.BIN:08:F6",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6ad51616305fb5b1",
+      "location": "X5SWRM5.BIN:08:F7",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9a4b5642c6995c53",
+      "location": "X5SWRM5.BIN:08:F8",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1c5ad227e4ea8682",
+      "location": "X5SWRM5.BIN:08:F9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "76da3e81d8067a81",
+      "location": "X5SWRM5.BIN:08:FA",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<24>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "815a6d54963c9c27",
+      "location": "X5SWRM5.BIN:08:FB",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8f05a240cfbd7776",
+      "location": "X5SWRM5.BIN:08:FC",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "21b99f401a059cf8",
+      "location": "X5SWRM5.BIN:08:FD",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dc0e85b0f45d5d15",
+      "location": "X5SWRM5.BIN:08:FE",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "583ecf15be11c2b5",
+      "location": "X5SWRM5.BIN:08:FF",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d8d55c4f126c9327",
+      "location": "X5SWRM5.BIN:09:00",
+      "decision": "translated-p115",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "室內逮捕公告與異議、騎士重複問答、武器贈送分支；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SWRM5.BIN",
+    "sha256": "42e84fc8362e753f5ad44cc81c883d99bd472c46bf3b9f1fdc807fe1d5df907b",
+    "font_slots": 1336,
+    "bytes": 63292,
+    "max_record": 86,
+    "tree_pool_bytes_saved": 944,
+    "translated_records": 1194,
+    "chinese_glyphs": 1112,
+    "capacity_remaining": 2244,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SWRM5.BIN:08:FC"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P115-display-preview",
+    "directory": "build/scenario2/P115-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "98f0de68ef577b37eea96262925f7195108f0ea75df4ca88d98b0df5ebff3e66",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P115-display-probe/frame-007999.png"
+    ],
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 25,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "逮捕公告及異議",
+      "range": "08:E5..F6"
+    },
+    {
+      "role": "重複騎士問答與武器贈送",
+      "range": "08:F7..FE"
+    },
+    {
+      "role": "家庭異議及官方歸咎說法",
+      "range": "08:FF..09:00"
+    }
+  ],
+  "duplicate_key_note": "08:F7..F9 重複 P114 的 DD..DF；角色對話位置保留，新鍵不重算。"
+}

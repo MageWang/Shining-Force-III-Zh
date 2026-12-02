@@ -1,0 +1,147 @@
+[
+  {
+    "key": "fb040cdefa722794",
+    "location": "X5BTL227.BIN:03:AE",
+    "zh": "<00>*巨神雷射<00>"
+  },
+  {
+    "key": "35c73a1d6e7add82",
+    "location": "X5BTL227.BIN:03:AF",
+    "zh": "<00>*巨神拳擊<00>"
+  },
+  {
+    "key": "8b517213b15ae180",
+    "location": "X5BTL227.BIN:03:B0",
+    "zh": "<00>*巨神攻擊<00>"
+  },
+  {
+    "key": "a451469145c5486d",
+    "location": "X5BTL227.BIN:03:B5",
+    "zh": "<00>召喚索爾<00>"
+  },
+  {
+    "key": "1e577c1fd402b0db",
+    "location": "X5BTL227.BIN:03:B6",
+    "zh": "<00>召喚西風神<00>"
+  },
+  {
+    "key": "0ac4c859f28317f1",
+    "location": "X5BTL227.BIN:03:B7",
+    "zh": "<00>召喚魔像<00>"
+  },
+  {
+    "key": "3d8f089bdf1ec4e5",
+    "location": "X5BTL227.BIN:03:B8",
+    "zh": "<00>召喚地獄龍<00>"
+  },
+  {
+    "key": "a7f5b8038728e300",
+    "location": "X5BTL227.BIN:03:B9",
+    "zh": "<00>泡沫吐息<00>"
+  },
+  {
+    "key": "2219f8e02e098162",
+    "location": "X5BTL227.BIN:03:BA",
+    "zh": "<00>噴墨攻擊，造成幻覺<00>"
+  },
+  {
+    "key": "38e25982de9aaf7b",
+    "location": "X5BTL227.BIN:03:BB",
+    "zh": "<00>目標被馴服<00>"
+  },
+  {
+    "key": "8fba58290a7fc939",
+    "location": "X5BTL227.BIN:03:BC",
+    "zh": "<00>假裝施放魅惑，獲得經驗值<00>"
+  },
+  {
+    "key": "0a7daed3976486fc",
+    "location": "X5BTL227.BIN:03:BD",
+    "zh": "<00>核心魔法<00>"
+  },
+  {
+    "key": "9f5132b7bb9cbade",
+    "location": "X5BTL227.BIN:04:DB",
+    "zh": "<00>等級<00>"
+  },
+  {
+    "key": "f0d077b454e19a76",
+    "location": "X5BTL227.BIN:04:EA",
+    "zh": "<00>寶珠<00>"
+  },
+  {
+    "key": "2bdc54513a28ea09",
+    "location": "X5BTL227.BIN:05:70",
+    "zh": "<00>濕婆劍<00>"
+  },
+  {
+    "key": "c9437d1d29d9e7a6",
+    "location": "X5BTL227.BIN:05:AA",
+    "zh": "<00>弄臣魔杖<00>"
+  },
+  {
+    "key": "d2bbe19d20e431b6",
+    "location": "X5BTL227.BIN:05:AF",
+    "zh": "<00>德魯伊安卡<00>"
+  },
+  {
+    "key": "e20674bb615b7634",
+    "location": "X5BTL227.BIN:05:D2",
+    "zh": "<00>隱形翼<00>"
+  },
+  {
+    "key": "f7e6fea66a07bfef",
+    "location": "X5BTL227.BIN:05:E3",
+    "zh": "<00>潘可鳥喙<00>"
+  },
+  {
+    "key": "fe7eb36c63d0f3a3",
+    "location": "X5BTL227.BIN:05:FA",
+    "zh": "<00>卸下<00>"
+  },
+  {
+    "key": "ef21d424927877ba",
+    "location": "X5BTL227.BIN:05:FD",
+    "zh": "<00>傭兵<00>"
+  },
+  {
+    "key": "1364ec271b962168",
+    "location": "X5BTL227.BIN:05:FF",
+    "zh": "<00>帝國騎士<00>"
+  },
+  {
+    "key": "1d562cc153f0407d",
+    "location": "X5BTL227.BIN:06:2F",
+    "zh": "<00>巨型裝載兵<00>"
+  },
+  {
+    "key": "690b5852c396334b",
+    "location": "X5BTL227.BIN:06:91",
+    "zh": "<00>石像鬼<00>"
+  },
+  {
+    "key": "35e22fa01790f2dd",
+    "location": "X5BTL227.BIN:06:9D",
+    "zh": "<00>艾德蒙指揮官<00>"
+  },
+  {
+    "key": "195b590f4c5d48e0",
+    "location": "X5BTL227.BIN:06:DB",
+    "zh": "<00>百夫長<00>"
+  },
+  {
+    "key": "c5a6a156649d0522",
+    "location": "X5BTL227.BIN:07:43",
+    "zh": "<00>鬼百足<00>"
+  },
+  {
+    "key": "a68d48ca6ded4e43",
+    "location": "X5BTL227.BIN:07:6B",
+    "zh": "<00>烈焰之尾<00>"
+  },
+  {
+    "key": "68784bf27610823f",
+    "location": "X5BTL227.BIN:07:7E",
+    "zh": "<00>寒霜之刃<00>"
+  }
+]

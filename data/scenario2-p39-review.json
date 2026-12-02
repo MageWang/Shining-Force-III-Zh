@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "release": "S2-P39",
+  "records": 47,
+  "new_keys": 37,
+  "scopes": [
+    {
+      "bank": "X5STOIN.BIN",
+      "page": "08",
+      "first": "F6",
+      "last": "FF"
+    },
+    {
+      "bank": "X5STOIN.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "24"
+    }
+  ],
+  "decisions": {
+    "translated-p39": 37,
+    "previously-translated": 9,
+    "retain-original-non-dialogue-label-or-empty-slot": 1
+  },
+  "entries": [
+    {
+      "key": "b8600f0b370cc4ad",
+      "location": "X5STOIN.BIN:08:F6",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7f1b19882602f7c5",
+      "location": "X5STOIN.BIN:08:F7",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b466ff0360c1aef7",
+      "location": "X5STOIN.BIN:08:F8",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3d67b63181d07f00",
+      "location": "X5STOIN.BIN:08:F9",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3dc33f69db6ea23e",
+      "location": "X5STOIN.BIN:08:FA",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ad35d0641c1553c4",
+      "location": "X5STOIN.BIN:08:FB",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c1a04ee8a2c18dc",
+      "location": "X5STOIN.BIN:08:FC",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "08a7871520b0e7c7",
+      "location": "X5STOIN.BIN:08:FD",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "77ff7a090e58b1e6",
+      "location": "X5STOIN.BIN:08:FE",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "48b3707b5e9ef209",
+      "location": "X5STOIN.BIN:08:FF",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<03>",
+        "<16>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4c0ad79b18170a12",
+      "location": "X5STOIN.BIN:09:00",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4b9e4e0bd7173c4b",
+      "location": "X5STOIN.BIN:09:01",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8156b47a58aac37a",
+      "location": "X5STOIN.BIN:09:02",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3cd2213eab27fc99",
+      "location": "X5STOIN.BIN:09:03",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b7f9b0c555ccd886",
+      "location": "X5STOIN.BIN:09:04",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<12>",
+        "<14>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a87a8eaba141c22",
+      "location": "X5STOIN.BIN:09:05",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "397207843f0730d6",
+      "location": "X5STOIN.BIN:09:06",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5bad2de78ccb32b3",
+      "location": "X5STOIN.BIN:09:07",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<08>",
+        "<06>",
+        "<14>",
+        "<08>",
+        "<08>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c805e4ec3e1590d3",
+      "location": "X5STOIN.BIN:09:08",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<08>",
+        "<06>",
+        "<14>",
+        "<08>",
+        "<08>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac74ee263c66ed83",
+      "location": "X5STOIN.BIN:09:09",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6abeb290b6429ec8",
+      "location": "X5STOIN.BIN:09:0A",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b76b97579ad16016",
+      "location": "X5STOIN.BIN:09:0B",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<05>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4815123d08b2b744",
+      "location": "X5STOIN.BIN:09:0C",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3de48fcc2212d3d4",
+      "location": "X5STOIN.BIN:09:0D",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "811cd64c5e23d310",
+      "location": "X5STOIN.BIN:09:0E",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<01>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3856a03aaaa519d5",
+      "location": "X5STOIN.BIN:09:0F",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "23b1c39e769afb9a",
+      "location": "X5STOIN.BIN:09:10",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1044dc013b0cc910",
+      "location": "X5STOIN.BIN:09:11",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "931ecae8b4a4d15b",
+      "location": "X5STOIN.BIN:09:12",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "341b5719657d9ca3",
+      "location": "X5STOIN.BIN:09:13",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fde0d8469db44952",
+      "location": "X5STOIN.BIN:09:14",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<14>",
+        "<03>",
+        "<16>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d7873b17adf0429b",
+      "location": "X5STOIN.BIN:09:15",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12acf2d9116b90a0",
+      "location": "X5STOIN.BIN:09:16",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3856a03aaaa519d5",
+      "location": "X5STOIN.BIN:09:17",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "269c44704166281d",
+      "location": "X5STOIN.BIN:09:18",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c09b5e2b5c2818dd",
+      "location": "X5STOIN.BIN:09:19",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "126ccd652357489f",
+      "location": "X5STOIN.BIN:09:1A",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9b3aea43be040b99",
+      "location": "X5STOIN.BIN:09:1B",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5981a044eb8c8cbe",
+      "location": "X5STOIN.BIN:09:1C",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "987a4576a960d81c",
+      "location": "X5STOIN.BIN:09:1D",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b475973a67146b3d",
+      "location": "X5STOIN.BIN:09:1E",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "369a2ed361ec3c8d",
+      "location": "X5STOIN.BIN:09:1F",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "13fdfc24ecb1f20c",
+      "location": "X5STOIN.BIN:09:20",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4098f823a27a6bf8",
+      "location": "X5STOIN.BIN:09:21",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a21b4b89f2496781",
+      "location": "X5STOIN.BIN:09:22",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ec092983a54958f",
+      "location": "X5STOIN.BIN:09:23",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7d27957631a3018f",
+      "location": "X5STOIN.BIN:09:24",
+      "decision": "translated-p39",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "鍛造、鍛鍊、費用、交付與裝備問答；金幣縮寫保留，實際交易及扣款待測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5STOIN.BIN",
+    "sha256": "6e06439d353fde7d41ae39916eeb2ba58f391a456669c08761dadbc37c55ec33",
+    "font_slots": 1320,
+    "bytes": 64780,
+    "max_record": 81,
+    "tree_pool_bytes_saved": 969,
+    "translated_records": 1307,
+    "chinese_glyphs": 1096,
+    "capacity_remaining": 756,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P43",
+  "cumulative_build": {
+    "release": "S2-P43",
+    "directory": "build/scenario2/S2-P43-final",
+    "target_sha256": "fef1246986d379d5db0af7971da6a007d4a578290948cb104d745e846c58a81d",
+    "patch_sha256": "02f0ce0b0f521185a93df0dd2e54e20a27aae821446090da16fb8de45a8a4de0",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P43",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5STOIN.BIN:08:F8"
+    ],
+    "checks": [
+      "forge-material-question",
+      "paging",
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P39-forge-preview",
+    "directory": "build/scenario2/P39-forge-probe",
+    "normal_scene_gameplay_verified": false,
+    "page2_directory": "build/scenario2/P39-forge-page2",
+    "limitation": "含道具變數的交付台詞未以開場替代環境驗證；改測無道具參數的材料問句，實際鍛造／交付仍待測。"
+  },
+  "layout_audit": {
+    "new_keys": 37,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "branch-and-joining-flags",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

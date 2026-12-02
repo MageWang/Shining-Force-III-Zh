@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "release": "S2-P23",
+  "records": 26,
+  "new_keys": 8,
+  "scopes": [
+    {
+      "bank": "X5BLANIN.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E5"
+    }
+  ],
+  "decisions": {
+    "previously-translated": 18,
+    "translated-p23": 8
+  },
+  "entries": [
+    {
+      "key": "e98fb8d2b0bb4d7e",
+      "location": "X5BLANIN.BIN:08:CC",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "37805ccd8c690814",
+      "location": "X5BLANIN.BIN:08:CD",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d9f079b1a223bfc9",
+      "location": "X5BLANIN.BIN:08:CE",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "00b0f60cd5236397",
+      "location": "X5BLANIN.BIN:08:CF",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a6850a802d754468",
+      "location": "X5BLANIN.BIN:08:D0",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9b3e36c3480158d1",
+      "location": "X5BLANIN.BIN:08:D1",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "81275cf10b61965c",
+      "location": "X5BLANIN.BIN:08:D2",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2f2494315902e32d",
+      "location": "X5BLANIN.BIN:08:D3",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2bdfb1e076499740",
+      "location": "X5BLANIN.BIN:08:D4",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<33>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7a820f6d53ae4ae8",
+      "location": "X5BLANIN.BIN:08:D5",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e98fb8d2b0bb4d7e",
+      "location": "X5BLANIN.BIN:08:D6",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "37805ccd8c690814",
+      "location": "X5BLANIN.BIN:08:D7",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d9f079b1a223bfc9",
+      "location": "X5BLANIN.BIN:08:D8",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "00b0f60cd5236397",
+      "location": "X5BLANIN.BIN:08:D9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5cf97d07f67f4e95",
+      "location": "X5BLANIN.BIN:08:DA",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9b3e36c3480158d1",
+      "location": "X5BLANIN.BIN:08:DB",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "df9f794b71408b0d",
+      "location": "X5BLANIN.BIN:08:DC",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2B>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<2B>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c493c06f3208a96c",
+      "location": "X5BLANIN.BIN:08:DD",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2B>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2d67e3a926054341",
+      "location": "X5BLANIN.BIN:08:DE",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2B>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<2B>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7a820f6d53ae4ae8",
+      "location": "X5BLANIN.BIN:08:DF",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac7c84eac98482fe",
+      "location": "X5BLANIN.BIN:08:E0",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dfee47544ef4d3ee",
+      "location": "X5BLANIN.BIN:08:E1",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "98bd5d574def6b13",
+      "location": "X5BLANIN.BIN:08:E2",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5c47d494bebc1659",
+      "location": "X5BLANIN.BIN:08:E3",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3d789ab294ac1d94",
+      "location": "X5BLANIN.BIN:08:E4",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9e9731172ba89d76",
+      "location": "X5BLANIN.BIN:08:E5",
+      "decision": "translated-p23",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "巴蘭德室內居民、船隻見聞問答、監牢線索與三本書籍。",
+    "選定範圍中的既有譯文沿用；後續商店介面、縮寫與空白槽不算新完成劇情。",
+    "問答及書籍以替代位置檢查顯示；正常居民、書籍調查與事件旗標尚待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BLANIN.BIN",
+    "sha256": "6290926d1c4c97cfce91bd89f75c723f6aeafd11f4b574306bc6f5aaafd6219f",
+    "font_slots": 1233,
+    "bytes": 60764,
+    "max_record": 77,
+    "tree_pool_bytes_saved": 1248,
+    "translated_records": 1273,
+    "chinese_glyphs": 1009,
+    "capacity_remaining": 4772,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P23-final",
+    "target_sha256": "a649563388d949b7b2a6f4cb5536f859d4c904e79bce254e229b116f34384ed8",
+    "patch_sha256": "0bfe71f8f18e3199f9186833177e77b0ea273ef614fdf4a21f5f23c312df34da",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BLANIN.BIN:08:D2"
+    ],
+    "checks": [
+      "paging",
+      "question-menu"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  },
+  "layout_audit": {
+    "new_keys": 8,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "retained_non_dialogue": [
+    {
+      "location": "X5BLANIN.BIN:08:E6",
+      "key": "eaf452437654e5c2",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    },
+    {
+      "location": "X5BLANIN.BIN:08:E8",
+      "key": "987a4576a960d81c",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    },
+    {
+      "location": "X5BLANIN.BIN:08:EA",
+      "key": "987a4576a960d81c",
+      "decision": "retain-original-non-dialogue-label-or-empty-slot",
+      "already_translated": false
+    }
+  ]
+}

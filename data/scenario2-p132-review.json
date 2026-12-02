@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "release": "S2-P132",
+  "records": 12,
+  "new_keys": 11,
+  "scopes": [
+    {
+      "bank": "X5HASBTL.BIN",
+      "page": "09",
+      "first": "6D",
+      "last": "78"
+    }
+  ],
+  "decisions": {
+    "previously-translated": 1,
+    "translated-p132": 11
+  },
+  "entries": [
+    {
+      "key": "683becf05fe39292",
+      "location": "X5HASBTL.BIN:09:6D",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8e909e65c93820ba",
+      "location": "X5HASBTL.BIN:09:6E",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0b123a7e4e1b9aa6",
+      "location": "X5HASBTL.BIN:09:6F",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "96d731dac282e143",
+      "location": "X5HASBTL.BIN:09:70",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2230c544afcaaedf",
+      "location": "X5HASBTL.BIN:09:71",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6712122b25c74478",
+      "location": "X5HASBTL.BIN:09:72",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ab70c54239ef3ab1",
+      "location": "X5HASBTL.BIN:09:73",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9be6af75d97fa601",
+      "location": "X5HASBTL.BIN:09:74",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3dfa11412aa71930",
+      "location": "X5HASBTL.BIN:09:75",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "644e56b45fe81363",
+      "location": "X5HASBTL.BIN:09:76",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "abe783eab0ea571b",
+      "location": "X5HASBTL.BIN:09:77",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<21>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d9f3058c9f627147",
+      "location": "X5HASBTL.BIN:09:78",
+      "decision": "translated-p132",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "另段航海事件、燈塔與帝都陸地、腐敗觀感；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HASBTL.BIN",
+    "sha256": "f804651d706983b040b49a1885c06ab7cc935a38a98f1581c45afd0eb2a55ce3",
+    "font_slots": 1320,
+    "bytes": 64120,
+    "max_record": 65,
+    "tree_pool_bytes_saved": 948,
+    "translated_records": 1278,
+    "chinese_glyphs": 1096,
+    "capacity_remaining": 1416,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HASBTL.BIN:09:76"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P132-display-preview-v2",
+    "directory": "build/scenario2/P132-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P132-display-page2-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P132-display-probe-v2/frame-005399.png",
+      "build/scenario2/P132-display-page2-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "dff955bff514861217f080039e97b7805a4575d860469590d2696d0048bc498e",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "bbcf0de1a8352bd6fe37b8bca0dd0a520b422057c48385e291585be3d0a1cb5b",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 11,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "另一組航海事件、燈塔與帝都陸地",
+      "range": "09:6D..78"
+    }
+  ]
+}

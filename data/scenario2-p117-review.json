@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "release": "S2-P117",
+  "records": 28,
+  "new_keys": 28,
+  "scopes": [
+    {
+      "bank": "X5S_WJI5.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E7"
+    }
+  ],
+  "decisions": {
+    "translated-p117": 28
+  },
+  "entries": [
+    {
+      "key": "a37658e919c1af5d",
+      "location": "X5S_WJI5.BIN:08:CC",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b612a2e627b341c2",
+      "location": "X5S_WJI5.BIN:08:CD",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0b8ee6e799b02ca0",
+      "location": "X5S_WJI5.BIN:08:CE",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<18>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f7c2f1b15121ec62",
+      "location": "X5S_WJI5.BIN:08:CF",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "196a284015f86415",
+      "location": "X5S_WJI5.BIN:08:D0",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8be4d5067fe2f081",
+      "location": "X5S_WJI5.BIN:08:D1",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4cdf488282d3bdf8",
+      "location": "X5S_WJI5.BIN:08:D2",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "827b622aa12ac083",
+      "location": "X5S_WJI5.BIN:08:D3",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "127682beeea94b6f",
+      "location": "X5S_WJI5.BIN:08:D4",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60db2bc6f34b6aa6",
+      "location": "X5S_WJI5.BIN:08:D5",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c25d4c490131f4f1",
+      "location": "X5S_WJI5.BIN:08:D6",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<32>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e37108164cedf430",
+      "location": "X5S_WJI5.BIN:08:D7",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "679957be477ed79c",
+      "location": "X5S_WJI5.BIN:08:D8",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<32>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "77335dc975384065",
+      "location": "X5S_WJI5.BIN:08:D9",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a4a164f0b401e6ff",
+      "location": "X5S_WJI5.BIN:08:DA",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3e85d43fbfdf3b70",
+      "location": "X5S_WJI5.BIN:08:DB",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fc036ee9edc99455",
+      "location": "X5S_WJI5.BIN:08:DC",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d15217a8bb93bcdc",
+      "location": "X5S_WJI5.BIN:08:DD",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "853a1a76794fe391",
+      "location": "X5S_WJI5.BIN:08:DE",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d62d7e6b1512c0d7",
+      "location": "X5S_WJI5.BIN:08:DF",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "83c91a4b1583fa39",
+      "location": "X5S_WJI5.BIN:08:E0",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9277d53e3871ab70",
+      "location": "X5S_WJI5.BIN:08:E1",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b91ebd031d99b15f",
+      "location": "X5S_WJI5.BIN:08:E2",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cfc8f17b31a6fa32",
+      "location": "X5S_WJI5.BIN:08:E3",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7ad954c1a4b03d6",
+      "location": "X5S_WJI5.BIN:08:E4",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0062ccf664b67e7",
+      "location": "X5S_WJI5.BIN:08:E5",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "db285eb57219574b",
+      "location": "X5S_WJI5.BIN:08:E6",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "babd7f9c4f6e0fcc",
+      "location": "X5S_WJI5.BIN:08:E7",
+      "decision": "translated-p117",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "總部調查會議、監視與包圍情報、王子單獨調查問答；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5S_WJI5.BIN",
+    "sha256": "bb5e97ba85b61e52eaa7bedeb21e23382d5875fae105b5fc7c154d99311879f2",
+    "font_slots": 1305,
+    "bytes": 62260,
+    "max_record": 113,
+    "tree_pool_bytes_saved": 953,
+    "translated_records": 1221,
+    "chinese_glyphs": 1081,
+    "capacity_remaining": 3276,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5S_WJI5.BIN:08:E5"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P117-display-preview",
+    "directory": "build/scenario2/P117-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "b633939ca370eaf0f2d661233d39d813998201e115bb91c46051ad8c94d87e54",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P117-display-probe/frame-007999.png"
+    ],
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 28,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "返城調查、監視與包圍情報",
+      "range": "08:CC..E1"
+    },
+    {
+      "role": "王子單獨調查提案與答覆",
+      "range": "08:E2..E7"
+    }
+  ]
+}

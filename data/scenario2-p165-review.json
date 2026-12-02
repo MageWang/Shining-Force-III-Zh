@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "release": "S2-P165",
+  "records": 21,
+  "new_keys": 15,
+  "scopes": [
+    {
+      "bank": "X5BTL205.BIN",
+      "page": "09",
+      "first": "4C",
+      "last": "60"
+    }
+  ],
+  "decisions": {
+    "retain-original-punctuation": 1,
+    "translated-p165": 15,
+    "previously-translated": 5
+  },
+  "entries": [
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5BTL205.BIN:09:4C",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "783ac284657c2541",
+      "location": "X5BTL205.BIN:09:4D",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "640121a153938800",
+      "location": "X5BTL205.BIN:09:4E",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6c1d8a46f001da1e",
+      "location": "X5BTL205.BIN:09:4F",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84a9f8f46a5d3040",
+      "location": "X5BTL205.BIN:09:50",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b438184d42d7dc65",
+      "location": "X5BTL205.BIN:09:51",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d64c91a8e022670f",
+      "location": "X5BTL205.BIN:09:52",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<05>",
+        "<11>",
+        "<23>",
+        "<07>",
+        "<03>",
+        "<09>",
+        "<05>",
+        "<05>",
+        "<05>",
+        "<05>",
+        "<09>",
+        "<01>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7ebddfeb6696eb6",
+      "location": "X5BTL205.BIN:09:53",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1c10de8cae3d372b",
+      "location": "X5BTL205.BIN:09:54",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<05>",
+        "<09>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bd130a0af4ca1aa2",
+      "location": "X5BTL205.BIN:09:55",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "59b6b4deb8ed31fc",
+      "location": "X5BTL205.BIN:09:56",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8b0feea121cf9098",
+      "location": "X5BTL205.BIN:09:57",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b1572b33b72e5af2",
+      "location": "X5BTL205.BIN:09:58",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1706ea733418e308",
+      "location": "X5BTL205.BIN:09:59",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4f0ee9b1b523303e",
+      "location": "X5BTL205.BIN:09:5A",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d1e5c9b2499581ed",
+      "location": "X5BTL205.BIN:09:5B",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6ff33f4b67a38f1b",
+      "location": "X5BTL205.BIN:09:5C",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2a32bcc0c13ed33",
+      "location": "X5BTL205.BIN:09:5D",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b6b5a690e6937395",
+      "location": "X5BTL205.BIN:09:5E",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "90609894a65130a1",
+      "location": "X5BTL205.BIN:09:5F",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2d05533fdb368d63",
+      "location": "X5BTL205.BIN:09:60",
+      "decision": "translated-p165",
+      "controls": [
+        "<00>",
+        "<12>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "斯黛拉停戰／續攻問答、船砲與遺跡戰術補漏；原控制序列、姓名及數值參照保留；實際事件／百科解鎖條件待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL205.BIN",
+    "sha256": "ee368b6dc2df8b49007471f40b0ea1c97e9afb64869ad2c6c51b42b7a7912723",
+    "font_slots": 1265,
+    "bytes": 61824,
+    "max_record": 113,
+    "tree_pool_bytes_saved": 940,
+    "translated_records": 1237,
+    "chinese_glyphs": 1041,
+    "capacity_remaining": 3712,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P183",
+  "cumulative_build": {
+    "release": "S2-P183",
+    "directory": "build/scenario2/S2-P183-final",
+    "target_sha256": "51dd24ca5e99b5a2fe9234f1743abfa190bf91bfd9090fa4dabbd07ac2e1ce98",
+    "patch_sha256": "4247a95fb468a5e850b561c8dddb668aaf8c2a94b072fa262f5812b107bc1df5",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P183",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL205.BIN:09:4D"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P165-display-preview",
+    "directory": "build/scenario2/P165-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P165-display-question-page2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P165-display-probe/frame-007999.png",
+      "build/scenario2/P165-display-question-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "fe0eab21504b276b35f295e1f3547f03d2243876cb3cb44800e46c5665703cf6",
+    "preview_footer_adapted": false,
+    "normal_scene_gameplay_verified": false,
+    "timing_note": "第 8000 幀為敘述前頁；沿同一 P183 預覽 CUE 的狀態檔推進，末頁確認完整問句與是／否選單。"
+  },
+  "layout_audit": {
+    "new_keys": 15,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P183-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P183-smoke-continuation/frame-003000.png",
+    "continuation_directory": "build/scenario2/S2-P183-smoke-continuation",
+    "continuation_frames": 3600,
+    "continuation_note": "由同一普通 CUE 的 36000 幀狀態檔續跑，以較密集擷取確認傷害與中毒訊息；並非一般遊戲存讀檔驗證。"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "stella-retreat-command-transfer-truce-and-survival-flags",
+    "forge-material-selection-payment-and-delivery",
+    "treasury-guardian-and-ship-cannon-events",
+    "encyclopedia-real-panel-layout-and-page-navigation",
+    "encyclopedia-unlock-survival-death-and-inheritance-variants",
+    "normal-name-and-class-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "斯黛拉停戰／續攻問答、船砲與遺跡戰術補漏",
+      "ranges": [
+        {
+          "bank": "X5BTL205.BIN",
+          "page": "09",
+          "first": "4C",
+          "last": "60"
+        }
+      ]
+    }
+  ],
+  "layout_corrections": [
+    "X5BTL205.BIN:09:4D",
+    "X5BTL205.BIN:09:5A",
+    "X5BTL205.BIN:09:5D"
+  ]
+}

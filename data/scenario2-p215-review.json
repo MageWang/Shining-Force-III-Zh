@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "release": "S2-P215",
+  "previous_release": "S2-P214",
+  "translated_keys": 6881,
+  "new_translation_keys": 0,
+  "revised_translation_keys": 2,
+  "text_revision_review": "data/scenario2-ui-review.json",
+  "graphics_config": "data/scenario2-graphics.json",
+  "graphics_config_sha256": "1257c00f20af69d244f98c88b1bc20afe210d830d17238edc7a09716ab9b284c",
+  "graphics_resources": {
+    "STTL1.SPR": {
+      "bytes": 442368,
+      "sha256": "59ccb6d0dbef25cc4dfb6447a9cad047730a5ed1424ed2ddb6e5eb4992b951de"
+    },
+    "NOWLOAD.SPR": {
+      "bytes": 12288,
+      "sha256": "6f03051f278d65fa7bb70be1dee7050153f06ef9c704b3987d449a4160f48c7b"
+    },
+    "LOGO.SPR": {
+      "bytes": 143360,
+      "sha256": "3bd0de551b34685cfbea33b051da959303f21329b0899fdb3f399502d113063b"
+    },
+    "ENDLOGO.SPR": {
+      "bytes": 153600,
+      "sha256": "1f0c35a7c01b867f03803176c14a74df85117ab8e1a0ede3695118d8d4a62e38"
+    },
+    "X1OPMOV.BIN": {
+      "bytes": 7840,
+      "sha256": "45a297386c8b5b31b39d73396e6ee4154b22f5330ac4989205b216d7849b28f9"
+    }
+  },
+  "graphics_changed_sectors": 246,
+  "graphics_resources_same_extents_and_lengths": true,
+  "embedded_prompt_offset": 5820,
+  "embedded_prompt_capacity": 1968,
+  "embedded_prompt_compressed_bytes": 570,
+  "embedded_program_outside_prompt_preserved": true,
+  "graphics_display_previews": [
+    {
+      "preview": "chapter1",
+      "build_directory": "build/scenario2/P215-graphics-chapter1",
+      "directory": "build/scenario2/P215-graphics-chapter1-probe",
+      "evidence": "build/scenario2/P215-graphics-chapter1-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "chapter2",
+      "build_directory": "build/scenario2/P215-graphics-chapter2",
+      "directory": "build/scenario2/P215-graphics-chapter2-probe",
+      "evidence": "build/scenario2/P215-graphics-chapter2-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "chapter3",
+      "build_directory": "build/scenario2/P215-graphics-chapter3",
+      "directory": "build/scenario2/P215-graphics-chapter3-probe",
+      "evidence": "build/scenario2/P215-graphics-chapter3-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "chapter4",
+      "build_directory": "build/scenario2/P215-graphics-chapter4",
+      "directory": "build/scenario2/P215-graphics-chapter4-probe",
+      "evidence": "build/scenario2/P215-graphics-chapter4-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "chapter5",
+      "build_directory": "build/scenario2/P215-graphics-chapter5",
+      "directory": "build/scenario2/P215-graphics-chapter5-probe",
+      "evidence": "build/scenario2/P215-graphics-chapter5-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "chapter6",
+      "build_directory": "build/scenario2/P215-graphics-chapter6",
+      "directory": "build/scenario2/P215-graphics-chapter6-probe",
+      "evidence": "build/scenario2/P215-graphics-chapter6-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "ends",
+      "build_directory": "build/scenario2/P215-graphics-ends",
+      "directory": "build/scenario2/P215-graphics-ends-probe",
+      "evidence": "build/scenario2/P215-graphics-ends-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": null,
+      "rendered_resources_match_final": true
+    },
+    {
+      "preview": "ending",
+      "build_directory": "build/scenario2/P215-graphics-ending",
+      "directory": "build/scenario2/P215-graphics-ending-probe",
+      "evidence": "build/scenario2/P215-graphics-ending-probe/frame-002520.png",
+      "visually_reviewed": true,
+      "substitute_title_slot": true,
+      "ending_crop": {
+        "left": 0,
+        "top": 0,
+        "width": 320,
+        "height": 224,
+        "original_height": 240
+      },
+      "rendered_resources_match_final": true
+    }
+  ],
+  "title_prompt_evidence": {
+    "directory": "build/scenario2/P215-title-live",
+    "visible": "step-0003.png",
+    "hidden": "step-0005.png",
+    "visible_again": "step-0006.png",
+    "start_activated": "step-0011.png",
+    "resources_match_final": true
+  },
+  "nonx5_review": "data/scenario2-nonx5-audit.json",
+  "automatic_page_balancing": {
+    "records_checked": 200367,
+    "changed_records": 318,
+    "changed_keys": 43,
+    "all_payload_and_atomic_control_arguments_unchanged": true,
+    "page_wait_counts_unchanged": true,
+    "only_automatic_line_page_breaks_swapped": true
+  },
+  "page_preview_evidence": [
+    {
+      "location": "X52BAL2.BIN:08:D4",
+      "build_directory": "build/scenario2/P215-page-preview-0",
+      "evidence_images": [
+        "build/scenario2/P215-page-probe-0/frame-005399.png",
+        "build/scenario2/P215-page-next-0/frame-000599.png",
+        "build/scenario2/P215-page-last-0/frame-000599.png"
+      ],
+      "visually_reviewed": true,
+      "substitute_opening_call": true,
+      "original_scene_verified": false,
+      "final_compiled_text_controls_and_glyphs_match_preview": true
+    },
+    {
+      "location": "X5BTL202.BIN:09:27",
+      "build_directory": "build/scenario2/P215-page-preview-1",
+      "evidence_images": [
+        "build/scenario2/P215-page-probe-1/frame-005399.png",
+        "build/scenario2/P215-page-next-1/frame-000599.png"
+      ],
+      "visually_reviewed": true,
+      "substitute_opening_call": true,
+      "original_scene_verified": false,
+      "final_compiled_text_controls_and_glyphs_match_preview": true
+    },
+    {
+      "location": "X5ANA.BIN:08:DA",
+      "build_directory": "build/scenario2/P215-page-preview-2",
+      "evidence_images": [
+        "build/scenario2/P215-page-probe-2/frame-005399.png",
+        "build/scenario2/P215-page-next-2/frame-000599.png"
+      ],
+      "visually_reviewed": true,
+      "substitute_opening_call": true,
+      "original_scene_verified": false,
+      "final_compiled_text_controls_and_glyphs_match_preview": true
+    },
+    {
+      "location": "X52BAL2.BIN:09:14",
+      "build_directory": "build/scenario2/P215-page-preview-3",
+      "evidence_images": [
+        "build/scenario2/P215-page-probe-3/frame-005399.png",
+        "build/scenario2/P215-page-next-3/frame-000599.png"
+      ],
+      "visually_reviewed": true,
+      "substitute_opening_call": true,
+      "original_scene_verified": false,
+      "final_compiled_text_controls_and_glyphs_match_preview": true
+    }
+  ],
+  "ui_review": "data/scenario2-ui-review.json",
+  "unit_tests": 47,
+  "reproducible": true,
+  "all_85_banks_fit": true,
+  "minimum_capacity_remaining": 208,
+  "normal_smoke_directory": "build/scenario2/S2-P215-smoke-v4",
+  "normal_smoke_frames": 30721,
+  "original_ui_directory": "build/scenario2/P215-ui-final-v4",
+  "sf1_graphics_resources_byte_identical": true,
+  "sf1_fixed_r2_unchanged": true,
+  "normal_chapter_transitions_verified": false,
+  "normal_ending_verified": false,
+  "all_other_asset_textures_decoded": false,
+  "all_original_ui_callers_verified": false,
+  "normal_scene_gameplay_verified": false,
+  "full_gameplay_verified": false,
+  "normal_save_load_verified": false,
+  "inheritance_verified": false,
+  "cumulative_build": {
+    "entries": 6881,
+    "target_sha256": "d4e41c9ade0707fce1b45bf60f830c80b088152bdc263e40cf74ecc1066902ba",
+    "patch_sha256": "abfe1c46bb934a233a52eb7c503351f64fa52ecedf2f5751822883e86c63aaca",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "appended_sectors": 2577,
+    "bps_roundtrip": true,
+    "fits_capacity": true
+  },
+  "normal_cue": "build/scenario2/S2-P215-final-v4/SF3-Scenario2-ZH-S2-P215.cue",
+  "notes_zh": [
+    "圖像替代顯示與普通標題操作按相同資源沿用早期候選證據，逐份資源雜湊已與最終版核對。",
+    "四組換頁預覽的所選譯文與最終版相同；不得作原場景、姓名參數或分支實測通過。",
+    "P214 原面板證據保留當時的舊道具名稱；P215 最終版另重測新藥草名稱、狀態、咒文、裝備、使用說明與丟棄確認，取消確認後結束測試。",
+    "credit 職務與署名依使用者決定保留；其它貼圖格式及長說明呼叫持續列待辦。"
+  ]
+}

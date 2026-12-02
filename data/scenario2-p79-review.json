@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "release": "S2-P79",
+  "records": 13,
+  "new_keys": 13,
+  "scopes": [
+    {
+      "bank": "X5FNKA.BIN",
+      "page": "08",
+      "first": "F2",
+      "last": "FE"
+    }
+  ],
+  "decisions": {
+    "translated-p79": 13
+  },
+  "entries": [
+    {
+      "key": "5e537640d3028b0f",
+      "location": "X5FNKA.BIN:08:F2",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c1e7dbf7683f570a",
+      "location": "X5FNKA.BIN:08:F3",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "75afbd693aa641a0",
+      "location": "X5FNKA.BIN:08:F4",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3cf49e5a9ee56053",
+      "location": "X5FNKA.BIN:08:F5",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bbc944f3566b9c4e",
+      "location": "X5FNKA.BIN:08:F6",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ce9b1d1d6428fcc8",
+      "location": "X5FNKA.BIN:08:F7",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2bd0d6a44347df3",
+      "location": "X5FNKA.BIN:08:F8",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "815e29bb2d965a76",
+      "location": "X5FNKA.BIN:08:F9",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "54f62fc9a86e4bd7",
+      "location": "X5FNKA.BIN:08:FA",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dde1e3f42df41eb1",
+      "location": "X5FNKA.BIN:08:FB",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "91b229109c1268d0",
+      "location": "X5FNKA.BIN:08:FC",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cdfc872b25e47e04",
+      "location": "X5FNKA.BIN:08:FD",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "06f2d38de9c0d260",
+      "location": "X5FNKA.BIN:08:FE",
+      "decision": "translated-p79",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "緊急汽笛、乘員反應與船艙地點標籤；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5FNKA.BIN",
+    "sha256": "9a1829782f17e6ba8eee3306972c5d0b3c441337d96c58418c823417bbdbc9ba",
+    "font_slots": 1308,
+    "bytes": 64392,
+    "max_record": 92,
+    "tree_pool_bytes_saved": 913,
+    "translated_records": 1326,
+    "chinese_glyphs": 1084,
+    "capacity_remaining": 1144,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5FNKA.BIN:08:F8"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P79-display-preview",
+    "directory": "build/scenario2/P79-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P79-display-page2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "264799f10a2dfab09fac1b991cdc3c633c43c6752f78ab69d9dc517d788a3d36",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 13,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "location_ui_verified": false
+}

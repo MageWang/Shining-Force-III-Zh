@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "base_release": "B30-R2",
+  "raw_spr_total": 6,
+  "raw_spr_reviewed": 6,
+  "entries": [
+    {
+      "file": "STTL1.SPR",
+      "bytes": 442368,
+      "source_sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20",
+      "kind": "chapter_cards",
+      "review_zh": "六章圖、章末標籤及空白卷軸；替代位置已測試"
+    },
+    {
+      "file": "NOWLOAD.SPR",
+      "bytes": 12288,
+      "source_sha256": "c63193deedbe57fa698c9bc629b90cea4334c5ce2973f1d9178e99aa342914cf",
+      "kind": "loading_notice",
+      "review_zh": "中文讀取提示已測試"
+    },
+    {
+      "file": "LOGO.SPR",
+      "bytes": 143360,
+      "source_sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7",
+      "kind": "title_screen",
+      "review_zh": "中文副標與開始操作已測試"
+    },
+    {
+      "file": "ENDLOGO.SPR",
+      "bytes": 143360,
+      "source_sha256": "71ef4ee592f8f5cc1e86a87ff58fdc11202d3a01b5340d6b315b1869301e7888",
+      "kind": "ending_screen",
+      "review_zh": "中文完標籤已作原尺寸替代位置測試；實際結尾流程未驗證"
+    },
+    {
+      "file": "TOMEGA.SPR",
+      "bytes": 401408,
+      "source_sha256": "f97cfbfda80856b741cbd7019ab042d2f4e99d4722439ee5381175becba90ac2",
+      "kind": "scenery_without_visible_text",
+      "review_zh": "四張 224×224 水晶球風景已檢視，保持原樣"
+    },
+    {
+      "file": "KODERA.SPR",
+      "bytes": 3200,
+      "source_sha256": "676d3380337cf7cd00da256e16f581d33d16d0e806f32ae313ea8149562705ae",
+      "kind": "sprite_without_visible_text",
+      "review_zh": "40×40 小人物已檢視，保持原樣"
+    },
+    {
+      "file": "LOGONEW.BIN",
+      "bytes": 68096,
+      "source_sha256": "8cf95f7839cae13d3509a6eba67e072d8b7b27cc8c216e0ebf2ef20baa3992a4",
+      "kind": "original_wordmark",
+      "review_zh": "304×112 原作字標，保留"
+    },
+    {
+      "file": "LOGOBLK.BIN",
+      "bytes": 68096,
+      "source_sha256": "03264504c0250d411e694e435ede4d062ecf2548b4b810d2a1beb6598a0133af",
+      "kind": "original_wordmark",
+      "review_zh": "304×112 原作字標，保留"
+    },
+    {
+      "file": "NSLOGO.BIN",
+      "bytes": 68096,
+      "source_sha256": "2fa5233a6ea440ae9af62ed635cb166a8af3c2a6d8f3b6a73bd3aebf95190c30",
+      "kind": "original_wordmark",
+      "review_zh": "304×112 原作字標，保留"
+    },
+    {
+      "file": "NSLOGOS.BIN",
+      "bytes": 68096,
+      "source_sha256": "634c7e1f41101aafd3628cae0fde3399e21e1451af50d0936eec78750a12e287",
+      "kind": "wordmark_mask",
+      "review_zh": "304×112 遮罩，保留"
+    },
+    {
+      "file": "X1LOGO.BIN",
+      "bytes": 10560,
+      "source_sha256": "eb032b1812b09975b65f1060a575eb0174b5d1be125c3ae6e07ab18480429268",
+      "kind": "embedded_prompt",
+      "review_zh": "內嵌開始提示已中文化並測試"
+    },
+    {
+      "file": "X1OPMOV.BIN",
+      "bytes": 7232,
+      "source_sha256": "410fd46cdeb0b11b07504ff055b4e9df9e83eac32ff7a2d9cd1a385414049056",
+      "kind": "embedded_prompt",
+      "review_zh": "內嵌開始提示已中文化並測試"
+    }
+  ],
+  "complete_disc_image_audit": false,
+  "remaining_zh": [
+    "MPD、CHR、CHP、DAT、CPK 及其它內嵌圖像未作完整逐圖盤點。",
+    "品牌與署名保持原樣；替代顯示不等於結尾或章節流程已驗證。"
+  ]
+}

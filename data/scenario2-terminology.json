@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "language": "zh-TW",
+  "status": "initial-review",
+  "shared_dictionary": "data/terminology.json",
+  "entries": [
+    {
+      "english": "Melinda",
+      "approved_zh_tw": "梅琳達",
+      "type": "person",
+      "notes": "第二部序章使用的暫定音譯；待後續批次統一覆核。"
+    },
+    {
+      "english": "Staff of Besem",
+      "approved_zh_tw": "貝瑟姆之杖",
+      "type": "item",
+      "notes": "第二部共用道具表採用的暫定譯名；後續核對劇情與顯示寬度。"
+    },
+    {
+      "english": "Bresby",
+      "approved_zh_tw": "布雷斯比",
+      "type": "person",
+      "notes": "P05 帝國指揮所對話採用的暫定音譯。"
+    },
+    {
+      "english": "Private Guard",
+      "approved_zh_tw": "近衛隊",
+      "type": "organization",
+      "notes": "薩拉班德總督府的精銳警備部隊；皇帝的 Imperial guards 譯為親衛隊，兩者分別處理。"
+    },
+    {
+      "english": "Harem slums",
+      "approved_zh_tw": "哈雷姆貧民區",
+      "type": "place",
+      "notes": "P10 依本機來源地名暫作音譯；原文拼法 Harem，後續地理脈絡待覆核。"
+    },
+    {
+      "english": "Stella",
+      "approved_zh_tw": "斯黛拉",
+      "type": "person",
+      "notes": "P18 事件台詞採用的暫定音譯；名稱變數仍顯示原始 ASCII。"
+    },
+    {
+      "english": "Executor",
+      "approved_zh_tw": "執行者號",
+      "type": "ship",
+      "notes": "P21 宅邸士兵提及克魯沃特軍艦時使用的暫譯。"
+    },
+    {
+      "english": "Prison Key",
+      "approved_zh_tw": "監牢鑰匙",
+      "type": "item",
+      "notes": "P21 取得提示與牢門調查用語；原始共用名稱表未另行改寫。"
+    },
+    {
+      "english": "Barrand Key",
+      "approved_zh_tw": "巴蘭德鑰匙",
+      "type": "item",
+      "notes": "P21 宅邸取得提示暫譯，後續與共用道具表統一覆核。"
+    },
+    {
+      "english": "Robot Eye",
+      "approved_zh_tw": "機械眼",
+      "type": "item",
+      "notes": "P29／P30 機械守衛啟動道具的暫譯；原道具名稱表保留，後續統一覆核。"
+    },
+    {
+      "english": "Shining Force",
+      "approved_zh_tw": "光明軍",
+      "type": "organization",
+      "notes": "P29／P30 傳家寶書籍中傳說軍隊的暫譯，不改專案標題。"
+    },
+    {
+      "english": "Kraken",
+      "approved_zh_tw": "克拉肯",
+      "type": "creature",
+      "notes": "P31 同伴提及神殿爆炸與海怪甦醒時的暫定音譯。"
+    },
+    {
+      "english": "Rainbloods",
+      "approved_zh_tw": "血雨團",
+      "type": "organization",
+      "notes": "P32 皇帝直屬精銳處刑部隊的暫譯；成員名稱變數仍顯示原始名字。"
+    },
+    {
+      "english": "Juggernaut",
+      "approved_zh_tw": "巨神戰車",
+      "type": "weapon",
+      "notes": "P37／P42 斯托里奇古代戰車的暫譯；與一般 tank 的戰車稱呼區分。"
+    },
+    {
+      "english": "Ark Dragon",
+      "approved_zh_tw": "方舟龍",
+      "type": "creature",
+      "notes": "P35 熔岩戰術提示的暫譯；原生物名稱表未改寫。"
+    },
+    {
+      "english": "Unoma",
+      "approved_zh_tw": "烏諾瑪",
+      "type": "person",
+      "notes": "P40 拉麵與加入問答中固定文字標題的暫譯；不改角色名稱儲存。"
+    },
+    {
+      "english": "Pappets",
+      "approved_zh_tw": "帕佩茨",
+      "type": "person",
+      "notes": "P43 野獸加入提示的暫譯；姓名變數仍沿用原始 ASCII。"
+    },
+    {
+      "english": "Airo",
+      "approved_zh_tw": "艾羅",
+      "type": "place",
+      "notes": "P44 海德蘭中部村落的暫定音譯。"
+    },
+    {
+      "english": "Swampland",
+      "approved_zh_tw": "沼澤領",
+      "type": "place",
+      "notes": "P44 起區分政治領地與一般沼澤地形；城堡稱沼澤領城，暫譯待覆核。"
+    },
+    {
+      "english": "Dakka",
+      "approved_zh_tw": "達卡",
+      "type": "person",
+      "notes": "P45 起海德蘭領主的暫定音譯；不改名稱儲存。"
+    },
+    {
+      "english": "Cyos",
+      "approved_zh_tw": "賽奧斯",
+      "type": "person",
+      "notes": "P45 起沼澤領主的暫定音譯；不改名稱儲存。"
+    },
+    {
+      "english": "Ilia",
+      "approved_zh_tw": "伊莉雅",
+      "type": "person",
+      "notes": "P49 賽奧斯妻子的固定文字標題暫譯。"
+    },
+    {
+      "english": "Romatera",
+      "approved_zh_tw": "羅瑪特拉",
+      "type": "person",
+      "notes": "P49 起賽奧斯女兒的暫譯；來源亦拼作 Romaterra，均指同一角色。"
+    },
+    {
+      "english": "Jason",
+      "approved_zh_tw": "傑森",
+      "type": "person",
+      "notes": "P49 起賽奧斯兒子的暫定音譯。"
+    },
+    {
+      "english": "Stump",
+      "approved_zh_tw": "史坦普",
+      "type": "place",
+      "notes": "P54／P60 起森林精靈村落的暫譯，村中夜間、白天及後期事件分列。"
+    },
+    {
+      "english": "Elbesem Orb",
+      "approved_zh_tw": "艾爾貝瑟姆寶珠",
+      "type": "item",
+      "notes": "P54／P57 對抗黑暗護盾與借用道具的劇情稱呼，名稱變數仍維持原儲存。"
+    },
+    {
+      "english": "Freeze Orb",
+      "approved_zh_tw": "冰凍寶珠",
+      "type": "item",
+      "notes": "P57 噴泉與物品欄已滿提示的暫譯；實際取得與使用待遊玩驗證。"
+    },
+    {
+      "english": "Royal Grande",
+      "approved_zh_tw": "王家大飯店",
+      "type": "place",
+      "notes": "P76 斯托里奇飯店對話的暫譯；不改原地點名稱表。"
+    },
+    {
+      "english": "Rhineside",
+      "approved_zh_tw": "河畔村",
+      "type": "place",
+      "notes": "P84 起村名暫譯；不同駐軍階段分列。"
+    },
+    {
+      "english": "Schmidt",
+      "approved_zh_tw": "施密特",
+      "type": "person",
+      "notes": "P94 帝國外交官暫譯，不改名稱儲存。"
+    },
+    {
+      "english": "Spirit",
+      "approved_zh_tw": "靈魂",
+      "type": "lore",
+      "notes": "P98 神話書籍專有詞暫譯，指造物主孕育並與被選者結合的存在；與森林自然精靈區分，後續續查。"
+    },
+    {
+      "english": "Spirit bearer",
+      "approved_zh_tw": "靈魂承載者",
+      "type": "lore",
+      "notes": "P98 神話書籍暫譯，後續與創新者儀式用語統一覆核。"
+    },
+    {
+      "english": "Holy Ark",
+      "approved_zh_tw": "聖方舟",
+      "type": "lore",
+      "notes": "P98 神話書籍暫譯。"
+    },
+    {
+      "english": "Creator",
+      "approved_zh_tw": "造物主",
+      "type": "lore",
+      "notes": "P98 神話書籍暫譯。"
+    },
+    {
+      "english": "Evolution Ceremony",
+      "approved_zh_tw": "進化儀式",
+      "type": "lore",
+      "notes": "P98 創新者傳說書籍暫譯。"
+    },
+    {
+      "english": "Master key",
+      "approved_zh_tw": "總鑰匙",
+      "type": "item",
+      "notes": "P122 對話暫譯，指加爾文掛在頸上的蒸汽引擎啟動鑰匙；不推定為可開所有鎖的萬用鑰匙，未改裝備名稱儲存。"
+    },
+    {
+      "english": "Bronze Knife",
+      "approved_zh_tw": "青銅小刀",
+      "type": "item",
+      "notes": "P115 贈物問句暫譯；道具取得／寄送與名稱顯示待原場景核對，未改裝備名稱儲存。"
+    },
+    {
+      "english": "Ancient Scripture",
+      "approved_zh_tw": "古代經文",
+      "type": "lore",
+      "notes": "P126 神子說明瓦爾庫雷時所引用文獻的暫譯，後續同類書籍出現時再核對。"
+    },
+    {
+      "english": "Evil Palace",
+      "approved_zh_tw": "邪惡宮殿",
+      "type": "lore",
+      "notes": "P126 古代經文中瓦爾庫雷來源的暫譯；僅對話用語，未改地圖或物件名稱儲存。"
+    },
+    {
+      "english": "Younin",
+      "approved_zh_tw": "陽忍",
+      "type": "lore",
+      "notes": "P152 依來源所述公開建立信任再欺敵的忍術暫譯；陰／陽忍用語有後續情境時再核對。"
+    },
+    {
+      "english": "Guardiana",
+      "approved_zh_tw": "加迪亞納",
+      "type": "encyclopedia-term",
+      "notes": "百科城市名暫譯，後續其他作出現時再核對。"
+    },
+    {
+      "english": "Parmecia",
+      "approved_zh_tw": "帕爾梅奇亞",
+      "type": "encyclopedia-term",
+      "notes": "百科大陸名暫譯。"
+    },
+    {
+      "english": "Kyantol",
+      "approved_zh_tw": "犬人",
+      "type": "encyclopedia-term",
+      "notes": "百科種族暫譯；社群資料將其描述為犬型人族，仍待本作正式日文資料核對。參照 https://shining.fandom.com/wiki/Kyantol 。"
+    },
+    {
+      "english": "Kouga",
+      "approved_zh_tw": "甲賀",
+      "type": "encyclopedia-term",
+      "notes": "百科忍者出身地暫譯。"
+    },
+    {
+      "english": "Remotest",
+      "approved_zh_tw": "雷莫特斯特",
+      "type": "encyclopedia-term",
+      "notes": "百科地名暫譯。"
+    },
+    {
+      "english": "Harem",
+      "approved_zh_tw": "哈雷姆",
+      "type": "encyclopedia-term",
+      "notes": "沿用第二部塵土村對話中的譯名。"
+    },
+    {
+      "english": "Romaterra",
+      "approved_zh_tw": "羅瑪特拉",
+      "type": "encyclopedia-term",
+      "notes": "沿用第二部沼澤領對話中的譯名。"
+    },
+    {
+      "english": "Hobbit",
+      "approved_zh_tw": "哈比",
+      "type": "encyclopedia-term",
+      "notes": "沿用第一部既有種族譯法。"
+    },
+    {
+      "english": "Light Anchor",
+      "approved_zh_tw": "輕型錨",
+      "type": "equipment-or-technique",
+      "notes": "P191 對照同組 Heavy Anchor 判讀為輕型，與光屬性區分。"
+    },
+    {
+      "english": "Harpy",
+      "approved_zh_tw": "鷹身女妖",
+      "type": "equipment-or-technique",
+      "notes": "P194 敵兵名稱，與既有 Hobbit 的哈比用語區分；原第一部資料不變。"
+    },
+    {
+      "english": "Poison Blade",
+      "approved_zh_tw": "毒刃",
+      "type": "equipment-or-technique",
+      "notes": "P198 武器／技法用語；中毒狀態仍譯中毒。"
+    },
+    {
+      "english": "Poison Arrow",
+      "approved_zh_tw": "毒箭",
+      "type": "equipment-or-technique",
+      "notes": "P199 箭矢／技法用語；中毒狀態仍譯中毒。"
+    },
+    {
+      "english": "Zephyrus",
+      "approved_zh_tw": "西風神",
+      "type": "equipment-or-technique",
+      "notes": "P203 召喚標籤暫譯。"
+    },
+    {
+      "english": "Thanatos",
+      "approved_zh_tw": "塔納托斯",
+      "type": "equipment-or-technique",
+      "notes": "P203 道具效果中的召喚名暫譯。"
+    },
+    {
+      "english": "Penko",
+      "approved_zh_tw": "潘可",
+      "type": "equipment-or-technique",
+      "notes": "第二部鳥喙武器及技能相關稱呼暫譯，實際角色／技能介面待核對。"
+    },
+    {
+      "english": "Ancient Sanctuary",
+      "approved_zh_tw": "古代聖所",
+      "type": "place-or-equipment",
+      "notes": "P206 沿用斯托里奇遺跡書籍的既有譯名；逐層首領、入口與獎勵待實測。"
+    },
+    {
+      "english": "Thunder Wand",
+      "approved_zh_tw": "雷霆魔杖",
+      "type": "place-or-equipment",
+      "notes": "P206 沿用已翻譯的同名道具欄，獎勵與背包已滿轉送總部待實測。"
+    },
+    {
+      "english": "Restore",
+      "approved_zh_tw": "恢復",
+      "type": "spell-label",
+      "notes": "P213 沿用共用字典的恢復名稱；來源沒有星號，保留原樣，效果待驗證。"
+    },
+    {
+      "english": "Raise 1",
+      "approved_zh_tw": "復活 1",
+      "type": "spell-label",
+      "notes": "P213 沿用共用字典的復活分級名稱；不因同名推定實際效果。"
+    },
+    {
+      "english": "Raise 2",
+      "approved_zh_tw": "復活 2",
+      "type": "spell-label",
+      "notes": "P213 沿用共用字典的復活分級名稱；不因同名推定實際效果。"
+    },
+    {
+      "english": "Raise 3",
+      "approved_zh_tw": "復活 3",
+      "type": "spell-label",
+      "notes": "P213 沿用共用字典的復活分級名稱；不因同名推定實際效果。"
+    },
+    {
+      "english": "Das Ende",
+      "approved_zh_tw": "終焉",
+      "type": "technique",
+      "notes": "P213 技能名暫譯，實際技能效果待驗證。"
+    },
+    {
+      "english": "Medical Herb",
+      "approved_zh_tw": "藥草",
+      "type": "item",
+      "notes": "P215 原物品面板校對，與既有劇情藥草稱呼統一；仍為恢復約 10 HP 的原道具。"
+    },
+    {
+      "english": "Penguin Beak",
+      "approved_zh_tw": "企鵝喙",
+      "type": "item",
+      "notes": "第二部採喙與既有潘可鳥喙一致，保留較精確的鳥喙用字。"
+    },
+    {
+      "english": "Switching Point",
+      "approved_zh_tw": "鐵路切換點",
+      "type": "place",
+      "notes": "此鍵為鐵路地點標籤，使用完整限定名稱；不是一般切換動作。"
+    }
+  ],
+  "notes": "梅迪恩、菲、加百列、葛蘭塔克、薩拉班德、巴爾薩莫、德斯托尼亞、馬傑隆、阿朗特與艾爾貝瑟姆沿用共用字典。可編輯角色名先保持原始 ASCII 儲存及顯示，不沿用第一部固定字碼表。"
+}

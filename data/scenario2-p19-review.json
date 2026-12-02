@@ -1,0 +1,1093 @@
+{
+  "schema_version": 1,
+  "release": "S2-P19",
+  "records": 26,
+  "new_keys": 21,
+  "scopes": [
+    {
+      "bank": "X5HASBTL.BIN",
+      "page": "09",
+      "first": "17",
+      "last": "30"
+    }
+  ],
+  "decisions": {
+    "retain-original-punctuation": 5,
+    "translated-p19": 21
+  },
+  "entries": [
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5HASBTL.BIN:09:17",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c8ac66be6d4b660",
+      "location": "X5HASBTL.BIN:09:18",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2bccb371f4ef4a7d",
+      "location": "X5HASBTL.BIN:09:19",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7621960014c479e9",
+      "location": "X5HASBTL.BIN:09:1A",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5HASBTL.BIN:09:1B",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7f16935b87e0252d",
+      "location": "X5HASBTL.BIN:09:1C",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3f0ed29089083e6e",
+      "location": "X5HASBTL.BIN:09:1D",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ff1af481262470a",
+      "location": "X5HASBTL.BIN:09:1E",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2581ed7d39c2a381",
+      "location": "X5HASBTL.BIN:09:1F",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0af90811868a2dc8",
+      "location": "X5HASBTL.BIN:09:20",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f76092dd76c673b0",
+      "location": "X5HASBTL.BIN:09:21",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "297993426165f8fc",
+      "location": "X5HASBTL.BIN:09:22",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5HASBTL.BIN:09:23",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1a6343ace08bf2ac",
+      "location": "X5HASBTL.BIN:09:24",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6d34dfc41fe243e3",
+      "location": "X5HASBTL.BIN:09:25",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6cd71a28b1b4e5b3",
+      "location": "X5HASBTL.BIN:09:26",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cdbca4af24ef0fff",
+      "location": "X5HASBTL.BIN:09:27",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9340ddad4d4e170f",
+      "location": "X5HASBTL.BIN:09:28",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5HASBTL.BIN:09:29",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c28b9b1a13d19d0",
+      "location": "X5HASBTL.BIN:09:2A",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3d2249499f06195e",
+      "location": "X5HASBTL.BIN:09:2B",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9db4a5c90b353430",
+      "location": "X5HASBTL.BIN:09:2C",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5HASBTL.BIN:09:2D",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5e50d5d3e3ffb2b0",
+      "location": "X5HASBTL.BIN:09:2E",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1e52bd13d3570715",
+      "location": "X5HASBTL.BIN:09:2F",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "78bb91e35e19404b",
+      "location": "X5HASBTL.BIN:09:30",
+      "decision": "translated-p19",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "村長與女兒透露瀑布岩石的洞窟通道，銜接前往巴蘭德。",
+    "同庫 09:31 起混有後期事件，另列待查，不宣告整庫完成。",
+    "僅檢查代表對話顯示，正常場景及路線旗標仍待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5HASBTL.BIN",
+    "sha256": "fc12ba0b5b94176351ce5952a7fbc496d4cf6b0b4abebcd4f2a7c2683ebcb8f3",
+    "font_slots": 1239,
+    "bytes": 63424,
+    "max_record": 128,
+    "tree_pool_bytes_saved": 1190,
+    "translated_records": 1207,
+    "chinese_glyphs": 1015,
+    "capacity_remaining": 2112,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P19-final",
+    "target_sha256": "5e058563140ad9f50ae62b449f20b7944481309a985accbc93dab5178a8d2d6b",
+    "patch_sha256": "37717a6bd8dd01a5a37bd345c2b26820a2240561c3771c321ba75e920a9efa49",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5HASBTL.BIN:09:1A"
+    ],
+    "checks": [
+      "paging",
+      "name-reference"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  },
+  "deferred_contexts": [
+    {
+      "location": "X5HASBTL.BIN:09:31",
+      "key": "d9245f865848d79c",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:32",
+      "key": "8232d8ade8063475",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:33",
+      "key": "e276511394e45941",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:34",
+      "key": "b61bee89a059129a",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:35",
+      "key": "8942e80d11d70b4c",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:36",
+      "key": "ed1a89da732922f3",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:37",
+      "key": "51c0fded65a03696",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:38",
+      "key": "84d4c9a7792912b0",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:39",
+      "key": "3adade8e5f94094a",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:3A",
+      "key": "c6c701b2f15b63a5",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:3B",
+      "key": "05e06f9fea971a93",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:3C",
+      "key": "d65851f9641d8684",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:3D",
+      "key": "4c347dabc3ca9993",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:3E",
+      "key": "4e75ab5d939ac9d8",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:3F",
+      "key": "84e6c7e712bfc646",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X52BAL2.BIN",
+        "X5ANA.BIN",
+        "X5B210EV.BIN",
+        "X5BTL202.BIN",
+        "X5BTL203.BIN",
+        "X5BTL205.BIN",
+        "X5BTL207.BIN",
+        "X5BTL209.BIN",
+        "X5BTL211.BIN",
+        "X5BTL213.BIN",
+        "X5BTL214.BIN",
+        "X5BTL215.BIN",
+        "X5BTL227.BIN",
+        "X5BTL56.BIN",
+        "X5BTL65.BIN",
+        "X5B_LAND.BIN",
+        "X5B_YAKA.BIN",
+        "X5DUSTY.BIN",
+        "X5ELBEJI.BIN",
+        "X5ENDING.BIN",
+        "X5EV213.BIN",
+        "X5FTALK.BIN",
+        "X5HASBTL.BIN",
+        "X5HNSN00.BIN",
+        "X5JUKAI.BIN",
+        "X5LINE_H.BIN",
+        "X5OP201.BIN",
+        "X5OP202.BIN",
+        "X5S2SRM1.BIN",
+        "X5SARA24.BIN",
+        "X5SAR_E5.BIN",
+        "X5SAR_W.BIN",
+        "X5STAJI.BIN",
+        "X5STAMP.BIN",
+        "X5STOJI.BIN",
+        "X5SUWAN.BIN",
+        "X5SWND.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:40",
+      "key": "501308864a3822fb",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:41",
+      "key": "c3af3a34cb943323",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:42",
+      "key": "59d2f916cf817516",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:43",
+      "key": "259b53e28d47f9ac",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:44",
+      "key": "192a71d36e0ce04b",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:45",
+      "key": "5e24c78afda77f09",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:46",
+      "key": "44ade42aa8aec610",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:47",
+      "key": "00a40ac133c0834b",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:48",
+      "key": "622e19280b76f31d",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:49",
+      "key": "9b377776ded0161f",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:4A",
+      "key": "fb08f77073c427fd",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:4B",
+      "key": "ca4144278b0f3642",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5BTL227.BIN",
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:4C",
+      "key": "3a2caaa7026efd8f",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:4D",
+      "key": "21a329b86697c52e",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:4E",
+      "key": "44f574d581a51652",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:4F",
+      "key": "2e2eaa3e91d3d11e",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:50",
+      "key": "d6c5335ce823d219",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:51",
+      "key": "a398634c7b03356b",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:52",
+      "key": "9f4bb450f5348505",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:53",
+      "key": "81ec0fbd012de934",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:54",
+      "key": "a950f224729ca30c",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:55",
+      "key": "becfda7705251fe9",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:56",
+      "key": "1d419e34ad7ae487",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:57",
+      "key": "d3857579b7bd5214",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:58",
+      "key": "12023f9648ec471b",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:59",
+      "key": "5ee8811b97b24941",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:5A",
+      "key": "bc86e8896a5a440f",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:5B",
+      "key": "b07c11979913b162",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:5C",
+      "key": "7c0e6fa1c60401fb",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:5D",
+      "key": "2cad760297b64edb",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:5E",
+      "key": "b0a96b82096fb049",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:5F",
+      "key": "bfcc6ef20ab3cbdb",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:60",
+      "key": "9b136ac073e6ee83",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:61",
+      "key": "227a998633173fb1",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:62",
+      "key": "b60b572b98573e4c",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:63",
+      "key": "0aa349364d6c1c0f",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:64",
+      "key": "cafc2e9458fdc497",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:65",
+      "key": "92874a265e96d30f",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:66",
+      "key": "3ab8bcc67be88568",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:67",
+      "key": "c87eea3cc80f1e3d",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:68",
+      "key": "c46369da0ec0da17",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:69",
+      "key": "f1b52a97aa7eceb2",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:6A",
+      "key": "d2082dec3daedbd4",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:6B",
+      "key": "709030c471f35d5a",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:6C",
+      "key": "4518fd3c44a79d96",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:6D",
+      "key": "683becf05fe39292",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": true,
+      "shared_banks": [
+        "X5BTL205.BIN",
+        "X5BTL227.BIN",
+        "X5HASBTL.BIN",
+        "X5SAR_C5.BIN",
+        "X5STORI.BIN",
+        "X5SWA_CT.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:6E",
+      "key": "8e909e65c93820ba",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:6F",
+      "key": "0b123a7e4e1b9aa6",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:70",
+      "key": "96d731dac282e143",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:71",
+      "key": "2230c544afcaaedf",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:72",
+      "key": "6712122b25c74478",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:73",
+      "key": "ab70c54239ef3ab1",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:74",
+      "key": "9be6af75d97fa601",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:75",
+      "key": "3dfa11412aa71930",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:76",
+      "key": "644e56b45fe81363",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:77",
+      "key": "abe783eab0ea571b",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "location": "X5HASBTL.BIN:09:78",
+      "key": "d9f3058c9f627147",
+      "decision": "defer-later-scene-context-review",
+      "already_translated": false,
+      "shared_banks": [
+        "X5HASBTL.BIN"
+      ]
+    }
+  ]
+}

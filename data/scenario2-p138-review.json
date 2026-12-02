@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "release": "S2-P138",
+  "records": 24,
+  "new_keys": 23,
+  "scopes": [
+    {
+      "bank": "X5BTL65.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E3"
+    }
+  ],
+  "decisions": {
+    "translated-p138": 23,
+    "retain-original-punctuation": 1
+  },
+  "entries": [
+    {
+      "key": "73115137dfe1058b",
+      "location": "X5BTL65.BIN:08:CC",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7ac46c93283bc93",
+      "location": "X5BTL65.BIN:08:CD",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<18>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7a9df6688050e7fc",
+      "location": "X5BTL65.BIN:08:CE",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "62b00af9d88d8dab",
+      "location": "X5BTL65.BIN:08:CF",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "212141747e05f516",
+      "location": "X5BTL65.BIN:08:D0",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "deb3903912424a38",
+      "location": "X5BTL65.BIN:08:D1",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4b8aa2c7e0da8f94",
+      "location": "X5BTL65.BIN:08:D2",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5BTL65.BIN:08:D3",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2b5f34c0df1370a4",
+      "location": "X5BTL65.BIN:08:D4",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "32d9278cf3830f9f",
+      "location": "X5BTL65.BIN:08:D5",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9820ea6879d09cb3",
+      "location": "X5BTL65.BIN:08:D6",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "907ad050a97806a4",
+      "location": "X5BTL65.BIN:08:D7",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ee4f10d2499faa0",
+      "location": "X5BTL65.BIN:08:D8",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "913c7f0bd6a3a94b",
+      "location": "X5BTL65.BIN:08:D9",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b85a386ba4116319",
+      "location": "X5BTL65.BIN:08:DA",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7899c4c54fa99f05",
+      "location": "X5BTL65.BIN:08:DB",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "57b88ac3d178e5ba",
+      "location": "X5BTL65.BIN:08:DC",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bc03cf26be290b06",
+      "location": "X5BTL65.BIN:08:DD",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c558e360e8e8aca3",
+      "location": "X5BTL65.BIN:08:DE",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<06>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<0C>",
+        "<0D>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ad47fc9e342d1598",
+      "location": "X5BTL65.BIN:08:DF",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4b0fbe0052d8c42b",
+      "location": "X5BTL65.BIN:08:E0",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bf09601836516c1a",
+      "location": "X5BTL65.BIN:08:E1",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "812ac6b13b8e59a6",
+      "location": "X5BTL65.BIN:08:E2",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ca12e6b923e6878",
+      "location": "X5BTL65.BIN:08:E3",
+      "decision": "translated-p138",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "沼澤蠕蟲、巴桑達攔截、幼龍生死的洞穴提示及進軍；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL65.BIN",
+    "sha256": "967c20f79bd903417d4cc9939cb69a1f90cda5b0e0e9401f2838be9f8388ee3d",
+    "font_slots": 1184,
+    "bytes": 56548,
+    "max_record": 79,
+    "tree_pool_bytes_saved": 1197,
+    "translated_records": 1173,
+    "chinese_glyphs": 960,
+    "capacity_remaining": 8988,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL65.BIN:08:DE"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P138-display-preview-v2",
+    "directory": "build/scenario2/P138-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P138-display-page2-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P138-display-probe-v2/frame-005399.png",
+      "build/scenario2/P138-display-page2-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "edcf906b51752518c5de800a2e4bc1bbcafdb7cab3d2b05497ad3680a95c54b1",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "5fe88e5da2400d199b9dce538571bd3f2f9bdb35af16e9e8fd91fd121226d6ad",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 23,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "蠕蟲與巴桑達攔截、進軍命令",
+      "range": "08:CC..D9"
+    },
+    {
+      "role": "幼龍存活／死亡的洞穴提示及火山威脅",
+      "range": "08:DA..E3"
+    }
+  ],
+  "layout_corrections": [
+    "X5BTL65.BIN:08:D5",
+    "X5BTL65.BIN:08:DE"
+  ],
+  "intentional_source_pages": "08:DE 末段驚叫依原 <01> 與置中 <0C><0D> 獨立成頁；「嗚哇啊！」為完整驚叫，非斷字孤頁。DA／DB 的幼龍存活與死亡提示按來源分列，沒有推定觸發條件。"
+}

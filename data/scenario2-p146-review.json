@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "release": "S2-P146",
+  "records": 20,
+  "new_keys": 18,
+  "scopes": [
+    {
+      "bank": "X5BTL227.BIN",
+      "page": "09",
+      "first": "25",
+      "last": "38"
+    }
+  ],
+  "decisions": {
+    "translated-p146": 18,
+    "retain-original-punctuation": 2
+  },
+  "entries": [
+    {
+      "key": "c457f4219361ceab",
+      "location": "X5BTL227.BIN:09:25",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5BTL227.BIN:09:26",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ceb628befd7bc0ed",
+      "location": "X5BTL227.BIN:09:27",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<31>",
+        "<06>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "05da887ccb195bae",
+      "location": "X5BTL227.BIN:09:28",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<30>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ba7f2210defe3a0a",
+      "location": "X5BTL227.BIN:09:29",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "df1dd2450f30a715",
+      "location": "X5BTL227.BIN:09:2A",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2cc4107e5258daf2",
+      "location": "X5BTL227.BIN:09:2B",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "949a3e3ce726f771",
+      "location": "X5BTL227.BIN:09:2C",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7f7b146340dd430d",
+      "location": "X5BTL227.BIN:09:2D",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c7dc36252a611a4b",
+      "location": "X5BTL227.BIN:09:2E",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cd4673aaf5283289",
+      "location": "X5BTL227.BIN:09:2F",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b434420034604f09",
+      "location": "X5BTL227.BIN:09:30",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "05b97d1719e0fc05",
+      "location": "X5BTL227.BIN:09:31",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "edfd70ec0135b44f",
+      "location": "X5BTL227.BIN:09:32",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "81eddb1de01ced86",
+      "location": "X5BTL227.BIN:09:33",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a7e3da85e237d544",
+      "location": "X5BTL227.BIN:09:34",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9783f4550b578c3b",
+      "location": "X5BTL227.BIN:09:35",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cb1cde69a367b0a6",
+      "location": "X5BTL227.BIN:09:36",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<30>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bdebef7a160d7e49",
+      "location": "X5BTL227.BIN:09:37",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "291d30e691b627dc",
+      "location": "X5BTL227.BIN:09:38",
+      "decision": "translated-p146",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "戰車前對峙、守軍戒備與潛入部隊登車；控制序列、姓名／數值參照保留，不同結果分列；原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL227.BIN",
+    "sha256": "ad905bb4a46ca3192d561b560d549894cd085816c9d941102a5e0a448dd6edf8",
+    "font_slots": 1276,
+    "bytes": 65348,
+    "max_record": 73,
+    "tree_pool_bytes_saved": 923,
+    "translated_records": 1367,
+    "chinese_glyphs": 1052,
+    "capacity_remaining": 188,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P163",
+  "cumulative_build": {
+    "release": "S2-P163",
+    "directory": "build/scenario2/S2-P163-final",
+    "target_sha256": "c9bb25ff2542d00091ad57824742b4c9d46ee382182169594cb4721075b8682b",
+    "patch_sha256": "a5c21b7f0ec8a8af5f41d686a35fbaa4d9547eb6466bb6899ee3c952fde9bf12",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P163",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL227.BIN:09:2C"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P146-display-preview",
+    "directory": "build/scenario2/P146-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P146-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "90ec49df8a772bcb4bcb9d964934db2322e6f630f67d76d5c0e9913bc9e02e20",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 18,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P163-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P163-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "beast-recruitment-and-departure-flags",
+    "ruin-treasure-and-bandit-events",
+    "juggernaut-division-infiltration-ramming-cannon-and-explosion",
+    "garvin-transformation-and-yasha-appearance",
+    "republic-defender-roster-and-zero-sister-truce-betrayal",
+    "tybalt-defeat-and-survival-outcomes",
+    "ending-emperor-answers-melinda-hostage-and-army-consensus",
+    "ending-duel-interruption-and-mageron-julian-report",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "戰車前對峙、守軍戒備與潛入部隊登車",
+      "ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "09",
+          "first": "25",
+          "last": "38"
+        }
+      ]
+    }
+  ],
+  "capacity_note": "中途累積稿部分超過 64 KiB，僅作量測，不提供獨立可玩版；新稿改用自然常用詞後，最終 P163 的本庫 65,348 bytes／餘 188。未修改先前 5,649 鍵、壓縮工具、引擎或容量上限。"
+}

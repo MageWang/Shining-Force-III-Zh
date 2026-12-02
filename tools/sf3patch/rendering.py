@@ -41,10 +41,10 @@ def words_for(text,mapping):
         else:result.append(mapping[token])
     return result
 
-def layout(words,widths,name_widths,max_width=204,punctuation_slots=()):
+def layout(words,widths,name_widths,max_width=204,punctuation_slots=(),balance_short_pages=False):
     # A coloured speaker heading has its own row, in addition to three body rows.
     heading=words[:4]==[9,4,8,6]
-    out=[];width=0;line=0;i=0;limit=4 if heading else 3
+    out=[];width=0;line=0;i=0;limit=4 if heading else 3;protected=[]
     while i<len(words):
         value=words[i];unit=[value];i+=1
         if value in (8,9,17):unit.append(words[i]);i+=1
@@ -63,8 +63,41 @@ def layout(words,widths,name_widths,max_width=204,punctuation_slots=()):
                 else:out.append(1);line=0;limit=3
                 width=0
             width+=advance
+        if value in (1,2):protected.append(len(out))
         out.extend(unit)
+    if balance_short_pages:
+        balance_page_tails(out, protected, punctuation_slots)
     return out
+
+
+def balance_page_tails(words, protected_breaks, punctuation_slots):
+    """Move a whole line onto short automatic tails, keeping authored waits fixed."""
+    punctuation = set(punctuation_slots) | set(map(ord, '.,!?;:'))
+    segments = []; units = []; i = 0; protected = set(protected_breaks)
+    while i < len(words):
+        at = i; value = words[i]; i += 2 if value in (8, 9, 17) else 1
+        if at in protected or value == 0:
+            segments.append(units); units = []
+        else:
+            units.append((at, value))
+    if units:segments.append(units)
+    for units in segments:
+        boundaries = [n for n, (_, value) in enumerate(units) if value == 1]
+        if not boundaries:continue
+        boundary = boundaries[-1]
+        tail = units[boundary + 1:]
+        if not any(value >= 32 or value in (16, 17, 18, 19, 20, 22, 23, 24, 25, 26)
+                   for _, value in tail):continue
+        visible = sum(value >= 32 and value not in punctuation for _, value in tail)
+        # A name-only suffix also belongs with preceding context. Up to two
+        # existing tail rows leave room for the one line moved from before it.
+        if visible > 3 or sum(value == 3 for _, value in tail) > 1:continue
+        previous = units[boundaries[-2] + 1 if len(boundaries) > 1 else 0:boundary]
+        breaks = [at for at, value in previous if value == 3]
+        if not breaks:continue
+        start = breaks[-1]
+        if not any(value >= 16 for at, value in previous if at > start):continue
+        words[start], words[units[boundary][0]] = 1, 3
 
 def patch_dialog_confirm(data):
     """Page waits read newly-pressed buttons instead of currently-held buttons.

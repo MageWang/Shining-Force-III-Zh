@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "release": "S2-P87",
+  "records": 22,
+  "new_keys": 19,
+  "scopes": [
+    {
+      "bank": "X5LINE_H.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E1"
+    }
+  ],
+  "decisions": {
+    "translated-p87": 19,
+    "retain-original-punctuation": 3
+  },
+  "entries": [
+    {
+      "key": "2563b0ce8ea491f2",
+      "location": "X5LINE_H.BIN:08:CC",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "71f370bfd2e23d9d",
+      "location": "X5LINE_H.BIN:08:CD",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c309026eac46de46",
+      "location": "X5LINE_H.BIN:08:CE",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1ff87e9e3677b95e",
+      "location": "X5LINE_H.BIN:08:CF",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d13a05fd2a90d782",
+      "location": "X5LINE_H.BIN:08:D0",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<17>",
+        "<03>",
+        "<11>",
+        "<18>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5LINE_H.BIN:08:D1",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f87292d267838ef1",
+      "location": "X5LINE_H.BIN:08:D2",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7f68ca44363082b9",
+      "location": "X5LINE_H.BIN:08:D3",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<18>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e0f107466d1f7ab5",
+      "location": "X5LINE_H.BIN:08:D4",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fbdfecdc756d04fa",
+      "location": "X5LINE_H.BIN:08:D5",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<18>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "08f7c6cf20aaaf90",
+      "location": "X5LINE_H.BIN:08:D6",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "943a61e1ad2e3208",
+      "location": "X5LINE_H.BIN:08:D7",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<06>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ca3522112ccf3d0d",
+      "location": "X5LINE_H.BIN:08:D8",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "70da7d8301e7ceef",
+      "location": "X5LINE_H.BIN:08:D9",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "65580cff6bd595e1",
+      "location": "X5LINE_H.BIN:08:DA",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5LINE_H.BIN:08:DB",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "77b96b931eb3fefd",
+      "location": "X5LINE_H.BIN:08:DC",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5LINE_H.BIN:08:DD",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "78f537b29f6fe2b5",
+      "location": "X5LINE_H.BIN:08:DE",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "efb970ca75c99112",
+      "location": "X5LINE_H.BIN:08:DF",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6b4431a3e5717b96",
+      "location": "X5LINE_H.BIN:08:E0",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "def1ae5decc3c565",
+      "location": "X5LINE_H.BIN:08:E1",
+      "decision": "translated-p87",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "河畔村翌晨、敵軍動向與暗殺陰謀；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5LINE_H.BIN",
+    "sha256": "dd4618fdc05c9b9d96918bd268db9d052ecf75e49dccf375f22090d57d604a82",
+    "font_slots": 1146,
+    "bytes": 55224,
+    "max_record": 64,
+    "tree_pool_bytes_saved": 1128,
+    "translated_records": 1172,
+    "chinese_glyphs": 922,
+    "capacity_remaining": 10312,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5LINE_H.BIN:08:D2"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P87-display-preview",
+    "directory": "build/scenario2/P87-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "24983d4edc70ec0f9a01ea9438d4f5c284ca3840f731627e6cee641a3da9a88d",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 19,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5LINE_H.BIN:08:D2"
+  ]
+}

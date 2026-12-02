@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "release": "S2-P78",
+  "records": 23,
+  "new_keys": 23,
+  "scopes": [
+    {
+      "bank": "X5FNKA.BIN",
+      "page": "08",
+      "first": "DB",
+      "last": "F1"
+    }
+  ],
+  "decisions": {
+    "translated-p78": 23
+  },
+  "entries": [
+    {
+      "key": "cdf41c025453d600",
+      "location": "X5FNKA.BIN:08:DB",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1a98b62c7a268346",
+      "location": "X5FNKA.BIN:08:DC",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c169abea55aa283d",
+      "location": "X5FNKA.BIN:08:DD",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "268764f1acf78d9e",
+      "location": "X5FNKA.BIN:08:DE",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "80d7358c3b207d2a",
+      "location": "X5FNKA.BIN:08:DF",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ab4e3e465b986a03",
+      "location": "X5FNKA.BIN:08:E0",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "13a30e226c8c35b3",
+      "location": "X5FNKA.BIN:08:E1",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e0aad0eddedc3b6c",
+      "location": "X5FNKA.BIN:08:E2",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1f2be65d265b1d5c",
+      "location": "X5FNKA.BIN:08:E3",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1f91c90ea094e3d2",
+      "location": "X5FNKA.BIN:08:E4",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "80c74684c768c9db",
+      "location": "X5FNKA.BIN:08:E5",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5745a261e24d2e71",
+      "location": "X5FNKA.BIN:08:E6",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cf301cf577ae763d",
+      "location": "X5FNKA.BIN:08:E7",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9c38f99175478f5f",
+      "location": "X5FNKA.BIN:08:E8",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3bce553ff5dd625e",
+      "location": "X5FNKA.BIN:08:E9",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5e404731da05aeb0",
+      "location": "X5FNKA.BIN:08:EA",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e4765c1b41e198ce",
+      "location": "X5FNKA.BIN:08:EB",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2b1fe67d8512b705",
+      "location": "X5FNKA.BIN:08:EC",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0618bd70bda35821",
+      "location": "X5FNKA.BIN:08:ED",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "269c8ff58183b6e8",
+      "location": "X5FNKA.BIN:08:EE",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e81549cd15f6fb00",
+      "location": "X5FNKA.BIN:08:EF",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c5fb28f232a32cf7",
+      "location": "X5FNKA.BIN:08:F0",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d7949c492b3b915e",
+      "location": "X5FNKA.BIN:08:F1",
+      "decision": "translated-p78",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "警笛、菲亞雷甦醒與逃出牢房；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5FNKA.BIN",
+    "sha256": "9a1829782f17e6ba8eee3306972c5d0b3c441337d96c58418c823417bbdbc9ba",
+    "font_slots": 1308,
+    "bytes": 64392,
+    "max_record": 92,
+    "tree_pool_bytes_saved": 913,
+    "translated_records": 1326,
+    "chinese_glyphs": 1084,
+    "capacity_remaining": 1144,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5FNKA.BIN:08:E3"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P78-display-preview",
+    "directory": "build/scenario2/P78-display-probe",
+    "additional_page_directories": [],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "43093b3675f4be4ede13fdda8628f257938f5ec24d14174c3f2ee288c4b47c49",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 23,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

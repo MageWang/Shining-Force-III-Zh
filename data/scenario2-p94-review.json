@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "release": "S2-P94",
+  "records": 24,
+  "new_keys": 24,
+  "scopes": [
+    {
+      "bank": "X5SOUTO.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E3"
+    }
+  ],
+  "decisions": {
+    "translated-p94": 24
+  },
+  "entries": [
+    {
+      "key": "974dc0660ad1fe17",
+      "location": "X5SOUTO.BIN:08:CC",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<01>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f4be71edcccbd4aa",
+      "location": "X5SOUTO.BIN:08:CD",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b0b290b1279bfe77",
+      "location": "X5SOUTO.BIN:08:CE",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e4e7b8bb67a6e689",
+      "location": "X5SOUTO.BIN:08:CF",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f37d8db93eb8c93f",
+      "location": "X5SOUTO.BIN:08:D0",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4718d3f6af6e6382",
+      "location": "X5SOUTO.BIN:08:D1",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "00afbd07f5f44582",
+      "location": "X5SOUTO.BIN:08:D2",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7064596399c3d528",
+      "location": "X5SOUTO.BIN:08:D3",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8abefc07c61ef621",
+      "location": "X5SOUTO.BIN:08:D4",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c3eab1ebc0240ac1",
+      "location": "X5SOUTO.BIN:08:D5",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "50e9600fcff644c3",
+      "location": "X5SOUTO.BIN:08:D6",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bc240e82f9e545aa",
+      "location": "X5SOUTO.BIN:08:D7",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "11ae8cec63a2e28b",
+      "location": "X5SOUTO.BIN:08:D8",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0b5e58452237a06b",
+      "location": "X5SOUTO.BIN:08:D9",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cb0ccfa9431f02d7",
+      "location": "X5SOUTO.BIN:08:DA",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8154dd050ecaafbe",
+      "location": "X5SOUTO.BIN:08:DB",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "117c170fa7ec9612",
+      "location": "X5SOUTO.BIN:08:DC",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d402f4205105e09e",
+      "location": "X5SOUTO.BIN:08:DD",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "524f5dec4d651187",
+      "location": "X5SOUTO.BIN:08:DE",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "51f2bc9f970d6e12",
+      "location": "X5SOUTO.BIN:08:DF",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f62d131020ccc5af",
+      "location": "X5SOUTO.BIN:08:E0",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3941331a21121d35",
+      "location": "X5SOUTO.BIN:08:E1",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bec85bd86e344625",
+      "location": "X5SOUTO.BIN:08:E2",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e82bbedbb92ca62f",
+      "location": "X5SOUTO.BIN:08:E3",
+      "decision": "translated-p94",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "總督府出入限制與外交官前後反應；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SOUTO.BIN",
+    "sha256": "39a83f8299247ac17245d0750e7152d03041be97f3185aea3503af341caaa313",
+    "font_slots": 1363,
+    "bytes": 65300,
+    "max_record": 85,
+    "tree_pool_bytes_saved": 976,
+    "translated_records": 1250,
+    "chinese_glyphs": 1139,
+    "capacity_remaining": 236,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SOUTO.BIN:08:D8"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P94-display-preview",
+    "directory": "build/scenario2/P94-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P94-display-page2"
+    ],
+    "selected_translation_sha256": "4bc320b118b336a148bf53db008aaa5b4770e4602a308b224f36b299ec68e8bd",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 24,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5SOUTO.BIN:08:D8"
+  ],
+  "scene_groups": [
+    {
+      "role": "通行限制、外交官與同盟協定",
+      "range": "08:CC..DD"
+    },
+    {
+      "role": "得知綁架真相後反應",
+      "range": "08:DE..E3"
+    }
+  ]
+}

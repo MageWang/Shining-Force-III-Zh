@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "file": "X1ENDING.BIN",
+  "status": "not-required-retained-original",
+  "rendering_status": "retain-original",
+  "notes_zh": "使用者決定片尾 credit 職務不翻譯，保留原文。此檔只保存先前草稿紀錄，不套入遊戲，也不再追蹤其中文字型實作。",
+  "entries": [
+    {
+      "offset": 192,
+      "zh": "製作",
+      "key": "c38fe75b3920cdc1",
+      "original_bytes": 13
+    },
+    {
+      "offset": 208,
+      "zh": "製作",
+      "key": "43c972b34297ab07",
+      "original_bytes": 23
+    },
+    {
+      "offset": 232,
+      "zh": "製作協力",
+      "key": "5671828844e759e1",
+      "original_bytes": 23
+    },
+    {
+      "offset": 256,
+      "zh": "監督",
+      "key": "f86be3d3cfeafd78",
+      "original_bytes": 23
+    },
+    {
+      "offset": 304,
+      "zh": "監督協力",
+      "key": "452c9a29c9a21689",
+      "original_bytes": 23
+    },
+    {
+      "offset": 556,
+      "zh": "特別感謝",
+      "key": "7faca1f948e2ff1b",
+      "original_bytes": 17
+    },
+    {
+      "offset": 576,
+      "zh": "插畫",
+      "key": "fd12e640927249a3",
+      "original_bytes": 23
+    },
+    {
+      "offset": 624,
+      "zh": "協力",
+      "key": "73de5ece740078d4",
+      "original_bytes": 23
+    },
+    {
+      "offset": 648,
+      "zh": "宣傳統籌",
+      "key": "d06e92bcb4d7f09e",
+      "original_bytes": 23
+    },
+    {
+      "offset": 720,
+      "zh": "宣傳",
+      "key": "177cc924bddaff40",
+      "original_bytes": 23
+    },
+    {
+      "offset": 768,
+      "zh": "說明書",
+      "key": "a201334a7a917296",
+      "original_bytes": 23
+    },
+    {
+      "offset": 912,
+      "zh": "宣傳影片",
+      "key": "09104d2da3d18810",
+      "original_bytes": 23
+    },
+    {
+      "offset": 960,
+      "zh": "音效監督",
+      "key": "b75364652c7b1aeb",
+      "original_bytes": 23
+    },
+    {
+      "offset": 1032,
+      "zh": "音效",
+      "key": "767e29f73e729c27",
+      "original_bytes": 23
+    },
+    {
+      "offset": 1080,
+      "zh": "特邀音樂",
+      "key": "f5fdf72ba4eb5187",
+      "original_bytes": 12
+    },
+    {
+      "offset": 1120,
+      "zh": "作曲",
+      "key": "abd649d9aac1c595",
+      "original_bytes": 23
+    },
+    {
+      "offset": 1168,
+      "zh": "CG 影片音效",
+      "key": "cd088e17027a0a10",
+      "original_bytes": 23
+    },
+    {
+      "offset": 1264,
+      "zh": "動畫協力",
+      "key": "c941ad1464ebc30b",
+      "original_bytes": 16
+    },
+    {
+      "offset": 1340,
+      "zh": "動畫",
+      "key": "1dd10f244a62771b",
+      "original_bytes": 9
+    },
+    {
+      "offset": 1364,
+      "zh": "主要動畫",
+      "key": "5c70cb496b1286a4",
+      "original_bytes": 14
+    },
+    {
+      "offset": 1404,
+      "zh": "分鏡",
+      "key": "156c617b933b6f2e",
+      "original_bytes": 14
+    },
+    {
+      "offset": 1472,
+      "zh": "美術監督",
+      "key": "af725e1fe29a42a9",
+      "original_bytes": 13
+    },
+    {
+      "offset": 1508,
+      "zh": "製作",
+      "key": "13a7c655a7d4213c",
+      "original_bytes": 10
+    },
+    {
+      "offset": 1540,
+      "zh": "監督",
+      "key": "9c8a9579abe55bdc",
+      "original_bytes": 9
+    },
+    {
+      "offset": 1580,
+      "zh": "片頭 CG 動畫",
+      "key": "818f067422d931ca",
+      "original_bytes": 21
+    },
+    {
+      "offset": 1820,
+      "zh": "演出人員",
+      "key": "e10fb96debf2e286",
+      "original_bytes": 23
+    },
+    {
+      "offset": 1868,
+      "zh": "製作",
+      "key": "c001ffb6cbd2ac8d",
+      "original_bytes": 12
+    },
+    {
+      "offset": 1888,
+      "zh": "配音",
+      "key": "e13c64fd8a3781f6",
+      "original_bytes": 7
+    },
+    {
+      "offset": 1912,
+      "zh": "視窗介面",
+      "key": "bee4cb89a28038f2",
+      "original_bytes": 23
+    },
+    {
+      "offset": 1984,
+      "zh": "地圖角色",
+      "key": "85b2ddc9bc8e7921",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2056,
+      "zh": "戰鬥背景",
+      "key": "5c6642e5db592a06",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2200,
+      "zh": "戰鬥角色",
+      "key": "15052936180e52a4",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2392,
+      "zh": "地圖",
+      "key": "d52c9d39b0684ad8",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2416,
+      "zh": "圖像",
+      "key": "59832a9c26728197",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2488,
+      "zh": "角色設計",
+      "key": "149024cbcba21818",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2536,
+      "zh": "DSP 與特殊效果",
+      "key": "767fbe4efe0896ef",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2632,
+      "zh": "戰鬥場景",
+      "key": "4df53b5f7163c35d",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2776,
+      "zh": "事件",
+      "key": "f9b0e6cb2c823b69",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2828,
+      "zh": "3D 動畫系統",
+      "key": "d731e7693bb01ec3",
+      "original_bytes": 24
+    },
+    {
+      "offset": 2880,
+      "zh": "程式",
+      "key": "fcef9bd8a74f6bbe",
+      "original_bytes": 23
+    },
+    {
+      "offset": 2952,
+      "zh": "參數",
+      "key": "e68b36b17cbd9908",
+      "original_bytes": 10
+    },
+    {
+      "offset": 2964,
+      "zh": "戰鬥",
+      "key": "22574d7f624e1b50",
+      "original_bytes": 10
+    },
+    {
+      "offset": 3048,
+      "zh": "地圖與事件",
+      "key": "f70d2002af165595",
+      "original_bytes": 13
+    },
+    {
+      "offset": 3088,
+      "zh": "主程式",
+      "key": "274cacf330f9fb71",
+      "original_bytes": 23
+    },
+    {
+      "offset": 3112,
+      "zh": "遊戲設計",
+      "key": "8757baceb71a04e3",
+      "original_bytes": 23
+    },
+    {
+      "offset": 3160,
+      "zh": "故事與劇本",
+      "key": "b07632e2bad809fd",
+      "original_bytes": 23
+    },
+    {
+      "offset": 3184,
+      "zh": "製作人員",
+      "key": "fc5ba913a38f730c",
+      "original_bytes": 24
+    },
+    {
+      "offset": 3212,
+      "zh": "第一部",
+      "key": "301ec3542d00421d",
+      "original_bytes": 21
+    }
+  ],
+  "source_file_sha256": "181680d6efc91c0928ed46a678f40d22c76edac830ae201c3032854c4aedff9c"
+}

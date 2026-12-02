@@ -1,0 +1,3455 @@
+{
+  "schema_version": 1,
+  "release": "S2-P02",
+  "added_exact_reuse": 245,
+  "added_common_entries": 124,
+  "adapted_control_entries": 37,
+  "rule": "Exact source keys for equipment/settings/skills; common search messages reviewed against SF1 with only paired control arguments adapted. All target controls validated against SF2 source.",
+  "selected": [
+    {
+      "key": "be33180e9dc18c88",
+      "location": "X52BAL2.BIN:01:00",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2103c8d438893ece",
+      "location": "X52BAL2.BIN:01:01",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a1bff94ce39a65e6",
+      "location": "X52BAL2.BIN:01:02",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5e5292f27e312ac3",
+      "location": "X52BAL2.BIN:01:03",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1d3405c5785b37ca",
+      "location": "X52BAL2.BIN:01:04",
+      "decision": "translate-now"
+    },
+    {
+      "key": "391cbafc4e9069b9",
+      "location": "X52BAL2.BIN:01:05",
+      "decision": "translate-now"
+    },
+    {
+      "key": "4cbc061230a7d865",
+      "location": "X52BAL2.BIN:01:06",
+      "decision": "translate-now"
+    },
+    {
+      "key": "768f395621c64456",
+      "location": "X52BAL2.BIN:01:07",
+      "decision": "translate-now"
+    },
+    {
+      "key": "83161bb1e2498b92",
+      "location": "X52BAL2.BIN:01:08",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fa83b25fb39e8577",
+      "location": "X52BAL2.BIN:01:09",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5e963a56b7b3cd30",
+      "location": "X52BAL2.BIN:01:0B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a99ce7c298edbf1f",
+      "location": "X52BAL2.BIN:01:0C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6079091a528186c3",
+      "location": "X52BAL2.BIN:01:0D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6cad746c3f296eda",
+      "location": "X52BAL2.BIN:01:0E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b0051d8a03921291",
+      "location": "X52BAL2.BIN:01:10",
+      "decision": "translate-now"
+    },
+    {
+      "key": "599b58fdb46e0e55",
+      "location": "X52BAL2.BIN:01:11",
+      "decision": "translate-now"
+    },
+    {
+      "key": "4eda238fd142a3bd",
+      "location": "X52BAL2.BIN:01:12",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9b2abd9349403157",
+      "location": "X52BAL2.BIN:01:14",
+      "decision": "translate-now"
+    },
+    {
+      "key": "30f26e249e2c6f47",
+      "location": "X52BAL2.BIN:01:15",
+      "decision": "translate-now"
+    },
+    {
+      "key": "86cf0404208a7a7c",
+      "location": "X52BAL2.BIN:01:16",
+      "decision": "translate-now"
+    },
+    {
+      "key": "27dac2f85370013f",
+      "location": "X52BAL2.BIN:01:17",
+      "decision": "translate-now"
+    },
+    {
+      "key": "35e81db71d716993",
+      "location": "X52BAL2.BIN:01:18",
+      "decision": "translate-now"
+    },
+    {
+      "key": "296e050880912d0f",
+      "location": "X52BAL2.BIN:01:19",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b249bf01e76255d2",
+      "location": "X52BAL2.BIN:01:1A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fe77d6532b06c221",
+      "location": "X52BAL2.BIN:01:1B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "42b4ee722f8d83f3",
+      "location": "X52BAL2.BIN:01:1C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c1171dc998c4835b",
+      "location": "X52BAL2.BIN:01:1D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5180f52cd6befe7e",
+      "location": "X52BAL2.BIN:01:1E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "626cb0b3d1c91be4",
+      "location": "X52BAL2.BIN:01:1F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9c1b14485e28995c",
+      "location": "X52BAL2.BIN:01:20",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ed1d05d5e6141166",
+      "location": "X52BAL2.BIN:01:22",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9ada086a4bf8726f",
+      "location": "X52BAL2.BIN:01:23",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6bd9dcb4a5aa74cc",
+      "location": "X52BAL2.BIN:01:27",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f0895a6ecc85421e",
+      "location": "X52BAL2.BIN:01:2A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "8d27dafc9f70b0c9",
+      "location": "X52BAL2.BIN:01:2C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a8d414f38026e901",
+      "location": "X52BAL2.BIN:01:2E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5e687428b00a6505",
+      "location": "X52BAL2.BIN:01:30",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b16549c3c50c40bb",
+      "location": "X52BAL2.BIN:01:32",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5b6aa9efb6784cf3",
+      "location": "X52BAL2.BIN:01:33",
+      "decision": "translate-now"
+    },
+    {
+      "key": "01122980e07f7a70",
+      "location": "X52BAL2.BIN:01:34",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ff836a7394fe4021",
+      "location": "X52BAL2.BIN:01:35",
+      "decision": "translate-now"
+    },
+    {
+      "key": "177ddca7e8c51f85",
+      "location": "X52BAL2.BIN:01:75",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1bb4d200a7788144",
+      "location": "X52BAL2.BIN:01:78",
+      "decision": "translate-now"
+    },
+    {
+      "key": "56d9d625866ea15e",
+      "location": "X52BAL2.BIN:01:7A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d16afcbc4cd3753c",
+      "location": "X52BAL2.BIN:01:7B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3901926a55c6bc17",
+      "location": "X52BAL2.BIN:01:7D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "520c756bc586fa22",
+      "location": "X52BAL2.BIN:01:7E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "af3698dd59b99b16",
+      "location": "X52BAL2.BIN:01:7F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6a7fdb21a986824b",
+      "location": "X52BAL2.BIN:01:80",
+      "decision": "translate-now"
+    },
+    {
+      "key": "339abbfa5be59fc2",
+      "location": "X52BAL2.BIN:01:81",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7e152f25a420012c",
+      "location": "X52BAL2.BIN:01:82",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f191e35c5dabde66",
+      "location": "X52BAL2.BIN:01:83",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9f046faca470cd5e",
+      "location": "X52BAL2.BIN:01:8A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c8536f8b18af8561",
+      "location": "X52BAL2.BIN:01:8B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "59b6c56e008b3257",
+      "location": "X52BAL2.BIN:01:8C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c55e6c18329ec1ad",
+      "location": "X52BAL2.BIN:01:8D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3d4a04f71f10c669",
+      "location": "X52BAL2.BIN:01:8E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "33116ee1c4cf75ed",
+      "location": "X52BAL2.BIN:01:8F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "20529656c5d2c038",
+      "location": "X52BAL2.BIN:01:90",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9326c19ba70d55c1",
+      "location": "X52BAL2.BIN:01:91",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f47aed22f1298ab3",
+      "location": "X52BAL2.BIN:01:92",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1bf355ac3d2e6275",
+      "location": "X52BAL2.BIN:01:93",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3c6a6fef95fa8ef5",
+      "location": "X52BAL2.BIN:01:94",
+      "decision": "translate-now"
+    },
+    {
+      "key": "115c5de4e9e049c9",
+      "location": "X52BAL2.BIN:01:96",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9ee85bbc7d8c0e48",
+      "location": "X52BAL2.BIN:01:97",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7f8bfae2264100a8",
+      "location": "X52BAL2.BIN:01:98",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e7c2685c058bcdb4",
+      "location": "X52BAL2.BIN:01:99",
+      "decision": "translate-now"
+    },
+    {
+      "key": "aa94472d66431471",
+      "location": "X52BAL2.BIN:01:9A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5f4d9184dfe6e0a7",
+      "location": "X52BAL2.BIN:01:9B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "60a61c73811a72c4",
+      "location": "X52BAL2.BIN:01:9D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2528c39e472faf2c",
+      "location": "X52BAL2.BIN:01:9E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "898a8e7334ecda1d",
+      "location": "X52BAL2.BIN:01:9F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7bb694ab89600629",
+      "location": "X52BAL2.BIN:01:A0",
+      "decision": "translate-now"
+    },
+    {
+      "key": "89f151edd55d5a63",
+      "location": "X52BAL2.BIN:01:A1",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d6ce86bfacb42cc3",
+      "location": "X52BAL2.BIN:01:A2",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c54807b33ffc01ab",
+      "location": "X52BAL2.BIN:01:A3",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2e1122e59c500980",
+      "location": "X52BAL2.BIN:01:A4",
+      "decision": "translate-now"
+    },
+    {
+      "key": "36e96ed4dbadbea5",
+      "location": "X52BAL2.BIN:01:A5",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e16d6404e778d989",
+      "location": "X52BAL2.BIN:01:A6",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e5145ff2e3bc1ac8",
+      "location": "X52BAL2.BIN:01:A7",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ff35f843730df8e3",
+      "location": "X52BAL2.BIN:01:A8",
+      "decision": "translate-now"
+    },
+    {
+      "key": "26076d026b3dcb36",
+      "location": "X52BAL2.BIN:01:BF",
+      "decision": "translate-now"
+    },
+    {
+      "key": "02ff5a2402731cdf",
+      "location": "X52BAL2.BIN:01:C0",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1abc015c4b21b77e",
+      "location": "X52BAL2.BIN:01:C1",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e89743fd4016dd11",
+      "location": "X52BAL2.BIN:01:C2",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3f588440696dd329",
+      "location": "X52BAL2.BIN:01:C3",
+      "decision": "translate-now"
+    },
+    {
+      "key": "57c905cbf3b789b1",
+      "location": "X52BAL2.BIN:01:C4",
+      "decision": "translate-now"
+    },
+    {
+      "key": "00dcbfa129167481",
+      "location": "X52BAL2.BIN:01:C5",
+      "decision": "translate-now"
+    },
+    {
+      "key": "8dbf40f67872db30",
+      "location": "X52BAL2.BIN:01:C6",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7b058b181322c531",
+      "location": "X52BAL2.BIN:01:C7",
+      "decision": "translate-now"
+    },
+    {
+      "key": "80475626466dd1d2",
+      "location": "X52BAL2.BIN:01:C8",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c667e564182cfb81",
+      "location": "X52BAL2.BIN:01:C9",
+      "decision": "translate-now"
+    },
+    {
+      "key": "279b23fb70f1ebde",
+      "location": "X52BAL2.BIN:01:CA",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ca1d2abd835fe5c4",
+      "location": "X52BAL2.BIN:01:CB",
+      "decision": "translate-now"
+    },
+    {
+      "key": "4fa384b4c39dcb9b",
+      "location": "X52BAL2.BIN:01:CE",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c6e8aebe92ceb876",
+      "location": "X52BAL2.BIN:01:DF",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9ba77ee84220f5b9",
+      "location": "X52BAL2.BIN:01:E0",
+      "decision": "translate-now"
+    },
+    {
+      "key": "058b6933befcb626",
+      "location": "X52BAL2.BIN:01:E1",
+      "decision": "translate-now"
+    },
+    {
+      "key": "020f155d1f8b841d",
+      "location": "X52BAL2.BIN:01:E3",
+      "decision": "translate-now"
+    },
+    {
+      "key": "cb60ddf42ac68bb8",
+      "location": "X52BAL2.BIN:01:E5",
+      "decision": "translate-now"
+    },
+    {
+      "key": "669b2b2f40aeb653",
+      "location": "X52BAL2.BIN:05:00",
+      "decision": "translate-now"
+    },
+    {
+      "key": "768663d9f10a115d",
+      "location": "X52BAL2.BIN:05:01",
+      "decision": "translate-now"
+    },
+    {
+      "key": "4509cfcb0e087fe4",
+      "location": "X52BAL2.BIN:05:02",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2c7e1defd21f79fb",
+      "location": "X52BAL2.BIN:05:03",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fe5e3b102f480b5e",
+      "location": "X52BAL2.BIN:05:04",
+      "decision": "translate-now"
+    },
+    {
+      "key": "cf2421bcdad915c1",
+      "location": "X52BAL2.BIN:05:05",
+      "decision": "translate-now"
+    },
+    {
+      "key": "eaf3def09a7bf78d",
+      "location": "X52BAL2.BIN:05:06",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fc85b31ff326fb07",
+      "location": "X52BAL2.BIN:05:07",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7d9ec3246247c32e",
+      "location": "X52BAL2.BIN:05:08",
+      "decision": "translate-now"
+    },
+    {
+      "key": "0544aed1ee6928bf",
+      "location": "X52BAL2.BIN:05:09",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f768b4ce07b5eb35",
+      "location": "X52BAL2.BIN:05:0A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ff5feca1f67a23d3",
+      "location": "X52BAL2.BIN:05:0B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5886ab1c29489bcd",
+      "location": "X52BAL2.BIN:05:0C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "365e835aaf53db18",
+      "location": "X52BAL2.BIN:05:0D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c1fe43831e4885cd",
+      "location": "X52BAL2.BIN:05:0E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ce2792bbe50bd00d",
+      "location": "X52BAL2.BIN:05:0F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b3fb6cee8fa0a44d",
+      "location": "X52BAL2.BIN:05:11",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3435e4afdddaf2ea",
+      "location": "X52BAL2.BIN:05:12",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e1a6d7202942ec9c",
+      "location": "X52BAL2.BIN:05:14",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3c2bdb6b23f8ca85",
+      "location": "X52BAL2.BIN:05:15",
+      "decision": "translate-now"
+    },
+    {
+      "key": "13258a605480ebea",
+      "location": "X52BAL2.BIN:05:16",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f2847eea534f509c",
+      "location": "X52BAL2.BIN:05:17",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b8fc40ef3b2f5f11",
+      "location": "X52BAL2.BIN:05:18",
+      "decision": "translate-now"
+    },
+    {
+      "key": "8e19711b95277761",
+      "location": "X52BAL2.BIN:05:19",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d5c023443943d3b3",
+      "location": "X52BAL2.BIN:05:1B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d844ebdece3c1df5",
+      "location": "X52BAL2.BIN:05:1C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "62e6c5216478907d",
+      "location": "X52BAL2.BIN:05:1E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ce2ea262f4400da6",
+      "location": "X52BAL2.BIN:05:1F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5472059ea8bd64e8",
+      "location": "X52BAL2.BIN:05:20",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b462c77d91da5809",
+      "location": "X52BAL2.BIN:05:21",
+      "decision": "translate-now"
+    },
+    {
+      "key": "163ea7cef75154bd",
+      "location": "X52BAL2.BIN:05:22",
+      "decision": "translate-now"
+    },
+    {
+      "key": "00346587907ff1f3",
+      "location": "X52BAL2.BIN:05:23",
+      "decision": "translate-now"
+    },
+    {
+      "key": "abd40bd0d583643d",
+      "location": "X52BAL2.BIN:05:24",
+      "decision": "translate-now"
+    },
+    {
+      "key": "771ad4dfe0a2f85f",
+      "location": "X52BAL2.BIN:05:25",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5919315451c7befc",
+      "location": "X52BAL2.BIN:05:26",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b5218ae9c99f9a04",
+      "location": "X52BAL2.BIN:05:27",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6219e27845d9aa4f",
+      "location": "X52BAL2.BIN:05:28",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fef41bac75727529",
+      "location": "X52BAL2.BIN:05:29",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fdb5060ebd08b297",
+      "location": "X52BAL2.BIN:05:2A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d72b935934e294ba",
+      "location": "X52BAL2.BIN:05:2B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fca306e6b116551e",
+      "location": "X52BAL2.BIN:05:2C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "858a27da935b2193",
+      "location": "X52BAL2.BIN:05:2D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6d844dd2983e1c21",
+      "location": "X52BAL2.BIN:05:2E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a9c24b84869f260c",
+      "location": "X52BAL2.BIN:05:2F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "144bca4a4ef82e90",
+      "location": "X52BAL2.BIN:05:30",
+      "decision": "translate-now"
+    },
+    {
+      "key": "88fec397e30b6068",
+      "location": "X52BAL2.BIN:05:31",
+      "decision": "translate-now"
+    },
+    {
+      "key": "21f01950606cac7e",
+      "location": "X52BAL2.BIN:05:32",
+      "decision": "translate-now"
+    },
+    {
+      "key": "16244ef0182a3298",
+      "location": "X52BAL2.BIN:05:33",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b5f81def4b72edd5",
+      "location": "X52BAL2.BIN:05:34",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f2f1f419f8a13f15",
+      "location": "X52BAL2.BIN:05:35",
+      "decision": "translate-now"
+    },
+    {
+      "key": "daed56e3c791996b",
+      "location": "X52BAL2.BIN:05:36",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e75244bafc210d2f",
+      "location": "X52BAL2.BIN:05:37",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2519cece4fe6f752",
+      "location": "X52BAL2.BIN:05:38",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2df92698257f038f",
+      "location": "X52BAL2.BIN:05:39",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c51d6a63276296f7",
+      "location": "X52BAL2.BIN:05:3A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7e14fd811b50d5c1",
+      "location": "X52BAL2.BIN:05:3B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e50c6094d604dd6b",
+      "location": "X52BAL2.BIN:05:3C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e33518297ab7ce24",
+      "location": "X52BAL2.BIN:05:3D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c798244579703fbd",
+      "location": "X52BAL2.BIN:05:3F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e50be68ff043d20d",
+      "location": "X52BAL2.BIN:05:40",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9f51d89cd6447cfa",
+      "location": "X52BAL2.BIN:05:41",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b87142f3db0d9159",
+      "location": "X52BAL2.BIN:05:42",
+      "decision": "translate-now"
+    },
+    {
+      "key": "062658b4e87fe4c2",
+      "location": "X52BAL2.BIN:05:43",
+      "decision": "translate-now"
+    },
+    {
+      "key": "75d94dbf78f570d6",
+      "location": "X52BAL2.BIN:05:44",
+      "decision": "translate-now"
+    },
+    {
+      "key": "123bf7c2512e3e40",
+      "location": "X52BAL2.BIN:05:45",
+      "decision": "translate-now"
+    },
+    {
+      "key": "23c1d25a86e952f8",
+      "location": "X52BAL2.BIN:05:46",
+      "decision": "translate-now"
+    },
+    {
+      "key": "574c712768dc82a1",
+      "location": "X52BAL2.BIN:05:47",
+      "decision": "translate-now"
+    },
+    {
+      "key": "af8eebc1586e9ec2",
+      "location": "X52BAL2.BIN:05:48",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e3b810fc433a13c5",
+      "location": "X52BAL2.BIN:05:49",
+      "decision": "translate-now"
+    },
+    {
+      "key": "87e244ac4a7d3428",
+      "location": "X52BAL2.BIN:05:4A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a2c3f74a749ffcf7",
+      "location": "X52BAL2.BIN:05:4B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9a81b22d4b853ae6",
+      "location": "X52BAL2.BIN:05:4C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a8ba9f0d24838cd5",
+      "location": "X52BAL2.BIN:05:4D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "96d67b1a21eb5b89",
+      "location": "X52BAL2.BIN:05:4E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2bc4d85fc6080b5c",
+      "location": "X52BAL2.BIN:05:4F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "46a065fd0bca9c5c",
+      "location": "X52BAL2.BIN:05:50",
+      "decision": "translate-now"
+    },
+    {
+      "key": "335778b12570bad6",
+      "location": "X52BAL2.BIN:05:51",
+      "decision": "translate-now"
+    },
+    {
+      "key": "950f0eb0cdc11a7f",
+      "location": "X52BAL2.BIN:05:52",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2b4d0ed7b6a0d5c2",
+      "location": "X52BAL2.BIN:05:53",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c86ac81e72b68a9d",
+      "location": "X52BAL2.BIN:05:54",
+      "decision": "translate-now"
+    },
+    {
+      "key": "5e3134a1c2f616f6",
+      "location": "X52BAL2.BIN:05:55",
+      "decision": "translate-now"
+    },
+    {
+      "key": "59b9d2b3dd97f316",
+      "location": "X52BAL2.BIN:05:56",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fa2db5b28f09389d",
+      "location": "X52BAL2.BIN:05:57",
+      "decision": "translate-now"
+    },
+    {
+      "key": "72c517e5ef290535",
+      "location": "X52BAL2.BIN:05:58",
+      "decision": "translate-now"
+    },
+    {
+      "key": "563fff4d6a13bfbc",
+      "location": "X52BAL2.BIN:05:59",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e085252c4bc7687f",
+      "location": "X52BAL2.BIN:05:5A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "0a8afdf3ddba39da",
+      "location": "X52BAL2.BIN:05:5B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ddcec98c958076ef",
+      "location": "X52BAL2.BIN:05:5C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "cfbaa1843882e5af",
+      "location": "X52BAL2.BIN:05:5D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fd26531fb0a822fb",
+      "location": "X52BAL2.BIN:05:5E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "bca3c90cc038af22",
+      "location": "X52BAL2.BIN:05:5F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "9a2ad2b02dfcf346",
+      "location": "X52BAL2.BIN:05:60",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2ddc8dbf75ac3b36",
+      "location": "X52BAL2.BIN:05:61",
+      "decision": "translate-now"
+    },
+    {
+      "key": "4fa8688117bf8d48",
+      "location": "X52BAL2.BIN:05:62",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6f7a19bf7febb50e",
+      "location": "X52BAL2.BIN:05:63",
+      "decision": "translate-now"
+    },
+    {
+      "key": "7fef2e02bb453c00",
+      "location": "X52BAL2.BIN:05:64",
+      "decision": "translate-now"
+    },
+    {
+      "key": "07102933faa002bd",
+      "location": "X52BAL2.BIN:05:65",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a1f33e84f31e611d",
+      "location": "X52BAL2.BIN:05:66",
+      "decision": "translate-now"
+    },
+    {
+      "key": "67f033495f37cb99",
+      "location": "X52BAL2.BIN:05:67",
+      "decision": "translate-now"
+    },
+    {
+      "key": "8479d3c06b9aac83",
+      "location": "X52BAL2.BIN:05:68",
+      "decision": "translate-now"
+    },
+    {
+      "key": "bd9e8a6e0ef391d3",
+      "location": "X52BAL2.BIN:05:69",
+      "decision": "translate-now"
+    },
+    {
+      "key": "026a3e991058e570",
+      "location": "X52BAL2.BIN:05:6A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6e67ba9e7826c283",
+      "location": "X52BAL2.BIN:05:6B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "242f718c16b67b29",
+      "location": "X52BAL2.BIN:05:6C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "666c7d8c5e152816",
+      "location": "X52BAL2.BIN:05:6D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "307c49097ecf8c02",
+      "location": "X52BAL2.BIN:05:6E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "6c716f1cb6ea0f16",
+      "location": "X52BAL2.BIN:05:6F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "292df20f121c37a6",
+      "location": "X52BAL2.BIN:07:00",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f7bc5e3dfc5678a2",
+      "location": "X52BAL2.BIN:07:01",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2d449f96c39db1f3",
+      "location": "X52BAL2.BIN:07:02",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d819751f2e42e64c",
+      "location": "X52BAL2.BIN:07:03",
+      "decision": "translate-now"
+    },
+    {
+      "key": "55184ad29f91e90e",
+      "location": "X52BAL2.BIN:07:04",
+      "decision": "translate-now"
+    },
+    {
+      "key": "95ab98e3c0583735",
+      "location": "X52BAL2.BIN:07:05",
+      "decision": "translate-now"
+    },
+    {
+      "key": "0a2b3f10bf8aca10",
+      "location": "X52BAL2.BIN:07:06",
+      "decision": "translate-now"
+    },
+    {
+      "key": "3f4425235f7dfb71",
+      "location": "X52BAL2.BIN:07:07",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2a61d0243f210a31",
+      "location": "X52BAL2.BIN:07:08",
+      "decision": "translate-now"
+    },
+    {
+      "key": "e2f5ee83a3822019",
+      "location": "X52BAL2.BIN:07:09",
+      "decision": "translate-now"
+    },
+    {
+      "key": "4a49e0eb70674134",
+      "location": "X52BAL2.BIN:07:0A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1bc1a1c11702e29c",
+      "location": "X52BAL2.BIN:07:0B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "0c8a31db571ee7d4",
+      "location": "X52BAL2.BIN:07:0C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "2f04bff16b1cbcca",
+      "location": "X52BAL2.BIN:07:0D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ad9898d4660d5235",
+      "location": "X52BAL2.BIN:07:0E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "ab653d00bedd0dc7",
+      "location": "X52BAL2.BIN:07:0F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "965eddff7b0f3654",
+      "location": "X52BAL2.BIN:07:10",
+      "decision": "translate-now"
+    },
+    {
+      "key": "66443d566a3156c3",
+      "location": "X52BAL2.BIN:07:11",
+      "decision": "translate-now"
+    },
+    {
+      "key": "63548a17f7cbdf84",
+      "location": "X52BAL2.BIN:07:12",
+      "decision": "translate-now"
+    },
+    {
+      "key": "c96d2641b5a55821",
+      "location": "X52BAL2.BIN:07:13",
+      "decision": "translate-now"
+    },
+    {
+      "key": "b6b96ff6167ca264",
+      "location": "X52BAL2.BIN:07:14",
+      "decision": "translate-now"
+    },
+    {
+      "key": "bfdab87e7ac1eb98",
+      "location": "X52BAL2.BIN:07:15",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f56eb4c4127ee581",
+      "location": "X52BAL2.BIN:07:16",
+      "decision": "translate-now"
+    },
+    {
+      "key": "bb992d55b20c5883",
+      "location": "X52BAL2.BIN:07:17",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f7ead667265aba6e",
+      "location": "X52BAL2.BIN:07:18",
+      "decision": "translate-now"
+    },
+    {
+      "key": "fee9e3f5a51f9b3c",
+      "location": "X52BAL2.BIN:07:19",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1f03235762aaed16",
+      "location": "X52BAL2.BIN:07:1A",
+      "decision": "translate-now"
+    },
+    {
+      "key": "94a8c646fca17c67",
+      "location": "X52BAL2.BIN:07:1B",
+      "decision": "translate-now"
+    },
+    {
+      "key": "1b99fe21b2552efe",
+      "location": "X52BAL2.BIN:07:1C",
+      "decision": "translate-now"
+    },
+    {
+      "key": "60ce410b607227d2",
+      "location": "X52BAL2.BIN:07:1D",
+      "decision": "translate-now"
+    },
+    {
+      "key": "d558611dee5d1c92",
+      "location": "X52BAL2.BIN:07:1F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "babd72c96b2ad6cb",
+      "location": "X5JINMEI.BIN:05:00",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a168428803ad997d",
+      "location": "X5JINMEI.BIN:05:0F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "10476a4179e31145",
+      "location": "X5JINMEI.BIN:05:1F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "a41cdca3fb6f980a",
+      "location": "X5JINMEI.BIN:05:2F",
+      "decision": "translate-now"
+    },
+    {
+      "key": "0362231312e92264",
+      "location": "X5JINMEI.BIN:05:30",
+      "decision": "translate-now"
+    },
+    {
+      "key": "f1380b2a8051167c",
+      "location": "X5JINMEI.BIN:05:4E",
+      "decision": "translate-now"
+    },
+    {
+      "key": "67cbcd90f6439275",
+      "location": "X5JINMEI.BIN:05:6E",
+      "decision": "translate-now"
+    }
+  ],
+  "deferred": [
+    {
+      "key": "73f57701b3f091d6",
+      "location": "X52BAL2.BIN:01:E6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "23780ee3916c91de",
+      "location": "X52BAL2.BIN:01:E9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a6904479dd368ee2",
+      "location": "X52BAL2.BIN:01:F0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2bdc54513a28ea09",
+      "location": "X52BAL2.BIN:05:70",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9e58e563b07aedf7",
+      "location": "X52BAL2.BIN:05:71",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "cd86b00c1a301e4a",
+      "location": "X52BAL2.BIN:05:72",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "003f0347cd33f18d",
+      "location": "X52BAL2.BIN:05:73",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "20c91251e2cad928",
+      "location": "X52BAL2.BIN:05:74",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2886aaacc2be42c7",
+      "location": "X52BAL2.BIN:05:75",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "00214a60657f63eb",
+      "location": "X52BAL2.BIN:05:76",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "537997d33e581425",
+      "location": "X52BAL2.BIN:05:77",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "62acd0a0e80f9c62",
+      "location": "X52BAL2.BIN:05:79",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "315b9f39b146cbb2",
+      "location": "X52BAL2.BIN:05:7A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7ac0af33ba373289",
+      "location": "X52BAL2.BIN:05:7B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "801ff7d534d2c74f",
+      "location": "X52BAL2.BIN:05:7C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "56240d4db8832115",
+      "location": "X52BAL2.BIN:05:7D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c1908b729497d6aa",
+      "location": "X52BAL2.BIN:05:7E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b97e92b88e19df6b",
+      "location": "X52BAL2.BIN:05:7F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8e9a50c5ebeca69a",
+      "location": "X52BAL2.BIN:05:80",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "96ff78d5fca004a0",
+      "location": "X52BAL2.BIN:05:81",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e62f42fb2c926254",
+      "location": "X52BAL2.BIN:05:82",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "cb696592cdadbc5e",
+      "location": "X52BAL2.BIN:05:83",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a35dc6222efeed1b",
+      "location": "X52BAL2.BIN:05:84",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2134125cff05b567",
+      "location": "X52BAL2.BIN:05:85",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c6d12103a93cf99c",
+      "location": "X52BAL2.BIN:05:86",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fb118808d35f38c0",
+      "location": "X52BAL2.BIN:05:87",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "43bb2dda5c35b7c9",
+      "location": "X52BAL2.BIN:05:88",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e65d4fd238aceaf4",
+      "location": "X52BAL2.BIN:05:89",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6326782f71396a37",
+      "location": "X52BAL2.BIN:05:8A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "75a8b42a4c9338bb",
+      "location": "X52BAL2.BIN:05:8B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a4cd8361327f2162",
+      "location": "X52BAL2.BIN:05:8C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d267e2fbe1688cb8",
+      "location": "X52BAL2.BIN:05:8D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7860efbdd4fdd5fb",
+      "location": "X52BAL2.BIN:05:8E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e3ece8a66718e3e8",
+      "location": "X52BAL2.BIN:05:8F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1e76c55b3ffa8e16",
+      "location": "X52BAL2.BIN:05:90",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "514845cb2a0d3361",
+      "location": "X52BAL2.BIN:05:91",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c68b2803057cc74e",
+      "location": "X52BAL2.BIN:05:92",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8fb935832355ff8f",
+      "location": "X52BAL2.BIN:05:93",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6fd28ff975f5ae35",
+      "location": "X52BAL2.BIN:05:94",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3d2b68a0a7c94fa7",
+      "location": "X52BAL2.BIN:05:95",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6330c94ade52440d",
+      "location": "X52BAL2.BIN:05:96",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ab74000e286ab8ae",
+      "location": "X52BAL2.BIN:05:97",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9f7b9b38cb5f7bce",
+      "location": "X52BAL2.BIN:05:98",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0757867269f9afa2",
+      "location": "X52BAL2.BIN:05:99",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "be1c0fac386f9b99",
+      "location": "X52BAL2.BIN:05:9A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "920434d9b005280f",
+      "location": "X52BAL2.BIN:05:9B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b7737d788fe1611b",
+      "location": "X52BAL2.BIN:05:9C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0289c123976fee41",
+      "location": "X52BAL2.BIN:05:9D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d2f9699317027268",
+      "location": "X52BAL2.BIN:05:9E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "24f362542b0c0b36",
+      "location": "X52BAL2.BIN:05:9F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6cbf32885d758ec5",
+      "location": "X52BAL2.BIN:05:A0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "db9f2fc9ce7c0af7",
+      "location": "X52BAL2.BIN:05:A1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e65fe3fa95f39950",
+      "location": "X52BAL2.BIN:05:A2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "39c5ccc459d7db69",
+      "location": "X52BAL2.BIN:05:A3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2b223f0ba4fc705d",
+      "location": "X52BAL2.BIN:05:A4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fc87cb8273304578",
+      "location": "X52BAL2.BIN:05:A5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0cdbe9684a302114",
+      "location": "X52BAL2.BIN:05:A6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "506ee7f67efdcf69",
+      "location": "X52BAL2.BIN:05:A7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e040a27ddce29b4a",
+      "location": "X52BAL2.BIN:05:A8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "208a3da11e229e19",
+      "location": "X52BAL2.BIN:05:A9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c9437d1d29d9e7a6",
+      "location": "X52BAL2.BIN:05:AA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2a4058b83beb2473",
+      "location": "X52BAL2.BIN:05:AB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ae9cd99df5a216f6",
+      "location": "X52BAL2.BIN:05:AC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a4e1939739efd3fa",
+      "location": "X52BAL2.BIN:05:AD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9c46d129ef364044",
+      "location": "X52BAL2.BIN:05:AE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d2bbe19d20e431b6",
+      "location": "X52BAL2.BIN:05:AF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9c25b22ed327875e",
+      "location": "X52BAL2.BIN:05:B0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b9330b6dcc915b53",
+      "location": "X52BAL2.BIN:05:B1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4fe170c841bc2d23",
+      "location": "X52BAL2.BIN:05:B2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "58819e5ec46d3848",
+      "location": "X52BAL2.BIN:05:B3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5e83af3ae07dc80a",
+      "location": "X52BAL2.BIN:05:B4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9cedcad655f84183",
+      "location": "X52BAL2.BIN:05:B5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "de3af38b0e749191",
+      "location": "X52BAL2.BIN:05:B6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a516271b286ac3bd",
+      "location": "X52BAL2.BIN:05:B7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b7079b3a0ef89496",
+      "location": "X52BAL2.BIN:05:B8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a72b2e8dc9bca2c3",
+      "location": "X52BAL2.BIN:05:B9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2ca3dcf819bca65e",
+      "location": "X52BAL2.BIN:05:BA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "aa2f75e1e90c183f",
+      "location": "X52BAL2.BIN:05:BB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3be35d569c55fe23",
+      "location": "X52BAL2.BIN:05:BC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5d708c2c61f60247",
+      "location": "X52BAL2.BIN:05:BD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0eb0cf7845997414",
+      "location": "X52BAL2.BIN:05:BE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "97fddc5cefb63529",
+      "location": "X52BAL2.BIN:05:C0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5239d345b65ae49f",
+      "location": "X52BAL2.BIN:05:C1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4d9b599038d9e80f",
+      "location": "X52BAL2.BIN:05:C2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "34633f46c0658c7b",
+      "location": "X52BAL2.BIN:05:C3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "25f7c072adaafc6a",
+      "location": "X52BAL2.BIN:05:C4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3b8c72036a62c617",
+      "location": "X52BAL2.BIN:05:C5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2731dd073fdf274c",
+      "location": "X52BAL2.BIN:05:C6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "09d4e774d1f3660e",
+      "location": "X52BAL2.BIN:05:C7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "63ccd78fb48b2291",
+      "location": "X52BAL2.BIN:05:C8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8ac46397534c1972",
+      "location": "X52BAL2.BIN:05:C9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7e0e91127a63512b",
+      "location": "X52BAL2.BIN:05:CA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0833c968e11bf387",
+      "location": "X52BAL2.BIN:05:CB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4de95d5726c2c97e",
+      "location": "X52BAL2.BIN:05:CC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "474ef95fee9b4da0",
+      "location": "X52BAL2.BIN:05:CD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b7461abe02c3c703",
+      "location": "X52BAL2.BIN:05:CE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "24c16a8ad100f681",
+      "location": "X52BAL2.BIN:05:CF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "69e0dbf872d79106",
+      "location": "X52BAL2.BIN:05:D0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6b55efff1808b1e5",
+      "location": "X52BAL2.BIN:05:D1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e20674bb615b7634",
+      "location": "X52BAL2.BIN:05:D2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a4b518a9efa900af",
+      "location": "X52BAL2.BIN:05:D3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "15663dbb7dd34c7f",
+      "location": "X52BAL2.BIN:05:D4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "03243745a3270f97",
+      "location": "X52BAL2.BIN:05:D5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "79212e531aaace4c",
+      "location": "X52BAL2.BIN:05:D6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0ae7215b12437a3c",
+      "location": "X52BAL2.BIN:05:D7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "06a97ff683b080de",
+      "location": "X52BAL2.BIN:05:D8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "dbd5c4ae14f7075b",
+      "location": "X52BAL2.BIN:05:D9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "62a45d9c4f1c0d20",
+      "location": "X52BAL2.BIN:05:DA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b8450f83377b0bcf",
+      "location": "X52BAL2.BIN:05:DB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0e6b83b6ec9a3f4b",
+      "location": "X52BAL2.BIN:05:DC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d6f8ffc2558a51ea",
+      "location": "X52BAL2.BIN:05:DD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "53387c832019e04a",
+      "location": "X52BAL2.BIN:05:DE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "976b99c8fc4b6d5d",
+      "location": "X52BAL2.BIN:05:DF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b24a9b8af4c665a3",
+      "location": "X52BAL2.BIN:05:E1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6651f664076c0283",
+      "location": "X52BAL2.BIN:05:EA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7ebe6a7cb1e040dd",
+      "location": "X52BAL2.BIN:05:F9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fe7eb36c63d0f3a3",
+      "location": "X52BAL2.BIN:05:FA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7613669df37ea64d",
+      "location": "X52BAL2.BIN:05:FC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ef21d424927877ba",
+      "location": "X52BAL2.BIN:05:FD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1364ec271b962168",
+      "location": "X52BAL2.BIN:05:FF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b730edeb4b05f9bf",
+      "location": "X52BAL2.BIN:06:00",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ee242f9437a8150d",
+      "location": "X52BAL2.BIN:06:01",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "174a47caf9196d73",
+      "location": "X52BAL2.BIN:06:04",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "17446bb8043e43d8",
+      "location": "X52BAL2.BIN:06:05",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "672e567293ae6866",
+      "location": "X52BAL2.BIN:06:07",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8475e5c63963a1ee",
+      "location": "X52BAL2.BIN:06:08",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4321424f518c65db",
+      "location": "X52BAL2.BIN:06:0A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fc867fb9347d811d",
+      "location": "X52BAL2.BIN:06:0B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7922b483491df8eb",
+      "location": "X52BAL2.BIN:06:0C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "dbef19e638ad1767",
+      "location": "X52BAL2.BIN:06:0D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8b8e89b176369799",
+      "location": "X52BAL2.BIN:06:0E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5740cca52209c3a2",
+      "location": "X52BAL2.BIN:06:0F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d6d3bfce808d52cd",
+      "location": "X52BAL2.BIN:06:10",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5e320ad58afeb297",
+      "location": "X52BAL2.BIN:06:11",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9f21bb81af18dda8",
+      "location": "X52BAL2.BIN:06:12",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3a8c42d07680e28e",
+      "location": "X52BAL2.BIN:06:14",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "70a0febb50eb8bc5",
+      "location": "X52BAL2.BIN:06:15",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a14a4f2056959645",
+      "location": "X52BAL2.BIN:06:16",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "60763f4eb9a6904e",
+      "location": "X52BAL2.BIN:06:17",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "69fb1bb6b8420d3c",
+      "location": "X52BAL2.BIN:06:18",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e9531c12bec00c32",
+      "location": "X52BAL2.BIN:06:19",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0a38447cc6bb1b99",
+      "location": "X52BAL2.BIN:06:1C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e867606548b828e3",
+      "location": "X52BAL2.BIN:06:1D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "049aae14e204cda6",
+      "location": "X52BAL2.BIN:06:20",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "eb749adfce4fe71a",
+      "location": "X52BAL2.BIN:06:21",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4fa8e352bd30073a",
+      "location": "X52BAL2.BIN:06:22",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "05bda86536cdfb4c",
+      "location": "X52BAL2.BIN:06:23",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "59ce31b50e2f95ac",
+      "location": "X52BAL2.BIN:06:24",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "55a7cd7c1fcf30ce",
+      "location": "X52BAL2.BIN:06:25",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "93ccb520961fb284",
+      "location": "X52BAL2.BIN:06:26",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1d459eb971929a23",
+      "location": "X52BAL2.BIN:06:27",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6d4b6566d7faee3f",
+      "location": "X52BAL2.BIN:06:28",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "cb59773e76cf3816",
+      "location": "X52BAL2.BIN:06:29",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "bcc3dd9782ed0280",
+      "location": "X52BAL2.BIN:06:2B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9c31d50a04485d2f",
+      "location": "X52BAL2.BIN:06:2E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1d562cc153f0407d",
+      "location": "X52BAL2.BIN:06:2F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1889f6163c2f3c05",
+      "location": "X52BAL2.BIN:06:32",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fdb23a1c19306404",
+      "location": "X52BAL2.BIN:06:33",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "355e612dc9d2d159",
+      "location": "X52BAL2.BIN:06:34",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2655ce29753c5adb",
+      "location": "X52BAL2.BIN:06:35",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5264922eb3b8ab73",
+      "location": "X52BAL2.BIN:06:39",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "278e4ff2be8d6580",
+      "location": "X52BAL2.BIN:06:3B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "394c6456bb4e439c",
+      "location": "X52BAL2.BIN:06:3F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "dbdbbb7f26ca9e46",
+      "location": "X52BAL2.BIN:06:41",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d2c4dcdae7c25505",
+      "location": "X52BAL2.BIN:06:42",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f1db748a48cdcea5",
+      "location": "X52BAL2.BIN:06:43",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c04aa31d09e35627",
+      "location": "X52BAL2.BIN:06:49",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "42056d21f32d681a",
+      "location": "X52BAL2.BIN:06:4A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6f9e0f4a9a6f551a",
+      "location": "X52BAL2.BIN:06:4B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "14e9b993a33a058c",
+      "location": "X52BAL2.BIN:06:4D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8d9a5c9de1ee2c6a",
+      "location": "X52BAL2.BIN:06:4E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0efb5a2b31024f61",
+      "location": "X52BAL2.BIN:06:4F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "db752ccc6d23998c",
+      "location": "X52BAL2.BIN:06:53",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8a6360a2b15d2354",
+      "location": "X52BAL2.BIN:06:54",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9d37033ee0fcf518",
+      "location": "X52BAL2.BIN:06:55",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "cc13ae60d144c78f",
+      "location": "X52BAL2.BIN:06:5A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0f9376665fe62d37",
+      "location": "X52BAL2.BIN:06:5E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "46787f11d514fe06",
+      "location": "X52BAL2.BIN:06:5F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e64acb3b1161e2bc",
+      "location": "X52BAL2.BIN:06:60",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fca256da91577cbc",
+      "location": "X52BAL2.BIN:06:61",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e70bdb9eb4753867",
+      "location": "X52BAL2.BIN:06:62",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f22f53b4f6eefcf7",
+      "location": "X52BAL2.BIN:06:63",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9efe2fa3a4bad2a8",
+      "location": "X52BAL2.BIN:06:65",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8732d328c7169e30",
+      "location": "X52BAL2.BIN:06:66",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4ba63216b2cb92c7",
+      "location": "X52BAL2.BIN:06:67",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a0eab15ac25efc8f",
+      "location": "X52BAL2.BIN:06:69",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5826555ffe329c01",
+      "location": "X52BAL2.BIN:06:6C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4e40690f2ed2e622",
+      "location": "X52BAL2.BIN:06:6D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "bb4bc59772a0c7b5",
+      "location": "X52BAL2.BIN:06:6F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b5110a44b97ee390",
+      "location": "X52BAL2.BIN:06:70",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3a59ace7381345ea",
+      "location": "X52BAL2.BIN:06:75",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "473ddab7b4f8e5f1",
+      "location": "X52BAL2.BIN:06:7F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "51f266c967997dc1",
+      "location": "X52BAL2.BIN:06:80",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f654f7e9664edd5a",
+      "location": "X52BAL2.BIN:06:99",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9b9301f2d4cb6407",
+      "location": "X52BAL2.BIN:06:A2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "bce8bbfca463e9d2",
+      "location": "X52BAL2.BIN:06:AD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ac645856d3ca0f91",
+      "location": "X52BAL2.BIN:06:B5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e57b4c6f2ac11b39",
+      "location": "X52BAL2.BIN:06:B9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fb8d00293be7a2a0",
+      "location": "X52BAL2.BIN:06:BA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "bb4c94e59e511b0b",
+      "location": "X52BAL2.BIN:06:BF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "73ff07efcd2ce6fe",
+      "location": "X52BAL2.BIN:06:C1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "447c141cdc16ec16",
+      "location": "X52BAL2.BIN:06:C2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "bad4a3bb61548ee2",
+      "location": "X52BAL2.BIN:06:C5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "6e250991e17b3b20",
+      "location": "X52BAL2.BIN:06:C7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5f9e753ea1a6cce3",
+      "location": "X52BAL2.BIN:06:C9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ae3bfd3ea4b8ecbc",
+      "location": "X52BAL2.BIN:06:CA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "02dd7fb48b80efb7",
+      "location": "X52BAL2.BIN:06:CD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f821b73e1f4edb6e",
+      "location": "X52BAL2.BIN:06:CE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2ba5839c4bcd4271",
+      "location": "X52BAL2.BIN:06:CF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7c475b4530eb1e1d",
+      "location": "X52BAL2.BIN:06:D0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4afb182b1495f62f",
+      "location": "X52BAL2.BIN:06:D1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "25ef11c5ff6c81d9",
+      "location": "X52BAL2.BIN:06:D2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f6b3bde56a59a6fa",
+      "location": "X52BAL2.BIN:06:D3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f5fc3a7f2405b9da",
+      "location": "X52BAL2.BIN:06:D4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a84fcfa8474bf12b",
+      "location": "X52BAL2.BIN:06:D5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fc0b97e5eba7c884",
+      "location": "X52BAL2.BIN:06:D6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0d4f6c17641e34cb",
+      "location": "X52BAL2.BIN:06:D7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "971bf3e845784b7f",
+      "location": "X52BAL2.BIN:06:D8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "91bbecbe911bdc1e",
+      "location": "X52BAL2.BIN:06:D9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2c810e07e1f34f99",
+      "location": "X52BAL2.BIN:06:DA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "195b590f4c5d48e0",
+      "location": "X52BAL2.BIN:06:DB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c876ca2fabcdbd40",
+      "location": "X52BAL2.BIN:06:DC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "29de28f5319638b8",
+      "location": "X52BAL2.BIN:06:DD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "deeb5b729c0f8d99",
+      "location": "X52BAL2.BIN:06:DE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c0e10cb934a51167",
+      "location": "X52BAL2.BIN:06:E0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "50db504af3fb0ac8",
+      "location": "X52BAL2.BIN:06:E1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4aa14d15f656c3ee",
+      "location": "X52BAL2.BIN:06:E2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "57eaf8e2fa28b5ae",
+      "location": "X52BAL2.BIN:06:E3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "877829b5f280fa2f",
+      "location": "X52BAL2.BIN:06:E4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "74882ef5be20c9d9",
+      "location": "X52BAL2.BIN:06:E5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9835b1c572d9b68c",
+      "location": "X52BAL2.BIN:06:E6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "53af16b2bfe187bb",
+      "location": "X52BAL2.BIN:06:E7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "dade668202265edf",
+      "location": "X52BAL2.BIN:06:E8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "dca57fc5ab471658",
+      "location": "X52BAL2.BIN:06:E9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f3aaf648edbcca04",
+      "location": "X52BAL2.BIN:06:EA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7b1b64aebfb3246c",
+      "location": "X52BAL2.BIN:06:EB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5ec8d339cccede2e",
+      "location": "X52BAL2.BIN:06:EC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "729bcfe0301894da",
+      "location": "X52BAL2.BIN:06:ED",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d8871dc89406c84d",
+      "location": "X52BAL2.BIN:06:EE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f69212003ad9e5e5",
+      "location": "X52BAL2.BIN:06:EF",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d339a58e05d81caf",
+      "location": "X52BAL2.BIN:06:F0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c561357a2a503f1f",
+      "location": "X52BAL2.BIN:06:F1",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "76273cdb6b639135",
+      "location": "X52BAL2.BIN:06:F3",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f8ea90f1db65a9a7",
+      "location": "X52BAL2.BIN:06:F4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4992202c69af4095",
+      "location": "X52BAL2.BIN:06:F5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "92a3b579a55ffe8a",
+      "location": "X52BAL2.BIN:06:F6",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "52248581bbec036a",
+      "location": "X52BAL2.BIN:06:F7",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "249198c5aca4858a",
+      "location": "X52BAL2.BIN:06:F8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "82bcc672c599cb3c",
+      "location": "X52BAL2.BIN:06:F9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "929cdbb8136fdf17",
+      "location": "X52BAL2.BIN:06:FA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "443f2c252cbb0bf8",
+      "location": "X52BAL2.BIN:06:FB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "60fe3bd87a286512",
+      "location": "X52BAL2.BIN:06:FC",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f9a8603f4b778cdc",
+      "location": "X52BAL2.BIN:06:FD",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f847e9adcb65ae0f",
+      "location": "X52BAL2.BIN:06:FE",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0f03e7659c3cb88a",
+      "location": "X52BAL2.BIN:07:20",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b80fd8f16bb122ff",
+      "location": "X52BAL2.BIN:07:21",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2613c0a0b029fb40",
+      "location": "X52BAL2.BIN:07:22",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "622397e5a31a9c52",
+      "location": "X52BAL2.BIN:07:23",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "06b00ab543589219",
+      "location": "X52BAL2.BIN:07:24",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ef0393e392cdd498",
+      "location": "X52BAL2.BIN:07:25",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "60fbcd3ba06dc9cd",
+      "location": "X52BAL2.BIN:07:26",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "addb003fe30d4032",
+      "location": "X52BAL2.BIN:07:27",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b464f627ff5b699c",
+      "location": "X52BAL2.BIN:07:28",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5a400eeb12040f89",
+      "location": "X52BAL2.BIN:07:29",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7ccd86d32fd5f180",
+      "location": "X52BAL2.BIN:07:2A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "922e64a387340349",
+      "location": "X52BAL2.BIN:07:2B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5736150fdd3b98f8",
+      "location": "X52BAL2.BIN:07:2C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "01f1db2870590a7a",
+      "location": "X52BAL2.BIN:07:2D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4929fe6a05cc997f",
+      "location": "X52BAL2.BIN:07:2E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "61970d094f1cc0bb",
+      "location": "X52BAL2.BIN:07:2F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3bfc10fd5b296ed8",
+      "location": "X52BAL2.BIN:07:30",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ee0dc6c0b4cb1ef6",
+      "location": "X52BAL2.BIN:07:31",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5eba4ab05333f4f9",
+      "location": "X52BAL2.BIN:07:32",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "95b8466894e74f5f",
+      "location": "X52BAL2.BIN:07:33",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "3db9cd19999d514f",
+      "location": "X52BAL2.BIN:07:34",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "26af7c9919fbf91c",
+      "location": "X52BAL2.BIN:07:35",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "78e0f824279c19f4",
+      "location": "X52BAL2.BIN:07:36",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7d234478ecb5aec0",
+      "location": "X52BAL2.BIN:07:37",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4d8caa2ef25d8f88",
+      "location": "X52BAL2.BIN:07:38",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "39b92e96a07fb2c0",
+      "location": "X52BAL2.BIN:07:39",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e0297160ec3c0b3e",
+      "location": "X52BAL2.BIN:07:3A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "81f8b30958df980b",
+      "location": "X52BAL2.BIN:07:3B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b960a9437ff6d96a",
+      "location": "X52BAL2.BIN:07:3C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a7ef193a324572ca",
+      "location": "X52BAL2.BIN:07:3D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1b4fda538d570474",
+      "location": "X52BAL2.BIN:07:3E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "0f60c0708099131c",
+      "location": "X52BAL2.BIN:07:3F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "126de397ca20a8f2",
+      "location": "X52BAL2.BIN:07:40",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "42ff715f09aadb26",
+      "location": "X52BAL2.BIN:07:41",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "33b42ce77ae3c2cb",
+      "location": "X52BAL2.BIN:07:42",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c5a6a156649d0522",
+      "location": "X52BAL2.BIN:07:43",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e7062864786aedb3",
+      "location": "X52BAL2.BIN:07:44",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "95c5c478f5b44124",
+      "location": "X52BAL2.BIN:07:45",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8355336d61f538bb",
+      "location": "X52BAL2.BIN:07:46",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "946afc3579756dc0",
+      "location": "X52BAL2.BIN:07:47",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "cad2c1ffe57650d4",
+      "location": "X52BAL2.BIN:07:48",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "cb38a6586086555a",
+      "location": "X52BAL2.BIN:07:49",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "98c14fa8eed08b80",
+      "location": "X52BAL2.BIN:07:4A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "93addecc4995ed34",
+      "location": "X52BAL2.BIN:07:4B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "63be3313f9ca3874",
+      "location": "X52BAL2.BIN:07:4C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "be9a3ee88c088d23",
+      "location": "X52BAL2.BIN:07:4D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e069d5500f01ff99",
+      "location": "X52BAL2.BIN:07:4E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c307d53231edd45f",
+      "location": "X52BAL2.BIN:07:4F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "58c1401fa5d72838",
+      "location": "X52BAL2.BIN:07:50",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "054d49d66f846d2f",
+      "location": "X52BAL2.BIN:07:51",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "2eca3c34b9f94a60",
+      "location": "X52BAL2.BIN:07:52",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a7c5cf0adddf8759",
+      "location": "X52BAL2.BIN:07:53",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "caa8a9bdcf3b3ff7",
+      "location": "X52BAL2.BIN:07:54",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c57d1cbb2b442e7a",
+      "location": "X52BAL2.BIN:07:55",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7f751b3aa5bbe22f",
+      "location": "X52BAL2.BIN:07:56",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "79a66da71575b5e6",
+      "location": "X52BAL2.BIN:07:57",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "c8002a104fe16ad2",
+      "location": "X52BAL2.BIN:07:58",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "20b90a46b4060666",
+      "location": "X52BAL2.BIN:07:59",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f3d8615ced5b4613",
+      "location": "X52BAL2.BIN:07:5A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1c51f92d279070db",
+      "location": "X52BAL2.BIN:07:5B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5b2ba470c77cbc2a",
+      "location": "X52BAL2.BIN:07:5C",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "4f409fde2045b71b",
+      "location": "X52BAL2.BIN:07:5D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9bb9f6289e438c66",
+      "location": "X52BAL2.BIN:07:5E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "77be6578d38c9a39",
+      "location": "X52BAL2.BIN:07:5F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "ad0f854f2ce17222",
+      "location": "X52BAL2.BIN:07:60",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1e26a66b0120e223",
+      "location": "X52BAL2.BIN:07:61",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7077c83cb736feb0",
+      "location": "X52BAL2.BIN:07:62",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "f9ebb5981cdb44a9",
+      "location": "X52BAL2.BIN:07:63",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "aad10f50e19e48a5",
+      "location": "X52BAL2.BIN:07:64",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "5927671449a5eec0",
+      "location": "X52BAL2.BIN:07:65",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "d1d4881470fa0609",
+      "location": "X52BAL2.BIN:07:66",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "03761b8db67c4b50",
+      "location": "X52BAL2.BIN:07:67",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a8f490dcc5da80c9",
+      "location": "X52BAL2.BIN:07:69",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "894f599c7cbf1e08",
+      "location": "X52BAL2.BIN:07:6A",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a68d48ca6ded4e43",
+      "location": "X52BAL2.BIN:07:6B",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "8ac714d6c85b63e9",
+      "location": "X52BAL2.BIN:07:6D",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "b04358a87ec50dde",
+      "location": "X52BAL2.BIN:07:6E",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "295dfdfb8028be04",
+      "location": "X52BAL2.BIN:07:6F",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "1ee3245f6767812e",
+      "location": "X52BAL2.BIN:07:71",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "730afa7a176111b1",
+      "location": "X52BAL2.BIN:07:72",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "514c53f77bd7bda6",
+      "location": "X52BAL2.BIN:07:73",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a13ed0acd3e3b476",
+      "location": "X52BAL2.BIN:07:74",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7727eac26cfd51f8",
+      "location": "X52BAL2.BIN:07:91",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "bdb4c6db9848fae6",
+      "location": "X52BAL2.BIN:07:B4",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "9a66fe5dbe626df4",
+      "location": "X52BAL2.BIN:07:B5",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "7aa05c87d864a0a6",
+      "location": "X52BAL2.BIN:07:C0",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "a8c14b0c56c4e11f",
+      "location": "X52BAL2.BIN:07:C9",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e4d25a9b3b684839",
+      "location": "X52BAL2.BIN:07:D2",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "593e430b7316fda0",
+      "location": "X52BAL2.BIN:07:FA",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "61158f7ad3cb7b09",
+      "location": "X52BAL2.BIN:07:FB",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "fc2be5bf3e594fbe",
+      "location": "X5JINMEI.BIN:05:B8",
+      "decision": "deferred-for-capacity"
+    },
+    {
+      "key": "e5c990417566d5a1",
+      "location": "X5JINMEI.BIN:05:CC",
+      "decision": "deferred-for-capacity"
+    }
+  ],
+  "control_adaptations": [
+    {
+      "key": "f7e511f32ab96647",
+      "location": "X52BAL2.BIN:00:70",
+      "sf1_key": "1a104237b02561b7",
+      "sf1_location": "X5DREAM.BIN:00:6F"
+    },
+    {
+      "key": "5250c1d2489a5c32",
+      "location": "X52BAL2.BIN:08:3D",
+      "sf1_key": "be9dfeeaf9d42f7c",
+      "sf1_location": "X5DREAM.BIN:07:A9"
+    },
+    {
+      "key": "b9830a076197042f",
+      "location": "X52BAL2.BIN:08:3E",
+      "sf1_key": "1dbc3cde9f5594e4",
+      "sf1_location": "X5DREAM.BIN:07:AA"
+    },
+    {
+      "key": "90c8ae631e01fd4f",
+      "location": "X52BAL2.BIN:08:3F",
+      "sf1_key": "758edce94a53aa03",
+      "sf1_location": "X5DREAM.BIN:07:AB"
+    },
+    {
+      "key": "7692fac8715972bb",
+      "location": "X52BAL2.BIN:08:40",
+      "sf1_key": "8b0269b8748c6134",
+      "sf1_location": "X5DREAM.BIN:07:AC"
+    },
+    {
+      "key": "aa28ccb36b535733",
+      "location": "X52BAL2.BIN:08:41",
+      "sf1_key": "cc95f8b22af33cbe",
+      "sf1_location": "X5DREAM.BIN:07:AD"
+    },
+    {
+      "key": "02b1e731dde50b4a",
+      "location": "X52BAL2.BIN:08:42",
+      "sf1_key": "24c77a1eb5d3ced6",
+      "sf1_location": "X5DREAM.BIN:07:AE"
+    },
+    {
+      "key": "cb17595e959df6f3",
+      "location": "X52BAL2.BIN:08:43",
+      "sf1_key": "5a8419707b2b4bdb",
+      "sf1_location": "X5DREAM.BIN:07:AF"
+    },
+    {
+      "key": "708f55861f58db64",
+      "location": "X52BAL2.BIN:08:44",
+      "sf1_key": "97e4ac8c34f8b13d",
+      "sf1_location": "X5DREAM.BIN:07:B0"
+    },
+    {
+      "key": "b3a43debec63e305",
+      "location": "X52BAL2.BIN:08:45",
+      "sf1_key": "53d04739ef482d8f",
+      "sf1_location": "X5DREAM.BIN:07:B1"
+    },
+    {
+      "key": "28a375d6852cd585",
+      "location": "X52BAL2.BIN:08:46",
+      "sf1_key": "361a444dab7b5f2d",
+      "sf1_location": "X5DREAM.BIN:07:B2"
+    },
+    {
+      "key": "ae8d300c471a7b32",
+      "location": "X52BAL2.BIN:08:47",
+      "sf1_key": "2f1505a460bec19b",
+      "sf1_location": "X5DREAM.BIN:07:B3"
+    },
+    {
+      "key": "182637f675b7d992",
+      "location": "X52BAL2.BIN:08:48",
+      "sf1_key": "d94114728b22fb3f",
+      "sf1_location": "X5DREAM.BIN:07:B4"
+    },
+    {
+      "key": "486941de769acbe3",
+      "location": "X52BAL2.BIN:08:49",
+      "sf1_key": "86d67753e94ed452",
+      "sf1_location": "X5DREAM.BIN:07:B5"
+    },
+    {
+      "key": "203ef17472bd9d5b",
+      "location": "X52BAL2.BIN:08:4A",
+      "sf1_key": "368e6dddc7f6e7a7",
+      "sf1_location": "X5DREAM.BIN:07:B6"
+    },
+    {
+      "key": "a546bcf8af5e7528",
+      "location": "X52BAL2.BIN:08:4B",
+      "sf1_key": "aa66157988a80a1d",
+      "sf1_location": "X5DREAM.BIN:07:B7"
+    },
+    {
+      "key": "82b33945ff5fb75f",
+      "location": "X52BAL2.BIN:08:4C",
+      "sf1_key": "b1a931a8e08ecd10",
+      "sf1_location": "X5DREAM.BIN:07:B8"
+    },
+    {
+      "key": "e13e8f6ba56e9566",
+      "location": "X52BAL2.BIN:08:4D",
+      "sf1_key": "1be96241828cb12e",
+      "sf1_location": "X5DREAM.BIN:07:B9"
+    },
+    {
+      "key": "b46fabb1cc3bfba8",
+      "location": "X52BAL2.BIN:08:4E",
+      "sf1_key": "b8de54ac798ff337",
+      "sf1_location": "X5DREAM.BIN:07:BA"
+    },
+    {
+      "key": "e6ec7f660e365cb6",
+      "location": "X52BAL2.BIN:08:4F",
+      "sf1_key": "5c9005aa9ae85d41",
+      "sf1_location": "X5DREAM.BIN:07:BB"
+    },
+    {
+      "key": "238b414eb6943be4",
+      "location": "X52BAL2.BIN:08:50",
+      "sf1_key": "0bd13fd00f09cc97",
+      "sf1_location": "X5DREAM.BIN:07:BC"
+    },
+    {
+      "key": "d0eac821d16d2ecd",
+      "location": "X52BAL2.BIN:08:51",
+      "sf1_key": "50d6c4e018c55a05",
+      "sf1_location": "X5DREAM.BIN:07:BD"
+    },
+    {
+      "key": "697e60c544778519",
+      "location": "X52BAL2.BIN:08:52",
+      "sf1_key": "8103c4fad364211e",
+      "sf1_location": "X5DREAM.BIN:07:BE"
+    },
+    {
+      "key": "e020f887a8fad681",
+      "location": "X52BAL2.BIN:08:53",
+      "sf1_key": "a66f66707fc74d3c",
+      "sf1_location": "X5DREAM.BIN:07:BF"
+    },
+    {
+      "key": "d80be964f2a7ab18",
+      "location": "X52BAL2.BIN:08:54",
+      "sf1_key": "0f251429903cd03a",
+      "sf1_location": "X5DREAM.BIN:07:C0"
+    },
+    {
+      "key": "9577eebe1ad10c46",
+      "location": "X52BAL2.BIN:08:55",
+      "sf1_key": "7cabe15c6abb54bb",
+      "sf1_location": "X5DREAM.BIN:07:C1"
+    },
+    {
+      "key": "b8b44868e9f53460",
+      "location": "X52BAL2.BIN:08:56",
+      "sf1_key": "6d480a5df01a45b1",
+      "sf1_location": "X5DREAM.BIN:07:C2"
+    },
+    {
+      "key": "b0556a0d26de1040",
+      "location": "X52BAL2.BIN:08:57",
+      "sf1_key": "a07eae2e8b99743c",
+      "sf1_location": "X5DREAM.BIN:07:C4"
+    },
+    {
+      "key": "acf63fcaa9306c3b",
+      "location": "X52BAL2.BIN:08:58",
+      "sf1_key": "8e038f28e292b329",
+      "sf1_location": "X5DREAM.BIN:07:C3"
+    },
+    {
+      "key": "eed7867aca078bd1",
+      "location": "X52BAL2.BIN:08:7A",
+      "sf1_key": "03d523b597c521e9",
+      "sf1_location": "X5DREAM.BIN:07:E6"
+    },
+    {
+      "key": "2e4b6d9b5801a542",
+      "location": "X52BAL2.BIN:08:7B",
+      "sf1_key": "0cd842863f62ce2d",
+      "sf1_location": "X5DREAM.BIN:07:E7"
+    },
+    {
+      "key": "2100d85840c1ded7",
+      "location": "X52BAL2.BIN:08:7C",
+      "sf1_key": "9504c034acf0e13c",
+      "sf1_location": "X5DREAM.BIN:07:E8"
+    },
+    {
+      "key": "b425b64ac1d827bf",
+      "location": "X52BAL2.BIN:08:7D",
+      "sf1_key": "b00b1357135cab75",
+      "sf1_location": "X5DREAM.BIN:07:E9"
+    },
+    {
+      "key": "91ed7e6bfedacbdd",
+      "location": "X52BAL2.BIN:08:7F",
+      "sf1_key": "9e9d1ac673bc8f31",
+      "sf1_location": "X5DREAM.BIN:07:EB"
+    },
+    {
+      "key": "86239db97365ed25",
+      "location": "X52BAL2.BIN:08:81",
+      "sf1_key": "c7ac301d484e4182",
+      "sf1_location": "X5DREAM.BIN:07:ED"
+    },
+    {
+      "key": "1c8fb6390dec750a",
+      "location": "X52BAL2.BIN:08:82",
+      "sf1_key": "9e5f0876506da80f",
+      "sf1_location": "X5DREAM.BIN:07:EE"
+    },
+    {
+      "key": "46939dbb0563b3be",
+      "location": "X52BAL2.BIN:08:98",
+      "sf1_key": "f1b516d8c8445926",
+      "sf1_location": "X5SARA1.BIN:08:03"
+    }
+  ],
+  "battle_message_entries": [
+    {
+      "key": "1501bae6ebee2a87",
+      "location": "X5BTL202.BIN:08:24",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "37df340af7b5ac8c",
+      "location": "X5BTL202.BIN:08:29",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "58a2317ca1249167",
+      "location": "X5BTL202.BIN:08:2D",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "899d9c6aa154c2d1",
+      "location": "X5BTL202.BIN:08:3D",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "5d1d37778f2d64f5",
+      "location": "X5BTL202.BIN:08:3E",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "f344de4128b2e85b",
+      "location": "X5BTL202.BIN:08:42",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "5fdbd938f349f1f6",
+      "location": "X5BTL202.BIN:08:43",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "37d358a1906e65dd",
+      "location": "X5BTL202.BIN:08:44",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "04f5cae7ca05cf38",
+      "location": "X5BTL202.BIN:08:45",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "f2e695158d18cb66",
+      "location": "X5BTL202.BIN:08:46",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "b0421931c1efa500",
+      "location": "X5BTL202.BIN:08:47",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "88f14ad6629bde79",
+      "location": "X5BTL202.BIN:08:48",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "bf5a599ef151bf61",
+      "location": "X5BTL202.BIN:08:4A",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "9b84d8cac940f7c6",
+      "location": "X5BTL202.BIN:08:4B",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "71a381fe34f9fef5",
+      "location": "X5BTL202.BIN:08:4C",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "bd2722661f6495a5",
+      "location": "X5BTL202.BIN:08:4D",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "36aa59557d7f47e5",
+      "location": "X5BTL202.BIN:08:4E",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "29b9a85454e77f7b",
+      "location": "X5BTL202.BIN:08:5A",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "ce79734bc032eeb4",
+      "location": "X5BTL202.BIN:08:5B",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "6a7db4a972070a03",
+      "location": "X5BTL202.BIN:08:5F",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "7f3abff666561ad9",
+      "location": "X5BTL202.BIN:08:61",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "4da886d15334f879",
+      "location": "X5BTL202.BIN:08:6A",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "474f1af497cefbb5",
+      "location": "X5BTL202.BIN:08:6B",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "abf52121c241e5fa",
+      "location": "X5BTL202.BIN:08:72",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "9955154101d06e0e",
+      "location": "X5BTL202.BIN:08:7C",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "bf8566d9b5c4e7db",
+      "location": "X5BTL202.BIN:08:83",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "71689dbb91359189",
+      "location": "X5BTL202.BIN:08:84",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "b648a4b868faddef",
+      "location": "X5BTL202.BIN:08:86",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "d67150260d814f48",
+      "location": "X5BTL202.BIN:08:87",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "b16d10eeefcbfb08",
+      "location": "X5BTL202.BIN:08:88",
+      "method": "same-body-with-target-terminal-controls"
+    },
+    {
+      "key": "0936166803daac12",
+      "location": "X5BTL202.BIN:08:89",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "6b3377949b8b9654",
+      "location": "X5BTL202.BIN:08:92",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "f9e6699d99b38970",
+      "location": "X5BTL202.BIN:08:93",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "9302f35358bf07b5",
+      "location": "X5BTL202.BIN:08:96",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "9053608430be95e0",
+      "location": "X5BTL202.BIN:08:BB",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "a374da2b1b378413",
+      "location": "X5BTL202.BIN:08:BF",
+      "method": "reviewed-new-translation"
+    },
+    {
+      "key": "a254306d41da1a4d",
+      "location": "X5BTL202.BIN:08:E0",
+      "method": "reviewed-new-translation"
+    }
+  ],
+  "deferred_battle_messages": [
+    {
+      "key": "9a30bed086f2f1e1",
+      "location": "X5BTL202.BIN:08:97",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "8fb65556b21978bc",
+      "location": "X5BTL202.BIN:08:99",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "ee66a88bfffcfada",
+      "location": "X5BTL202.BIN:08:9A",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "341c9e74fd4bddfb",
+      "location": "X5BTL202.BIN:08:9B",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "7cffb5ed15510b2f",
+      "location": "X5BTL202.BIN:08:9D",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "90ce369ae59daacc",
+      "location": "X5BTL202.BIN:08:9E",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "d346b8eea616e265",
+      "location": "X5BTL202.BIN:08:9F",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "d4619e4d666a9956",
+      "location": "X5BTL202.BIN:08:A0",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "ef123ff9e7cd82a1",
+      "location": "X5BTL202.BIN:08:A3",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "598446b56fb417a5",
+      "location": "X5BTL202.BIN:08:A4",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "02f4938cbb37165a",
+      "location": "X5BTL202.BIN:08:B1",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "c9870ec7faa22193",
+      "location": "X5BTL202.BIN:08:B3",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "32eea82805d26634",
+      "location": "X5BTL202.BIN:08:B4",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "4e7184c393aec37a",
+      "location": "X5BTL202.BIN:08:B5",
+      "decision": "confusion-lines-deferred-for-capacity"
+    },
+    {
+      "key": "11128da84c0a0420",
+      "location": "X5BTL202.BIN:08:B6",
+      "decision": "confusion-lines-deferred-for-capacity"
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "release": "S2-P157",
+  "records": 20,
+  "new_keys": 20,
+  "scopes": [
+    {
+      "bank": "X5ENDING.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "DF"
+    }
+  ],
+  "decisions": {
+    "translated-p157": 20
+  },
+  "entries": [
+    {
+      "key": "ced98441ae6a37b5",
+      "location": "X5ENDING.BIN:08:CC",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "16dccbff422653ff",
+      "location": "X5ENDING.BIN:08:CD",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "51ccf2360aa74cee",
+      "location": "X5ENDING.BIN:08:CE",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6cc0ff245f6a4456",
+      "location": "X5ENDING.BIN:08:CF",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4b6d8e7740e7b864",
+      "location": "X5ENDING.BIN:08:D0",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f75aa8778ea3caa2",
+      "location": "X5ENDING.BIN:08:D1",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "db90d8e92ae4206a",
+      "location": "X5ENDING.BIN:08:D2",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<11>",
+        "<1E>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e5897b2199637049",
+      "location": "X5ENDING.BIN:08:D3",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<1E>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f444a5e51dbcfb06",
+      "location": "X5ENDING.BIN:08:D4",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "61140f12007fb07e",
+      "location": "X5ENDING.BIN:08:D5",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3985e9f79bb7a432",
+      "location": "X5ENDING.BIN:08:D6",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d38790b5b298608f",
+      "location": "X5ENDING.BIN:08:D7",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ff172bdbdb4c2ab3",
+      "location": "X5ENDING.BIN:08:D8",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "96a96d53ae6e1926",
+      "location": "X5ENDING.BIN:08:D9",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d0033fe6486cfa68",
+      "location": "X5ENDING.BIN:08:DA",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "be109982bb6c1e5c",
+      "location": "X5ENDING.BIN:08:DB",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b054eb650560a7b9",
+      "location": "X5ENDING.BIN:08:DC",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e862f5755d902411",
+      "location": "X5ENDING.BIN:08:DD",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f10c3b0999345648",
+      "location": "X5ENDING.BIN:08:DE",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e41c82234016e641",
+      "location": "X5ENDING.BIN:08:DF",
+      "decision": "translated-p157",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "戰後檢討、夜叉同時現身疑點與皇帝稱許；控制序列、姓名／數值參照保留，不同結果分列；原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ENDING.BIN",
+    "sha256": "6f0cff178ac3abecfa6f1c7b1bcdcfddb416e1e11220c7e4e01d6c9068bd7f89",
+    "font_slots": 1269,
+    "bytes": 62208,
+    "max_record": 61,
+    "tree_pool_bytes_saved": 916,
+    "translated_records": 1252,
+    "chinese_glyphs": 1045,
+    "capacity_remaining": 3328,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P163",
+  "cumulative_build": {
+    "release": "S2-P163",
+    "directory": "build/scenario2/S2-P163-final",
+    "target_sha256": "c9bb25ff2542d00091ad57824742b4c9d46ee382182169594cb4721075b8682b",
+    "patch_sha256": "a5c21b7f0ec8a8af5f41d686a35fbaa4d9547eb6466bb6899ee3c952fde9bf12",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P163",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ENDING.BIN:08:CE"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P157-display-preview",
+    "directory": "build/scenario2/P157-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P157-display-question-page2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P157-display-probe/frame-007999.png",
+      "build/scenario2/P157-display-question-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "f15045d297919393fbd66b49bc04beba1cbb323dc0bdda9705b543978dc7c192",
+    "normal_scene_gameplay_verified": false,
+    "timing_note": "第 8000 幀為敘述前頁；沿同一 P163 預覽 CUE 的狀態檔推進，末頁確認完整問句與是／否選單。"
+  },
+  "layout_audit": {
+    "new_keys": 20,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P163-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P163-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "beast-recruitment-and-departure-flags",
+    "ruin-treasure-and-bandit-events",
+    "juggernaut-division-infiltration-ramming-cannon-and-explosion",
+    "garvin-transformation-and-yasha-appearance",
+    "republic-defender-roster-and-zero-sister-truce-betrayal",
+    "tybalt-defeat-and-survival-outcomes",
+    "ending-emperor-answers-melinda-hostage-and-army-consensus",
+    "ending-duel-interruption-and-mageron-julian-report",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "戰後檢討、夜叉同時現身疑點與皇帝稱許",
+      "ranges": [
+        {
+          "bank": "X5ENDING.BIN",
+          "page": "08",
+          "first": "CC",
+          "last": "DF"
+        }
+      ]
+    }
+  ],
+  "layout_corrections": [
+    "X5ENDING.BIN:08:CE"
+  ],
+  "question_layout_note": "保留原換行及主角 96-pixel 姓名預留，將敘述完整分頁，末頁問句留出是／否選單空間。"
+}

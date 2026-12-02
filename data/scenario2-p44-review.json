@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "release": "S2-P44",
+  "records": 36,
+  "new_keys": 34,
+  "scopes": [
+    {
+      "bank": "X5AIRO.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "EF"
+    }
+  ],
+  "decisions": {
+    "translated-p44": 35,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "7917104ec2a04d2a",
+      "location": "X5AIRO.BIN:08:CC",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4fec2914996c5ebd",
+      "location": "X5AIRO.BIN:08:CD",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<26>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c3b00c832d9ece37",
+      "location": "X5AIRO.BIN:08:CE",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ff7b1bf5e344d69",
+      "location": "X5AIRO.BIN:08:CF",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8045f86fdb700723",
+      "location": "X5AIRO.BIN:08:D0",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0b4b72d36e85f855",
+      "location": "X5AIRO.BIN:08:D1",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2191aa8de5951c0b",
+      "location": "X5AIRO.BIN:08:D2",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9a08d9d65a7734b1",
+      "location": "X5AIRO.BIN:08:D3",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "55321804e5a09962",
+      "location": "X5AIRO.BIN:08:D4",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<26>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fb14761ed721fcfe",
+      "location": "X5AIRO.BIN:08:D5",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "813c3882cd553687",
+      "location": "X5AIRO.BIN:08:D6",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<25>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7987e93713fecb9",
+      "location": "X5AIRO.BIN:08:D7",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a7c6495337dacd46",
+      "location": "X5AIRO.BIN:08:D8",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2af57141322ef843",
+      "location": "X5AIRO.BIN:08:D9",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6493cdb6acb55e84",
+      "location": "X5AIRO.BIN:08:DA",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<26>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6c9095c504e99f87",
+      "location": "X5AIRO.BIN:08:DB",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<26>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "59d362eb8b844137",
+      "location": "X5AIRO.BIN:08:DC",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "11b21de7d922a606",
+      "location": "X5AIRO.BIN:08:DD",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "da769bdec2272f46",
+      "location": "X5AIRO.BIN:08:DE",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7b9deb0aa2f51cb3",
+      "location": "X5AIRO.BIN:08:DF",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a2fe20f523eb0455",
+      "location": "X5AIRO.BIN:08:E0",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c299aa8a36ff2895",
+      "location": "X5AIRO.BIN:08:E1",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4a2ceb90b9cd2dd7",
+      "location": "X5AIRO.BIN:08:E2",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f41b519f245483ec",
+      "location": "X5AIRO.BIN:08:E3",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2705ee06181116f3",
+      "location": "X5AIRO.BIN:08:E4",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "119999c87f5adf6b",
+      "location": "X5AIRO.BIN:08:E5",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6bfcb34efa297c99",
+      "location": "X5AIRO.BIN:08:E6",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "029a1fe1f587e99a",
+      "location": "X5AIRO.BIN:08:E7",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "aacb4090b835908b",
+      "location": "X5AIRO.BIN:08:E8",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d5a8838c90a4b2bb",
+      "location": "X5AIRO.BIN:08:E9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee9829d45e7f8813",
+      "location": "X5AIRO.BIN:08:EA",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4a9b0bdc19d4eaa4",
+      "location": "X5AIRO.BIN:08:EB",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4a9b0bdc19d4eaa4",
+      "location": "X5AIRO.BIN:08:EC",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a7d4959975a286cb",
+      "location": "X5AIRO.BIN:08:ED",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "021d146f9b754e86",
+      "location": "X5AIRO.BIN:08:EE",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4b7062cb94544c43",
+      "location": "X5AIRO.BIN:08:EF",
+      "decision": "translated-p44",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<1E>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "海德蘭艾羅村、角色家人與生死結果、送花換地圖及大蛋；正常交換與加入／存活條件待測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5AIRO.BIN",
+    "sha256": "8df35f5a9894b82f858bc1327e5e1cc50753d0c7e00645a25b241062323ce14d",
+    "font_slots": 1148,
+    "bytes": 54996,
+    "max_record": 89,
+    "tree_pool_bytes_saved": 1140,
+    "translated_records": 1150,
+    "chinese_glyphs": 924,
+    "capacity_remaining": 10540,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P53",
+  "cumulative_build": {
+    "release": "S2-P53",
+    "directory": "build/scenario2/S2-P53-final",
+    "target_sha256": "d8dca6cf2399918519d3b28fa0a2087c1e97f5ee8a1fe2b912795aca7b60874f",
+    "patch_sha256": "480330f8df2b89641af9f9b9892db382b47857c8af018c4d76dda036dabe1581",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P53",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5AIRO.BIN:08:D7"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P44-display-preview",
+    "directory": "build/scenario2/P44-display-probe",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 34,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "branch-and-joining-flags",
+    "item-exchange-and-transactions",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "branch_groups": [
+    {
+      "role": "角色出生與家人存活／死亡結果",
+      "range": "08:CC..DB"
+    },
+    {
+      "role": "送花、地圖交換、大蛋與出發",
+      "range": "08:DC..EF"
+    }
+  ]
+}

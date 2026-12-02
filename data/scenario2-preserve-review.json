@@ -1,0 +1,6424 @@
+{
+  "schema_version": 1,
+  "reviewed_in_release": "S2-P205",
+  "reviewed_unique_keys": 444,
+  "counted_in_translation_keys": false,
+  "runtime_call_sites_verified": false,
+  "scope": "numbered-placeholder-markers",
+  "notes": [
+    "依使用者既定方針，編號式技術／預留文字原樣保留，不計入已翻譯鍵。",
+    "逐鍵核對大寫標籤／頁碼、色碼 04 與十進位索引格式；219 個樣本編號、219 個商店編號、6 個戰鬥編號。",
+    "這是保留用途覆核，不據此宣稱程式不呼叫這些位置；正常劇情、道具效果與用途未明短句不因檔名而排除。",
+    "6 個戰鬥編號原已計入技術標籤，新增排除的文字候選只有 438 鍵，避免重複扣除。"
+  ],
+  "entries": [
+    {
+      "key": "c2cc5b6553dfc0ff",
+      "locations": [
+        "X5BTL202.BIN:08:F0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d4723a30cfd905df",
+      "locations": [
+        "X5BTL202.BIN:08:F1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "aec16416109b2dd3",
+      "locations": [
+        "X5BTL202.BIN:08:F3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a2774a7edaed5e04",
+      "locations": [
+        "X5BTL202.BIN:08:F4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "da861247c565a04b",
+      "locations": [
+        "X5BTL209.BIN:08:F0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f3e5c582fd6b3424",
+      "locations": [
+        "X5BTL213.BIN:08:F0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a4ee3a2be9a9606b",
+      "locations": [
+        "X5SAMPLE.BIN:08:CE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f6beba0ed25a8cf5",
+      "locations": [
+        "X5SAMPLE.BIN:08:CF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "39c5557618b1c7d2",
+      "locations": [
+        "X5SAMPLE.BIN:08:D0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "09e369de1d6f73c2",
+      "locations": [
+        "X5SAMPLE.BIN:08:D1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "96c5e7ceeff2ed3f",
+      "locations": [
+        "X5SAMPLE.BIN:08:D2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a6dea4edfb7c9061",
+      "locations": [
+        "X5SAMPLE.BIN:08:D3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cfdec0c24ecc6687",
+      "locations": [
+        "X5SAMPLE.BIN:08:D4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3a2d67fcda40b8be",
+      "locations": [
+        "X5SAMPLE.BIN:08:D5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cb486da49c6e1305",
+      "locations": [
+        "X5SAMPLE.BIN:08:D6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b4de5a8508065c6f",
+      "locations": [
+        "X5SAMPLE.BIN:08:D7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<1E>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "52bef389c1ed5663",
+      "locations": [
+        "X5SAMPLE.BIN:08:D8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<1E>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4ecb55cf47ea79e2",
+      "locations": [
+        "X5SAMPLE.BIN:08:D9"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "28244284bd2ae898",
+      "locations": [
+        "X5SAMPLE.BIN:08:DA"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b49291727465bb48",
+      "locations": [
+        "X5SAMPLE.BIN:08:DB"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c5cc2e0c55a746ae",
+      "locations": [
+        "X5SAMPLE.BIN:08:DC"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "efee89bb4286aaaf",
+      "locations": [
+        "X5SAMPLE.BIN:08:DD"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "df8717f62c0eb668",
+      "locations": [
+        "X5SAMPLE.BIN:08:DE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4a1cb7ff0608a482",
+      "locations": [
+        "X5SAMPLE.BIN:08:DF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "41fe09a0cebcc756",
+      "locations": [
+        "X5SAMPLE.BIN:08:E0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a33ccad692770604",
+      "locations": [
+        "X5SAMPLE.BIN:08:E1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3e4875b4cb5fa080",
+      "locations": [
+        "X5SAMPLE.BIN:08:E2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8b9691a5ad5efc1f",
+      "locations": [
+        "X5SAMPLE.BIN:08:E3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9062097cf0eff7fd",
+      "locations": [
+        "X5SAMPLE.BIN:08:E4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "583c33571eee2d1c",
+      "locations": [
+        "X5SAMPLE.BIN:08:E5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "965f385d13d91b5a",
+      "locations": [
+        "X5SAMPLE.BIN:08:E6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fceb0b7cdcf1c695",
+      "locations": [
+        "X5SAMPLE.BIN:08:E7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2b2b6f88000c17b8",
+      "locations": [
+        "X5SAMPLE.BIN:08:E8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "968b5dd38fb983e2",
+      "locations": [
+        "X5SAMPLE.BIN:08:E9"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b6afdca031bcf300",
+      "locations": [
+        "X5SAMPLE.BIN:08:EA"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5a8f5a7ace81acf7",
+      "locations": [
+        "X5SAMPLE.BIN:08:EB"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "26a441b29cc4c29a",
+      "locations": [
+        "X5SAMPLE.BIN:08:EC"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5db1b87b650d8fe2",
+      "locations": [
+        "X5SAMPLE.BIN:08:ED"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c49dba15dc1c2248",
+      "locations": [
+        "X5SAMPLE.BIN:08:EE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "11b5830e3ed86a39",
+      "locations": [
+        "X5SAMPLE.BIN:08:EF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8b3240d4505ef371",
+      "locations": [
+        "X5SAMPLE.BIN:08:F0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1a1a0560a9194cb8",
+      "locations": [
+        "X5SAMPLE.BIN:08:F1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "00434003d7956b03",
+      "locations": [
+        "X5SAMPLE.BIN:08:F2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "aa8d825f56d7f11b",
+      "locations": [
+        "X5SAMPLE.BIN:08:F3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6c38784ee4b4dec1",
+      "locations": [
+        "X5SAMPLE.BIN:08:F4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8c1939af97c6a207",
+      "locations": [
+        "X5SAMPLE.BIN:08:F5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "85bb6208a4beabab",
+      "locations": [
+        "X5SAMPLE.BIN:08:F6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "07429c0f72f19055",
+      "locations": [
+        "X5SAMPLE.BIN:08:F7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c264daf24e5eef75",
+      "locations": [
+        "X5SAMPLE.BIN:08:F8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e4ff98a52751fba8",
+      "locations": [
+        "X5SAMPLE.BIN:08:F9"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a7169a001f5ca580",
+      "locations": [
+        "X5SAMPLE.BIN:08:FA"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9e27da4b6220fb82",
+      "locations": [
+        "X5SAMPLE.BIN:08:FB"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4f725293ad850668",
+      "locations": [
+        "X5SAMPLE.BIN:08:FC"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "49453fbcd7a79f34",
+      "locations": [
+        "X5SAMPLE.BIN:08:FD"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "dd16db513969e256",
+      "locations": [
+        "X5SAMPLE.BIN:08:FE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ec9fe5330a086bbb",
+      "locations": [
+        "X5SAMPLE.BIN:08:FF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c678a80eda55e9b7",
+      "locations": [
+        "X5SAMPLE.BIN:09:00"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "44fd5d54a9c22916",
+      "locations": [
+        "X5SAMPLE.BIN:09:01"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "010e8c5ef231e0e2",
+      "locations": [
+        "X5SAMPLE.BIN:09:02"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "771e951408175079",
+      "locations": [
+        "X5SAMPLE.BIN:09:03"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7042f63a28545fee",
+      "locations": [
+        "X5SAMPLE.BIN:09:04"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b8158b55b615275e",
+      "locations": [
+        "X5SAMPLE.BIN:09:05"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e75cdaebb8b4b5cd",
+      "locations": [
+        "X5SAMPLE.BIN:09:06"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2eda83ac4259be27",
+      "locations": [
+        "X5SAMPLE.BIN:09:07"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "34a9836c8707cabf",
+      "locations": [
+        "X5SAMPLE.BIN:09:08"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "28fca128cc05c2e0",
+      "locations": [
+        "X5SAMPLE.BIN:09:09"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "37489a2778e87e58",
+      "locations": [
+        "X5SAMPLE.BIN:09:0A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "46878ef3a51393ae",
+      "locations": [
+        "X5SAMPLE.BIN:09:0B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "73ce73bed995ed15",
+      "locations": [
+        "X5SAMPLE.BIN:09:0C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5926c80dc015be29",
+      "locations": [
+        "X5SAMPLE.BIN:09:0D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "50edbaae3280f0d0",
+      "locations": [
+        "X5SAMPLE.BIN:09:0E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "866f22708c302095",
+      "locations": [
+        "X5SAMPLE.BIN:09:0F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "19ba6e10c1d86e94",
+      "locations": [
+        "X5SAMPLE.BIN:09:10"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0febe61851590640",
+      "locations": [
+        "X5SAMPLE.BIN:09:11"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6d410888fa9cf301",
+      "locations": [
+        "X5SAMPLE.BIN:09:12"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bbe34b8762c116c9",
+      "locations": [
+        "X5SAMPLE.BIN:09:13"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "de66ffa45ad1cf48",
+      "locations": [
+        "X5SAMPLE.BIN:09:14"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c037a28fbc871e42",
+      "locations": [
+        "X5SAMPLE.BIN:09:15"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bb1fdabe7ff7e49e",
+      "locations": [
+        "X5SAMPLE.BIN:09:16"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6e4aee356ffbbb8f",
+      "locations": [
+        "X5SAMPLE.BIN:09:17"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f2eeea6ab7266919",
+      "locations": [
+        "X5SAMPLE.BIN:09:18"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f01cd6c4f2c6e80b",
+      "locations": [
+        "X5SAMPLE.BIN:09:19"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e86738f52258c5bf",
+      "locations": [
+        "X5SAMPLE.BIN:09:1A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6a01064a15f36c39",
+      "locations": [
+        "X5SAMPLE.BIN:09:1B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1810fd96be4f1bef",
+      "locations": [
+        "X5SAMPLE.BIN:09:1C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "832aebaf43346998",
+      "locations": [
+        "X5SAMPLE.BIN:09:1D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "189b2569397a9696",
+      "locations": [
+        "X5SAMPLE.BIN:09:1E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "564ddaf2a5e9e156",
+      "locations": [
+        "X5SAMPLE.BIN:09:1F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "05ea6087025ffd82",
+      "locations": [
+        "X5SAMPLE.BIN:09:20"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fb5a539379b573d0",
+      "locations": [
+        "X5SAMPLE.BIN:09:21"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c45e4694fd9d011d",
+      "locations": [
+        "X5SAMPLE.BIN:09:22"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1e64a64d900b67ed",
+      "locations": [
+        "X5SAMPLE.BIN:09:23"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "75eebb490d816499",
+      "locations": [
+        "X5SAMPLE.BIN:09:24"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9cabb60955abcaaa",
+      "locations": [
+        "X5SAMPLE.BIN:09:25"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "066d4a69aa3967f6",
+      "locations": [
+        "X5SAMPLE.BIN:09:26"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "81b915b2952116ea",
+      "locations": [
+        "X5SAMPLE.BIN:09:27"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "dd84d958abbed1b3",
+      "locations": [
+        "X5SAMPLE.BIN:09:28"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6e4c5a158cd1f34a",
+      "locations": [
+        "X5SAMPLE.BIN:09:29"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "83cbf646c9aa266e",
+      "locations": [
+        "X5SAMPLE.BIN:09:2A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "86c66656e3ee28a9",
+      "locations": [
+        "X5SAMPLE.BIN:09:2B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "605da91933d269ba",
+      "locations": [
+        "X5SAMPLE.BIN:09:2C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "451c68b79c2d9ea7",
+      "locations": [
+        "X5SAMPLE.BIN:09:2D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "79e0b90609bac06e",
+      "locations": [
+        "X5SAMPLE.BIN:09:2E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "840009bf7bd1903d",
+      "locations": [
+        "X5SAMPLE.BIN:09:2F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1c0148d9797154f3",
+      "locations": [
+        "X5SAMPLE.BIN:09:30"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7c3be99451863298",
+      "locations": [
+        "X5SAMPLE.BIN:09:31"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d73b62b82d00bc3b",
+      "locations": [
+        "X5SAMPLE.BIN:09:32"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0ebe1f9c5bce6ba4",
+      "locations": [
+        "X5SAMPLE.BIN:09:33"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "277e6b5db928cd55",
+      "locations": [
+        "X5SAMPLE.BIN:09:34"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "95f42dc903895d73",
+      "locations": [
+        "X5SAMPLE.BIN:09:35"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fac9bad6fd592319",
+      "locations": [
+        "X5SAMPLE.BIN:09:36"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "958712c01c320852",
+      "locations": [
+        "X5SAMPLE.BIN:09:37"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2c717834a88bbf47",
+      "locations": [
+        "X5SAMPLE.BIN:09:38"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c2bcf0f512e62b7e",
+      "locations": [
+        "X5SAMPLE.BIN:09:39"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "846fb5a99482e8f8",
+      "locations": [
+        "X5SAMPLE.BIN:09:3A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b3bbd530fc839522",
+      "locations": [
+        "X5SAMPLE.BIN:09:3B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d2226adcda33ab45",
+      "locations": [
+        "X5SAMPLE.BIN:09:3C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9439538157983503",
+      "locations": [
+        "X5SAMPLE.BIN:09:3D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "20379dbdc16a306c",
+      "locations": [
+        "X5SAMPLE.BIN:09:3E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bb26eb1d1080e284",
+      "locations": [
+        "X5SAMPLE.BIN:09:3F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "543f00c4e1c62eee",
+      "locations": [
+        "X5SAMPLE.BIN:09:40"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a6fede8a860546f0",
+      "locations": [
+        "X5SAMPLE.BIN:09:41"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "43cb0a2a87e438a5",
+      "locations": [
+        "X5SAMPLE.BIN:09:42"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "149ec5e299c854da",
+      "locations": [
+        "X5SAMPLE.BIN:09:43"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "85a56c35252d62a1",
+      "locations": [
+        "X5SAMPLE.BIN:09:44"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8382f2a7ec1a8f04",
+      "locations": [
+        "X5SAMPLE.BIN:09:45"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "adf72bd5858a295d",
+      "locations": [
+        "X5SAMPLE.BIN:09:46"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cdee89a5d01cbbea",
+      "locations": [
+        "X5SAMPLE.BIN:09:47"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3ad1e854f60f943f",
+      "locations": [
+        "X5SAMPLE.BIN:09:48"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "df90056189527160",
+      "locations": [
+        "X5SAMPLE.BIN:09:49"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cfbcfc0f3debec22",
+      "locations": [
+        "X5SAMPLE.BIN:09:4A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "59dcea680d3d1010",
+      "locations": [
+        "X5SAMPLE.BIN:09:4B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0ce0979d629c89fe",
+      "locations": [
+        "X5SAMPLE.BIN:09:4C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "49725b56b2fde1ee",
+      "locations": [
+        "X5SAMPLE.BIN:09:4D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f6136706c60a2e59",
+      "locations": [
+        "X5SAMPLE.BIN:09:4E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c684cc1ded8b673a",
+      "locations": [
+        "X5SAMPLE.BIN:09:4F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bf95163ba7e9b515",
+      "locations": [
+        "X5SAMPLE.BIN:09:50"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "97173de5a93ce4b6",
+      "locations": [
+        "X5SAMPLE.BIN:09:51"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6ab0438c612690fa",
+      "locations": [
+        "X5SAMPLE.BIN:09:52"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7242de662edb9fdc",
+      "locations": [
+        "X5SAMPLE.BIN:09:53"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4b69afcbddab0bf6",
+      "locations": [
+        "X5SAMPLE.BIN:09:54"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5123064cf376ed48",
+      "locations": [
+        "X5SAMPLE.BIN:09:55"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "aab4efed3e678338",
+      "locations": [
+        "X5SAMPLE.BIN:09:56"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a456a61594bfe4fc",
+      "locations": [
+        "X5SAMPLE.BIN:09:57"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7565e300d27d82ef",
+      "locations": [
+        "X5SAMPLE.BIN:09:58"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a67b35f6079203b3",
+      "locations": [
+        "X5SAMPLE.BIN:09:59"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d7043ddbfe54ef71",
+      "locations": [
+        "X5SAMPLE.BIN:09:5A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0b7d1c2824be0f58",
+      "locations": [
+        "X5SAMPLE.BIN:09:5B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c501311446625f2c",
+      "locations": [
+        "X5SAMPLE.BIN:09:5C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bb68b6accf35bb1f",
+      "locations": [
+        "X5SAMPLE.BIN:09:5D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "30d42f3e9bbf0568",
+      "locations": [
+        "X5SAMPLE.BIN:09:5E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "dbde949975af06f6",
+      "locations": [
+        "X5SAMPLE.BIN:09:5F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fa5306aa10e58d0c",
+      "locations": [
+        "X5SAMPLE.BIN:09:60"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3b897f3fc658c609",
+      "locations": [
+        "X5SAMPLE.BIN:09:61"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5f56aa48ae642275",
+      "locations": [
+        "X5SAMPLE.BIN:09:62"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9bfc3a390bca863a",
+      "locations": [
+        "X5SAMPLE.BIN:09:63"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "66959b4c6ee8bcc0",
+      "locations": [
+        "X5SAMPLE.BIN:09:64"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "61a8d6a030636d09",
+      "locations": [
+        "X5SAMPLE.BIN:09:65"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5162c9aabd284384",
+      "locations": [
+        "X5SAMPLE.BIN:09:66"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "94d3d4f281fc09a6",
+      "locations": [
+        "X5SAMPLE.BIN:09:67"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4ba6b504df9f1dbe",
+      "locations": [
+        "X5SAMPLE.BIN:09:68"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "81b4b3388432678f",
+      "locations": [
+        "X5SAMPLE.BIN:09:69"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0c313b76d3e68317",
+      "locations": [
+        "X5SAMPLE.BIN:09:6A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "328e686a7142e43d",
+      "locations": [
+        "X5SAMPLE.BIN:09:6B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8286ec2e70a98acf",
+      "locations": [
+        "X5SAMPLE.BIN:09:6C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5c231b6dc1d819f8",
+      "locations": [
+        "X5SAMPLE.BIN:09:6D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "177337a93da887fe",
+      "locations": [
+        "X5SAMPLE.BIN:09:6E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ca58e53ab851d0c9",
+      "locations": [
+        "X5SAMPLE.BIN:09:6F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "275c743899057bb6",
+      "locations": [
+        "X5SAMPLE.BIN:09:70"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "84a26f3c8900a0ba",
+      "locations": [
+        "X5SAMPLE.BIN:09:71"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "61a35180d1377df4",
+      "locations": [
+        "X5SAMPLE.BIN:09:72"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c1f4aaeeef293998",
+      "locations": [
+        "X5SAMPLE.BIN:09:73"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "41d13f3bb1275431",
+      "locations": [
+        "X5SAMPLE.BIN:09:74"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ccbc88a55f056c8c",
+      "locations": [
+        "X5SAMPLE.BIN:09:75"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f189c9a238a48f6e",
+      "locations": [
+        "X5SAMPLE.BIN:09:76"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8a9ad165f199efa1",
+      "locations": [
+        "X5SAMPLE.BIN:09:77"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2c941c1133aaac15",
+      "locations": [
+        "X5SAMPLE.BIN:09:78"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8a446d5457dab81c",
+      "locations": [
+        "X5SAMPLE.BIN:09:79"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f611898bf8f317cf",
+      "locations": [
+        "X5SAMPLE.BIN:09:7A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ad3da80d0315af50",
+      "locations": [
+        "X5SAMPLE.BIN:09:7B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6af158115f68a90c",
+      "locations": [
+        "X5SAMPLE.BIN:09:7C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d2b3a778ae6f61b7",
+      "locations": [
+        "X5SAMPLE.BIN:09:7D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c37e4d3b8aefe3ca",
+      "locations": [
+        "X5SAMPLE.BIN:09:7E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cf64ab369660f6a3",
+      "locations": [
+        "X5SAMPLE.BIN:09:7F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "439ded15b1603f8c",
+      "locations": [
+        "X5SAMPLE.BIN:09:80"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f11fbf7faaa0403c",
+      "locations": [
+        "X5SAMPLE.BIN:09:81"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0be3358eb628553b",
+      "locations": [
+        "X5SAMPLE.BIN:09:82"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3e1c383e9133be62",
+      "locations": [
+        "X5SAMPLE.BIN:09:83"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a409aaf20d9efbc0",
+      "locations": [
+        "X5SAMPLE.BIN:09:84"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "17cf284b29c7637b",
+      "locations": [
+        "X5SAMPLE.BIN:09:85"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e73dda6eb240e9bf",
+      "locations": [
+        "X5SAMPLE.BIN:09:86"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5ccd666525224986",
+      "locations": [
+        "X5SAMPLE.BIN:09:87"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "403b754df51cdfd3",
+      "locations": [
+        "X5SAMPLE.BIN:09:88"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2bdada060a7ae770",
+      "locations": [
+        "X5SAMPLE.BIN:09:89"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cdd31cd222553763",
+      "locations": [
+        "X5SAMPLE.BIN:09:8A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3cde357e3bd70c85",
+      "locations": [
+        "X5SAMPLE.BIN:09:8B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6f0edc10aae9eebc",
+      "locations": [
+        "X5SAMPLE.BIN:09:8C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bd932977d2072ecc",
+      "locations": [
+        "X5SAMPLE.BIN:09:8D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fd3235aeb6110aa0",
+      "locations": [
+        "X5SAMPLE.BIN:09:8E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f1cd3cb95aaccb7c",
+      "locations": [
+        "X5SAMPLE.BIN:09:8F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "31a88ac42a8fb896",
+      "locations": [
+        "X5SAMPLE.BIN:09:90"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9fd3bb84af347588",
+      "locations": [
+        "X5SAMPLE.BIN:09:91"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5d9e6a97aecd3f78",
+      "locations": [
+        "X5SAMPLE.BIN:09:92"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d1e629d463b48134",
+      "locations": [
+        "X5SAMPLE.BIN:09:93"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4fc9fc1137fd4c7c",
+      "locations": [
+        "X5SAMPLE.BIN:09:94"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "034b67deae734c41",
+      "locations": [
+        "X5SAMPLE.BIN:09:95"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b3d620d5b7f0bcbd",
+      "locations": [
+        "X5SAMPLE.BIN:09:96"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "73de7fa8b02f7d13",
+      "locations": [
+        "X5SAMPLE.BIN:09:97"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7304c8d028029de3",
+      "locations": [
+        "X5SAMPLE.BIN:09:98"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ebe4d0700c35a187",
+      "locations": [
+        "X5SAMPLE.BIN:09:99"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "91b6151785d83161",
+      "locations": [
+        "X5SAMPLE.BIN:09:9A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9c70e640aa3db09c",
+      "locations": [
+        "X5SAMPLE.BIN:09:9B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9f83757563c0690a",
+      "locations": [
+        "X5SAMPLE.BIN:09:9C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ea9e262470f37b4d",
+      "locations": [
+        "X5SAMPLE.BIN:09:9D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "71f4b41c8df5136e",
+      "locations": [
+        "X5SAMPLE.BIN:09:9E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ffef8ada30ea8292",
+      "locations": [
+        "X5SAMPLE.BIN:09:9F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "232cc24f76c76a7d",
+      "locations": [
+        "X5SAMPLE.BIN:09:A0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "793a0e8a7f665079",
+      "locations": [
+        "X5SAMPLE.BIN:09:A1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b51c527cb24e15e4",
+      "locations": [
+        "X5SAMPLE.BIN:09:A2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3cb206cc04dcc0e1",
+      "locations": [
+        "X5SAMPLE.BIN:09:A3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1cd92a7e0920ad6c",
+      "locations": [
+        "X5SAMPLE.BIN:09:A4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "516218ed153fcf16",
+      "locations": [
+        "X5SAMPLE.BIN:09:A5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "677161c7607d8f44",
+      "locations": [
+        "X5SAMPLE.BIN:09:A6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d9214165a17b6297",
+      "locations": [
+        "X5SAMPLE.BIN:09:A7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ccf46ce243736b3a",
+      "locations": [
+        "X5SAMPLE.BIN:09:A8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "000489ca2bdf1670",
+      "locations": [
+        "X5SHOP_T.BIN:08:FD"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "94f993b735578848",
+      "locations": [
+        "X5SHOP_T.BIN:08:FE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cd604b42b4a9a1af",
+      "locations": [
+        "X5SHOP_T.BIN:08:FF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b9b03080081763e8",
+      "locations": [
+        "X5SHOP_T.BIN:09:00"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e0aa1965d28b5f9c",
+      "locations": [
+        "X5SHOP_T.BIN:09:01"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e166cd5800ad105e",
+      "locations": [
+        "X5SHOP_T.BIN:09:02"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "85548b70ca65e822",
+      "locations": [
+        "X5SHOP_T.BIN:09:03"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d71c2ac65a4b1961",
+      "locations": [
+        "X5SHOP_T.BIN:09:04"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8541773f8518fac6",
+      "locations": [
+        "X5SHOP_T.BIN:09:05"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9e69d7289cdfa2ce",
+      "locations": [
+        "X5SHOP_T.BIN:09:06"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<1E>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7f3ae93cfb0dae60",
+      "locations": [
+        "X5SHOP_T.BIN:09:07"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<1E>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "88d3db2c45837c00",
+      "locations": [
+        "X5SHOP_T.BIN:09:08"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "09f7b41980f8a71d",
+      "locations": [
+        "X5SHOP_T.BIN:09:09"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3443da30399fb1f8",
+      "locations": [
+        "X5SHOP_T.BIN:09:0A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "97679152bec873fc",
+      "locations": [
+        "X5SHOP_T.BIN:09:0B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "eb7031f062f12e67",
+      "locations": [
+        "X5SHOP_T.BIN:09:0C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b2bcb7b1e2a53bb3",
+      "locations": [
+        "X5SHOP_T.BIN:09:0D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e101062a17ef210e",
+      "locations": [
+        "X5SHOP_T.BIN:09:0E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1936f3abb56109bf",
+      "locations": [
+        "X5SHOP_T.BIN:09:0F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8ab128721ea89da1",
+      "locations": [
+        "X5SHOP_T.BIN:09:10"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9bb4e7c0a0a5a1b5",
+      "locations": [
+        "X5SHOP_T.BIN:09:11"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "40bce6deef41d0aa",
+      "locations": [
+        "X5SHOP_T.BIN:09:12"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4b85497473075703",
+      "locations": [
+        "X5SHOP_T.BIN:09:13"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "afab129ef2dcfe15",
+      "locations": [
+        "X5SHOP_T.BIN:09:14"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "dec9c9864fea8106",
+      "locations": [
+        "X5SHOP_T.BIN:09:15"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1e892223a4d48059",
+      "locations": [
+        "X5SHOP_T.BIN:09:16"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "54317664eeefabed",
+      "locations": [
+        "X5SHOP_T.BIN:09:17"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3a19807b316b5066",
+      "locations": [
+        "X5SHOP_T.BIN:09:18"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e4a47565b99af2d3",
+      "locations": [
+        "X5SHOP_T.BIN:09:19"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9954a66ccc17b1f6",
+      "locations": [
+        "X5SHOP_T.BIN:09:1A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a3b696a50e7bb854",
+      "locations": [
+        "X5SHOP_T.BIN:09:1B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a0af140996c2f464",
+      "locations": [
+        "X5SHOP_T.BIN:09:1C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "57b923ec70c5df51",
+      "locations": [
+        "X5SHOP_T.BIN:09:1D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "34ff0e34a032b948",
+      "locations": [
+        "X5SHOP_T.BIN:09:1E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "891fc94565e4dfdf",
+      "locations": [
+        "X5SHOP_T.BIN:09:1F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "992007aa19e10f18",
+      "locations": [
+        "X5SHOP_T.BIN:09:20"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7aceb6ed717ae308",
+      "locations": [
+        "X5SHOP_T.BIN:09:21"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9a99526437eb68b3",
+      "locations": [
+        "X5SHOP_T.BIN:09:22"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b3e0e52533412993",
+      "locations": [
+        "X5SHOP_T.BIN:09:23"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "311d060893f41358",
+      "locations": [
+        "X5SHOP_T.BIN:09:24"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "67db9cefcf1e801b",
+      "locations": [
+        "X5SHOP_T.BIN:09:25"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ead1b06434e84799",
+      "locations": [
+        "X5SHOP_T.BIN:09:26"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4506cb70986d2c30",
+      "locations": [
+        "X5SHOP_T.BIN:09:27"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "43c1699b4d065cc9",
+      "locations": [
+        "X5SHOP_T.BIN:09:28"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8f1cd4b096c39797",
+      "locations": [
+        "X5SHOP_T.BIN:09:29"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f35ab17efd5a83f8",
+      "locations": [
+        "X5SHOP_T.BIN:09:2A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3983fa6e24746972",
+      "locations": [
+        "X5SHOP_T.BIN:09:2B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "da7b5f77693605e4",
+      "locations": [
+        "X5SHOP_T.BIN:09:2C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3a1269c7deb98b6d",
+      "locations": [
+        "X5SHOP_T.BIN:09:2D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2fa5b207d01ecc5c",
+      "locations": [
+        "X5SHOP_T.BIN:09:2E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "103bbfbb533cc59c",
+      "locations": [
+        "X5SHOP_T.BIN:09:2F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f8823e0c9383fa9b",
+      "locations": [
+        "X5SHOP_T.BIN:09:30"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "283f1d62bba82866",
+      "locations": [
+        "X5SHOP_T.BIN:09:31"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2dc8aeb2277d00e2",
+      "locations": [
+        "X5SHOP_T.BIN:09:32"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "287a26df131d76bd",
+      "locations": [
+        "X5SHOP_T.BIN:09:33"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f4ade2ce65604b4b",
+      "locations": [
+        "X5SHOP_T.BIN:09:34"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "22553cdbbdb2502d",
+      "locations": [
+        "X5SHOP_T.BIN:09:35"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1bfc8c3f531c60f8",
+      "locations": [
+        "X5SHOP_T.BIN:09:36"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5eb8803e18c4bb41",
+      "locations": [
+        "X5SHOP_T.BIN:09:37"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c56216fe92ce06b4",
+      "locations": [
+        "X5SHOP_T.BIN:09:38"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b1bc5ba4651a4bd3",
+      "locations": [
+        "X5SHOP_T.BIN:09:39"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "601a009b976f5496",
+      "locations": [
+        "X5SHOP_T.BIN:09:3A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d8f8c9e7806462b4",
+      "locations": [
+        "X5SHOP_T.BIN:09:3B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a07735a6ccd057c9",
+      "locations": [
+        "X5SHOP_T.BIN:09:3C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "82dbf2812ed1a76c",
+      "locations": [
+        "X5SHOP_T.BIN:09:3D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c5392953dd568232",
+      "locations": [
+        "X5SHOP_T.BIN:09:3E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "55f68ac01609688a",
+      "locations": [
+        "X5SHOP_T.BIN:09:3F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e5264d01712cf59a",
+      "locations": [
+        "X5SHOP_T.BIN:09:40"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0b82f134ff02b0df",
+      "locations": [
+        "X5SHOP_T.BIN:09:41"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f1f16d4f5e82db7c",
+      "locations": [
+        "X5SHOP_T.BIN:09:42"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f59ac3f739ba493a",
+      "locations": [
+        "X5SHOP_T.BIN:09:43"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "321e0351a699cbbf",
+      "locations": [
+        "X5SHOP_T.BIN:09:44"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "439c1afb268ed24d",
+      "locations": [
+        "X5SHOP_T.BIN:09:45"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6c6bcf1b93e97117",
+      "locations": [
+        "X5SHOP_T.BIN:09:46"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e53dd20b9dfd2d56",
+      "locations": [
+        "X5SHOP_T.BIN:09:47"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a54b6d8aa881ddb8",
+      "locations": [
+        "X5SHOP_T.BIN:09:48"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "00e7632c693d6228",
+      "locations": [
+        "X5SHOP_T.BIN:09:49"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0f6e0d0728fc59fa",
+      "locations": [
+        "X5SHOP_T.BIN:09:4A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3700aac28db00c60",
+      "locations": [
+        "X5SHOP_T.BIN:09:4B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5007947d34fbfb26",
+      "locations": [
+        "X5SHOP_T.BIN:09:4C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ab8604b454e5f16a",
+      "locations": [
+        "X5SHOP_T.BIN:09:4D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "39fc2e818ab2de00",
+      "locations": [
+        "X5SHOP_T.BIN:09:4E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "76afb05955b14a8c",
+      "locations": [
+        "X5SHOP_T.BIN:09:4F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2323853be5424837",
+      "locations": [
+        "X5SHOP_T.BIN:09:50"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5ad28efe2550acfb",
+      "locations": [
+        "X5SHOP_T.BIN:09:51"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0fd4ca7d22c6d011",
+      "locations": [
+        "X5SHOP_T.BIN:09:52"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "58824e956c073b0d",
+      "locations": [
+        "X5SHOP_T.BIN:09:53"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "91c052f4dcffa01b",
+      "locations": [
+        "X5SHOP_T.BIN:09:54"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fc3b7d3802bde69e",
+      "locations": [
+        "X5SHOP_T.BIN:09:55"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0d069edf218298ed",
+      "locations": [
+        "X5SHOP_T.BIN:09:56"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c39cc269c24fa5b0",
+      "locations": [
+        "X5SHOP_T.BIN:09:57"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8946ab75bfe9e3a5",
+      "locations": [
+        "X5SHOP_T.BIN:09:58"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9bd5ae920532315b",
+      "locations": [
+        "X5SHOP_T.BIN:09:59"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d9669515f283cf56",
+      "locations": [
+        "X5SHOP_T.BIN:09:5A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ebcd96dd6498c3ff",
+      "locations": [
+        "X5SHOP_T.BIN:09:5B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fa150fe5270ca58f",
+      "locations": [
+        "X5SHOP_T.BIN:09:5C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "07d60a373af22bf9",
+      "locations": [
+        "X5SHOP_T.BIN:09:5D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1f91b0261f2451ad",
+      "locations": [
+        "X5SHOP_T.BIN:09:5E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2643508cc99892d0",
+      "locations": [
+        "X5SHOP_T.BIN:09:5F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6f02f56276258970",
+      "locations": [
+        "X5SHOP_T.BIN:09:60"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0de66372e51f3af5",
+      "locations": [
+        "X5SHOP_T.BIN:09:61"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b0d8b4c044cce24f",
+      "locations": [
+        "X5SHOP_T.BIN:09:62"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4c1943c1f5452a11",
+      "locations": [
+        "X5SHOP_T.BIN:09:63"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d5c2b19c78ba78f8",
+      "locations": [
+        "X5SHOP_T.BIN:09:64"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c9af94d7f0fbb8d2",
+      "locations": [
+        "X5SHOP_T.BIN:09:65"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d1084e2e6b832f0b",
+      "locations": [
+        "X5SHOP_T.BIN:09:66"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4f49073146e0add1",
+      "locations": [
+        "X5SHOP_T.BIN:09:67"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "37d3ed9b8f12fd33",
+      "locations": [
+        "X5SHOP_T.BIN:09:68"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "708c4974c4c53afe",
+      "locations": [
+        "X5SHOP_T.BIN:09:69"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "1a6c3eec89b26194",
+      "locations": [
+        "X5SHOP_T.BIN:09:6A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c5eb5e9d1b9cce77",
+      "locations": [
+        "X5SHOP_T.BIN:09:6B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "231ea5e8967c56e8",
+      "locations": [
+        "X5SHOP_T.BIN:09:6C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e0625e9048e54a0b",
+      "locations": [
+        "X5SHOP_T.BIN:09:6D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7931e97f6bcf2ce3",
+      "locations": [
+        "X5SHOP_T.BIN:09:6E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "20aed105ecedcd97",
+      "locations": [
+        "X5SHOP_T.BIN:09:6F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6e3c56fe96fcc45f",
+      "locations": [
+        "X5SHOP_T.BIN:09:70"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7c588fcdfe8d8998",
+      "locations": [
+        "X5SHOP_T.BIN:09:71"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "971ae74cbbed1026",
+      "locations": [
+        "X5SHOP_T.BIN:09:72"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "300e4e76cc94d713",
+      "locations": [
+        "X5SHOP_T.BIN:09:73"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "679013a0f9328379",
+      "locations": [
+        "X5SHOP_T.BIN:09:74"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b6f73c0a7d8c3776",
+      "locations": [
+        "X5SHOP_T.BIN:09:75"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fb2bae645317d82a",
+      "locations": [
+        "X5SHOP_T.BIN:09:76"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4c96f46d874e6b61",
+      "locations": [
+        "X5SHOP_T.BIN:09:77"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2c3c1f10b2a5ac74",
+      "locations": [
+        "X5SHOP_T.BIN:09:78"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "103159fc2dd57f39",
+      "locations": [
+        "X5SHOP_T.BIN:09:79"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0d0e024076f95fc0",
+      "locations": [
+        "X5SHOP_T.BIN:09:7A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "da6b48ee336a67f3",
+      "locations": [
+        "X5SHOP_T.BIN:09:7B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "38416a029d54fb43",
+      "locations": [
+        "X5SHOP_T.BIN:09:7C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "eb280050474cd53a",
+      "locations": [
+        "X5SHOP_T.BIN:09:7D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e902da02e056ff42",
+      "locations": [
+        "X5SHOP_T.BIN:09:7E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3c1485e8be8b506d",
+      "locations": [
+        "X5SHOP_T.BIN:09:7F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b8717b01006d9b55",
+      "locations": [
+        "X5SHOP_T.BIN:09:80"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bd076852b6b485fb",
+      "locations": [
+        "X5SHOP_T.BIN:09:81"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "199f23509c0ba00b",
+      "locations": [
+        "X5SHOP_T.BIN:09:82"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "19d996cb3e794363",
+      "locations": [
+        "X5SHOP_T.BIN:09:83"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2445e2c4072c7714",
+      "locations": [
+        "X5SHOP_T.BIN:09:84"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f7c4737155f990d9",
+      "locations": [
+        "X5SHOP_T.BIN:09:85"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0911c91724193f4a",
+      "locations": [
+        "X5SHOP_T.BIN:09:86"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fe35284a89604638",
+      "locations": [
+        "X5SHOP_T.BIN:09:87"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4294a25f12b14271",
+      "locations": [
+        "X5SHOP_T.BIN:09:88"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e58b3bfe616685a9",
+      "locations": [
+        "X5SHOP_T.BIN:09:89"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "82370f5c042889f2",
+      "locations": [
+        "X5SHOP_T.BIN:09:8A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "6ee58d73a09bb248",
+      "locations": [
+        "X5SHOP_T.BIN:09:8B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "ef35a7a9d7bd79dc",
+      "locations": [
+        "X5SHOP_T.BIN:09:8C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "433f32bedfc676a1",
+      "locations": [
+        "X5SHOP_T.BIN:09:8D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8c416eb3205bcbb8",
+      "locations": [
+        "X5SHOP_T.BIN:09:8E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "68f72886bf6a443e",
+      "locations": [
+        "X5SHOP_T.BIN:09:8F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f30d5a77fe794f45",
+      "locations": [
+        "X5SHOP_T.BIN:09:90"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b28e7284bdf1e1fe",
+      "locations": [
+        "X5SHOP_T.BIN:09:91"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "39b94b6903edfa0a",
+      "locations": [
+        "X5SHOP_T.BIN:09:92"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "65789ed914bc4eed",
+      "locations": [
+        "X5SHOP_T.BIN:09:93"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "38257b4a4f19b058",
+      "locations": [
+        "X5SHOP_T.BIN:09:94"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3b08c0e1c6a4747a",
+      "locations": [
+        "X5SHOP_T.BIN:09:95"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a4682cce5c3650ed",
+      "locations": [
+        "X5SHOP_T.BIN:09:96"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c31359e845caaed5",
+      "locations": [
+        "X5SHOP_T.BIN:09:97"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "dd68a6f24fc27c3c",
+      "locations": [
+        "X5SHOP_T.BIN:09:98"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b60089709450bca2",
+      "locations": [
+        "X5SHOP_T.BIN:09:99"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "95277215dbc1f684",
+      "locations": [
+        "X5SHOP_T.BIN:09:9A"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "899d2c79316f544c",
+      "locations": [
+        "X5SHOP_T.BIN:09:9B"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "cb2b6c58334e98c6",
+      "locations": [
+        "X5SHOP_T.BIN:09:9C"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9b923f5d36dbe84f",
+      "locations": [
+        "X5SHOP_T.BIN:09:9D"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4f604a4077b201d1",
+      "locations": [
+        "X5SHOP_T.BIN:09:9E"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "904074a44208f457",
+      "locations": [
+        "X5SHOP_T.BIN:09:9F"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3dec5df8a164f192",
+      "locations": [
+        "X5SHOP_T.BIN:09:A0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "4eb5d4c9a83cf8d9",
+      "locations": [
+        "X5SHOP_T.BIN:09:A1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "971cad5e36cf3f00",
+      "locations": [
+        "X5SHOP_T.BIN:09:A2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7d99c0877711f7d1",
+      "locations": [
+        "X5SHOP_T.BIN:09:A3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3dcb07352f5b4431",
+      "locations": [
+        "X5SHOP_T.BIN:09:A4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "654fc50a50ace64e",
+      "locations": [
+        "X5SHOP_T.BIN:09:A5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a2e79fd34aa1d943",
+      "locations": [
+        "X5SHOP_T.BIN:09:A6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0bc6c1f720457a56",
+      "locations": [
+        "X5SHOP_T.BIN:09:A7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f3830baf1cb6291d",
+      "locations": [
+        "X5SHOP_T.BIN:09:A8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "450ba73577d9f5b1",
+      "locations": [
+        "X5SHOP_T.BIN:09:A9"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bfee5e70ceabc7b3",
+      "locations": [
+        "X5SHOP_T.BIN:09:AA"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a65e42d8da16fb92",
+      "locations": [
+        "X5SHOP_T.BIN:09:AB"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8e40c23f06e1fe69",
+      "locations": [
+        "X5SHOP_T.BIN:09:AC"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2b263740ef5cb67e",
+      "locations": [
+        "X5SHOP_T.BIN:09:AD"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e4d9ef842db116ee",
+      "locations": [
+        "X5SHOP_T.BIN:09:AE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "eea46af514f6eb9c",
+      "locations": [
+        "X5SHOP_T.BIN:09:AF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "fbfe3a1facd14c3e",
+      "locations": [
+        "X5SHOP_T.BIN:09:B0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a9308426fddbc929",
+      "locations": [
+        "X5SHOP_T.BIN:09:B1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "04cd0e976e321bbd",
+      "locations": [
+        "X5SHOP_T.BIN:09:B2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "34f528c1a7f2c5a2",
+      "locations": [
+        "X5SHOP_T.BIN:09:B3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "b06bde111f8f1d7d",
+      "locations": [
+        "X5SHOP_T.BIN:09:B4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9d49b516e71bbe32",
+      "locations": [
+        "X5SHOP_T.BIN:09:B5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "725f54e7326de523",
+      "locations": [
+        "X5SHOP_T.BIN:09:B6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3bef4d510ebdc75a",
+      "locations": [
+        "X5SHOP_T.BIN:09:B7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8d5c504b4b5f8067",
+      "locations": [
+        "X5SHOP_T.BIN:09:B8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "068e3895e44b0c59",
+      "locations": [
+        "X5SHOP_T.BIN:09:B9"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "203ed26935f31de5",
+      "locations": [
+        "X5SHOP_T.BIN:09:BA"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d4d7eb3df1e98bc7",
+      "locations": [
+        "X5SHOP_T.BIN:09:BB"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "274fcc3d3a7c2d91",
+      "locations": [
+        "X5SHOP_T.BIN:09:BC"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "eaaaf222ac68e618",
+      "locations": [
+        "X5SHOP_T.BIN:09:BD"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "810e556c561b2ad9",
+      "locations": [
+        "X5SHOP_T.BIN:09:BE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "a1b1950b43cc592c",
+      "locations": [
+        "X5SHOP_T.BIN:09:BF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8c61937e4b7e23d1",
+      "locations": [
+        "X5SHOP_T.BIN:09:C0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f79d84f096a6350c",
+      "locations": [
+        "X5SHOP_T.BIN:09:C1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "7e97a6333460a232",
+      "locations": [
+        "X5SHOP_T.BIN:09:C2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "c83b9723c8430439",
+      "locations": [
+        "X5SHOP_T.BIN:09:C3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0d04f4c12d4f1fbe",
+      "locations": [
+        "X5SHOP_T.BIN:09:C4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "2a797842aa7dd4de",
+      "locations": [
+        "X5SHOP_T.BIN:09:C5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e5e4e1cfa9b9cb61",
+      "locations": [
+        "X5SHOP_T.BIN:09:C6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "0bf3c7ece6a9ac7f",
+      "locations": [
+        "X5SHOP_T.BIN:09:C7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "53fb050213faa8dc",
+      "locations": [
+        "X5SHOP_T.BIN:09:C8"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "3a97f1a3df43754d",
+      "locations": [
+        "X5SHOP_T.BIN:09:C9"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "bdaf5112acedf21c",
+      "locations": [
+        "X5SHOP_T.BIN:09:CA"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "5881e0f0d9f7df42",
+      "locations": [
+        "X5SHOP_T.BIN:09:CB"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "dc98c53c8432a9bd",
+      "locations": [
+        "X5SHOP_T.BIN:09:CC"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<01>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e7fb46b86e428fe7",
+      "locations": [
+        "X5SHOP_T.BIN:09:CD"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "38ec0fab4b317de0",
+      "locations": [
+        "X5SHOP_T.BIN:09:CE"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "288c1d139af5ac66",
+      "locations": [
+        "X5SHOP_T.BIN:09:CF"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "e01da70611de6177",
+      "locations": [
+        "X5SHOP_T.BIN:09:D0"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "8ca764c0bc0f2770",
+      "locations": [
+        "X5SHOP_T.BIN:09:D1"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "f79ebc6587223f7d",
+      "locations": [
+        "X5SHOP_T.BIN:09:D2"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "81d69fc4cc688e91",
+      "locations": [
+        "X5SHOP_T.BIN:09:D3"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "d59c3bf2ac7f7dcf",
+      "locations": [
+        "X5SHOP_T.BIN:09:D4"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "66dd7a6b0a1645f2",
+      "locations": [
+        "X5SHOP_T.BIN:09:D5"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "9592492ed04048e0",
+      "locations": [
+        "X5SHOP_T.BIN:09:D6"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    },
+    {
+      "key": "aa18a509966c653e",
+      "locations": [
+        "X5SHOP_T.BIN:09:D7"
+      ],
+      "controls": [
+        "<00>",
+        "<08>",
+        "<04>",
+        "<02>",
+        "<00>"
+      ],
+      "decision": "retain-original-numbered-placeholder",
+      "reason": "numbered-technical-marker"
+    }
+  ]
+}

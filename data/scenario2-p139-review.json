@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "release": "S2-P139",
+  "records": 21,
+  "new_keys": 20,
+  "scopes": [
+    {
+      "bank": "X5BTL65.BIN",
+      "page": "08",
+      "first": "E4",
+      "last": "F8"
+    }
+  ],
+  "decisions": {
+    "translated-p139": 20,
+    "retain-original-punctuation": 1
+  },
+  "entries": [
+    {
+      "key": "4c995210d57733fa",
+      "location": "X5BTL65.BIN:08:E4",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "43fe6f1f4ed81d66",
+      "location": "X5BTL65.BIN:08:E5",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c8afdef25d30f987",
+      "location": "X5BTL65.BIN:08:E6",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f89622a070053f29",
+      "location": "X5BTL65.BIN:08:E7",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "29ae03d8c933a781",
+      "location": "X5BTL65.BIN:08:E8",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "977df523c9a33126",
+      "location": "X5BTL65.BIN:08:E9",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e978e619727e96e3",
+      "location": "X5BTL65.BIN:08:EA",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "26b8842d296b9ddc",
+      "location": "X5BTL65.BIN:08:EB",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5BTL65.BIN:08:EC",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f0330bd69eb179d9",
+      "location": "X5BTL65.BIN:08:ED",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cd09bedb45fcc88d",
+      "location": "X5BTL65.BIN:08:EE",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a3b78a625cb0560e",
+      "location": "X5BTL65.BIN:08:EF",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3534dad9b4ade5ed",
+      "location": "X5BTL65.BIN:08:F0",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "caebd606581e7d48",
+      "location": "X5BTL65.BIN:08:F1",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bbff7b24fdc1536b",
+      "location": "X5BTL65.BIN:08:F2",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ba077b6f8a57982",
+      "location": "X5BTL65.BIN:08:F3",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "980f672d27dc8eb3",
+      "location": "X5BTL65.BIN:08:F4",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c8a30e0543f70b05",
+      "location": "X5BTL65.BIN:08:F5",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c5a6b3f07458f636",
+      "location": "X5BTL65.BIN:08:F6",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c81bd5ade1ff21c5",
+      "location": "X5BTL65.BIN:08:F7",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "aef58596dd708357",
+      "location": "X5BTL65.BIN:08:F8",
+      "decision": "translated-p139",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "沼澤領整備與入侵抉擇、教團召回及夜叉傳喚；來源控制序列與姓名參照保留，不同時期及結果分列，原場景事件待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL65.BIN",
+    "sha256": "967c20f79bd903417d4cc9939cb69a1f90cda5b0e0e9401f2838be9f8388ee3d",
+    "font_slots": 1184,
+    "bytes": 56548,
+    "max_record": 79,
+    "tree_pool_bytes_saved": 1197,
+    "translated_records": 1173,
+    "chinese_glyphs": 960,
+    "capacity_remaining": 8988,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P143",
+  "cumulative_build": {
+    "release": "S2-P143",
+    "directory": "build/scenario2/S2-P143-final-v3",
+    "target_sha256": "6d537f15c2ef6dc74479215f2ebe3d2f3d4f22b9e8ba3207beb6541c9b103d98",
+    "patch_sha256": "1ac14ab2edc97369e740ece75b5de1e07419c19da94c0a4c33b7fbc447da4b9e",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P143",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5BTL65.BIN:08:E7"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P139-display-preview-v2",
+    "directory": "build/scenario2/P139-display-probe-v2",
+    "additional_page_directories": [
+      "build/scenario2/P139-display-page2-v2"
+    ],
+    "evidence_images": [
+      "build/scenario2/P139-display-probe-v2/frame-005399.png",
+      "build/scenario2/P139-display-page2-v2/frame-000599.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "4c8e504a844545a3a1d8f391cac7d8d2bcf3ef6efb9d394a083e0aa1d8fdb896",
+    "normal_scene_gameplay_verified": false,
+    "snapshot_revision": "v2",
+    "current_v3_display_bank_sha256": "5be7727758b78a678a0c4da92e78a53939103cd9415f217669e3a55ce6e47437",
+    "v2_display_bank_binary_identical_to_v3": true
+  },
+  "layout_audit": {
+    "new_keys": 20,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P143-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P143-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "ship-pursuit-cannon-aim-damage-and-engine-explosion",
+    "brig-rescue-key-time-limit-and-rogan-outcomes",
+    "godchild-vandal-mission-and-companion-departure-flags",
+    "juggernaut-surface-opening-and-sister-release-flags",
+    "dragon-survival-death-and-magma-path-division",
+    "emperor-return-to-capital-question-and-escort-retreat",
+    "headland-brother-and-decoy-battle-outcomes",
+    "villager-rescue-three-outcomes-and-temple-or-village-choice",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "整備與是否支持入侵",
+      "range": "08:E4..E9"
+    },
+    {
+      "role": "教團被召回、夜叉傳喚",
+      "range": "08:EA..F8"
+    }
+  ]
+}

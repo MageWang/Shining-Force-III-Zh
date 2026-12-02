@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "release": "S2-P110",
+  "records": 13,
+  "new_keys": 13,
+  "scopes": [
+    {
+      "bank": "X5SAR_E5.BIN",
+      "page": "08",
+      "first": "DF",
+      "last": "EB"
+    }
+  ],
+  "decisions": {
+    "translated-p110": 13
+  },
+  "entries": [
+    {
+      "key": "0eaa580c4c8f80d2",
+      "location": "X5SAR_E5.BIN:08:DF",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b6f3ac189f8de46e",
+      "location": "X5SAR_E5.BIN:08:E0",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60abea7ef1efc9b8",
+      "location": "X5SAR_E5.BIN:08:E1",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "39f2e52ce005edff",
+      "location": "X5SAR_E5.BIN:08:E2",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "32763097745777c8",
+      "location": "X5SAR_E5.BIN:08:E3",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5d2ed6feedaf327b",
+      "location": "X5SAR_E5.BIN:08:E4",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "638e11b186a05be7",
+      "location": "X5SAR_E5.BIN:08:E5",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1725b8c4e644f07a",
+      "location": "X5SAR_E5.BIN:08:E6",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ab65036c4fc66853",
+      "location": "X5SAR_E5.BIN:08:E7",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f2b73221e21f6a5f",
+      "location": "X5SAR_E5.BIN:08:E8",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "92565b19dca73fd9",
+      "location": "X5SAR_E5.BIN:08:E9",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ecc194c7c13eafa1",
+      "location": "X5SAR_E5.BIN:08:EA",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e11dcabf13e6c53b",
+      "location": "X5SAR_E5.BIN:08:EB",
+      "decision": "translated-p110",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "東區近衛隊疑點、碼頭生死結果、鮮花與軍情；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SAR_E5.BIN",
+    "sha256": "d626740481baaad70543629f10106ba07f153da057db12ca5835698719ff9991",
+    "font_slots": 1210,
+    "bytes": 57600,
+    "max_record": 82,
+    "tree_pool_bytes_saved": 1190,
+    "translated_records": 1172,
+    "chinese_glyphs": 986,
+    "capacity_remaining": 7936,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SAR_E5.BIN:08:E4"
+    ],
+    "checks": [
+      "question-menu"
+    ],
+    "build_directory": "build/scenario2/P110-display-preview",
+    "directory": "build/scenario2/P110-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P110-display-question-timeline"
+    ],
+    "selected_translation_sha256": "f1da033cde9e56d193af6450ba90f1e1afedc96d0046e5157d3d7e7d8dc22d2f",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P110-display-question-timeline/frame-007320.png"
+    ],
+    "timing_note": "固定第 8000 幀已越過短問句；改以同一預覽 CUE 的逐 120 幀擷取，確認第 7320 幀的鮮花是／否選單。其後手動推進僅為命名開場，未當作本批對話證據。",
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 13,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "近衛隊疑點及碼頭不同生死版本",
+      "range": "08:DF..E3"
+    },
+    {
+      "role": "鮮花問答與寄送前提示",
+      "range": "08:E4..E7"
+    },
+    {
+      "role": "軍情不同版本、糧食與武器",
+      "range": "08:E8..EB"
+    }
+  ],
+  "layout_corrections": [
+    "X5SAR_E5.BIN:08:EB"
+  ]
+}

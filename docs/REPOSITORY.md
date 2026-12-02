@@ -1,12 +1,15 @@
 # 公開儲存庫與本機資料
 
-公開儲存庫以單一 Scenario 1 B30-R2 BPS 補丁為基準；目前沒有第二、三部補丁。
+公開儲存庫以 Scenario 1 B30-R2 BPS 補丁為基準；第二部普通可玩版為 S2-P216 局部原型，已原樣整合 P213 的 130 鍵草稿，共 6,881 鍵。有效整合資料為 `translations/scenario2/complete-text-p214.json`；P213 草稿保留歷史紀錄。`data/scenario2-glyph-orders.json` 保存雜湊鎖定的無損字碼順序，完整流程見 `data/scenario2-translation-workflow.json`。補丁及映像目前只留本機 `build/`，尚無完整第二、三部補丁。
+
+P216 新增純說明介面預覽、11 筆長說明修訂及逐項覆核；P215 新增第二部圖像整合工具、UI／非 X5 覆核資料及[圖片與介面紀錄](SCENARIO2_GRAPHICS_UI.md)。完整檢查仍只留本機 `build/scenario2/`，不提交來源、截圖、BIN／CUE 或狀態檔。
 
 ```text
 README.md                使用方式
 LICENSE / NOTICE.md      工具及第三方授權範圍
 patches/scenario1/       只有 BPS，不含成品光碟
 translations/scenario1/  34 份有效譯文，去除重複覆寫及英文原文
+translations/scenario2/  第二部共用 UI、戰鬥、命名／序章與分批劇情譯文
 data/                   版本清單、名詞字典、固定姓名字碼
 assets/fonts/           兩套必要 BDF 與完整隨附授權
 tools/                  獨立套用、重建及公開內容檢查工具
@@ -25,7 +28,7 @@ docs/                   狀態、貢獻與發布文件
 - [x] 實際套用 BPS，確認輸出與重建結果相同，保留來源不變。
 - [x] 加入 Git 暫存內容檢查，避免只檢查工作目錄而漏掉已暫存的舊資料。
 - [x] 由暫存檔案匯出乾淨目錄，獨立重建的映像與補丁完全相同，資料／上下文與合成測試通過。
-- [ ] 遠端儲存庫網址確認後，推送至指定公開儲存庫。
+- [x] 已設定公開遠端 [`MageWang/Shining-Force-III-Zh`](https://github.com/MageWang/Shining-Force-III-Zh)；後續同步與待辦見[狀態頁](STATUS.md)。
 
 ## 本機保留項目
 

@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "release": "S2-P102",
+  "records": 19,
+  "new_keys": 16,
+  "scopes": [
+    {
+      "bank": "X5B210EV.BIN",
+      "page": "09",
+      "first": "1E",
+      "last": "30"
+    }
+  ],
+  "decisions": {
+    "translated-p102": 16,
+    "retain-original-punctuation": 3
+  },
+  "entries": [
+    {
+      "key": "e72208e6f8a0e627",
+      "location": "X5B210EV.BIN:09:1E",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b02247bf132a7cb4",
+      "location": "X5B210EV.BIN:09:1F",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5B210EV.BIN:09:20",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ef2fe25ce730041",
+      "location": "X5B210EV.BIN:09:21",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "908cdc10065039be",
+      "location": "X5B210EV.BIN:09:22",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b73c5358d96604f4",
+      "location": "X5B210EV.BIN:09:23",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1566ce5acaae9ff6",
+      "location": "X5B210EV.BIN:09:24",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "63b051463e13b35c",
+      "location": "X5B210EV.BIN:09:25",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "21d3972b5bc9749d",
+      "location": "X5B210EV.BIN:09:26",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1C>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5B210EV.BIN:09:27",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bad969f8a0eaa3ff",
+      "location": "X5B210EV.BIN:09:28",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b53d21d5cd489ecd",
+      "location": "X5B210EV.BIN:09:29",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f62228e769168b93",
+      "location": "X5B210EV.BIN:09:2A",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3432aeefb63b0a08",
+      "location": "X5B210EV.BIN:09:2B",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "82582bacd5cd3729",
+      "location": "X5B210EV.BIN:09:2C",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e62eb5a4e222638c",
+      "location": "X5B210EV.BIN:09:2D",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e90362efebee966a",
+      "location": "X5B210EV.BIN:09:2E",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<0B>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c5c516b3bcf7c686",
+      "location": "X5B210EV.BIN:09:2F",
+      "decision": "translated-p102",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5B210EV.BIN:09:30",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "橋戰後致謝、飛行同伴去留與聖地調查託付；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5B210EV.BIN",
+    "sha256": "1ef8be301ee6bf482d8d4c7a16f6154e8c304218f834bd5bcb2c3403dbd3bdcb",
+    "font_slots": 1270,
+    "bytes": 61020,
+    "max_record": 98,
+    "tree_pool_bytes_saved": 910,
+    "translated_records": 1219,
+    "chinese_glyphs": 1046,
+    "capacity_remaining": 4516,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5B210EV.BIN:09:2E"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P102-display-preview",
+    "directory": "build/scenario2/P102-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "d2c75b7a8864b932ced002eb3834eaefaa01c15fbeb1a40ba16a781f81ed6ffc",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 16,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5B210EV.BIN:09:26",
+    "X5B210EV.BIN:09:2E"
+  ]
+}

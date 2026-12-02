@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "release": "S2-P50",
+  "records": 30,
+  "new_keys": 30,
+  "scopes": [
+    {
+      "bank": "X5SUWAN.BIN",
+      "page": "08",
+      "first": "EB",
+      "last": "FF"
+    },
+    {
+      "bank": "X5SUWAN.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "08"
+    }
+  ],
+  "decisions": {
+    "translated-p50": 30
+  },
+  "entries": [
+    {
+      "key": "bb37fc32aded10c6",
+      "location": "X5SUWAN.BIN:08:EB",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "17020da9a4666f4a",
+      "location": "X5SUWAN.BIN:08:EC",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "63be5bcb478c78a6",
+      "location": "X5SUWAN.BIN:08:ED",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "227a520a3f579e6a",
+      "location": "X5SUWAN.BIN:08:EE",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b470d1b8e2b5d6a3",
+      "location": "X5SUWAN.BIN:08:EF",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84051debdc0b6159",
+      "location": "X5SUWAN.BIN:08:F0",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f1682d1d68fb3d02",
+      "location": "X5SUWAN.BIN:08:F1",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a751b107d16ba08a",
+      "location": "X5SUWAN.BIN:08:F2",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0626272a314902b2",
+      "location": "X5SUWAN.BIN:08:F3",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e1eab8c2b8ce8557",
+      "location": "X5SUWAN.BIN:08:F4",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f15e6714056db4b6",
+      "location": "X5SUWAN.BIN:08:F5",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "086c624a34ffeee2",
+      "location": "X5SUWAN.BIN:08:F6",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2d384595305d6f97",
+      "location": "X5SUWAN.BIN:08:F7",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ad56c8e9da85eaef",
+      "location": "X5SUWAN.BIN:08:F8",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3e807016932ca13b",
+      "location": "X5SUWAN.BIN:08:F9",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "13485d51555dca8e",
+      "location": "X5SUWAN.BIN:08:FA",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bd3e73aee8a890d7",
+      "location": "X5SUWAN.BIN:08:FB",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1accb43fa68a7028",
+      "location": "X5SUWAN.BIN:08:FC",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5b426950245cd012",
+      "location": "X5SUWAN.BIN:08:FD",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b0cb001a82447edc",
+      "location": "X5SUWAN.BIN:08:FE",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bdb147d867eb4db7",
+      "location": "X5SUWAN.BIN:08:FF",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "46e03ea95357af7a",
+      "location": "X5SUWAN.BIN:09:00",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "da27ed9ccc1f93a0",
+      "location": "X5SUWAN.BIN:09:01",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee17ff856c322ead",
+      "location": "X5SUWAN.BIN:09:02",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "774da961dfe5607a",
+      "location": "X5SUWAN.BIN:09:03",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "095b8f8c609d4db6",
+      "location": "X5SUWAN.BIN:09:04",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fc1ca397e47a1b72",
+      "location": "X5SUWAN.BIN:09:05",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a80504843dc089b7",
+      "location": "X5SUWAN.BIN:09:06",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a7f704759acea1e",
+      "location": "X5SUWAN.BIN:09:07",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dda76fe366e3f865",
+      "location": "X5SUWAN.BIN:09:08",
+      "decision": "translated-p50",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "處決暫緩後的皇帝、城內居民與家屬、徵兵／稅率書籍及出城問答；正常時限與執行結果未驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5SUWAN.BIN",
+    "sha256": "a942c8aa8cb5857ea1f07432eafdda454a9342d9e2461a755e68da4f231d1afd",
+    "font_slots": 1276,
+    "bytes": 60336,
+    "max_record": 92,
+    "tree_pool_bytes_saved": 889,
+    "translated_records": 1174,
+    "chinese_glyphs": 1052,
+    "capacity_remaining": 5200,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P53",
+  "cumulative_build": {
+    "release": "S2-P53",
+    "directory": "build/scenario2/S2-P53-final",
+    "target_sha256": "d8dca6cf2399918519d3b28fa0a2087c1e97f5ee8a1fe2b912795aca7b60874f",
+    "patch_sha256": "480330f8df2b89641af9f9b9892db382b47857c8af018c4d76dda036dabe1581",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P53",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5SUWAN.BIN:08:FB"
+    ],
+    "checks": [
+      "name-reference",
+      "paging"
+    ],
+    "build_directory": "build/scenario2/P50-display-preview",
+    "directory": "build/scenario2/P50-display-probe",
+    "normal_scene_gameplay_verified": false,
+    "page2_directory": "build/scenario2/P50-display-page2"
+  },
+  "layout_audit": {
+    "new_keys": 30,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "branch-and-joining-flags",
+    "item-exchange-and-transactions",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

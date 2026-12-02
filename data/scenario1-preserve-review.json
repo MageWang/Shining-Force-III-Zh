@@ -1,0 +1,1686 @@
+{
+  "schema_version": 1,
+  "base_release": "B30-R2",
+  "entries": [
+    {
+      "key": "64ea7f7583d2af8a",
+      "location": "X5DREAM.BIN:00:74",
+      "category": "standard_stat_abbreviation",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "通用能力縮寫及後接數值控制碼，暫維持既有 UI 寬度。"
+    },
+    {
+      "key": "a29b74fcbeaaa66c",
+      "location": "X5DREAM.BIN:00:75",
+      "category": "standard_stat_abbreviation",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "通用能力縮寫及後接數值控制碼，暫維持既有 UI 寬度。"
+    },
+    {
+      "key": "af601c5d11d3d7c5",
+      "location": "X5DREAM.BIN:00:80",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 164,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "365a1626aa15abbb",
+      "location": "X5DREAM.BIN:00:81",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 164,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "0b56c7aea6e925f3",
+      "location": "X5DREAM.BIN:00:82",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 164,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "83c7f6af131c6efa",
+      "location": "X5DREAM.BIN:00:83",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "60ce024d2a1941fb",
+      "location": "X5DREAM.BIN:00:84",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "2f6168808c5da03a",
+      "location": "X5DREAM.BIN:00:85",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "cbf2a9f982df5369",
+      "location": "X5DREAM.BIN:00:86",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 164,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "6ec34db425df3d5c",
+      "location": "X5DREAM.BIN:00:89",
+      "category": "stat_heading_candidate",
+      "decision": "retain",
+      "occurrences": 164,
+      "reason_zh": "使用者接受沿用既有能力欄位縮寫，保留原文與控制序列，不再列為翻譯待辦。"
+    },
+    {
+      "key": "84cea83236b8b9d0",
+      "location": "X5DREAM.BIN:01:3B",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "3ef75e18e6106688",
+      "location": "X5DREAM.BIN:01:3C",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "25ccf76e7c9c5a3f",
+      "location": "X5DREAM.BIN:01:3D",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "a2727a953d7fc6f1",
+      "location": "X5DREAM.BIN:01:3F",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "311612965c40351b",
+      "location": "X5DREAM.BIN:01:40",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "18312496213758a8",
+      "location": "X5DREAM.BIN:01:41",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "0110aed342b1aec3",
+      "location": "X5DREAM.BIN:01:42",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "424787168c92ac3d",
+      "location": "X5DREAM.BIN:01:43",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "87e161967a91936a",
+      "location": "X5DREAM.BIN:01:44",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "14e047e059c54291",
+      "location": "X5DREAM.BIN:01:46",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "253f29d5c330639a",
+      "location": "X5DREAM.BIN:01:47",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "879b242e314392b1",
+      "location": "X5DREAM.BIN:01:48",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "c37b06104f372905",
+      "location": "X5DREAM.BIN:01:49",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "ffafb9cce6c60734",
+      "location": "X5DREAM.BIN:01:4A",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "208c6967568067a9",
+      "location": "X5DREAM.BIN:01:4C",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "1c2678f00024b406",
+      "location": "X5DREAM.BIN:01:4D",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "fba0d8fa137cc36b",
+      "location": "X5DREAM.BIN:01:4E",
+      "category": "editable_name_storage",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "建置程式明確略過玩家名稱儲存列，維持 ASCII；中文顯示與輸入須另研究。"
+    },
+    {
+      "key": "8579c6a1e139a47d",
+      "location": "X5DREAM.BIN:01:6A",
+      "category": "unused_pc_placeholder",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "預留角色槽名稱，維持識別用途；未確認玩家可見時不改寫。"
+    },
+    {
+      "key": "2d27ba7801c76d92",
+      "location": "X5DREAM.BIN:01:6D",
+      "category": "unused_pc_placeholder",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "預留角色槽名稱，維持識別用途；未確認玩家可見時不改寫。"
+    },
+    {
+      "key": "c41a15b1a44895eb",
+      "location": "X5DREAM.BIN:01:6E",
+      "category": "unused_pc_placeholder",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "預留角色槽名稱，維持識別用途；未確認玩家可見時不改寫。"
+    },
+    {
+      "key": "a4b0235900414924",
+      "location": "X5DREAM.BIN:01:6F",
+      "category": "unused_pc_placeholder",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "預留角色槽名稱，維持識別用途；未確認玩家可見時不改寫。"
+    },
+    {
+      "key": "8b4d6ab9f685338c",
+      "location": "X5DREAM.BIN:01:70",
+      "category": "unused_pc_placeholder",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "預留角色槽名稱，維持識別用途；未確認玩家可見時不改寫。"
+    },
+    {
+      "key": "09f8da766bab7cde",
+      "location": "X5DREAM.BIN:01:71",
+      "category": "unused_pc_placeholder",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "預留角色槽名稱，維持識別用途；未確認玩家可見時不改寫。"
+    },
+    {
+      "key": "e3df857c1ccd443f",
+      "location": "X5DREAM.BIN:06:40",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2adbde2a8570cd13",
+      "location": "X5DREAM.BIN:06:41",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6ad76fd17cdc4e8c",
+      "location": "X5DREAM.BIN:06:42",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6eec3a0473c3dffd",
+      "location": "X5DREAM.BIN:06:43",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "425b68e917192bcd",
+      "location": "X5DREAM.BIN:06:44",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "380107748b426222",
+      "location": "X5DREAM.BIN:06:45",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "93417c592a4216e8",
+      "location": "X5DREAM.BIN:06:46",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "5cb22f2b0be06aee",
+      "location": "X5DREAM.BIN:06:47",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e311169727cb21d6",
+      "location": "X5DREAM.BIN:06:48",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "ebc9426af6fed61e",
+      "location": "X5DREAM.BIN:06:49",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "3cd5917292f4bcca",
+      "location": "X5DREAM.BIN:06:4A",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2c17c6cef383330d",
+      "location": "X5DREAM.BIN:06:4B",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "dfe0e2d3556c0b68",
+      "location": "X5DREAM.BIN:06:4C",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "0323ddec05fee2e6",
+      "location": "X5DREAM.BIN:06:4D",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a4e360f7c6af8aff",
+      "location": "X5DREAM.BIN:06:4E",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a80f9daebf597f50",
+      "location": "X5DREAM.BIN:06:4F",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "32e558b0af679be7",
+      "location": "X5DREAM.BIN:06:50",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "20dd525fab427994",
+      "location": "X5DREAM.BIN:06:51",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "06f715e91db99a81",
+      "location": "X5DREAM.BIN:06:52",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "0e7fbcf86f1689fe",
+      "location": "X5DREAM.BIN:06:53",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "3dee71a0157ab131",
+      "location": "X5DREAM.BIN:06:54",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c36d81781392a842",
+      "location": "X5DREAM.BIN:06:55",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "02c15bb666c6e772",
+      "location": "X5DREAM.BIN:06:56",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "77b50bc627d7d840",
+      "location": "X5DREAM.BIN:06:57",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7bb6533967f7410f",
+      "location": "X5DREAM.BIN:06:58",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "65ae31fd511c5e32",
+      "location": "X5DREAM.BIN:06:59",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "35c1b0071cd69124",
+      "location": "X5DREAM.BIN:06:5A",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "1e25e047f79d0aaf",
+      "location": "X5DREAM.BIN:06:5B",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2f9d2999e403bd39",
+      "location": "X5DREAM.BIN:06:5C",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "5cbf585311422212",
+      "location": "X5DREAM.BIN:06:5D",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "1aa572aab7567090",
+      "location": "X5DREAM.BIN:06:5E",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f9d6ff0e19ea03ed",
+      "location": "X5DREAM.BIN:06:5F",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "dfc80f4c0876fe66",
+      "location": "X5DREAM.BIN:06:60",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "4591a6b49beb35c2",
+      "location": "X5DREAM.BIN:06:61",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9a7e7d7d316719ed",
+      "location": "X5DREAM.BIN:06:62",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a5f5d020abdbc904",
+      "location": "X5DREAM.BIN:06:63",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "cffe0f5585d997c0",
+      "location": "X5DREAM.BIN:06:64",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "351c4ed5186bd9db",
+      "location": "X5DREAM.BIN:06:65",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "633d8196082527bc",
+      "location": "X5DREAM.BIN:06:66",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9f15064036f8a6e8",
+      "location": "X5DREAM.BIN:06:67",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "0545031fb9743e92",
+      "location": "X5DREAM.BIN:06:68",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "21b267fcd3c77af1",
+      "location": "X5DREAM.BIN:06:69",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "fb57bd0ced71f154",
+      "location": "X5DREAM.BIN:06:6A",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d54b87365d6a0f00",
+      "location": "X5DREAM.BIN:06:6B",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e31776e6c64d35c1",
+      "location": "X5DREAM.BIN:06:6C",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9d399078ff1319ed",
+      "location": "X5DREAM.BIN:06:6D",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "759df1838f74ec96",
+      "location": "X5DREAM.BIN:06:6E",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a49e21a9d5b1f95b",
+      "location": "X5DREAM.BIN:06:6F",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "46e14e5ff4adf142",
+      "location": "X5DREAM.BIN:06:70",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "50a94c0dd201337b",
+      "location": "X5DREAM.BIN:06:71",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f5b8ad39ee07f899",
+      "location": "X5DREAM.BIN:06:72",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "42ec8a04fc57a910",
+      "location": "X5DREAM.BIN:06:73",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "43dd19f0b3d229a0",
+      "location": "X5DREAM.BIN:06:74",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2ec8ea1d89f330ec",
+      "location": "X5DREAM.BIN:06:75",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7010e225426f15c9",
+      "location": "X5DREAM.BIN:06:76",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "129c0debe2e90c1a",
+      "location": "X5DREAM.BIN:06:77",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "ae1f4e86e12cd3fe",
+      "location": "X5DREAM.BIN:06:78",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9377e71be296077c",
+      "location": "X5DREAM.BIN:06:79",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d5f5e6548f8649c1",
+      "location": "X5DREAM.BIN:06:7A",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "bd72e036507c5ca7",
+      "location": "X5DREAM.BIN:06:7B",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "55c23f86082bd0f4",
+      "location": "X5DREAM.BIN:06:7C",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f45006e12348939c",
+      "location": "X5DREAM.BIN:06:7D",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c109dbc04d1573b4",
+      "location": "X5DREAM.BIN:06:7E",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "bc81232c56f0327e",
+      "location": "X5DREAM.BIN:06:7F",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "59d0132ad2f2b6f6",
+      "location": "X5DREAM.BIN:06:80",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "8bb74def7ebea53f",
+      "location": "X5DREAM.BIN:06:81",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c22c8ae197be6ce3",
+      "location": "X5DREAM.BIN:06:82",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "034f59dfefcdf441",
+      "location": "X5DREAM.BIN:06:83",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "1c60c3f9cd80f503",
+      "location": "X5DREAM.BIN:06:84",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "88e614b15d09bfae",
+      "location": "X5DREAM.BIN:06:85",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7d0169331314ff0a",
+      "location": "X5DREAM.BIN:06:86",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "1b89c1fa3bfd04aa",
+      "location": "X5DREAM.BIN:06:87",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "dc71cf99d284f730",
+      "location": "X5DREAM.BIN:06:88",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "3387004b9ba7d608",
+      "location": "X5DREAM.BIN:06:89",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c2548a2ec0d32159",
+      "location": "X5DREAM.BIN:06:8A",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "dc9da66d30316697",
+      "location": "X5DREAM.BIN:06:8B",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d28fff85feaff686",
+      "location": "X5DREAM.BIN:06:8C",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "08e725292d5e3eb4",
+      "location": "X5DREAM.BIN:06:8D",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9c1e08ed2649497f",
+      "location": "X5DREAM.BIN:06:8E",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "8bb729fe14234537",
+      "location": "X5DREAM.BIN:06:8F",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "006f15179f0e7ea0",
+      "location": "X5DREAM.BIN:06:90",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "02049bd4844d2a23",
+      "location": "X5DREAM.BIN:06:91",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c091a7af6214c4a0",
+      "location": "X5DREAM.BIN:06:92",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "88ea9460f19aaf6f",
+      "location": "X5DREAM.BIN:06:93",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "cc3ee71acf5e7901",
+      "location": "X5DREAM.BIN:06:94",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d8b81e5ef60f8726",
+      "location": "X5DREAM.BIN:06:95",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "cdcec8749a9a3127",
+      "location": "X5DREAM.BIN:06:96",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6b1552c3831f56ed",
+      "location": "X5DREAM.BIN:06:97",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "91e6c3a16b3e3e18",
+      "location": "X5DREAM.BIN:06:98",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "88e3ca3ef0a30d28",
+      "location": "X5DREAM.BIN:06:99",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e1825e3bc47556ca",
+      "location": "X5DREAM.BIN:06:9A",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7a8c0aa2ed4cf1ec",
+      "location": "X5DREAM.BIN:06:9B",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "67b90c8a61187f92",
+      "location": "X5DREAM.BIN:06:9C",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "62208b805683db7c",
+      "location": "X5DREAM.BIN:06:9D",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d5ab77a0f4506a45",
+      "location": "X5DREAM.BIN:06:9E",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f9f277ba672b329e",
+      "location": "X5DREAM.BIN:06:9F",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "1030110e90d1bfb7",
+      "location": "X5DREAM.BIN:06:A0",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "331a7e18a2e02197",
+      "location": "X5DREAM.BIN:06:A1",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "1140013acfb1217a",
+      "location": "X5DREAM.BIN:06:A2",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "4e2b2fd016f1bb2f",
+      "location": "X5DREAM.BIN:06:A3",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c91ee3bc1847e243",
+      "location": "X5DREAM.BIN:06:A4",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "646fcf1756efdca6",
+      "location": "X5DREAM.BIN:06:A5",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "980f9e88ebc08424",
+      "location": "X5DREAM.BIN:06:A6",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c44bd1d27d1e7a9a",
+      "location": "X5DREAM.BIN:06:A7",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "df961b04be61868f",
+      "location": "X5DREAM.BIN:06:A8",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9aea5cb3a712ef78",
+      "location": "X5DREAM.BIN:06:A9",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a8ef8fdd9b231d28",
+      "location": "X5DREAM.BIN:06:AA",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "db3838407590731b",
+      "location": "X5DREAM.BIN:06:AB",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "939d344b5712249c",
+      "location": "X5DREAM.BIN:06:AC",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f05e305b78ae2749",
+      "location": "X5DREAM.BIN:06:AD",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2e58243bbf4c8a4e",
+      "location": "X5DREAM.BIN:06:AE",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6e846cfe408d7267",
+      "location": "X5DREAM.BIN:06:AF",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9f87c2264b9bc989",
+      "location": "X5DREAM.BIN:06:B0",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "186c09d3674648d9",
+      "location": "X5DREAM.BIN:06:B1",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "ef7fe54a53af3e9f",
+      "location": "X5DREAM.BIN:06:B2",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a53f6be2f4f2c2f0",
+      "location": "X5DREAM.BIN:06:B3",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f42a1859c3602f23",
+      "location": "X5DREAM.BIN:06:B4",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "06f30332dafc8b2a",
+      "location": "X5DREAM.BIN:06:B5",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "8dcb7260dd226764",
+      "location": "X5DREAM.BIN:06:B6",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "bf55d0bf6c2413bf",
+      "location": "X5DREAM.BIN:06:B7",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "805ec6957ea65655",
+      "location": "X5DREAM.BIN:06:B8",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7677e80a35b90a55",
+      "location": "X5DREAM.BIN:06:B9",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "5aed1b1e482185c7",
+      "location": "X5DREAM.BIN:06:BA",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7519e5ae5b244ea5",
+      "location": "X5DREAM.BIN:06:BB",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6a92ffd718d7c446",
+      "location": "X5DREAM.BIN:06:BC",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2e50cc569a52e133",
+      "location": "X5DREAM.BIN:06:BD",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "cfa6f62268147ea1",
+      "location": "X5DREAM.BIN:06:BE",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a485501ff5b213c8",
+      "location": "X5DREAM.BIN:06:BF",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d0ea229593b24cf1",
+      "location": "X5DREAM.BIN:06:C0",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "88baa8d96249bdc2",
+      "location": "X5DREAM.BIN:06:C1",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "0c733c5f08b44eab",
+      "location": "X5DREAM.BIN:06:C2",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6afa757106ee952f",
+      "location": "X5DREAM.BIN:06:C3",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "5f2bb97773fa7656",
+      "location": "X5DREAM.BIN:06:C4",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "7a769a47f8f3b917",
+      "location": "X5DREAM.BIN:06:C5",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "df272f8558f595d0",
+      "location": "X5DREAM.BIN:06:C6",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "dc14975457271730",
+      "location": "X5DREAM.BIN:06:C7",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "8f462e75fe1be153",
+      "location": "X5DREAM.BIN:06:C8",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "295c5e5e4465fb6d",
+      "location": "X5DREAM.BIN:06:C9",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "5a05fa31589cfcac",
+      "location": "X5DREAM.BIN:06:CA",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "fd2133f61b7fa817",
+      "location": "X5DREAM.BIN:06:CB",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e4aa174c7e7ec5b8",
+      "location": "X5DREAM.BIN:06:CC",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "99423dc035008897",
+      "location": "X5DREAM.BIN:06:CD",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "3131d2a99aa689ca",
+      "location": "X5DREAM.BIN:06:CE",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "ce445beb26d5ed8e",
+      "location": "X5DREAM.BIN:06:CF",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "d4391b73a847e57d",
+      "location": "X5DREAM.BIN:06:D0",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "da3fd88c46a4608a",
+      "location": "X5DREAM.BIN:06:D1",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e85fb5d6a5a597cc",
+      "location": "X5DREAM.BIN:06:D2",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "6cb247a715b08997",
+      "location": "X5DREAM.BIN:06:D3",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f12be6ace277343c",
+      "location": "X5DREAM.BIN:06:D4",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e9cec97d63cf0453",
+      "location": "X5DREAM.BIN:06:D5",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a83963e50d2d6d47",
+      "location": "X5DREAM.BIN:06:D6",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a098ca1b191cc2fe",
+      "location": "X5DREAM.BIN:06:D7",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "22d5529580aaa1fb",
+      "location": "X5DREAM.BIN:06:D8",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "da19b85bd53e542b",
+      "location": "X5DREAM.BIN:06:D9",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2c9a0bb371bf00c3",
+      "location": "X5DREAM.BIN:06:DA",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "cfdee217a3031213",
+      "location": "X5DREAM.BIN:06:DB",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "74ff27b3fd69ddc2",
+      "location": "X5DREAM.BIN:06:DC",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "60561e8610d51b47",
+      "location": "X5DREAM.BIN:06:DD",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "a1daf76fcb540972",
+      "location": "X5DREAM.BIN:06:DE",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "8a3d34a5e6458553",
+      "location": "X5DREAM.BIN:06:DF",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "f7a3c90473b59b88",
+      "location": "X5DREAM.BIN:06:E1",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "0174a73c60945335",
+      "location": "X5DREAM.BIN:06:E2",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "9611b6904aa5374f",
+      "location": "X5DREAM.BIN:06:E3",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "c81cf5af14d0e42f",
+      "location": "X5DREAM.BIN:06:E4",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e85e0ef055739857",
+      "location": "X5DREAM.BIN:06:E5",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "43f5a08b4d3971b0",
+      "location": "X5DREAM.BIN:06:E6",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "0a457e8da527bbf7",
+      "location": "X5DREAM.BIN:06:E7",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "2abc64244343cdfc",
+      "location": "X5DREAM.BIN:06:E8",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "5184d6c746a03682",
+      "location": "X5DREAM.BIN:06:E9",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "80e4b99e500fff19",
+      "location": "X5DREAM.BIN:06:EA",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "e9bbc4bc994379d7",
+      "location": "X5DREAM.BIN:06:EB",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "33371d074d3c26be",
+      "location": "X5DREAM.BIN:06:EC",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "30015074088ec288",
+      "location": "X5DREAM.BIN:06:ED",
+      "category": "scene_debug_code",
+      "decision": "retain",
+      "occurrences": 82,
+      "reason_zh": "場景／除錯選單代碼；不作為一般地名改寫。"
+    },
+    {
+      "key": "987a4576a960d81c",
+      "location": "X5SARA1I.BIN:08:44",
+      "category": "currency_symbol",
+      "decision": "retain",
+      "occurrences": 127,
+      "reason_zh": "金錢符號，維持遊戲既有表示。"
+    },
+    {
+      "key": "45738fc2fbaff7ef",
+      "location": "X5BTL102.BIN:08:16",
+      "category": "punctuation_and_controls",
+      "decision": "retain",
+      "occurrences": 31,
+      "reason_zh": "停頓／驚訝標點及控制序列；不需要字面翻譯。"
+    },
+    {
+      "key": "faa96b828cbf11d3",
+      "location": "X5BTL102.BIN:08:1A",
+      "category": "punctuation_and_controls",
+      "decision": "retain",
+      "occurrences": 31,
+      "reason_zh": "停頓／驚訝標點及控制序列；不需要字面翻譯。"
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5BTL102.BIN:08:7E",
+      "category": "punctuation_and_controls",
+      "decision": "retain",
+      "occurrences": 175,
+      "reason_zh": "停頓／驚訝標點及控制序列；不需要字面翻譯。"
+    }
+  ]
+}

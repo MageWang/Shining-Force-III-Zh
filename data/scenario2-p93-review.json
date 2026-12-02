@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "release": "S2-P93",
+  "records": 21,
+  "new_keys": 21,
+  "scopes": [
+    {
+      "bank": "X5ROYA.BIN",
+      "page": "08",
+      "first": "E0",
+      "last": "F4"
+    }
+  ],
+  "decisions": {
+    "translated-p93": 21
+  },
+  "entries": [
+    {
+      "key": "fab44e49db38d783",
+      "location": "X5ROYA.BIN:08:E0",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a2fbc219dc9f0027",
+      "location": "X5ROYA.BIN:08:E1",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ebdf1b97fc8c15b8",
+      "location": "X5ROYA.BIN:08:E2",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "27d44cb754e11b75",
+      "location": "X5ROYA.BIN:08:E3",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1dd227e88fe067b5",
+      "location": "X5ROYA.BIN:08:E4",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c7c0ccaccca1446e",
+      "location": "X5ROYA.BIN:08:E5",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3b7ee0b97dc6b698",
+      "location": "X5ROYA.BIN:08:E6",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1acf0bd18c3d6b96",
+      "location": "X5ROYA.BIN:08:E7",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ef548fff7e77a71a",
+      "location": "X5ROYA.BIN:08:E8",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<17>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "951f3b74e5c0b693",
+      "location": "X5ROYA.BIN:08:E9",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0db77fd98870d6d4",
+      "location": "X5ROYA.BIN:08:EA",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7602af3da10c84e",
+      "location": "X5ROYA.BIN:08:EB",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<32>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "36f4e8e61602ed32",
+      "location": "X5ROYA.BIN:08:EC",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c4dbc1d9f7c3710",
+      "location": "X5ROYA.BIN:08:ED",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4efdaf78c3ccf2df",
+      "location": "X5ROYA.BIN:08:EE",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9cfb0cdcaae7d603",
+      "location": "X5ROYA.BIN:08:EF",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0d6a05e11259fe9",
+      "location": "X5ROYA.BIN:08:F0",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4bbb2707bc782e2e",
+      "location": "X5ROYA.BIN:08:F1",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "faaea8089c09e7b1",
+      "location": "X5ROYA.BIN:08:F2",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "46b52d42102aa746",
+      "location": "X5ROYA.BIN:08:F3",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "27f7c22f3d812f90",
+      "location": "X5ROYA.BIN:08:F4",
+      "decision": "translated-p93",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "監牢交戰、取回裝備鑰匙與救援事後問答；保留來源控制序列，按情境分組；原場景與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ROYA.BIN",
+    "sha256": "40ce62f525a93cf01635420aa4247a2921f18d9a5ad69b6278dbab356df2734c",
+    "font_slots": 1151,
+    "bytes": 55200,
+    "max_record": 75,
+    "tree_pool_bytes_saved": 1135,
+    "translated_records": 1156,
+    "chinese_glyphs": 927,
+    "capacity_remaining": 10336,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P103",
+  "cumulative_build": {
+    "release": "S2-P103",
+    "directory": "build/scenario2/S2-P103-final",
+    "target_sha256": "8c3deeeef434708c54a1983ae07d220862232b90893ddb5b18ed70d5debde54d",
+    "patch_sha256": "d5a16a1181473fbc75cc7ca8c36ae095976739edaa9ff3b7e27904d323c5e0e7",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P103",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ROYA.BIN:08:E4"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P93-display-preview",
+    "directory": "build/scenario2/P93-display-probe",
+    "additional_page_directories": [],
+    "selected_translation_sha256": "485719c0562a34459402a10b16d5d13a47a8e351d64d56c88adbc0e757fe5b4a",
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 21,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P103-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P103-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "chicken-follow-and-egg-flags",
+    "prison-key-equipment-and-rescue",
+    "emperor-question-and-letter-flags",
+    "bridge-division-and-cutting-flags",
+    "joining-and-departure-flags",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "layout_corrections": [
+    "X5ROYA.BIN:08:E4",
+    "X5ROYA.BIN:08:E9"
+  ],
+  "scene_groups": [
+    {
+      "role": "警備隊交戰與救援",
+      "range": "08:E0..EA"
+    },
+    {
+      "role": "鑰匙與救援事後問答、前往總督府",
+      "range": "08:EB..F4"
+    }
+  ]
+}

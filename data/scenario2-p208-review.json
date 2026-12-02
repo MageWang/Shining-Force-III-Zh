@@ -1,0 +1,3052 @@
+{
+  "schema_version": 1,
+  "release": "S2-P208",
+  "records": 206,
+  "new_keys": 0,
+  "scopes": [
+    {
+      "bank": "X52BAL2.BIN",
+      "page": "02",
+      "first": "B3",
+      "last": "FF"
+    },
+    {
+      "bank": "X52BAL2.BIN",
+      "page": "03",
+      "first": "00",
+      "last": "80"
+    }
+  ],
+  "decisions": {
+    "retain-original-map-identifier": 167,
+    "pending-map-identifier-context": 38,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "e3df857c1ccd443f",
+      "location": "X52BAL2.BIN:02:B3",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TESMAP.MPD"
+      ]
+    },
+    {
+      "key": "2adbde2a8570cd13",
+      "location": "X52BAL2.BIN:02:B4",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1SHOP_T.BIN",
+        "X5SHOP_T.BIN"
+      ]
+    },
+    {
+      "key": "6ad76fd17cdc4e8c",
+      "location": "X52BAL2.BIN:02:B5",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "6eec3a0473c3dffd",
+      "location": "X52BAL2.BIN:02:B6",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "425b68e917192bcd",
+      "location": "X52BAL2.BIN:02:B7",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1DREAM.BIN",
+        "XDREAM.CHR"
+      ]
+    },
+    {
+      "key": "2854c06b6589db09",
+      "location": "X52BAL2.BIN:02:B8",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "previously-translated",
+      "matched_assets": []
+    },
+    {
+      "key": "380107748b426222",
+      "location": "X52BAL2.BIN:02:B9",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ENDING.BIN",
+        "X5ENDING.BIN"
+      ]
+    },
+    {
+      "key": "aef8d1d952f8df35",
+      "location": "X52BAL2.BIN:02:BA",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL201.BIN",
+        "XBTL201.CHR"
+      ]
+    },
+    {
+      "key": "6dec2c5bf356f922",
+      "location": "X52BAL2.BIN:02:BB",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL202.BIN",
+        "X5BTL202.BIN",
+        "XBTL202.CHR"
+      ]
+    },
+    {
+      "key": "edb64fb403c5e5cb",
+      "location": "X52BAL2.BIN:02:BC",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL203.BIN",
+        "X5BTL203.BIN",
+        "XBTL203.CHR"
+      ]
+    },
+    {
+      "key": "c8e0ef4c1304017b",
+      "location": "X52BAL2.BIN:02:BD",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL204.BIN",
+        "XBTL204.CHR"
+      ]
+    },
+    {
+      "key": "9f1aa2f3d88c2702",
+      "location": "X52BAL2.BIN:02:BE",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL205.BIN",
+        "X5BTL205.BIN",
+        "XBTL205.CHR"
+      ]
+    },
+    {
+      "key": "8b729376b3d64f41",
+      "location": "X52BAL2.BIN:02:BF",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL206.BIN",
+        "XBTL206.CHR"
+      ]
+    },
+    {
+      "key": "f742966a5b510426",
+      "location": "X52BAL2.BIN:02:C0",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL207.BIN",
+        "X5BTL207.BIN",
+        "XBTL207.CHR"
+      ]
+    },
+    {
+      "key": "423b4a25362e52cb",
+      "location": "X52BAL2.BIN:02:C1",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL208.BIN",
+        "XBTL208.CHR"
+      ]
+    },
+    {
+      "key": "c47fe4a6d93bb5ef",
+      "location": "X52BAL2.BIN:02:C2",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL209.BIN",
+        "X5BTL209.BIN",
+        "XBTL209.CHR"
+      ]
+    },
+    {
+      "key": "6e3baf3626adb73b",
+      "location": "X52BAL2.BIN:02:C3",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL210.BIN",
+        "XBTL210.CHR"
+      ]
+    },
+    {
+      "key": "d0636c77f838747f",
+      "location": "X52BAL2.BIN:02:C4",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL211.BIN",
+        "X5BTL211.BIN",
+        "XBTL211.CHR"
+      ]
+    },
+    {
+      "key": "2b4a44ca7c55fc44",
+      "location": "X52BAL2.BIN:02:C5",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL212.BIN",
+        "XBTL212.CHR"
+      ]
+    },
+    {
+      "key": "2a08fedcb05f6152",
+      "location": "X52BAL2.BIN:02:C6",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL213.BIN",
+        "X5BTL213.BIN",
+        "XBTL213.CHR"
+      ]
+    },
+    {
+      "key": "b2002cb57f25727b",
+      "location": "X52BAL2.BIN:02:C7",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL214.BIN",
+        "X5BTL214.BIN",
+        "XBTL214.CHR"
+      ]
+    },
+    {
+      "key": "910318af6a14886f",
+      "location": "X52BAL2.BIN:02:C8",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL215.BIN",
+        "X5BTL215.BIN",
+        "XBTL215.CHR"
+      ]
+    },
+    {
+      "key": "3f37709799f87a6d",
+      "location": "X52BAL2.BIN:02:C9",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL216.BIN",
+        "X5BTL216.BIN",
+        "XBTL216.CHR"
+      ]
+    },
+    {
+      "key": "ef99a7266f67a796",
+      "location": "X52BAL2.BIN:02:CA",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL217.BIN",
+        "XBTL217.CHR"
+      ]
+    },
+    {
+      "key": "c649225f06730b8a",
+      "location": "X52BAL2.BIN:02:CB",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL218.BIN",
+        "X5BTL218.BIN",
+        "XBTL218.CHR"
+      ]
+    },
+    {
+      "key": "032e6073a91252e9",
+      "location": "X52BAL2.BIN:02:CC",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL219.BIN",
+        "XBTL219.CHR"
+      ]
+    },
+    {
+      "key": "b6805e2850035e15",
+      "location": "X52BAL2.BIN:02:CD",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL220.BIN",
+        "XBTL220.CHR"
+      ]
+    },
+    {
+      "key": "252beb491b8755c8",
+      "location": "X52BAL2.BIN:02:CE",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL221.BIN",
+        "XBTL221.CHR"
+      ]
+    },
+    {
+      "key": "c76a862097494e29",
+      "location": "X52BAL2.BIN:02:CF",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL222.BIN",
+        "X5BTL222.BIN",
+        "XBTL222.CHR"
+      ]
+    },
+    {
+      "key": "a5286b12def4a165",
+      "location": "X52BAL2.BIN:02:D0",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL223.BIN",
+        "XBTL223.CHR"
+      ]
+    },
+    {
+      "key": "6d9b7f540c49f2da",
+      "location": "X52BAL2.BIN:02:D1",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL224.BIN",
+        "X5BTL224.BIN",
+        "XBTL224.CHR"
+      ]
+    },
+    {
+      "key": "0109ea1ab5ae60cd",
+      "location": "X52BAL2.BIN:02:D2",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL225.BIN",
+        "XBTL225.CHR"
+      ]
+    },
+    {
+      "key": "f18e83f0ab0d236d",
+      "location": "X52BAL2.BIN:02:D3",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL226.BIN",
+        "XBTL226.CHR"
+      ]
+    },
+    {
+      "key": "15bebf346667cec4",
+      "location": "X52BAL2.BIN:02:D4",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL227.BIN",
+        "X5BTL227.BIN",
+        "XBTL227.CHR"
+      ]
+    },
+    {
+      "key": "9b089c9fb7438d39",
+      "location": "X52BAL2.BIN:02:D5",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL228.BIN",
+        "XBTL228.CHR"
+      ]
+    },
+    {
+      "key": "4a85051cb8524b7c",
+      "location": "X52BAL2.BIN:02:D6",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL229.BIN",
+        "XBTL229.CHR"
+      ]
+    },
+    {
+      "key": "47f326a67f8ec3ab",
+      "location": "X52BAL2.BIN:02:D7",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL230.BIN",
+        "X5BTL230.BIN",
+        "XBTL230.CHR"
+      ]
+    },
+    {
+      "key": "0b78ed9bd5f2bc6b",
+      "location": "X52BAL2.BIN:02:D8",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "060277ab28a63580",
+      "location": "X52BAL2.BIN:02:D9",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "d47f401000f15271",
+      "location": "X52BAL2.BIN:02:DA",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "445cbaec40477008",
+      "location": "X52BAL2.BIN:02:DB",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "6d8846805dcc2e36",
+      "location": "X52BAL2.BIN:02:DC",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "fc36cc1d799f2ec4",
+      "location": "X52BAL2.BIN:02:DD",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "d675db9fe05fed7b",
+      "location": "X52BAL2.BIN:02:DE",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BTL237.BIN",
+        "XBTL237.CHR"
+      ]
+    },
+    {
+      "key": "4f4bfd7eb7de619a",
+      "location": "X52BAL2.BIN:02:DF",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "5c1807457c82c84d",
+      "location": "X52BAL2.BIN:02:E0",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "cad19f06b57ef9a0",
+      "location": "X52BAL2.BIN:02:E1",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1OP201.BIN",
+        "X5OP201.BIN",
+        "XOP201.CHR"
+      ]
+    },
+    {
+      "key": "c8d0e4a017dfd824",
+      "location": "X52BAL2.BIN:02:E2",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SNIOKI.MPD",
+        "X1SNIOKI.BIN"
+      ]
+    },
+    {
+      "key": "0ef6db5870d6f84d",
+      "location": "X52BAL2.BIN:02:E3",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "XSAR_W0.CHR"
+      ]
+    },
+    {
+      "key": "b56dda0f8efb6038",
+      "location": "X52BAL2.BIN:02:E4",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1SAR_W.BIN",
+        "X5SAR_W.BIN",
+        "XSAR_W.CHR"
+      ]
+    },
+    {
+      "key": "35ec6defe425fbd5",
+      "location": "X52BAL2.BIN:02:E5",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "e5c2d6fa09e5914e",
+      "location": "X52BAL2.BIN:02:E6",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1S_WJI.BIN",
+        "X5S_WJI.BIN"
+      ]
+    },
+    {
+      "key": "2529a0a3ec6d4e5c",
+      "location": "X52BAL2.BIN:02:E7",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "7110c13aac2dda1e",
+      "location": "X52BAL2.BIN:02:E8",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "XSAR_E.CHR"
+      ]
+    },
+    {
+      "key": "2b4d5a01ca244732",
+      "location": "X52BAL2.BIN:02:E9",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1SARCHR.BIN"
+      ]
+    },
+    {
+      "key": "74d65e96a7d848ea",
+      "location": "X52BAL2.BIN:02:EA",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "a3d105a6909cfbba",
+      "location": "X52BAL2.BIN:02:EB",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "XS_WRM1.CHR"
+      ]
+    },
+    {
+      "key": "446d4c731e63422c",
+      "location": "X52BAL2.BIN:02:EC",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "XS_WRM2.CHR"
+      ]
+    },
+    {
+      "key": "4874771d73850d12",
+      "location": "X52BAL2.BIN:02:ED",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SERM21.MPD",
+        "X1SERM21.BIN"
+      ]
+    },
+    {
+      "key": "388a668ce5aae274",
+      "location": "X52BAL2.BIN:02:EE",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SERM22.MPD",
+        "X1SERM22.BIN"
+      ]
+    },
+    {
+      "key": "2a511e25b757acd5",
+      "location": "X52BAL2.BIN:02:EF",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SERM23.MPD",
+        "X1SERM23.BIN"
+      ]
+    },
+    {
+      "key": "d2dbfce617df1fbc",
+      "location": "X52BAL2.BIN:02:F0",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "71c8bdc89bcc957c",
+      "location": "X52BAL2.BIN:02:F1",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "d14f3fc5d2b293a1",
+      "location": "X52BAL2.BIN:02:F2",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_1.BIN"
+      ]
+    },
+    {
+      "key": "989c13d091bbf319",
+      "location": "X52BAL2.BIN:02:F3",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_2.BIN"
+      ]
+    },
+    {
+      "key": "1ef25f57e1834bf7",
+      "location": "X52BAL2.BIN:02:F4",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_3.BIN"
+      ]
+    },
+    {
+      "key": "086e70adb2b39a32",
+      "location": "X52BAL2.BIN:02:F5",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_4.BIN"
+      ]
+    },
+    {
+      "key": "85eef2d95d5e819a",
+      "location": "X52BAL2.BIN:02:F6",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_5.BIN"
+      ]
+    },
+    {
+      "key": "cbdb80149035e211",
+      "location": "X52BAL2.BIN:02:F7",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_6.BIN"
+      ]
+    },
+    {
+      "key": "f36d459356b6b02d",
+      "location": "X52BAL2.BIN:02:F8",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_7.BIN"
+      ]
+    },
+    {
+      "key": "2d507142cf8eeab9",
+      "location": "X52BAL2.BIN:02:F9",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_8.BIN"
+      ]
+    },
+    {
+      "key": "b5ea65de8b157d38",
+      "location": "X52BAL2.BIN:02:FA",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X12BAL_9.BIN"
+      ]
+    },
+    {
+      "key": "774422a75aa08710",
+      "location": "X52BAL2.BIN:02:FB",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "c343dfe741998e96",
+      "location": "X52BAL2.BIN:02:FC",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "36274370bda888e1",
+      "location": "X52BAL2.BIN:02:FD",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL42.MPD",
+        "X1BTL42.BIN"
+      ]
+    },
+    {
+      "key": "0e09a83817846c29",
+      "location": "X52BAL2.BIN:02:FE",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL43.MPD",
+        "X1BTL43.BIN"
+      ]
+    },
+    {
+      "key": "c01e1ae54a4ed86b",
+      "location": "X52BAL2.BIN:02:FF",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ZOKU01.MPD",
+        "X1ZOKU01.BIN"
+      ]
+    },
+    {
+      "key": "7516d0f9a0283d47",
+      "location": "X52BAL2.BIN:03:00",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "DUSTY.MPD",
+        "X1DUSTY.BIN",
+        "X5DUSTY.BIN",
+        "XDUSTY.CHR"
+      ]
+    },
+    {
+      "key": "6d6f4cee86446519",
+      "location": "X52BAL2.BIN:03:01",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "DUIN1.MPD",
+        "X1DUIN1.BIN",
+        "X5DUIN1.BIN",
+        "XDUIN1.CHR"
+      ]
+    },
+    {
+      "key": "042953f131bcd6a6",
+      "location": "X52BAL2.BIN:03:02",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "DUIN2.MPD",
+        "X1DUIN2.BIN",
+        "XDUIN2.CHR"
+      ]
+    },
+    {
+      "key": "c84c58bf18183991",
+      "location": "X52BAL2.BIN:03:03",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1DUSCH.BIN"
+      ]
+    },
+    {
+      "key": "20cb0085551ece4d",
+      "location": "X52BAL2.BIN:03:04",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1DUSJI.BIN",
+        "X5DUSJI.BIN"
+      ]
+    },
+    {
+      "key": "aef596dd72bf0ae4",
+      "location": "X52BAL2.BIN:03:05",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "B4_DAS.MPD",
+        "X1B4_DAS.BIN"
+      ]
+    },
+    {
+      "key": "7d95f20d2991a4fa",
+      "location": "X52BAL2.BIN:03:06",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "FED45.MPD",
+        "X1FED45.BIN"
+      ]
+    },
+    {
+      "key": "cc5f92c155337719",
+      "location": "X52BAL2.BIN:03:07",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL45.MPD",
+        "X1BTL45.BIN"
+      ]
+    },
+    {
+      "key": "27c4c3960959a517",
+      "location": "X52BAL2.BIN:03:08",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "FUNE_T.MPD",
+        "X1FUNE_T.BIN"
+      ]
+    },
+    {
+      "key": "f1940fc46d4988e4",
+      "location": "X52BAL2.BIN:03:09",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "FTIN_A.MPD",
+        "X1FTIN_A.BIN",
+        "X5FTIN_A.BIN",
+        "XFTIN_A.CHR"
+      ]
+    },
+    {
+      "key": "7efbf878c3138738",
+      "location": "X52BAL2.BIN:03:0A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "HASBTL.MPD",
+        "X1HASBTL.BIN",
+        "X5HASBTL.BIN"
+      ]
+    },
+    {
+      "key": "92e6e83eeb6663dc",
+      "location": "X52BAL2.BIN:03:0B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL47.MPD",
+        "X1BTL47.BIN"
+      ]
+    },
+    {
+      "key": "1549f314f301301a",
+      "location": "X52BAL2.BIN:03:0C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TAID00.MPD",
+        "X1TAID00.BIN",
+        "XTAID00.CHR"
+      ]
+    },
+    {
+      "key": "65dd5cdacc74e94d",
+      "location": "X52BAL2.BIN:03:0D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL49.MPD",
+        "X1BTL49.BIN"
+      ]
+    },
+    {
+      "key": "40d2e7bf372a29d7",
+      "location": "X52BAL2.BIN:03:0E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "LINE.MPD",
+        "X1LINE.BIN",
+        "X5LINE.BIN",
+        "XLINE.CHR"
+      ]
+    },
+    {
+      "key": "133f5470207ea4ba",
+      "location": "X52BAL2.BIN:03:0F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1LINE_H.BIN",
+        "X5LINE_H.BIN"
+      ]
+    },
+    {
+      "key": "59e3141546b3b385",
+      "location": "X52BAL2.BIN:03:10",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1LINE_C.BIN",
+        "XLINE_C.CHR"
+      ]
+    },
+    {
+      "key": "727564b066294f4d",
+      "location": "X52BAL2.BIN:03:11",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "L_RM01.MPD",
+        "X1L_RM01.BIN",
+        "XL_RM01.CHR"
+      ]
+    },
+    {
+      "key": "1c78664137fd1627",
+      "location": "X52BAL2.BIN:03:12",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "L_HON.MPD",
+        "X1L_HON.BIN",
+        "XL_HON.CHR"
+      ]
+    },
+    {
+      "key": "224ede9260918bca",
+      "location": "X52BAL2.BIN:03:13",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1OP202.BIN",
+        "X5OP202.BIN",
+        "XOP202.CHR"
+      ]
+    },
+    {
+      "key": "7ef6fb0b71d182e8",
+      "location": "X52BAL2.BIN:03:14",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ANA.BIN",
+        "X5ANA.BIN",
+        "XANA.CHR"
+      ]
+    },
+    {
+      "key": "5bb9407e8fd71031",
+      "location": "X52BAL2.BIN:03:15",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ANACH.BIN"
+      ]
+    },
+    {
+      "key": "6a8bfd827f064fb7",
+      "location": "X52BAL2.BIN:03:16",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ANAJI.BIN",
+        "X5ANAJI.BIN"
+      ]
+    },
+    {
+      "key": "25cdd3aec062f2fe",
+      "location": "X52BAL2.BIN:03:17",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TURIHA.MPD",
+        "X1TURIHA.BIN"
+      ]
+    },
+    {
+      "key": "fef688c3221aa6e5",
+      "location": "X52BAL2.BIN:03:18",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "FED50.MPD",
+        "X1FED50.BIN"
+      ]
+    },
+    {
+      "key": "9859c6c8fa2a5508",
+      "location": "X52BAL2.BIN:03:19",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "7f8a0a39a3097917",
+      "location": "X52BAL2.BIN:03:1A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "XTURI02.CHR"
+      ]
+    },
+    {
+      "key": "49dcd9587905ab19",
+      "location": "X52BAL2.BIN:03:1B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "STAMP.MPD",
+        "X1STAMP.BIN",
+        "X5STAMP.BIN",
+        "XSTAMP.CHR"
+      ]
+    },
+    {
+      "key": "47463040d1782321",
+      "location": "X52BAL2.BIN:03:1C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1STAMPN.BIN",
+        "XSTAMPN.CHR"
+      ]
+    },
+    {
+      "key": "63a0b7d305121bcb",
+      "location": "X52BAL2.BIN:03:1D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "STAMP2.MPD",
+        "X1STAMP2.BIN"
+      ]
+    },
+    {
+      "key": "92b47a5f7d518ac3",
+      "location": "X52BAL2.BIN:03:1E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "STAMP3.MPD",
+        "X1STAMP3.BIN"
+      ]
+    },
+    {
+      "key": "78cc9629ca4fbe63",
+      "location": "X52BAL2.BIN:03:1F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "STAIN.MPD",
+        "X1STAIN.BIN",
+        "X5STAIN.BIN",
+        "XSTAIN.CHR"
+      ]
+    },
+    {
+      "key": "209470e4732b689a",
+      "location": "X52BAL2.BIN:03:20",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1STAJI.BIN",
+        "X5STAJI.BIN",
+        "XSTAJI.CHR"
+      ]
+    },
+    {
+      "key": "d53b36d23ad2cad3",
+      "location": "X52BAL2.BIN:03:21",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1STACH.BIN"
+      ]
+    },
+    {
+      "key": "aa0e704f7f48808b",
+      "location": "X52BAL2.BIN:03:22",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL51A.MPD",
+        "X1BTL51A.BIN"
+      ]
+    },
+    {
+      "key": "8c419b833ce8a502",
+      "location": "X52BAL2.BIN:03:23",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL51B.MPD",
+        "X1BTL51B.BIN"
+      ]
+    },
+    {
+      "key": "498ff4729e2f76f5",
+      "location": "X52BAL2.BIN:03:24",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL52.MPD",
+        "X1BTL52.BIN"
+      ]
+    },
+    {
+      "key": "a814db196f6e090c",
+      "location": "X52BAL2.BIN:03:25",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL53.MPD",
+        "X1BTL53.BIN"
+      ]
+    },
+    {
+      "key": "991b9a34aaf45583",
+      "location": "X52BAL2.BIN:03:26",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "B_LAND.MPD",
+        "X1B_LAND.BIN",
+        "X5B_LAND.BIN",
+        "XB_LAND.CHR"
+      ]
+    },
+    {
+      "key": "f680724d12f1d935",
+      "location": "X52BAL2.BIN:03:27",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "B_RM01.MPD",
+        "X1B_RM01.BIN"
+      ]
+    },
+    {
+      "key": "13f5848507223ccc",
+      "location": "X52BAL2.BIN:03:28",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "B_YAKA.MPD",
+        "X1B_YAKA.BIN",
+        "X5B_YAKA.BIN",
+        "XB_YAKA.CHR"
+      ]
+    },
+    {
+      "key": "fb3bbb2274fae626",
+      "location": "X52BAL2.BIN:03:29",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "B_ROYA.MPD",
+        "X1B_ROYA.BIN"
+      ]
+    },
+    {
+      "key": "e9e10fca8dc8dc79",
+      "location": "X52BAL2.BIN:03:2A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BLANCH.BIN"
+      ]
+    },
+    {
+      "key": "dbe7d1b9d6126ee5",
+      "location": "X52BAL2.BIN:03:2B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1BLANJI.BIN",
+        "X5BLANJI.BIN",
+        "XBLANJI.CHR"
+      ]
+    },
+    {
+      "key": "0c0915b0bd9e4cad",
+      "location": "X52BAL2.BIN:03:2C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "B_SANB.MPD",
+        "X1B_SANB.BIN"
+      ]
+    },
+    {
+      "key": "0893869ce591e991",
+      "location": "X52BAL2.BIN:03:2D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL54.MPD",
+        "X1BTL54.BIN"
+      ]
+    },
+    {
+      "key": "a67ea2b474cd2191",
+      "location": "X52BAL2.BIN:03:2E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "MITI00.MPD",
+        "X1MITI00.BIN"
+      ]
+    },
+    {
+      "key": "29b4bf8e679a662c",
+      "location": "X52BAL2.BIN:03:2F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL56.MPD",
+        "X1BTL56.BIN",
+        "X5BTL56.BIN"
+      ]
+    },
+    {
+      "key": "cabb52044cbf18ea",
+      "location": "X52BAL2.BIN:03:30",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ELBTL.MPD",
+        "X1ELBTL.BIN",
+        "X5ELBTL.BIN",
+        "XELBTL.CHR"
+      ]
+    },
+    {
+      "key": "4c82651a87c0fda0",
+      "location": "X52BAL2.BIN:03:31",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ZOKU04.MPD",
+        "X1ZOKU04.BIN",
+        "XZOKU04.CHR"
+      ]
+    },
+    {
+      "key": "eee1cfec6f74d000",
+      "location": "X52BAL2.BIN:03:32",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ELINA.MPD",
+        "X1ELINA.BIN",
+        "XELINA.CHR"
+      ]
+    },
+    {
+      "key": "6b4e378c3a95420a",
+      "location": "X52BAL2.BIN:03:33",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ELINB.MPD",
+        "X1ELINB.BIN",
+        "XELINB.CHR"
+      ]
+    },
+    {
+      "key": "6bf68014f78ca8df",
+      "location": "X52BAL2.BIN:03:34",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X5ELBESM.BIN",
+        "XELBESM.CHR"
+      ]
+    },
+    {
+      "key": "cc1fc29aee638e5b",
+      "location": "X52BAL2.BIN:03:35",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "e8087b7b26742b34",
+      "location": "X52BAL2.BIN:03:36",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "8d3125f72376603c",
+      "location": "X52BAL2.BIN:03:37",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ELBECH.BIN"
+      ]
+    },
+    {
+      "key": "e26be95f95a09ad3",
+      "location": "X52BAL2.BIN:03:38",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ELBEJI.BIN",
+        "X5ELBEJI.BIN",
+        "XELBEJI.CHR"
+      ]
+    },
+    {
+      "key": "d9c0b476df54aa3a",
+      "location": "X52BAL2.BIN:03:39",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X5S_GATE.BIN"
+      ]
+    },
+    {
+      "key": "96fae7a89251f320",
+      "location": "X52BAL2.BIN:03:3A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "0a457e8da527bbf7",
+      "location": "X52BAL2.BIN:03:3B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "HNSN00.MPD",
+        "X1HNSN00.BIN",
+        "X5HNSN00.BIN",
+        "XHNSN00.CHR"
+      ]
+    },
+    {
+      "key": "babcecc9b4e803dc",
+      "location": "X52BAL2.BIN:03:3C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "HNSN02.MPD",
+        "X1HNSN02.BIN",
+        "XHNSN02.CHR"
+      ]
+    },
+    {
+      "key": "66bb21ffda2e4fdd",
+      "location": "X52BAL2.BIN:03:3D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1S_DECK.BIN",
+        "XS_DECK.CHR"
+      ]
+    },
+    {
+      "key": "af073920ce8fb138",
+      "location": "X52BAL2.BIN:03:3E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "HNSN01.MPD",
+        "X1HNSN01.BIN",
+        "XHNSN01.CHR"
+      ]
+    },
+    {
+      "key": "c6edb6e7e8027af7",
+      "location": "X52BAL2.BIN:03:3F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "be4e7fe8370f8467",
+      "location": "X52BAL2.BIN:03:40",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "cd8378fd7bee351d",
+      "location": "X52BAL2.BIN:03:41",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "c3890217c48dda66",
+      "location": "X52BAL2.BIN:03:42",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "973b14a94e0cdab6",
+      "location": "X52BAL2.BIN:03:43",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "cd7af9a12d74d8a5",
+      "location": "X52BAL2.BIN:03:44",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "a12e1b3d9d355f68",
+      "location": "X52BAL2.BIN:03:45",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "625eb684e079eb9e",
+      "location": "X52BAL2.BIN:03:46",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "c03c99c77d60a898",
+      "location": "X52BAL2.BIN:03:47",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "856f4e872e64cc00",
+      "location": "X52BAL2.BIN:03:48",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "2997d69cfb20620b",
+      "location": "X52BAL2.BIN:03:49",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "4960f10f7a0071f0",
+      "location": "X52BAL2.BIN:03:4A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "739a8c3633cb209e",
+      "location": "X52BAL2.BIN:03:4B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SO_1FA.MPD",
+        "X1SO_1FA.BIN",
+        "XSO_1FA.CHR"
+      ]
+    },
+    {
+      "key": "796137da6825bbb0",
+      "location": "X52BAL2.BIN:03:4C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SO_2FA.MPD",
+        "X1SO_2FA.BIN",
+        "XSO_2FA.CHR"
+      ]
+    },
+    {
+      "key": "66d2a9229e57bbd7",
+      "location": "X52BAL2.BIN:03:4D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SO_B1A.MPD",
+        "X1SO_B1A.BIN"
+      ]
+    },
+    {
+      "key": "45d164de55e64477",
+      "location": "X52BAL2.BIN:03:4E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SOGEST.MPD",
+        "X1SOGEST.BIN"
+      ]
+    },
+    {
+      "key": "cb830ca00d66c0cc",
+      "location": "X52BAL2.BIN:03:4F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "305661960eb46fef",
+      "location": "X52BAL2.BIN:03:50",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "S_ROYA.MPD",
+        "X1S_ROYA.BIN",
+        "XS_ROYA.CHR"
+      ]
+    },
+    {
+      "key": "9b5c3b05f84938fd",
+      "location": "X52BAL2.BIN:03:51",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "S_SOTO.MPD",
+        "X1S_SOTO.BIN",
+        "XS_SOTO.CHR"
+      ]
+    },
+    {
+      "key": "00c5cdac120f0c5d",
+      "location": "X52BAL2.BIN:03:52",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "GURABI.MPD",
+        "X1GURABI.BIN",
+        "XGURABI.CHR"
+      ]
+    },
+    {
+      "key": "93fac5d6220bb3fe",
+      "location": "X52BAL2.BIN:03:53",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL63.MPD",
+        "X1BTL63.BIN",
+        "X5BTL63.BIN",
+        "XBTL63.CHR"
+      ]
+    },
+    {
+      "key": "df8e49b78bb17ce7",
+      "location": "X52BAL2.BIN:03:54",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "FED63.MPD",
+        "X1FED63.BIN",
+        "XFED63.CHR"
+      ]
+    },
+    {
+      "key": "6993031294a14cfa",
+      "location": "X52BAL2.BIN:03:55",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "UMI.MPD",
+        "X1UMI.BIN"
+      ]
+    },
+    {
+      "key": "09487d11115bdc73",
+      "location": "X52BAL2.BIN:03:56",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "AIRO.MPD",
+        "X1AIRO.BIN",
+        "X5AIRO.BIN",
+        "XAIRO.CHR"
+      ]
+    },
+    {
+      "key": "245bd4f63ee984e6",
+      "location": "X52BAL2.BIN:03:57",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "AIROIN.MPD",
+        "X1AIROIN.BIN",
+        "X5AIROIN.BIN",
+        "XAIROIN.CHR"
+      ]
+    },
+    {
+      "key": "66cccc208ef4bfc7",
+      "location": "X52BAL2.BIN:03:58",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1AIROCH.BIN"
+      ]
+    },
+    {
+      "key": "ea1c43afc0f5536c",
+      "location": "X52BAL2.BIN:03:59",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1AIROJI.BIN",
+        "X5AIROJI.BIN",
+        "XAIROJI.CHR"
+      ]
+    },
+    {
+      "key": "a95bc2baddf937fe",
+      "location": "X52BAL2.BIN:03:5A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SWND.MPD",
+        "X1SWND.BIN",
+        "X5SWND.BIN",
+        "XSWND.CHR"
+      ]
+    },
+    {
+      "key": "471fc64f3b02bec2",
+      "location": "X52BAL2.BIN:03:5B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SWA_CT.MPD",
+        "X1SWA_CT.BIN",
+        "X5SWA_CT.BIN",
+        "XSWA_CT.CHR"
+      ]
+    },
+    {
+      "key": "27cc24131da37e37",
+      "location": "X52BAL2.BIN:03:5C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SWA_RM.MPD",
+        "X1SWA_RM.BIN"
+      ]
+    },
+    {
+      "key": "c05ba1f90a3dfd14",
+      "location": "X52BAL2.BIN:03:5D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1SWA_CH.BIN"
+      ]
+    },
+    {
+      "key": "f1961dd03c640bbe",
+      "location": "X52BAL2.BIN:03:5E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1SWA_JI.BIN"
+      ]
+    },
+    {
+      "key": "3538e8e1c33db422",
+      "location": "X52BAL2.BIN:03:5F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SUWAN.MPD",
+        "X1SUWAN.BIN",
+        "X5SUWAN.BIN",
+        "XSUWAN.CHR"
+      ]
+    },
+    {
+      "key": "acc115c6bb3089b5",
+      "location": "X52BAL2.BIN:03:60",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "BTL65.MPD",
+        "X1BTL65.BIN",
+        "X5BTL65.BIN"
+      ]
+    },
+    {
+      "key": "4d4da252abb172f4",
+      "location": "X52BAL2.BIN:03:61",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "MGMA02.MPD",
+        "X1MGMA02.BIN",
+        "XMGMA02.CHR"
+      ]
+    },
+    {
+      "key": "f8a096d097b8c00d",
+      "location": "X52BAL2.BIN:03:62",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "14b298441f220618",
+      "location": "X52BAL2.BIN:03:63",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ST2.MPD",
+        "X1ST2.BIN"
+      ]
+    },
+    {
+      "key": "3bbef07eeffc7c3c",
+      "location": "X52BAL2.BIN:03:64",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ST2IN.MPD",
+        "X1ST2IN.BIN",
+        "X5ST2IN.BIN",
+        "XST2IN.CHR"
+      ]
+    },
+    {
+      "key": "cd005ed6f45ad386",
+      "location": "X52BAL2.BIN:03:65",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ST2IN2.MPD",
+        "X1ST2IN2.BIN",
+        "X5ST2IN2.BIN",
+        "XST2IN2.CHR"
+      ]
+    },
+    {
+      "key": "d3988b491fbff4bc",
+      "location": "X52BAL2.BIN:03:66",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ST2OLD.MPD",
+        "X1ST2OLD.BIN"
+      ]
+    },
+    {
+      "key": "7fd886e3c172ee13",
+      "location": "X52BAL2.BIN:03:67",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "STIN.MPD",
+        "X1STIN.BIN"
+      ]
+    },
+    {
+      "key": "391bcc0d7a367311",
+      "location": "X52BAL2.BIN:03:68",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1STCH.BIN",
+        "X5STCH.BIN"
+      ]
+    },
+    {
+      "key": "2f6516a176593a95",
+      "location": "X52BAL2.BIN:03:69",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1STJI.BIN",
+        "XSTJI.CHR"
+      ]
+    },
+    {
+      "key": "0c7592b1ec3b00ab",
+      "location": "X52BAL2.BIN:03:6A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "3c89faf537ab4ae4",
+      "location": "X52BAL2.BIN:03:6B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "FED68.MPD",
+        "X1FED68.BIN",
+        "XFED68.CHR"
+      ]
+    },
+    {
+      "key": "9240bb18628671eb",
+      "location": "X52BAL2.BIN:03:6C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "AT_BTL.MPD",
+        "X1AT_BTL.BIN",
+        "XAT_BTL.CHR"
+      ]
+    },
+    {
+      "key": "836cec8659607653",
+      "location": "X52BAL2.BIN:03:6D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TANK00.MPD",
+        "X1TANK00.BIN"
+      ]
+    },
+    {
+      "key": "96496fd99197e6b9",
+      "location": "X52BAL2.BIN:03:6E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "SENNAI.MPD",
+        "X1SENNAI.BIN",
+        "XSENNAI.CHR"
+      ]
+    },
+    {
+      "key": "00f7a1790e2e4db6",
+      "location": "X52BAL2.BIN:03:6F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "CHIKA.MPD",
+        "X1CHIKA.BIN",
+        "XCHIKA.CHR"
+      ]
+    },
+    {
+      "key": "580cc8d3b221e6d6",
+      "location": "X52BAL2.BIN:03:70",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "ATBTL2.MPD",
+        "X1ATBTL2.BIN"
+      ]
+    },
+    {
+      "key": "7a9eaffd80003fe0",
+      "location": "X52BAL2.BIN:03:71",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "AS_BRK.MPD",
+        "X1AS_BRK.BIN"
+      ]
+    },
+    {
+      "key": "4b3646dd6d29de64",
+      "location": "X52BAL2.BIN:03:72",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ENDIN1.BIN",
+        "XENDIN1.CHR"
+      ]
+    },
+    {
+      "key": "9fbea69ca49c06c7",
+      "location": "X52BAL2.BIN:03:73",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ENDIN2.BIN",
+        "XENDIN2.CHR"
+      ]
+    },
+    {
+      "key": "a40109a37183ec67",
+      "location": "X52BAL2.BIN:03:74",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "X1ENDIN3.BIN",
+        "XENDIN3.CHR"
+      ]
+    },
+    {
+      "key": "942d400b5f6ba455",
+      "location": "X52BAL2.BIN:03:75",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "HNEND.MPD",
+        "X1HNEND.BIN",
+        "XHNEND.CHR"
+      ]
+    },
+    {
+      "key": "57c93a3c16218d31",
+      "location": "X52BAL2.BIN:03:76",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TMAP01.MPD",
+        "X1TMAP01.BIN"
+      ]
+    },
+    {
+      "key": "fdbbe6fef95b5ab3",
+      "location": "X52BAL2.BIN:03:77",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TEST01.MPD",
+        "X1TEST01.BIN"
+      ]
+    },
+    {
+      "key": "6a814fd89ff0764b",
+      "location": "X52BAL2.BIN:03:78",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "TM_OC.MPD",
+        "X1TM_OC.BIN"
+      ]
+    },
+    {
+      "key": "692a9c6976bcbdd1",
+      "location": "X52BAL2.BIN:03:79",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "AMIDA.MPD",
+        "X1AMIDA.BIN"
+      ]
+    },
+    {
+      "key": "c91a1ae691ff35ea",
+      "location": "X52BAL2.BIN:03:7A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "T_KABE.MPD",
+        "X1T_KABE.BIN"
+      ]
+    },
+    {
+      "key": "9a875c2ea481a6ac",
+      "location": "X52BAL2.BIN:03:7B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "T_MIZU.MPD",
+        "X1T_MIZU.BIN"
+      ]
+    },
+    {
+      "key": "811c46a06ddd67c7",
+      "location": "X52BAL2.BIN:03:7C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "LVD_A.MPD",
+        "X1LVD_A.BIN"
+      ]
+    },
+    {
+      "key": "e3da130db1a3f736",
+      "location": "X52BAL2.BIN:03:7D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "LVD_B.MPD",
+        "X1LVD_B.BIN"
+      ]
+    },
+    {
+      "key": "f17cc15b7538205f",
+      "location": "X52BAL2.BIN:03:7E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    },
+    {
+      "key": "f815613d9f1e262f",
+      "location": "X52BAL2.BIN:03:7F",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "retain-original-map-identifier",
+      "matched_assets": [
+        "HOR.MPD",
+        "X1HOR.BIN"
+      ]
+    },
+    {
+      "key": "1934df7c632e786b",
+      "location": "X52BAL2.BIN:03:80",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "decision": "pending-map-identifier-context",
+      "matched_assets": []
+    }
+  ],
+  "reconciled_character_titles": [
+    {
+      "key": "3a59ace7381345ea",
+      "location": "X5JINMEI.BIN:05:01",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "f79aed135d4fc0e2",
+      "location": "X5JINMEI.BIN:05:02",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "981afcc7874b2854",
+      "location": "X5JINMEI.BIN:05:03",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "a0eab15ac25efc8f",
+      "location": "X5JINMEI.BIN:05:04",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "c71ffba3b111f878",
+      "location": "X5JINMEI.BIN:05:05",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "e64acb3b1161e2bc",
+      "location": "X5JINMEI.BIN:05:08",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "f248d5fe0b79ea3f",
+      "location": "X5JINMEI.BIN:05:09",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "ac645856d3ca0f91",
+      "location": "X5JINMEI.BIN:05:0C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "4ee382a2ff81cca4",
+      "location": "X5JINMEI.BIN:05:0D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "1eed569c949d0c1a",
+      "location": "X5JINMEI.BIN:05:0E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "a0cee81186dea302",
+      "location": "X5JINMEI.BIN:05:10",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "bd2050411c904453",
+      "location": "X5JINMEI.BIN:05:11",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "0f9376665fe62d37",
+      "location": "X5JINMEI.BIN:05:15",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "f442e10a2343c336",
+      "location": "X5JINMEI.BIN:05:16",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "fe46b5bbd76d3359",
+      "location": "X5JINMEI.BIN:05:18",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "fbff83c42bd91363",
+      "location": "X5JINMEI.BIN:05:1A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "94b24e5283fb50bf",
+      "location": "X5JINMEI.BIN:05:1B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "a1dd425caf9d7d87",
+      "location": "X5JINMEI.BIN:05:1C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "08ed7c4efb73c9b7",
+      "location": "X5JINMEI.BIN:05:1D",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "8a6360a2b15d2354",
+      "location": "X5JINMEI.BIN:05:1E",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "b5110a44b97ee390",
+      "location": "X5JINMEI.BIN:05:20",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "9abf1ae59eb93104",
+      "location": "X5JINMEI.BIN:05:21",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "51f266c967997dc1",
+      "location": "X5JINMEI.BIN:05:24",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "4ba63216b2cb92c7",
+      "location": "X5JINMEI.BIN:05:26",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "cd46a74340b14042",
+      "location": "X5JINMEI.BIN:05:27",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "bb4bc59772a0c7b5",
+      "location": "X5JINMEI.BIN:05:28",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "e464a0db2c31f63e",
+      "location": "X5JINMEI.BIN:05:29",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "8732d328c7169e30",
+      "location": "X5JINMEI.BIN:05:2A",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "46787f11d514fe06",
+      "location": "X5JINMEI.BIN:05:2B",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "50d4e33ca8e91105",
+      "location": "X5JINMEI.BIN:05:2C",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "337050e29e0c50b8",
+      "location": "X5JINMEI.BIN:05:31",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "c255c11b8e673155",
+      "location": "X5JINMEI.BIN:05:32",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "94a69636244a6a9f",
+      "location": "X5JINMEI.BIN:05:33",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "ead509754fb4bf5b",
+      "location": "X5JINMEI.BIN:05:38",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    },
+    {
+      "key": "5e33c9b448914634",
+      "location": "X5JINMEI.BIN:05:39",
+      "controls": [
+        "<00>",
+        "<00>"
+      ],
+      "prior_review": "data/scenario2-p181-review.json",
+      "decision": "retain-original-character-title"
+    }
+  ],
+  "map_newly_excluded_keys": 123,
+  "title_newly_excluded_keys": 31,
+  "source_sha256": "895aef77644cf7209b11b788cbf8e252a2263754165c4836038917661cee4b14",
+  "status": "preserve-scope-and-asset-correspondence-verified",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "206 筆代碼欄位逐筆核對本機來源光碟檔名；167 筆有直接 MPD／BIN／CHR 對應而保留，38 筆未對應仍待查，1 筆已有譯文維持原狀。",
+    "167 個代碼中，44 個原已分類為 BTL 技術標籤，只再排除 123 個文字候選。檔名對應不代表未使用，也不改動來源識別碼。",
+    "對齊 P181 已決定保留的人名標題；31 個仍被舊盤點列為候選者改列保留，沒有新增翻譯。",
+    "這一批僅覆核保留範圍，空白譯文檔表示新增鍵為 0；實際遊玩用途與呼叫位置仍待驗證。"
+  ],
+  "capacity_checked_in_release": "S2-P209",
+  "compiled_bank": {
+    "bank": "X52BAL2.BIN",
+    "sha256": "a3ed080ac21008d44c23df87e1dee0aad3663a58aea265c7c1ae59435ca66be7",
+    "font_slots": 1379,
+    "bytes": 62196,
+    "max_record": 89,
+    "tree_pool_bytes_saved": 1213,
+    "translated_records": 1598,
+    "chinese_glyphs": 1155,
+    "capacity_remaining": 3340,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "cumulative_build": {
+    "release": "S2-P209",
+    "directory": "build/scenario2/S2-P209-final",
+    "target_sha256": "ccacd199ca44e11cf01668cfed601e33d4b22a8a7b4af3bc4a7fb7b123ebcc2f",
+    "patch_sha256": "a9f06380ea35f1188acbd190f1b02cab387d7b6b94bc6f6149ceffa69ac15d43",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P209-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P209-smoke/frame-035400.png"
+  },
+  "display_previews": [],
+  "runtime_pending": [
+    "original-short-line-call-sites-and-speakers",
+    "original-map-identifier-use",
+    "remaining-unmatched-identifiers",
+    "normal-city-events",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scope_note": "206 筆代碼只做保留用途覆核，沒有新增譯文；35 個人名標題鍵沿用 P181 已有保留決定，其中 31 個舊候選改列保留。檔名對應不等於未使用證據。"
+}

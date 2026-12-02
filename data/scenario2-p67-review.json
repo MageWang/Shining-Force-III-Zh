@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "release": "S2-P67",
+  "records": 27,
+  "new_keys": 22,
+  "scopes": [
+    {
+      "bank": "X5JUKAI.BIN",
+      "page": "09",
+      "first": "25",
+      "last": "3F"
+    }
+  ],
+  "decisions": {
+    "translated-p67": 22,
+    "retain-original-punctuation": 5
+  },
+  "entries": [
+    {
+      "key": "f0eacc6a32198ba9",
+      "location": "X5JUKAI.BIN:09:25",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "30db8bc91e54140a",
+      "location": "X5JUKAI.BIN:09:26",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1043eaf0401fa45d",
+      "location": "X5JUKAI.BIN:09:27",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b63ac2e265fe7f7f",
+      "location": "X5JUKAI.BIN:09:28",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6b10b4d69d1f64ec",
+      "location": "X5JUKAI.BIN:09:29",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "137bbbff716979aa",
+      "location": "X5JUKAI.BIN:09:2A",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7e099bc6a2e5608e",
+      "location": "X5JUKAI.BIN:09:2B",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ca64a1326daacd5a",
+      "location": "X5JUKAI.BIN:09:2C",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cd92f5339125ffe0",
+      "location": "X5JUKAI.BIN:09:2D",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0b245211e953176",
+      "location": "X5JUKAI.BIN:09:2E",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "244e5f0e1033c73c",
+      "location": "X5JUKAI.BIN:09:2F",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5a9148b691882a58",
+      "location": "X5JUKAI.BIN:09:30",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "be080be080ffc697",
+      "location": "X5JUKAI.BIN:09:31",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b7da3f1916aac363",
+      "location": "X5JUKAI.BIN:09:32",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a30f34326fbb7e21",
+      "location": "X5JUKAI.BIN:09:33",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "12b46a86a172db72",
+      "location": "X5JUKAI.BIN:09:34",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1F>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ed40ad2c6a1ea3c6",
+      "location": "X5JUKAI.BIN:09:35",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e857ef9e90237fdb",
+      "location": "X5JUKAI.BIN:09:36",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5JUKAI.BIN:09:37",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a73a09f49d997ccc",
+      "location": "X5JUKAI.BIN:09:38",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<1E>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6ccbfd3416cd1f09",
+      "location": "X5JUKAI.BIN:09:39",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "daa6534d16747292",
+      "location": "X5JUKAI.BIN:09:3A",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee2642914a2a6167",
+      "location": "X5JUKAI.BIN:09:3B",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "97641b8859b5f0f9",
+      "location": "X5JUKAI.BIN:09:3C",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f9e5baac25e894ea",
+      "location": "X5JUKAI.BIN:09:3D",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5JUKAI.BIN:09:3E",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "363f0bef11600a25",
+      "location": "X5JUKAI.BIN:09:3F",
+      "decision": "translated-p67",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "女孩死亡、解除魔法與大祭司再臨的不同結果；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5JUKAI.BIN",
+    "sha256": "ee27278f6570b269607e09e1849201ac55b8f78387ec019264bee9f764f209d9",
+    "font_slots": 1284,
+    "bytes": 63552,
+    "max_record": 86,
+    "tree_pool_bytes_saved": 944,
+    "translated_records": 1284,
+    "chinese_glyphs": 1060,
+    "capacity_remaining": 1984,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5JUKAI.BIN:09:34"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P67-display-preview",
+    "directory": "build/scenario2/P67-display-probe",
+    "additional_page_directories": [],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "77b4b1a7d648405dc85aa1f3e5e89f670da1b0807b3f6856c9d89e51ad62450a",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 22,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "branch_groups": [
+    {
+      "role": "死亡結果",
+      "range": "09:25..2D"
+    },
+    {
+      "role": "勝利、解除混亂與大祭司再臨",
+      "range": "09:2E..3F"
+    }
+  ],
+  "layout_corrections": [
+    "X5JUKAI.BIN:09:2E"
+  ]
+}

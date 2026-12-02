@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "release": "S2-P199",
+  "records": 32,
+  "new_keys": 27,
+  "scopes": [
+    {
+      "bank": "X5BTL227.BIN",
+      "page": "07",
+      "first": "20",
+      "last": "3F"
+    }
+  ],
+  "decisions": {
+    "translated-p199": 27,
+    "defer-common-label-for-capacity": 5
+  },
+  "entries": [
+    {
+      "key": "0f03e7659c3cb88a",
+      "location": "X5BTL227.BIN:07:20",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b80fd8f16bb122ff",
+      "location": "X5BTL227.BIN:07:21",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2613c0a0b029fb40",
+      "location": "X5BTL227.BIN:07:22",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "622397e5a31a9c52",
+      "location": "X5BTL227.BIN:07:23",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "06b00ab543589219",
+      "location": "X5BTL227.BIN:07:24",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ef0393e392cdd498",
+      "location": "X5BTL227.BIN:07:25",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "60fbcd3ba06dc9cd",
+      "location": "X5BTL227.BIN:07:26",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "addb003fe30d4032",
+      "location": "X5BTL227.BIN:07:27",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b464f627ff5b699c",
+      "location": "X5BTL227.BIN:07:28",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5a400eeb12040f89",
+      "location": "X5BTL227.BIN:07:29",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ccd86d32fd5f180",
+      "location": "X5BTL227.BIN:07:2A",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "922e64a387340349",
+      "location": "X5BTL227.BIN:07:2B",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5736150fdd3b98f8",
+      "location": "X5BTL227.BIN:07:2C",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "01f1db2870590a7a",
+      "location": "X5BTL227.BIN:07:2D",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4929fe6a05cc997f",
+      "location": "X5BTL227.BIN:07:2E",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "61970d094f1cc0bb",
+      "location": "X5BTL227.BIN:07:2F",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3bfc10fd5b296ed8",
+      "location": "X5BTL227.BIN:07:30",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee0dc6c0b4cb1ef6",
+      "location": "X5BTL227.BIN:07:31",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5eba4ab05333f4f9",
+      "location": "X5BTL227.BIN:07:32",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "95b8466894e74f5f",
+      "location": "X5BTL227.BIN:07:33",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3db9cd19999d514f",
+      "location": "X5BTL227.BIN:07:34",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "26af7c9919fbf91c",
+      "location": "X5BTL227.BIN:07:35",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "78e0f824279c19f4",
+      "location": "X5BTL227.BIN:07:36",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7d234478ecb5aec0",
+      "location": "X5BTL227.BIN:07:37",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4d8caa2ef25d8f88",
+      "location": "X5BTL227.BIN:07:38",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "39b92e96a07fb2c0",
+      "location": "X5BTL227.BIN:07:39",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e0297160ec3c0b3e",
+      "location": "X5BTL227.BIN:07:3A",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "81f8b30958df980b",
+      "location": "X5BTL227.BIN:07:3B",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b960a9437ff6d96a",
+      "location": "X5BTL227.BIN:07:3C",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a7ef193a324572ca",
+      "location": "X5BTL227.BIN:07:3D",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1b4fda538d570474",
+      "location": "X5BTL227.BIN:07:3E",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0f60c0708099131c",
+      "location": "X5BTL227.BIN:07:3F",
+      "decision": "translated-p199",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "魔法、祈禱、弓箭與射擊必殺技；原控制碼與姓名儲存保留，選定譯文採累積容量量測，實際裝備／技能介面待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL227.BIN",
+    "sha256": "49200945d90c646c0c44f8ba741f4724102006a79f31cf2c13af977d13993678",
+    "font_slots": 1338,
+    "bytes": 65228,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 994,
+    "translated_records": 1733,
+    "chinese_glyphs": 1114,
+    "capacity_remaining": 308,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P203",
+  "cumulative_build": {
+    "release": "S2-P203",
+    "directory": "build/scenario2/S2-P203-final",
+    "target_sha256": "f207133ab4fc3528c1b9f2bcf0025c2c70d3acf35a957a3fefc5c0ab5f3ce4e1",
+    "patch_sha256": "db2ac976125b63deaeda48287a63de80dec6195d58c93756331cdec59a2dcab0",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P203",
+    "mode": "opening-display-harness",
+    "coverage": "representative-label-or-description-only",
+    "locations": [
+      "X5BTL227.BIN:07:31"
+    ],
+    "checks": [
+      "standalone-label-or-description",
+      "native-font",
+      "preview-only-terminal-wait"
+    ],
+    "build_directory": "build/scenario2/P199-display-preview",
+    "directory": "build/scenario2/P199-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P199-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "47031046cb4570b9fe25722a9c01fd4f28fc5e29628385e59fe18d9a10916d06",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 27,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96,
+    "scope": "standalone-display-preview-only"
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P203-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P203-smoke-continuation/frame-003599.png",
+    "continuation_frames": 3600,
+    "continuation_directory": "build/scenario2/S2-P203-smoke-continuation"
+  },
+  "runtime_pending": [
+    "normal-equipment-list-and-item-description-panels",
+    "normal-battle-enemy-labels-and-skill-name-panels",
+    "item-variable-references-and-all-weapon-families",
+    "summon-and-critical-technique-activation-and-effects",
+    "story-key-map-orb-use-and-guardian-events",
+    "capacity-deferred-common-labels",
+    "normal-scene-events",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "魔法、祈禱、弓箭與射擊必殺技",
+      "ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "07",
+          "first": "20",
+          "last": "3F"
+        }
+      ]
+    }
+  ],
+  "capacity_deferred": [
+    {
+      "key": "2613c0a0b029fb40",
+      "location": "X5BTL227.BIN:07:22",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "ef0393e392cdd498",
+      "location": "X5BTL227.BIN:07:25",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "60fbcd3ba06dc9cd",
+      "location": "X5BTL227.BIN:07:26",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "addb003fe30d4032",
+      "location": "X5BTL227.BIN:07:27",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "b960a9437ff6d96a",
+      "location": "X5BTL227.BIN:07:3C",
+      "decision": "defer-common-label-for-capacity"
+    }
+  ],
+  "scope_note": "共用文字會套用至所有含同一來源鍵的文字庫；最終 85 庫皆量測通過。預覽只確認代表標籤／說明字型與換頁，實際裝備欄、敵兵名稱欄與技能介面仍待實測。保留與容量暫緩項目不計已完成翻譯。",
+  "preview_wait_note": "標籤與道具說明原由外層介面等待，僅開場預覽副本補末頁等待；公開譯文與普通映像保留來源尾碼。",
+  "wording_review": "毒箭採箭矢語意，與中毒狀態名稱分開。"
+}

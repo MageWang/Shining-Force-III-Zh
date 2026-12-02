@@ -1,0 +1,4217 @@
+[
+  {
+    "key": "7de3077c8d74c7af",
+    "location": "X52BAL2.BIN:00:00",
+    "zh": "<00>選擇存檔<06><00>"
+  },
+  {
+    "key": "d82063f4d639304a",
+    "location": "X52BAL2.BIN:00:01",
+    "zh": "<00>選擇選項<06><00>"
+  },
+  {
+    "key": "b5fa5ccc8365df8b",
+    "location": "X52BAL2.BIN:00:03",
+    "zh": "<00>要刪除此存檔嗎？<06><00>"
+  },
+  {
+    "key": "f4aff570cdf2f0f0",
+    "location": "X52BAL2.BIN:00:04",
+    "zh": "<00>要覆寫此存檔嗎？<06><00>"
+  },
+  {
+    "key": "0058ae9ab2189e8e",
+    "location": "X52BAL2.BIN:00:05",
+    "zh": "<00><08><07>系統記憶體不足<03>記憶體<06><00>"
+  },
+  {
+    "key": "d4874c573b5aca6d",
+    "location": "X52BAL2.BIN:00:06",
+    "zh": "<00><08><07>卡匣記憶體不足<03>記憶體<06><00>"
+  },
+  {
+    "key": "f804640bd74ac832",
+    "location": "X52BAL2.BIN:00:07",
+    "zh": "<00><08><07>記憶體不足，無法<03>複製存檔<06><00>"
+  },
+  {
+    "key": "3e2e3c0b0e9372cd",
+    "location": "X52BAL2.BIN:00:08",
+    "zh": "<00><08><07>記憶體不足<03>無法儲存存檔<06><00>"
+  },
+  {
+    "key": "41ddc473985380e0",
+    "location": "X52BAL2.BIN:00:09",
+    "zh": "<00><08><07>找不到卡匣<06><00>"
+  },
+  {
+    "key": "4e6faff0b7d543ee",
+    "location": "X52BAL2.BIN:00:0A",
+    "zh": "<00><08><07>無法寫入<03>卡匣<06><00>"
+  },
+  {
+    "key": "4baed82b68dbd2b2",
+    "location": "X52BAL2.BIN:00:0B",
+    "zh": "<00><08><07>無法使用此存檔<06><00>"
+  },
+  {
+    "key": "c51fbb6e824556c4",
+    "location": "X52BAL2.BIN:00:0D",
+    "zh": "<00><08><07>寫入失敗！<00>"
+  },
+  {
+    "key": "12ebb03d87b586fc",
+    "location": "X52BAL2.BIN:00:0E",
+    "zh": "<00>沒有存檔<00>"
+  },
+  {
+    "key": "3708501719918ccc",
+    "location": "X52BAL2.BIN:00:0F",
+    "zh": "<00><08><07>系統記憶體尚未就緒。<03>請使用 Saturn 記憶體管理員<03>清除系統記憶體。<1E><00>"
+  },
+  {
+    "key": "f8d8d230e1d1d2d9",
+    "location": "X52BAL2.BIN:00:10",
+    "zh": "<00><08><07>卡匣記憶體尚未就緒。<03>請使用 Saturn 記憶體管理員<03>清除卡匣記憶體。<1E><00>"
+  },
+  {
+    "key": "d62efdba28cebd91",
+    "location": "X52BAL2.BIN:00:11",
+    "zh": "<00><08><08>選擇要複製的存檔<02><00>"
+  },
+  {
+    "key": "996bbb0e636e1679",
+    "location": "X52BAL2.BIN:00:12",
+    "zh": "<00><08><08>選擇要刪除的存檔<02><00>"
+  },
+  {
+    "key": "1616c6c68460c310",
+    "location": "X52BAL2.BIN:00:13",
+    "zh": "<00><08><08>選擇要覆寫的存檔<02><00>"
+  },
+  {
+    "key": "9a3c2be4d22c473d",
+    "location": "X52BAL2.BIN:00:14",
+    "zh": "<00><08><08>選擇要讀取的存檔<02><00>"
+  },
+  {
+    "key": "d909b0eca0588282",
+    "location": "X52BAL2.BIN:00:15",
+    "zh": "<00><08><08>選擇要開始的存檔<02><00>"
+  },
+  {
+    "key": "cbe40496f926c4a5",
+    "location": "X52BAL2.BIN:00:16",
+    "zh": "<00>新增<00>"
+  },
+  {
+    "key": "02290a8ecbe3991f",
+    "location": "X52BAL2.BIN:00:17",
+    "zh": "<00>覆寫<00>"
+  },
+  {
+    "key": "ce902a75ed46ec15",
+    "location": "X52BAL2.BIN:00:18",
+    "zh": "<00>從頭開始<00>"
+  },
+  {
+    "key": "a1e347b23bc86b62",
+    "location": "X52BAL2.BIN:00:19",
+    "zh": "<00>存檔編號<00>"
+  },
+  {
+    "key": "ef4fd6e3504ce04f",
+    "location": "X52BAL2.BIN:00:1A",
+    "zh": "<00>系統<00>"
+  },
+  {
+    "key": "068811ebdfb1d8cb",
+    "location": "X52BAL2.BIN:00:1B",
+    "zh": "<00>卡匣<00>"
+  },
+  {
+    "key": "fdfaa0bd9dac1fc3",
+    "location": "X52BAL2.BIN:00:1C",
+    "zh": "<00>開始方式<00>"
+  },
+  {
+    "key": "58c2ce3db10b1c04",
+    "location": "X52BAL2.BIN:00:1D",
+    "zh": "<00>開始<00>"
+  },
+  {
+    "key": "8077f1ef31a21b7d",
+    "location": "X52BAL2.BIN:00:1E",
+    "zh": "<00>繼續<00>"
+  },
+  {
+    "key": "e7515c87e9aa3e23",
+    "location": "X52BAL2.BIN:00:1F",
+    "zh": "<00>複製<00>"
+  },
+  {
+    "key": "2519d4a15151b121",
+    "location": "X52BAL2.BIN:00:20",
+    "zh": "<00>刪除<00>"
+  },
+  {
+    "key": "52da7fed39746808",
+    "location": "X52BAL2.BIN:00:21",
+    "zh": "<00>記憶體<00>"
+  },
+  {
+    "key": "610c509306339365",
+    "location": "X52BAL2.BIN:00:24",
+    "zh": "<00><08><08>沒有可繼續的存檔<05><00>"
+  },
+  {
+    "key": "fe6c3da19d8be4f3",
+    "location": "X52BAL2.BIN:00:25",
+    "zh": "<00><08><08>沒有可覆寫的存檔<05><00>"
+  },
+  {
+    "key": "46166cec9621092e",
+    "location": "X52BAL2.BIN:00:26",
+    "zh": "<00><08><08>沒有可複製的存檔<05><00>"
+  },
+  {
+    "key": "957fed5c1fa92910",
+    "location": "X52BAL2.BIN:00:27",
+    "zh": "<00><08><08>沒有可刪除的存檔<05><00>"
+  },
+  {
+    "key": "f58f7056b9dad060",
+    "location": "X52BAL2.BIN:00:28",
+    "zh": "<00><08><08>沒有可讀取的存檔<05><00>"
+  },
+  {
+    "key": "b318ec1555fef333",
+    "location": "X52BAL2.BIN:00:29",
+    "zh": "<00><08><07>系統記憶體尚未就緒。請使用<03>Saturn 控制面板中的記憶體管理畫面<03>清除系統記憶體。<02><00>"
+  },
+  {
+    "key": "28bf5d945e724825",
+    "location": "X52BAL2.BIN:00:2A",
+    "zh": "<00><08><08>要取代<03>上一章的存檔嗎？<05><00>"
+  },
+  {
+    "key": "83768dbbbc71ade3",
+    "location": "X52BAL2.BIN:00:2B",
+    "zh": "<00><08><08>要刪除此存檔嗎？<05><00>"
+  },
+  {
+    "key": "362b7ca66c290608",
+    "location": "X52BAL2.BIN:00:2C",
+    "zh": "<00><08><08>要覆寫此存檔嗎？<05><00>"
+  },
+  {
+    "key": "f10480a64f2df393",
+    "location": "X52BAL2.BIN:00:2E",
+    "zh": "<00><08><06>平假名<00>"
+  },
+  {
+    "key": "006ce6ebfb545d70",
+    "location": "X52BAL2.BIN:00:2F",
+    "zh": "<00><08><06>片假名<00>"
+  },
+  {
+    "key": "85bd442c70667a81",
+    "location": "X52BAL2.BIN:00:30",
+    "zh": "<00><08><06>英文<00>"
+  },
+  {
+    "key": "303cd0f4d2663954",
+    "location": "X52BAL2.BIN:00:31",
+    "zh": "<00><08><06>退格<00>"
+  },
+  {
+    "key": "040ce9f9acae0c6b",
+    "location": "X52BAL2.BIN:00:32",
+    "zh": "<00><08><06>完成<00>"
+  },
+  {
+    "key": "9ff6adb188bb5ef4",
+    "location": "X52BAL2.BIN:00:33",
+    "zh": "<00>已鎖定<02><00>"
+  },
+  {
+    "key": "966b56f4be808dbd",
+    "location": "X52BAL2.BIN:00:34",
+    "zh": "<00>金幣總數<00>"
+  },
+  {
+    "key": "5981a044eb8c8cbe",
+    "location": "X52BAL2.BIN:00:35",
+    "zh": "<00>金幣<00>"
+  },
+  {
+    "key": "b36649ace77140b5",
+    "location": "X52BAL2.BIN:00:37",
+    "zh": "<00>咒文代碼錯誤<00>"
+  },
+  {
+    "key": "15d4e3f701bd1d6a",
+    "location": "X52BAL2.BIN:00:38",
+    "zh": "<00><12><13><03>加入隊伍！<1E><00>"
+  },
+  {
+    "key": "d99aa198c41f419d",
+    "location": "X52BAL2.BIN:00:3A",
+    "zh": "<00><12><13><03>和<12><13><03>一同加入隊伍！<1E><00>"
+  },
+  {
+    "key": "7361975af12d0da6",
+    "location": "X52BAL2.BIN:00:3E",
+    "zh": "<00>查看<00>"
+  },
+  {
+    "key": "79a0c2d655c622ea",
+    "location": "X52BAL2.BIN:00:3F",
+    "zh": "<00>咒文<00>"
+  },
+  {
+    "key": "369a2ed361ec3c8d",
+    "location": "X52BAL2.BIN:00:40",
+    "zh": "<00>物品<00>"
+  },
+  {
+    "key": "f555f2392a54f5b5",
+    "location": "X52BAL2.BIN:00:41",
+    "zh": "<00>狀態<00>"
+  },
+  {
+    "key": "3ac7e5ab5b12c708",
+    "location": "X52BAL2.BIN:00:42",
+    "zh": "<00>提示<00>"
+  },
+  {
+    "key": "c231e41a105be38c",
+    "location": "X52BAL2.BIN:00:43",
+    "zh": "<00>交付<00>"
+  },
+  {
+    "key": "e83b59cc730f68e3",
+    "location": "X52BAL2.BIN:00:44",
+    "zh": "<00>拿取<00>"
+  },
+  {
+    "key": "5b8936b8617a3efc",
+    "location": "X52BAL2.BIN:00:45",
+    "zh": "<00>轉交<00>"
+  },
+  {
+    "key": "535653df61fee798",
+    "location": "X52BAL2.BIN:00:48",
+    "zh": "<00>地圖<00>"
+  },
+  {
+    "key": "f4e7b330f702e45a",
+    "location": "X52BAL2.BIN:00:49",
+    "zh": "<00>存檔<00>"
+  },
+  {
+    "key": "e737c85369a9be00",
+    "location": "X52BAL2.BIN:00:4A",
+    "zh": "<00>購買<00>"
+  },
+  {
+    "key": "880f0c33c4467d7b",
+    "location": "X52BAL2.BIN:00:4B",
+    "zh": "<00>出售<00>"
+  },
+  {
+    "key": "7704e2e83c86f39e",
+    "location": "X52BAL2.BIN:00:4C",
+    "zh": "<00>修理<00>"
+  },
+  {
+    "key": "639fb631eca6dddd",
+    "location": "X52BAL2.BIN:00:4D",
+    "zh": "<00>交易<00>"
+  },
+  {
+    "key": "58182c9cf8957439",
+    "location": "X52BAL2.BIN:00:4E",
+    "zh": "<00>攻擊<00>"
+  },
+  {
+    "key": "c651eedd01457777",
+    "location": "X52BAL2.BIN:00:51",
+    "zh": "<00>待命<00>"
+  },
+  {
+    "key": "a611ab49b03ea6fa",
+    "location": "X52BAL2.BIN:00:53",
+    "zh": "<00>交談<00>"
+  },
+  {
+    "key": "b152a3cf747c5777",
+    "location": "X52BAL2.BIN:00:54",
+    "zh": "<00>移動<00>"
+  },
+  {
+    "key": "d247be0b0df8e165",
+    "location": "X52BAL2.BIN:00:56",
+    "zh": "<00>使用<00>"
+  },
+  {
+    "key": "b475973a67146b3d",
+    "location": "X52BAL2.BIN:00:58",
+    "zh": "<00>裝備<00>"
+  },
+  {
+    "key": "d31d58e24bd4d6e3",
+    "location": "X52BAL2.BIN:00:59",
+    "zh": "<00>丟棄<00>"
+  },
+  {
+    "key": "dad3c5a2a877e534",
+    "location": "X52BAL2.BIN:00:5C",
+    "zh": "<00>佩戴飾品<00>"
+  },
+  {
+    "key": "b54fb41e69149f5f",
+    "location": "X52BAL2.BIN:00:5D",
+    "zh": "<00>使用飾品<00>"
+  },
+  {
+    "key": "8a360d0345f39a49",
+    "location": "X52BAL2.BIN:00:5E",
+    "zh": "<00>未裝備<00>"
+  },
+  {
+    "key": "982b1e3ea53846ac",
+    "location": "X52BAL2.BIN:00:5F",
+    "zh": "<00>無法裝備<00>"
+  },
+  {
+    "key": "74e94757e0686be9",
+    "location": "X52BAL2.BIN:00:60",
+    "zh": "<00>卸下<00>"
+  },
+  {
+    "key": "f165be2823184e96",
+    "location": "X52BAL2.BIN:00:61",
+    "zh": "<00>武器<00>"
+  },
+  {
+    "key": "486085b59ba4e459",
+    "location": "X52BAL2.BIN:00:62",
+    "zh": "<00>飾品<00>"
+  },
+  {
+    "key": "98eba2b050750b86",
+    "location": "X52BAL2.BIN:00:63",
+    "zh": "<00>職業不符！<00>"
+  },
+  {
+    "key": "eb34999e5b4eeda9",
+    "location": "X52BAL2.BIN:00:64",
+    "zh": "<00>無法卸下<00>"
+  },
+  {
+    "key": "a2bf5629a463aa4d",
+    "location": "X52BAL2.BIN:00:65",
+    "zh": "<00>轉職後<00>"
+  },
+  {
+    "key": "4d27b9b2bce21f56",
+    "location": "X52BAL2.BIN:00:66",
+    "zh": "<00>復活<00>"
+  },
+  {
+    "key": "5e8669a889f3e7b9",
+    "location": "X52BAL2.BIN:00:67",
+    "zh": "<00>治療<00>"
+  },
+  {
+    "key": "2d4ed114dd352c8f",
+    "location": "X52BAL2.BIN:00:68",
+    "zh": "<00>轉職<00>"
+  },
+  {
+    "key": "bdec1087b845ca9d",
+    "location": "X52BAL2.BIN:00:69",
+    "zh": "<00>存檔<00>"
+  },
+  {
+    "key": "91a10eae2f118bc0",
+    "location": "X52BAL2.BIN:00:6A",
+    "zh": "<00>無法轉職<00>"
+  },
+  {
+    "key": "0726a752c7077fed",
+    "location": "X52BAL2.BIN:00:6C",
+    "zh": "<00>出戰隊伍<00>"
+  },
+  {
+    "key": "a40bfe14694f260e",
+    "location": "X52BAL2.BIN:00:6D",
+    "zh": "<00>預備隊<00>"
+  },
+  {
+    "key": "f884b0915f929602",
+    "location": "X52BAL2.BIN:00:6E",
+    "zh": "<00>要讓誰加入隊伍？<00>"
+  },
+  {
+    "key": "89f83be31264d96b",
+    "location": "X52BAL2.BIN:00:6F",
+    "zh": "<00>要讓誰留在預備隊？<00>"
+  },
+  {
+    "key": "43a1a22b2ba27145",
+    "location": "X52BAL2.BIN:00:72",
+    "zh": "<00>手動<00>"
+  },
+  {
+    "key": "0a7e7e2b2d419d8d",
+    "location": "X52BAL2.BIN:00:73",
+    "zh": "<00>自動<00>"
+  },
+  {
+    "key": "c95690a530196715",
+    "location": "X52BAL2.BIN:00:74",
+    "zh": "<00>請下達指令<00>"
+  },
+  {
+    "key": "85d008e8d5a180a2",
+    "location": "X52BAL2.BIN:00:77",
+    "zh": "<00>是<00>"
+  },
+  {
+    "key": "cd0d5d45177c7adf",
+    "location": "X52BAL2.BIN:00:78",
+    "zh": "<00>否<00>"
+  },
+  {
+    "key": "789f5c793e51c14d",
+    "location": "X52BAL2.BIN:00:7B",
+    "zh": "<00><08><07>平假名<00>"
+  },
+  {
+    "key": "bf1ee3d9e8dc9d70",
+    "location": "X52BAL2.BIN:00:7C",
+    "zh": "<00><08><07>片假名<00>"
+  },
+  {
+    "key": "bbe26ae7edec359a",
+    "location": "X52BAL2.BIN:00:7D",
+    "zh": "<00><08><07>英文<00>"
+  },
+  {
+    "key": "d6c4bf008c813208",
+    "location": "X52BAL2.BIN:00:7E",
+    "zh": "<00><08><07>退格<00>"
+  },
+  {
+    "key": "40da1cc97be248b7",
+    "location": "X52BAL2.BIN:00:7F",
+    "zh": "<00><08><07>完成<00>"
+  },
+  {
+    "key": "54adf5570b731255",
+    "location": "X52BAL2.BIN:00:80",
+    "zh": "<00>要交換哪兩位？<00>"
+  },
+  {
+    "key": "b23dfe07a37f9e13",
+    "location": "X52BAL2.BIN:00:88",
+    "zh": "<00>抗魔法<00>"
+  },
+  {
+    "key": "3b121075db0515fa",
+    "location": "X52BAL2.BIN:00:89",
+    "zh": "<00>抗吐息<00>"
+  },
+  {
+    "key": "4bd7394ad8842357",
+    "location": "X52BAL2.BIN:00:8D",
+    "zh": "<00>距離升級<00>"
+  },
+  {
+    "key": "beba296f487b0d7b",
+    "location": "X52BAL2.BIN:00:90",
+    "zh": "<00>金幣總數<00>"
+  },
+  {
+    "key": "f1f005f66870a774",
+    "location": "X52BAL2.BIN:00:91",
+    "zh": "<00>搭檔妖精<00>"
+  },
+  {
+    "key": "a9715f8d6691b8ea",
+    "location": "X52BAL2.BIN:00:92",
+    "zh": "<00>遊戲時間<00>"
+  },
+  {
+    "key": "a1fd61a623a57a9d",
+    "location": "X52BAL2.BIN:00:93",
+    "zh": "<00><08><02>詛咒<00>"
+  },
+  {
+    "key": "fdc88547b9384964",
+    "location": "X52BAL2.BIN:00:94",
+    "zh": "<00><08><05>中毒<00>"
+  },
+  {
+    "key": "0a0afad743851a3c",
+    "location": "X52BAL2.BIN:00:95",
+    "zh": "<00><08><05>劇毒<00>"
+  },
+  {
+    "key": "85f4ccd8bf72acb7",
+    "location": "X52BAL2.BIN:00:96",
+    "zh": "<00>健康<00>"
+  },
+  {
+    "key": "7857dd1523d9be69",
+    "location": "X52BAL2.BIN:00:97",
+    "zh": "<00><08><04>倒下<00>"
+  },
+  {
+    "key": "c32b322fc7fe475f",
+    "location": "X52BAL2.BIN:00:98",
+    "zh": "<00><08><07>瀕死<00>"
+  },
+  {
+    "key": "63d434fc6cde626b",
+    "location": "X52BAL2.BIN:00:9B",
+    "zh": "<00>道具<00>"
+  },
+  {
+    "key": "8355c445abe7a89a",
+    "location": "X52BAL2.BIN:00:9C",
+    "zh": "<00>友情<00>"
+  },
+  {
+    "key": "4c31ddaac8552bd8",
+    "location": "X52BAL2.BIN:00:BE",
+    "zh": "<00>安撫<00>"
+  },
+  {
+    "key": "7a01adb555ca25b2",
+    "location": "X52BAL2.BIN:00:BF",
+    "zh": "<00>抗性<00>"
+  },
+  {
+    "key": "5aff06ff9d60ff84",
+    "location": "X52BAL2.BIN:00:C1",
+    "zh": "<00>支援<00>"
+  },
+  {
+    "key": "bf0f8b73b5403972",
+    "location": "X52BAL2.BIN:00:C2",
+    "zh": "<00><08><05>緩速<00>"
+  },
+  {
+    "key": "48cdde04a61f25cc",
+    "location": "X52BAL2.BIN:00:C3",
+    "zh": "<00><08><05>睡眠<00>"
+  },
+  {
+    "key": "724ef1ab9d023931",
+    "location": "X52BAL2.BIN:00:C4",
+    "zh": "<00><08><05>混亂<00>"
+  },
+  {
+    "key": "36aef0c8208d37da",
+    "location": "X52BAL2.BIN:00:C5",
+    "zh": "<00><08><05>幻象<00>"
+  },
+  {
+    "key": "2590fb4ea430d3df",
+    "location": "X52BAL2.BIN:00:C6",
+    "zh": "<00><08><05>沉默<00>"
+  },
+  {
+    "key": "4092fdcaa00251d4",
+    "location": "X52BAL2.BIN:00:C7",
+    "zh": "<00><08><05>麻痺<00>"
+  },
+  {
+    "key": "4df8aa628fc8a583",
+    "location": "X52BAL2.BIN:00:C8",
+    "zh": "<00><08><05>中毒<00>"
+  },
+  {
+    "key": "9e8a2d77570fc61e",
+    "location": "X52BAL2.BIN:00:C9",
+    "zh": "<00><08><05>魅惑<00>"
+  },
+  {
+    "key": "e84ff10cf27aa83c",
+    "location": "X52BAL2.BIN:00:CA",
+    "zh": "<00><08><05>附身<00>"
+  },
+  {
+    "key": "c1641f5e47ed8c5a",
+    "location": "X52BAL2.BIN:00:CB",
+    "zh": "<00><08><05>詛咒<00>"
+  },
+  {
+    "key": "e099bc118c18694e",
+    "location": "X52BAL2.BIN:00:CC",
+    "zh": "<00><08><05>治癒祈禱<00>"
+  },
+  {
+    "key": "42b88bc6cb8faf7b",
+    "location": "X52BAL2.BIN:00:CD",
+    "zh": "<00><08><05>狂暴<00>"
+  },
+  {
+    "key": "b6cabc17974d5716",
+    "location": "X52BAL2.BIN:00:CE",
+    "zh": "<00><08><05>凍結<00>"
+  },
+  {
+    "key": "e20ac664ace241a2",
+    "location": "X52BAL2.BIN:00:D1",
+    "zh": "<00><08><04>倒下<00>"
+  },
+  {
+    "key": "0ec62477bca3f6e5",
+    "location": "X52BAL2.BIN:00:D2",
+    "zh": "<00><08><07>瀕死<00>"
+  },
+  {
+    "key": "6fc5eb5d51c16ba9",
+    "location": "X52BAL2.BIN:00:D3",
+    "zh": "<00>隨時間恢復<00>"
+  },
+  {
+    "key": "78ac3f26b3fd7fcd",
+    "location": "X52BAL2.BIN:00:D6",
+    "zh": "<00>解除詛咒<00>"
+  },
+  {
+    "key": "38b672aaea5224ee",
+    "location": "X52BAL2.BIN:00:D7",
+    "zh": "<00>裝備<00>"
+  },
+  {
+    "key": "d411343b4c6fee43",
+    "location": "X52BAL2.BIN:00:D9",
+    "zh": "<00>陷入沉睡，無法喚醒<00>"
+  },
+  {
+    "key": "9edb3e036564154e",
+    "location": "X52BAL2.BIN:00:DA",
+    "zh": "<00>陷入混亂，敵我不分<00>"
+  },
+  {
+    "key": "a9cfd530f57f2ca8",
+    "location": "X52BAL2.BIN:00:DB",
+    "zh": "<00>暈眩，命中率降低<00>"
+  },
+  {
+    "key": "00de8c41cf50c3c6",
+    "location": "X52BAL2.BIN:00:DD",
+    "zh": "<00>身體麻痺<00>"
+  },
+  {
+    "key": "78525963092e591a",
+    "location": "X52BAL2.BIN:00:DE",
+    "zh": "<00>身中毒素，每回合損失 HP<00>"
+  },
+  {
+    "key": "2572a89d1f99d4df",
+    "location": "X52BAL2.BIN:00:DF",
+    "zh": "<00>遭敵人魅惑，會攻擊同伴<00>"
+  },
+  {
+    "key": "6e9a76394906779f",
+    "location": "X52BAL2.BIN:00:E0",
+    "zh": "<00>戰鬥中可能麻痺或損失 HP<00>"
+  },
+  {
+    "key": "85340a8021235e7f",
+    "location": "X52BAL2.BIN:00:E1",
+    "zh": "<00>陷入狂暴，會攻擊範圍內所有人<00>"
+  },
+  {
+    "key": "08f714918e9be983",
+    "location": "X52BAL2.BIN:00:E2",
+    "zh": "<00>雙腳凍結，無法移動<00>"
+  },
+  {
+    "key": "bfaf69ed8d15f073",
+    "location": "X52BAL2.BIN:00:E3",
+    "zh": "<00>其他<00>"
+  },
+  {
+    "key": "e6b21968765f6637",
+    "location": "X52BAL2.BIN:00:E4",
+    "zh": "<00>武器<00>"
+  },
+  {
+    "key": "8779191b90b4d2f2",
+    "location": "X52BAL2.BIN:00:E5",
+    "zh": "<00>頭部防具<00>"
+  },
+  {
+    "key": "e4d64cef45c4681b",
+    "location": "X52BAL2.BIN:00:E6",
+    "zh": "<00>手部防具<00>"
+  },
+  {
+    "key": "19e5fc86d8213ec1",
+    "location": "X52BAL2.BIN:00:E7",
+    "zh": "<00>身體防具<00>"
+  },
+  {
+    "key": "adb963aa9d273b7e",
+    "location": "X52BAL2.BIN:00:E8",
+    "zh": "<00>強化防具<00>"
+  },
+  {
+    "key": "d6cfa344c9417a63",
+    "location": "X52BAL2.BIN:00:E9",
+    "zh": "<00>飾品<00>"
+  },
+  {
+    "key": "2850787ea6b56577",
+    "location": "X52BAL2.BIN:00:EA",
+    "zh": "<00>魔法<00>"
+  },
+  {
+    "key": "4a1619d5ae6b3b43",
+    "location": "X52BAL2.BIN:00:EB",
+    "zh": "<00>道具<00>"
+  },
+  {
+    "key": "fdcb59026b874285",
+    "location": "X52BAL2.BIN:00:ED",
+    "zh": "<00>可使用道具<00>"
+  },
+  {
+    "key": "51322e4c7bd4305e",
+    "location": "X52BAL2.BIN:00:EE",
+    "zh": "<00>可轉交道具<00>"
+  },
+  {
+    "key": "4a3f0b876d620919",
+    "location": "X52BAL2.BIN:00:EF",
+    "zh": "<00>可丟棄道具<00>"
+  },
+  {
+    "key": "c869f5c332074c80",
+    "location": "X52BAL2.BIN:00:F0",
+    "zh": "<00>可裝備道具<00>"
+  },
+  {
+    "key": "312d2b88399411d9",
+    "location": "X52BAL2.BIN:00:F1",
+    "zh": "<00>可交易道具<00>"
+  },
+  {
+    "key": "bd8337b0273372ab",
+    "location": "X52BAL2.BIN:00:F2",
+    "zh": "<00>可出售道具<00>"
+  },
+  {
+    "key": "fd5a52351ddcc216",
+    "location": "X52BAL2.BIN:00:F3",
+    "zh": "<00>損壞道具<00>"
+  },
+  {
+    "key": "0a8fb4d4b8e9d4bc",
+    "location": "X52BAL2.BIN:00:F6",
+    "zh": "<00>沒有此物品<00>"
+  },
+  {
+    "key": "3a197bb1408dee83",
+    "location": "X52BAL2.BIN:00:F7",
+    "zh": "<00>不記得了<00>"
+  },
+  {
+    "key": "3fff1c64b8d28203",
+    "location": "X52BAL2.BIN:00:F8",
+    "zh": "<00>即將損壞<00>"
+  },
+  {
+    "key": "93a90fbbb40d4a1a",
+    "location": "X52BAL2.BIN:00:F9",
+    "zh": "<00>已裝備<00>"
+  },
+  {
+    "key": "5938c8ea248d6ff4",
+    "location": "X52BAL2.BIN:00:FA",
+    "zh": "<00>設定：<00>"
+  },
+  {
+    "key": "b3592a03284dc6ea",
+    "location": "X52BAL2.BIN:00:FB",
+    "zh": "<00>訊息速度<00>"
+  },
+  {
+    "key": "59f33242b19f4c90",
+    "location": "X52BAL2.BIN:00:FC",
+    "zh": "<00>訊息陰影<00>"
+  },
+  {
+    "key": "12459ebfbcc28155",
+    "location": "X52BAL2.BIN:00:FD",
+    "zh": "<00>視窗顏色<00>"
+  },
+  {
+    "key": "b03f80b8dcc4d46d",
+    "location": "X52BAL2.BIN:00:FE",
+    "zh": "<00>視窗亮度<00>"
+  },
+  {
+    "key": "28c6f6303e541ef4",
+    "location": "X52BAL2.BIN:00:FF",
+    "zh": "<00>視窗透明度<00>"
+  },
+  {
+    "key": "10a9a63e9a6d16fa",
+    "location": "X52BAL2.BIN:02:07",
+    "zh": "<00>阿斯皮亞城堡城牆<00>"
+  },
+  {
+    "key": "ce15788d516a0e93",
+    "location": "X52BAL2.BIN:02:1B",
+    "zh": "<00>薩拉班德 教會<00>"
+  },
+  {
+    "key": "f2ddb531c0d8762f",
+    "location": "X52BAL2.BIN:02:20",
+    "zh": "<00>薩拉班德 室內 2<00>"
+  },
+  {
+    "key": "b7d7ac7f93dfb6aa",
+    "location": "X52BAL2.BIN:02:21",
+    "zh": "<00>薩拉班德 室內 3<00>"
+  },
+  {
+    "key": "6ffed9b9c837fb34",
+    "location": "X52BAL2.BIN:02:23",
+    "zh": "<00>巴爾薩莫<00>"
+  },
+  {
+    "key": "d2750778b4edc810",
+    "location": "X52BAL2.BIN:02:28",
+    "zh": "<00>巴爾薩莫室內 2<00>"
+  },
+  {
+    "key": "23f9fbbdd670c4c4",
+    "location": "X52BAL2.BIN:02:2D",
+    "zh": "<00>巴爾薩莫教堂<00>"
+  },
+  {
+    "key": "797cf83c541d47fe",
+    "location": "X52BAL2.BIN:02:2E",
+    "zh": "<00>巴爾薩莫總部<00>"
+  },
+  {
+    "key": "cc31964bab0df409",
+    "location": "X52BAL2.BIN:02:2F",
+    "zh": "<00>巴爾薩莫東部平原<00>"
+  },
+  {
+    "key": "fbed82ecfabcd4df",
+    "location": "X52BAL2.BIN:02:4A",
+    "zh": "<00>吊橋<00>"
+  },
+  {
+    "key": "926eb7363c1ec729",
+    "location": "X52BAL2.BIN:02:72",
+    "zh": "<00>薩拉班德 總部<00>"
+  },
+  {
+    "key": "777ed0d1c2e89a39",
+    "location": "X52BAL2.BIN:02:99",
+    "zh": "<00>斯托里奇<00>"
+  },
+  {
+    "key": "8b4eb54a6baeb120",
+    "location": "X52BAL2.BIN:02:9A",
+    "zh": "<00>斯托里奇教堂<00>"
+  },
+  {
+    "key": "2d31a0c7b331c1d6",
+    "location": "X52BAL2.BIN:02:9B",
+    "zh": "<00>斯托里奇總部<00>"
+  },
+  {
+    "key": "2854c06b6589db09",
+    "location": "X52BAL2.BIN:02:B8",
+    "zh": "<00>完成<00>"
+  },
+  {
+    "key": "6a9ed0cbf5a8dcd5",
+    "location": "X52BAL2.BIN:03:82",
+    "zh": "<00>以火焰灼燒<00>"
+  },
+  {
+    "key": "812b7d0ed1228aad",
+    "location": "X52BAL2.BIN:03:83",
+    "zh": "<00>以冰凍結<00>"
+  },
+  {
+    "key": "0e7adc71f3aeace6",
+    "location": "X52BAL2.BIN:03:84",
+    "zh": "<00>以雷電轟擊<00>"
+  },
+  {
+    "key": "8ea7437e02edad71",
+    "location": "X52BAL2.BIN:03:85",
+    "zh": "<00>以狂風擊打<00>"
+  },
+  {
+    "key": "687a2657939db18b",
+    "location": "X52BAL2.BIN:03:86",
+    "zh": "<00>以黑暗吸取生命<00>"
+  },
+  {
+    "key": "5849ae5353b91272",
+    "location": "X52BAL2.BIN:03:87",
+    "zh": "<00>以熾熱熔岩與火雨焚燒<00>"
+  },
+  {
+    "key": "b0ca1894ca4eb274",
+    "location": "X52BAL2.BIN:03:88",
+    "zh": "<00>提升防禦與敏捷<00>"
+  },
+  {
+    "key": "2432c9caa42b6f4d",
+    "location": "X52BAL2.BIN:03:89",
+    "zh": "<00>降低防禦與敏捷<00>"
+  },
+  {
+    "key": "7b83aac0cd709972",
+    "location": "X52BAL2.BIN:03:8A",
+    "zh": "<00>提升魔法抗性<00>"
+  },
+  {
+    "key": "565f646b2c72099a",
+    "location": "X52BAL2.BIN:03:8B",
+    "zh": "<00>提升魔法防禦<00>"
+  },
+  {
+    "key": "f1aeb1a94d64cdee",
+    "location": "X52BAL2.BIN:03:8C",
+    "zh": "<00>提升攻擊力<00>"
+  },
+  {
+    "key": "30e991d964a66ef9",
+    "location": "X52BAL2.BIN:03:8D",
+    "zh": "<00>使敵人沉默，無法施放咒文<00>"
+  },
+  {
+    "key": "98c6c1f75db7dcbf",
+    "location": "X52BAL2.BIN:03:8E",
+    "zh": "<00>造成幻象；Lv.2 會造成混亂<00>"
+  },
+  {
+    "key": "c7478391f3eb9d3d",
+    "location": "X52BAL2.BIN:03:8F",
+    "zh": "<00>使敵人陷入睡眠<00>"
+  },
+  {
+    "key": "ddf892ba27944282",
+    "location": "X52BAL2.BIN:03:90",
+    "zh": "<00>使敵人愛上施法者<00>"
+  },
+  {
+    "key": "fa36a8956fab3a3d",
+    "location": "X52BAL2.BIN:03:91",
+    "zh": "<00>解除魔法效果<00>"
+  },
+  {
+    "key": "4fd331c268e2b149",
+    "location": "X52BAL2.BIN:03:92",
+    "zh": "<00>恢復 HP<00>"
+  },
+  {
+    "key": "80410f08a540e70b",
+    "location": "X52BAL2.BIN:03:93",
+    "zh": "<00>恢復多名同伴的 HP<00>"
+  },
+  {
+    "key": "2cf9b65e6196f28f",
+    "location": "X52BAL2.BIN:03:94",
+    "zh": "<00>持續 4 回合恢復 HP<00>"
+  },
+  {
+    "key": "3df5540bd4aeaf22",
+    "location": "X52BAL2.BIN:03:95",
+    "zh": "<00>治療中毒與麻痺；Lv.2 可治療大多數異常狀態<00>"
+  },
+  {
+    "key": "5a295ec6ca595e44",
+    "location": "X52BAL2.BIN:03:96",
+    "zh": "<00>返回最近造訪的教會<00>"
+  },
+  {
+    "key": "d3ae2322b0abc7e5",
+    "location": "X52BAL2.BIN:03:97",
+    "zh": "<00>*治癒<00>"
+  },
+  {
+    "key": "f714e77d5591def8",
+    "location": "X52BAL2.BIN:03:98",
+    "zh": "<00>*恢復<00>"
+  },
+  {
+    "key": "6c9a28dd5d94ef42",
+    "location": "X52BAL2.BIN:03:99",
+    "zh": "<00>*治癒<00>"
+  },
+  {
+    "key": "8e85686d408315e3",
+    "location": "X52BAL2.BIN:03:9A",
+    "zh": "<00>*撤退<00>"
+  },
+  {
+    "key": "bf5e645e1cbe8b21",
+    "location": "X52BAL2.BIN:03:9B",
+    "zh": "<00>*復活 1<00>"
+  },
+  {
+    "key": "2c584d9fa6cbac1e",
+    "location": "X52BAL2.BIN:03:9C",
+    "zh": "<00>*復活 2<00>"
+  },
+  {
+    "key": "06e6adb2a08b5851",
+    "location": "X52BAL2.BIN:03:9D",
+    "zh": "<00>*復活 3<00>"
+  },
+  {
+    "key": "fb3d5423d6dd585b",
+    "location": "X52BAL2.BIN:03:9E",
+    "zh": "<00>*等級<00>"
+  },
+  {
+    "key": "dcdaefd1225f6372",
+    "location": "X52BAL2.BIN:03:9F",
+    "zh": "<00>火焰吐息<00>"
+  },
+  {
+    "key": "014d9bb69cfbbc23",
+    "location": "X52BAL2.BIN:03:A0",
+    "zh": "<00>冰凍吐息<00>"
+  },
+  {
+    "key": "915ac74ffb5c55be",
+    "location": "X52BAL2.BIN:03:A1",
+    "zh": "<00>雷電吐息<00>"
+  },
+  {
+    "key": "569cc70a4ad1f2e0",
+    "location": "X52BAL2.BIN:03:A2",
+    "zh": "<00>狂風吐息<00>"
+  },
+  {
+    "key": "df4b899553973265",
+    "location": "X52BAL2.BIN:03:A3",
+    "zh": "<00>惡魔吐息<00>"
+  },
+  {
+    "key": "fae0b8f621bfdcc8",
+    "location": "X52BAL2.BIN:03:A4",
+    "zh": "<00>水之吐息<00>"
+  },
+  {
+    "key": "68616af7c394f8f4",
+    "location": "X52BAL2.BIN:03:A5",
+    "zh": "<00>酸液吐息<00>"
+  },
+  {
+    "key": "208b6a0dd393c679",
+    "location": "X52BAL2.BIN:03:A6",
+    "zh": "<00>召喚混沌<00>"
+  },
+  {
+    "key": "ee6feef1080bf6c9",
+    "location": "X52BAL2.BIN:03:A7",
+    "zh": "<00>召喚鳳凰<00>"
+  },
+  {
+    "key": "7a7dae7e9531ca80",
+    "location": "X52BAL2.BIN:03:A8",
+    "zh": "<00>召喚溫蒂戈<00>"
+  },
+  {
+    "key": "a96c65b0863758b8",
+    "location": "X52BAL2.BIN:03:A9",
+    "zh": "<00>召喚提亞馬特<00>"
+  },
+  {
+    "key": "c525b70754d68e37",
+    "location": "X52BAL2.BIN:03:AA",
+    "zh": "<00>召喚塔納托斯<00>"
+  },
+  {
+    "key": "f436c02f3d675818",
+    "location": "X52BAL2.BIN:03:AB",
+    "zh": "<00>狂怒：攻擊力提升，但會失去控制<00>"
+  },
+  {
+    "key": "c3c795160ef0bda7",
+    "location": "X52BAL2.BIN:03:AC",
+    "zh": "<00>對不潔之物使用<00>"
+  },
+  {
+    "key": "0deae645820f5279",
+    "location": "X52BAL2.BIN:03:AD",
+    "zh": "<00>*寶珠<00>"
+  },
+  {
+    "key": "46829b477e7616cb",
+    "location": "X52BAL2.BIN:03:B1",
+    "zh": "<00>造成恐慌與混亂<00>"
+  },
+  {
+    "key": "110eae2497a78206",
+    "location": "X52BAL2.BIN:03:B2",
+    "zh": "<00>猛烈震動地面<00>"
+  },
+  {
+    "key": "97739682295eb171",
+    "location": "X52BAL2.BIN:03:B3",
+    "zh": "<00>巨石壓碎路上所有東西<00>"
+  },
+  {
+    "key": "2e0104f5df7e04e5",
+    "location": "X52BAL2.BIN:03:B4",
+    "zh": "<00>恢復所有人<00>"
+  },
+  {
+    "key": "b742f03179a56962",
+    "location": "X52BAL2.BIN:03:BF",
+    "zh": "<00>短刀<00>"
+  },
+  {
+    "key": "92c635b029dc0ae9",
+    "location": "X52BAL2.BIN:03:C2",
+    "zh": "<00>劍<00>"
+  },
+  {
+    "key": "e17fe9908a04ceb4",
+    "location": "X52BAL2.BIN:03:C6",
+    "zh": "<00>細劍：必殺 +4<00>"
+  },
+  {
+    "key": "a649a5f29a1045ea",
+    "location": "X52BAL2.BIN:03:C7",
+    "zh": "<00>細劍：必殺 +5<00>"
+  },
+  {
+    "key": "3534f69e7ee18486",
+    "location": "X52BAL2.BIN:03:C8",
+    "zh": "<00>細劍：必殺 +5, 反擊 +3<00>"
+  },
+  {
+    "key": "7ccf3a47c6024564",
+    "location": "X52BAL2.BIN:03:C9",
+    "zh": "<00>刀刃<00>"
+  },
+  {
+    "key": "3b81ae6f5564e775",
+    "location": "X52BAL2.BIN:03:CC",
+    "zh": "<00>太刀<00>"
+  },
+  {
+    "key": "469ee9235e354b77",
+    "location": "X52BAL2.BIN:03:CF",
+    "zh": "<00>長槍<00>"
+  },
+  {
+    "key": "ad9d40fc88b79e97",
+    "location": "X52BAL2.BIN:03:D3",
+    "zh": "<00>長矛<00>"
+  },
+  {
+    "key": "6868dd55e6448471",
+    "location": "X52BAL2.BIN:03:D6",
+    "zh": "<00>戟<00>"
+  },
+  {
+    "key": "5201af5326a6da07",
+    "location": "X52BAL2.BIN:03:D9",
+    "zh": "<00>斧<00>"
+  },
+  {
+    "key": "c0dba9f0053cdd40",
+    "location": "X52BAL2.BIN:03:DD",
+    "zh": "<00>戰斧<00>"
+  },
+  {
+    "key": "b5ee3520a05c7471",
+    "location": "X52BAL2.BIN:03:E0",
+    "zh": "<00>錘<00>"
+  },
+  {
+    "key": "a96f460c0eeac089",
+    "location": "X52BAL2.BIN:03:E3",
+    "zh": "<00>爪：反擊 +4<00>"
+  },
+  {
+    "key": "a647c6cbac9e5d80",
+    "location": "X52BAL2.BIN:03:E4",
+    "zh": "<00>爪：反擊 +5<00>"
+  },
+  {
+    "key": "9ba231281971ba9b",
+    "location": "X52BAL2.BIN:03:E7",
+    "zh": "<00>手套：必殺 +4, 反擊 +4<00>"
+  },
+  {
+    "key": "0f342a4d75a9fadf",
+    "location": "X52BAL2.BIN:03:E8",
+    "zh": "<00>手套：必殺 +5, 反擊 +5<00>"
+  },
+  {
+    "key": "e4f6b889d8f68845",
+    "location": "X52BAL2.BIN:03:EA",
+    "zh": "<00>拳套：必殺 +4<00>"
+  },
+  {
+    "key": "4899429d2e927658",
+    "location": "X52BAL2.BIN:03:EB",
+    "zh": "<00>拳套：必殺 +5<00>"
+  },
+  {
+    "key": "488e04e951f97dc9",
+    "location": "X52BAL2.BIN:03:ED",
+    "zh": "<00>法杖<00>"
+  },
+  {
+    "key": "7f9d1ac51bca3cbe",
+    "location": "X52BAL2.BIN:03:EE",
+    "zh": "<00>法杖：驅散 Lv.1<00>"
+  },
+  {
+    "key": "f02caf126ce2ff84",
+    "location": "X52BAL2.BIN:03:EF",
+    "zh": "<00>法杖：冰凍 Lv.3<00>"
+  },
+  {
+    "key": "9cdf8e2d72c41488",
+    "location": "X52BAL2.BIN:03:F0",
+    "zh": "<00>魔杖<00>"
+  },
+  {
+    "key": "eec673ba25c80059",
+    "location": "X52BAL2.BIN:03:F1",
+    "zh": "<00>魔杖：睡眠 Lv.1<00>"
+  },
+  {
+    "key": "8641ed71dd099aad",
+    "location": "X52BAL2.BIN:03:F2",
+    "zh": "<00>魔杖：烈焰 Lv.3<00>"
+  },
+  {
+    "key": "18df797755b07e9b",
+    "location": "X52BAL2.BIN:03:F3",
+    "zh": "<00>安卡：龍捲風 Lv.3<00>"
+  },
+  {
+    "key": "c7b17e8adfb30757",
+    "location": "X52BAL2.BIN:03:F4",
+    "zh": "<00>安卡：支援 Lv.2<00>"
+  },
+  {
+    "key": "d58e6256107d3828",
+    "location": "X52BAL2.BIN:03:F5",
+    "zh": "<00>安卡：抗性 Lv.2<00>"
+  },
+  {
+    "key": "a5e3c1864c2a51a0",
+    "location": "X52BAL2.BIN:03:F6",
+    "zh": "<00>箭<00>"
+  },
+  {
+    "key": "f9c1d3f1d5eb42d9",
+    "location": "X52BAL2.BIN:03:F8",
+    "zh": "<00>箭：必殺 +3<00>"
+  },
+  {
+    "key": "169fff8b38abfb88",
+    "location": "X52BAL2.BIN:03:FA",
+    "zh": "<00>弩箭：必殺 +4<00>"
+  },
+  {
+    "key": "13e4c4cabc882001",
+    "location": "X52BAL2.BIN:03:FB",
+    "zh": "<00>弩箭：必殺 +5<00>"
+  },
+  {
+    "key": "a0a4913948d430da",
+    "location": "X52BAL2.BIN:03:FD",
+    "zh": "<00>砲彈<00>"
+  },
+  {
+    "key": "63c7c37bf2f1f940",
+    "location": "X52BAL2.BIN:04:02",
+    "zh": "<00>戒指：攻擊力 +5；防禦力 +5<00>"
+  },
+  {
+    "key": "e54f65ceb68122a0",
+    "location": "X52BAL2.BIN:04:03",
+    "zh": "<00>戒指：防禦力 +5；使用時可施展治癒 Lv.2<00>"
+  },
+  {
+    "key": "5309a11846aa28db",
+    "location": "X52BAL2.BIN:04:04",
+    "zh": "<00>戒指：四屬性抗性+5（使用：每回合MP+10）<00>"
+  },
+  {
+    "key": "9b46e80422e16acd",
+    "location": "X52BAL2.BIN:04:05",
+    "zh": "<00>戒指：防禦力 +5；敏捷 +5<00>"
+  },
+  {
+    "key": "1e24fe2601008164",
+    "location": "X52BAL2.BIN:04:06",
+    "zh": "<00>戒指：攻擊力 +5；使用時可施展攻擊 Lv.1<00>"
+  },
+  {
+    "key": "32f847cbccb8ff12",
+    "location": "X52BAL2.BIN:04:07",
+    "zh": "<00>戒指：必殺 +10；反擊 +10<00>"
+  },
+  {
+    "key": "1cff845281ddd3f1",
+    "location": "X52BAL2.BIN:04:08",
+    "zh": "<00>戒指：防禦力 +2；運氣 +1<00>"
+  },
+  {
+    "key": "a33a1d4675dffc07",
+    "location": "X52BAL2.BIN:04:09",
+    "zh": "<00>戒指：防禦力 +4；每回合恢復 2 HP<00>"
+  },
+  {
+    "key": "53cc9372c3efc24b",
+    "location": "X52BAL2.BIN:04:0A",
+    "zh": "<00>戒指：移動力 +2<00>"
+  },
+  {
+    "key": "0c8829103674c352",
+    "location": "X52BAL2.BIN:04:0B",
+    "zh": "<00>戒指：防禦力 +10<00>"
+  },
+  {
+    "key": "79d76c4c9947e013",
+    "location": "X52BAL2.BIN:04:0D",
+    "zh": "<00>戒指：攻擊+15；使用雷電2級；詛咒<00>"
+  },
+  {
+    "key": "c8d664475106492f",
+    "location": "X52BAL2.BIN:04:0E",
+    "zh": "<00>飾物：防禦力 +5；反擊 +5；運氣 +2<00>"
+  },
+  {
+    "key": "55165d3cc602aecc",
+    "location": "X52BAL2.BIN:04:0F",
+    "zh": "<00>飾物：攻擊力 +5；必殺 +5；運氣 +2<00>"
+  },
+  {
+    "key": "6ed2bbfade84c3ab",
+    "location": "X52BAL2.BIN:04:10",
+    "zh": "<00>護腕：攻擊力 +2<00>"
+  },
+  {
+    "key": "ee9b5ffe5e27e60b",
+    "location": "X52BAL2.BIN:04:11",
+    "zh": "<00>護腕：防禦力 +3<00>"
+  },
+  {
+    "key": "f93395544c841012",
+    "location": "X52BAL2.BIN:04:12",
+    "zh": "<00>恢復約 10 HP<00>"
+  },
+  {
+    "key": "0ee5cc6d3b1be933",
+    "location": "X52BAL2.BIN:04:13",
+    "zh": "<00>恢復約 30 HP<00>"
+  },
+  {
+    "key": "f15634cab35d5a6a",
+    "location": "X52BAL2.BIN:04:14",
+    "zh": "<00>完全恢復 HP<00>"
+  },
+  {
+    "key": "1d3671a85687a322",
+    "location": "X52BAL2.BIN:04:15",
+    "zh": "<00>完全恢復所有人的 HP<00>"
+  },
+  {
+    "key": "acb123ba0c1877e5",
+    "location": "X52BAL2.BIN:04:16",
+    "zh": "<00>恢復約 20 MP<00>"
+  },
+  {
+    "key": "0a67f56af8e3a1e6",
+    "location": "X52BAL2.BIN:04:17",
+    "zh": "<00>完全恢復所有人的 MP<00>"
+  },
+  {
+    "key": "e47d8d342119bfdf",
+    "location": "X52BAL2.BIN:04:18",
+    "zh": "<00>治療中毒與麻痺<00>"
+  },
+  {
+    "key": "e69635cff4ba36e2",
+    "location": "X52BAL2.BIN:04:19",
+    "zh": "<00>治療大多數異常狀態<00>"
+  },
+  {
+    "key": "c9367636cdcc6e95",
+    "location": "X52BAL2.BIN:04:1B",
+    "zh": "<00>永久提升攻擊力<00>"
+  },
+  {
+    "key": "7404e9fa66fd96b0",
+    "location": "X52BAL2.BIN:04:1C",
+    "zh": "<00>永久提升防禦力<00>"
+  },
+  {
+    "key": "e348943415df504e",
+    "location": "X52BAL2.BIN:04:1D",
+    "zh": "<00>永久提升敏捷<00>"
+  },
+  {
+    "key": "95e9221ba00a39d3",
+    "location": "X52BAL2.BIN:04:1E",
+    "zh": "<00>永久提升移動力<00>"
+  },
+  {
+    "key": "66f26801096fbd0b",
+    "location": "X52BAL2.BIN:04:1F",
+    "zh": "<00>永久提升運氣<00>"
+  },
+  {
+    "key": "790f9e370899c931",
+    "location": "X52BAL2.BIN:04:20",
+    "zh": "<00>永久提升最大 HP<00>"
+  },
+  {
+    "key": "ab819eadcd61d918",
+    "location": "X52BAL2.BIN:04:21",
+    "zh": "<00>永久提升最大 MP<00>"
+  },
+  {
+    "key": "b8eae1058b0d385f",
+    "location": "X52BAL2.BIN:04:22",
+    "zh": "<00>立即提升等級<00>"
+  },
+  {
+    "key": "d23326a49821f1b7",
+    "location": "X52BAL2.BIN:04:23",
+    "zh": "<00>可請鐵匠鍛造<00>"
+  },
+  {
+    "key": "8ee4de6fe401cf14",
+    "location": "X52BAL2.BIN:04:26",
+    "zh": "<00>頭環：防禦力 +4<00>"
+  },
+  {
+    "key": "c092fe0578a30eda",
+    "location": "X52BAL2.BIN:04:27",
+    "zh": "<00>頭環：防禦力 +7；運氣 +2；每回合恢復 2 MP<00>"
+  },
+  {
+    "key": "7298db75e9666f19",
+    "location": "X52BAL2.BIN:04:28",
+    "zh": "<00>服飾：敏捷 +5；使用時可施展支援 Lv.1<00>"
+  },
+  {
+    "key": "98690aa26f717d38",
+    "location": "X52BAL2.BIN:04:29",
+    "zh": "<00>忍者頭盔：防禦力 +3<00>"
+  },
+  {
+    "key": "629c6565e625049f",
+    "location": "X52BAL2.BIN:04:2A",
+    "zh": "<00>忍者頭盔：防禦力 +5；必殺 +10<00>"
+  },
+  {
+    "key": "07f17fedaa12e80a",
+    "location": "X52BAL2.BIN:04:2B",
+    "zh": "<00>服飾：必殺 +12<00>"
+  },
+  {
+    "key": "bfad26ad62b1e824",
+    "location": "X52BAL2.BIN:04:2C",
+    "zh": "<00>服飾：反擊 +12<00>"
+  },
+  {
+    "key": "498556e6235c7582",
+    "location": "X52BAL2.BIN:04:2D",
+    "zh": "<00>短刀：必殺 +10<00>"
+  },
+  {
+    "key": "bec7d704e467c2ff",
+    "location": "X52BAL2.BIN:04:2E",
+    "zh": "<00>短刀：特殊攻擊<00>"
+  },
+  {
+    "key": "d1e345a0ca2349df",
+    "location": "X52BAL2.BIN:04:32",
+    "zh": "<00>劍：反擊 +20<00>"
+  },
+  {
+    "key": "89f4ef7b40f45bef",
+    "location": "X52BAL2.BIN:04:33",
+    "zh": "<00>劍：雷屬性抗性 +30；特殊攻擊<00>"
+  },
+  {
+    "key": "9f77563204e06d64",
+    "location": "X52BAL2.BIN:04:34",
+    "zh": "<00>劍：火屬性抗性 +30；特殊攻擊<00>"
+  },
+  {
+    "key": "a26b98a6de1eac93",
+    "location": "X52BAL2.BIN:04:35",
+    "zh": "<00>劍：光屬性抗性 +20；特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "0cfaa5a1f9e4b6f0",
+    "location": "X52BAL2.BIN:04:36",
+    "zh": "<00>劍：火、雷、風抗性+30；使用鳳凰2級<00>"
+  },
+  {
+    "key": "8d743f6e8bf4d4d0",
+    "location": "X52BAL2.BIN:04:37",
+    "zh": "<00>劍：光與暗屬性抗性 +20；特殊攻擊<00>"
+  },
+  {
+    "key": "aa50861ad7d58ebc",
+    "location": "X52BAL2.BIN:04:38",
+    "zh": "<00>細劍：必殺 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "c6befc706999de4d",
+    "location": "X52BAL2.BIN:04:39",
+    "zh": "<00>細劍：必殺 +5；特殊攻擊；每回合恢復 2 MP<00>"
+  },
+  {
+    "key": "e912b0b9862b6ef7",
+    "location": "X52BAL2.BIN:04:3A",
+    "zh": "<00>細劍：必殺 +5；特殊攻擊；每回合恢復 3 HP<00>"
+  },
+  {
+    "key": "54e96d7ab3797eb9",
+    "location": "X52BAL2.BIN:04:3C",
+    "zh": "<00>刀刃：特殊攻擊<00>"
+  },
+  {
+    "key": "712b6f0e9e945197",
+    "location": "X52BAL2.BIN:04:3F",
+    "zh": "<00>刀刃：暗屬性抗性 +20；特殊攻擊<00>"
+  },
+  {
+    "key": "e252e9c7a5b82c03",
+    "location": "X52BAL2.BIN:04:40",
+    "zh": "<00>刀刃：光與暗屬性抗性 +30；特殊攻擊<00>"
+  },
+  {
+    "key": "4d7f4eb923b5e6c5",
+    "location": "X52BAL2.BIN:04:41",
+    "zh": "<00>長槍：使用時可施展支援 Lv.2<00>"
+  },
+  {
+    "key": "46f3a0974bb3f01f",
+    "location": "X52BAL2.BIN:04:42",
+    "zh": "<00>長槍：每回合恢復 3 HP<00>"
+  },
+  {
+    "key": "0a358656c16e1a1f",
+    "location": "X52BAL2.BIN:04:43",
+    "zh": "<00>長槍：特殊攻擊<00>"
+  },
+  {
+    "key": "e5b85fc65c6a9518",
+    "location": "X52BAL2.BIN:04:45",
+    "zh": "<00>長矛：必殺 +10<00>"
+  },
+  {
+    "key": "8f821520360c0489",
+    "location": "X52BAL2.BIN:04:46",
+    "zh": "<00>長矛：反擊 +20<00>"
+  },
+  {
+    "key": "28f10e561c90eaa0",
+    "location": "X52BAL2.BIN:04:47",
+    "zh": "<00>長矛：光屬性抗性 +25；特殊攻擊<00>"
+  },
+  {
+    "key": "452200e01c842c73",
+    "location": "X52BAL2.BIN:04:49",
+    "zh": "<00>長矛：特殊攻擊<00>"
+  },
+  {
+    "key": "936eda0623715b08",
+    "location": "X52BAL2.BIN:04:4A",
+    "zh": "<00>戟：每回合恢復 2 HP<00>"
+  },
+  {
+    "key": "79116218334ef25c",
+    "location": "X52BAL2.BIN:04:4B",
+    "zh": "<00>戟：反擊 +10；特殊攻擊<00>"
+  },
+  {
+    "key": "f4ae05cc8d6f65a3",
+    "location": "X52BAL2.BIN:04:4C",
+    "zh": "<00>戟：特殊攻擊；使用時可施展雷電 Lv.3<00>"
+  },
+  {
+    "key": "4fad31a7e41d9092",
+    "location": "X52BAL2.BIN:04:4D",
+    "zh": "<00>戟：特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "c2f2c467e61d1dfb",
+    "location": "X52BAL2.BIN:04:4E",
+    "zh": "<00>斧：火屬性抗性 +10；使用時可施展烈焰 Lv.2<00>"
+  },
+  {
+    "key": "3e9cd99e217aeb5a",
+    "location": "X52BAL2.BIN:04:4F",
+    "zh": "<00>斧：特殊攻擊<00>"
+  },
+  {
+    "key": "66973b61de911605",
+    "location": "X52BAL2.BIN:04:50",
+    "zh": "<00>斧：必殺 +5；火與冰屬性抗性 +20<00>"
+  },
+  {
+    "key": "f8d0196996026fd8",
+    "location": "X52BAL2.BIN:04:51",
+    "zh": "<00>斧：特殊攻擊；使用靈氣1級；每回合HP+2<00>"
+  },
+  {
+    "key": "ba1504e171863b55",
+    "location": "X52BAL2.BIN:04:52",
+    "zh": "<00>斧：暗屬性抗性 +20；特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "800eeec0adb773a3",
+    "location": "X52BAL2.BIN:04:53",
+    "zh": "<00>戰斧：必殺 +10<00>"
+  },
+  {
+    "key": "2411ee6fc0954eb7",
+    "location": "X52BAL2.BIN:04:54",
+    "zh": "<00>戰斧：特殊攻擊<00>"
+  },
+  {
+    "key": "6afd74099be5d9c3",
+    "location": "X52BAL2.BIN:04:55",
+    "zh": "<00>戰斧：射程 1–3<00>"
+  },
+  {
+    "key": "3686c42529e7e8a4",
+    "location": "X52BAL2.BIN:04:57",
+    "zh": "<00>錘：每回合恢復 3 HP<00>"
+  },
+  {
+    "key": "0b24a64cda19a521",
+    "location": "X52BAL2.BIN:04:58",
+    "zh": "<00>錘：反擊 +20<00>"
+  },
+  {
+    "key": "e08669fe806eeaf0",
+    "location": "X52BAL2.BIN:04:59",
+    "zh": "<00>錘：反擊 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "1c338cf5745a3e19",
+    "location": "X52BAL2.BIN:04:5A",
+    "zh": "<00>錘：特殊攻擊<00>"
+  },
+  {
+    "key": "b83a0174e476c44c",
+    "location": "X52BAL2.BIN:04:5B",
+    "zh": "<00>爪：必殺 +10；反擊 +5<00>"
+  },
+  {
+    "key": "06fdd356abbaa3fe",
+    "location": "X52BAL2.BIN:04:5C",
+    "zh": "<00>爪：必殺 +5；反擊 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "cfa86b33aae0cfaf",
+    "location": "X52BAL2.BIN:04:5D",
+    "zh": "<00>爪：反擊 +20；使用時可施展狂暴 Lv.1<00>"
+  },
+  {
+    "key": "48e9b3b7002f9d61",
+    "location": "X52BAL2.BIN:04:5E",
+    "zh": "<00>爪：反擊 +5；特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "a3c56772f43047d8",
+    "location": "X52BAL2.BIN:04:5F",
+    "zh": "<00>手套：必殺 +20；反擊 +5<00>"
+  },
+  {
+    "key": "6bdd94c4b853bd27",
+    "location": "X52BAL2.BIN:04:60",
+    "zh": "<00>手套：必殺+5、反擊+5；特殊攻擊；使用攻擊1級<00>"
+  },
+  {
+    "key": "da6ff02362112281",
+    "location": "X52BAL2.BIN:04:61",
+    "zh": "<00>手套：必殺+5、反擊+5、雷抗性+40；用雷電2級<00>"
+  },
+  {
+    "key": "48d202a0f980987f",
+    "location": "X52BAL2.BIN:04:62",
+    "zh": "<00>手套：必殺 +10；反擊 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "1828b5d5f364be58",
+    "location": "X52BAL2.BIN:04:63",
+    "zh": "<00>手套：必殺 +5；反擊 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "4dc06b1c7594c181",
+    "location": "X52BAL2.BIN:04:64",
+    "zh": "<00>拳套：必殺 +15<00>"
+  },
+  {
+    "key": "585e1cf5759573ed",
+    "location": "X52BAL2.BIN:04:65",
+    "zh": "<00>拳套：必殺 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "cee4c656cafd08a4",
+    "location": "X52BAL2.BIN:04:66",
+    "zh": "<00>拳套：必殺 +5；反擊 +15；特殊攻擊<00>"
+  },
+  {
+    "key": "b744cecca9ac27b4",
+    "location": "X52BAL2.BIN:04:67",
+    "zh": "<00>拳套：每回合恢復 4 HP<00>"
+  },
+  {
+    "key": "10628774edaf7db5",
+    "location": "X52BAL2.BIN:04:68",
+    "zh": "<00>法杖：特殊攻擊；附帶混亂 Lv.2<00>"
+  },
+  {
+    "key": "91b68257d4569358",
+    "location": "X52BAL2.BIN:04:69",
+    "zh": "<00>法杖：特殊攻擊、附帶睡眠1級；每回合MP+2<00>"
+  },
+  {
+    "key": "4bed7d5bbd62ede7",
+    "location": "X52BAL2.BIN:04:6A",
+    "zh": "<00>法杖：特殊攻擊；使用奪魂2級；每回合HP+3<00>"
+  },
+  {
+    "key": "3cc8424db903c711",
+    "location": "X52BAL2.BIN:04:6B",
+    "zh": "<00>法杖：附帶提亞馬特 Lv.2<00>"
+  },
+  {
+    "key": "9738e098f2c257a4",
+    "location": "X52BAL2.BIN:04:6C",
+    "zh": "<00>法杖：特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "92a1e6db4098c537",
+    "location": "X52BAL2.BIN:04:6D",
+    "zh": "<00>魔杖：特殊攻擊；附帶緩速 Lv.2<00>"
+  },
+  {
+    "key": "92cc50901ae0b002",
+    "location": "X52BAL2.BIN:04:6E",
+    "zh": "<00>魔杖：特殊攻擊<00>"
+  },
+  {
+    "key": "2e2f1c84d9a4ed82",
+    "location": "X52BAL2.BIN:04:6F",
+    "zh": "<00>魔杖：附帶攻擊 Lv.2<00>"
+  },
+  {
+    "key": "cf14b58eaf1e58da",
+    "location": "X52BAL2.BIN:04:70",
+    "zh": "<00>魔杖：特殊攻擊；附帶雷電 Lv.3<00>"
+  },
+  {
+    "key": "7c2015719bd57edb",
+    "location": "X52BAL2.BIN:04:71",
+    "zh": "<00>魔杖：附帶溫蒂戈 Lv.2<00>"
+  },
+  {
+    "key": "58bc0d39b3846d7d",
+    "location": "X52BAL2.BIN:04:72",
+    "zh": "<00>安卡：反擊 +20；特殊攻擊；附帶龍捲風 Lv.4<00>"
+  },
+  {
+    "key": "78823fb043f5909d",
+    "location": "X52BAL2.BIN:04:73",
+    "zh": "<00>安卡：特殊攻擊；附帶驅散 Lv.1<00>"
+  },
+  {
+    "key": "bfe652090f7ef84a",
+    "location": "X52BAL2.BIN:04:74",
+    "zh": "<00>安卡：必殺 +15；特殊攻擊；附帶支援 Lv.2<00>"
+  },
+  {
+    "key": "b5d35c471daded76",
+    "location": "X52BAL2.BIN:04:75",
+    "zh": "<00>安卡：附帶靈氣 Lv.2；每回合恢復 4 HP<00>"
+  },
+  {
+    "key": "3b634a467905e1fa",
+    "location": "X52BAL2.BIN:04:76",
+    "zh": "<00>箭：特殊攻擊；使用狂暴1級；每回合HP+3<00>"
+  },
+  {
+    "key": "332e3ec544ad96e9",
+    "location": "X52BAL2.BIN:04:77",
+    "zh": "<00>箭：特殊攻擊<00>"
+  },
+  {
+    "key": "144130b3857d957b",
+    "location": "X52BAL2.BIN:04:79",
+    "zh": "<00>箭：特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "de0cea4e26e1388e",
+    "location": "X52BAL2.BIN:04:7B",
+    "zh": "<00>弩箭：必殺 +15<00>"
+  },
+  {
+    "key": "37e6558f3c96aaf1",
+    "location": "X52BAL2.BIN:04:7C",
+    "zh": "<00>弩箭：必殺 +5；火與光屬性抗性 +30；特殊攻擊<00>"
+  },
+  {
+    "key": "e8e33cf3b60975b5",
+    "location": "X52BAL2.BIN:04:7D",
+    "zh": "<00>弩箭：必殺 +5；風與暗屬性抗性 +30；特殊攻擊<00>"
+  },
+  {
+    "key": "828cef741b1ce706",
+    "location": "X52BAL2.BIN:04:7E",
+    "zh": "<00>弩箭：特殊攻擊<00>"
+  },
+  {
+    "key": "21bafa283036e6b4",
+    "location": "X52BAL2.BIN:04:7F",
+    "zh": "<00>砲彈：必殺 +10<00>"
+  },
+  {
+    "key": "1ad778b0a1835cf8",
+    "location": "X52BAL2.BIN:04:80",
+    "zh": "<00>砲彈：特殊攻擊<00>"
+  },
+  {
+    "key": "62f905a2e531ddd3",
+    "location": "X52BAL2.BIN:04:83",
+    "zh": "<00>太刀：特殊攻擊；使用時可施展龍捲風 Lv.2<00>"
+  },
+  {
+    "key": "054c4659061fd268",
+    "location": "X52BAL2.BIN:04:84",
+    "zh": "<00>太刀：特殊攻擊<00>"
+  },
+  {
+    "key": "1009ed0806400982",
+    "location": "X52BAL2.BIN:04:87",
+    "zh": "<00>太刀：特殊攻擊；遭到詛咒<00>"
+  },
+  {
+    "key": "3a16fc8fe8e277aa",
+    "location": "X52BAL2.BIN:04:88",
+    "zh": "<00>手裏劍<00>"
+  },
+  {
+    "key": "9c70bcbe6e2bd1e8",
+    "location": "X52BAL2.BIN:04:8B",
+    "zh": "<00>手裏劍：雷屬性抗性 +30；特殊攻擊<00>"
+  },
+  {
+    "key": "1716a3a21de70358",
+    "location": "X52BAL2.BIN:04:8C",
+    "zh": "<00>手裏劍：特殊攻擊<00>"
+  },
+  {
+    "key": "b329d4f83409af33",
+    "location": "X52BAL2.BIN:04:8E",
+    "zh": "<00>翼：反擊 +4<00>"
+  },
+  {
+    "key": "5b85fe130f85f832",
+    "location": "X52BAL2.BIN:04:8F",
+    "zh": "<00>翼：反擊 +5<00>"
+  },
+  {
+    "key": "bd50f336586d06a2",
+    "location": "X52BAL2.BIN:04:91",
+    "zh": "<00>翼：反擊 +5；每回合恢復 3 HP<00>"
+  },
+  {
+    "key": "65387e281f473ada",
+    "location": "X52BAL2.BIN:04:92",
+    "zh": "<00>翼：反擊 +5；特殊攻擊<00>"
+  },
+  {
+    "key": "71fabcd9eb52189c",
+    "location": "X52BAL2.BIN:04:95",
+    "zh": "<00>翼：使用時可施展混亂 Lv.1<00>"
+  },
+  {
+    "key": "54a7aba393495182",
+    "location": "X52BAL2.BIN:04:96",
+    "zh": "<00>錨<00>"
+  },
+  {
+    "key": "cdb2939da638fe19",
+    "location": "X52BAL2.BIN:04:99",
+    "zh": "<00>錨：反擊 +15；特殊攻擊<00>"
+  },
+  {
+    "key": "0b83bfd657043792",
+    "location": "X52BAL2.BIN:04:9A",
+    "zh": "<00>錨：必殺 +10；特殊攻擊<00>"
+  },
+  {
+    "key": "061f0ca9ee385941",
+    "location": "X52BAL2.BIN:04:9B",
+    "zh": "<00>錨：特殊攻擊<00>"
+  },
+  {
+    "key": "a12af23b029b8cb7",
+    "location": "X52BAL2.BIN:04:9C",
+    "zh": "<00>美麗的花朵，不能食用<00>"
+  },
+  {
+    "key": "c6f4658f4f2545e1",
+    "location": "X52BAL2.BIN:04:9D",
+    "zh": "<00>很好吃，雞最愛了！<00>"
+  },
+  {
+    "key": "236f645a1b92343b",
+    "location": "X52BAL2.BIN:04:9E",
+    "zh": "<00>魔杖：火屬性抗性 +30；附帶鳳凰 Lv.2<00>"
+  },
+  {
+    "key": "fc15cdaa330cbd65",
+    "location": "X52BAL2.BIN:04:9F",
+    "zh": "<00>蛋：和它說話會發出啾啾聲。<00>"
+  },
+  {
+    "key": "2a6f00676efdf519",
+    "location": "X52BAL2.BIN:04:A0",
+    "zh": "<00>一把刻有船錨的鑰匙……？<00>"
+  },
+  {
+    "key": "fdee91a53901cf96",
+    "location": "X52BAL2.BIN:04:A1",
+    "zh": "<00>從阿斯皮亞雕像取下的寶石<00>"
+  },
+  {
+    "key": "37d77ffa787f4d37",
+    "location": "X52BAL2.BIN:04:A2",
+    "zh": "<00>安卡：光抗性+20、暗抗性+10；用塔納托斯2級<00>"
+  },
+  {
+    "key": "309bdb1425b712a6",
+    "location": "X52BAL2.BIN:04:A4",
+    "zh": "<00>法杖：使用後可復活<00>"
+  },
+  {
+    "key": "d8a0f86880a4d20a",
+    "location": "X52BAL2.BIN:04:A6",
+    "zh": "<00>喙：必殺 +5；反擊 +5<00>"
+  },
+  {
+    "key": "c033fc44eded05e7",
+    "location": "X52BAL2.BIN:04:BD",
+    "zh": "<00>卸下已裝備道具！<00>"
+  },
+  {
+    "key": "a4778a27ca721499",
+    "location": "X52BAL2.BIN:04:BF",
+    "zh": "<00>烈焰<00>"
+  },
+  {
+    "key": "dc6e41e9cb726ad9",
+    "location": "X52BAL2.BIN:04:C0",
+    "zh": "<00>冰凍<00>"
+  },
+  {
+    "key": "9f57b1b744e68445",
+    "location": "X52BAL2.BIN:04:C1",
+    "zh": "<00>雷電<00>"
+  },
+  {
+    "key": "ed37ebb92256cca0",
+    "location": "X52BAL2.BIN:04:C2",
+    "zh": "<00>龍捲風<00>"
+  },
+  {
+    "key": "66e39ee39ef14aa0",
+    "location": "X52BAL2.BIN:04:C3",
+    "zh": "<00>奪魂<00>"
+  },
+  {
+    "key": "7620428ee58ea135",
+    "location": "X52BAL2.BIN:04:C4",
+    "zh": "<00>煉獄<00>"
+  },
+  {
+    "key": "ebbc97d880ec243b",
+    "location": "X52BAL2.BIN:04:C5",
+    "zh": "<00>支援<00>"
+  },
+  {
+    "key": "cf5e78e527b4de4e",
+    "location": "X52BAL2.BIN:04:C6",
+    "zh": "<00>慢<00>"
+  },
+  {
+    "key": "3c434c9c3b85040f",
+    "location": "X52BAL2.BIN:04:C7",
+    "zh": "<00>安撫<00>"
+  },
+  {
+    "key": "c22ee90c434b5dba",
+    "location": "X52BAL2.BIN:04:C8",
+    "zh": "<00>抗性<00>"
+  },
+  {
+    "key": "960f568336d892eb",
+    "location": "X52BAL2.BIN:04:C9",
+    "zh": "<00>攻擊<00>"
+  },
+  {
+    "key": "16cf165b142dcb01",
+    "location": "X52BAL2.BIN:04:CA",
+    "zh": "<00>驅散<00>"
+  },
+  {
+    "key": "59ae9a87d20cde9d",
+    "location": "X52BAL2.BIN:04:CB",
+    "zh": "<00>混亂<00>"
+  },
+  {
+    "key": "1f5fb173811d914c",
+    "location": "X52BAL2.BIN:04:CC",
+    "zh": "<00>睡眠<00>"
+  },
+  {
+    "key": "bfc4be5e3ab48998",
+    "location": "X52BAL2.BIN:04:CD",
+    "zh": "<00>魅惑<00>"
+  },
+  {
+    "key": "d6c35eb59b7d654a",
+    "location": "X52BAL2.BIN:04:CE",
+    "zh": "<00>海嘯<00>"
+  },
+  {
+    "key": "4f68312289ac7f2c",
+    "location": "X52BAL2.BIN:04:CF",
+    "zh": "<00>治癒<00>"
+  },
+  {
+    "key": "f34eb2dd52870973",
+    "location": "X52BAL2.BIN:04:D0",
+    "zh": "<00>靈氣<00>"
+  },
+  {
+    "key": "ce0fc076fd719fef",
+    "location": "X52BAL2.BIN:04:D1",
+    "zh": "<00>吟唱<00>"
+  },
+  {
+    "key": "428cbfb5010ef656",
+    "location": "X52BAL2.BIN:04:D2",
+    "zh": "<00>解毒<00>"
+  },
+  {
+    "key": "4ab41d3556372eef",
+    "location": "X52BAL2.BIN:04:D3",
+    "zh": "<00>撤退<00>"
+  },
+  {
+    "key": "31be75b66d0fa59a",
+    "location": "X52BAL2.BIN:04:DC",
+    "zh": "<00>火焰吐息<00>"
+  },
+  {
+    "key": "fff13e52b7f69134",
+    "location": "X52BAL2.BIN:04:DD",
+    "zh": "<00>暴風雪吐息<00>"
+  },
+  {
+    "key": "e3eeff02d2174822",
+    "location": "X52BAL2.BIN:04:DE",
+    "zh": "<00>雷電 吐息<00>"
+  },
+  {
+    "key": "24574bd6d252cad7",
+    "location": "X52BAL2.BIN:04:DF",
+    "zh": "<00>風 翼<00>"
+  },
+  {
+    "key": "bee91cef469b4309",
+    "location": "X52BAL2.BIN:04:E0",
+    "zh": "<00>惡魔 吐息<00>"
+  },
+  {
+    "key": "5f9eaed8b74e5537",
+    "location": "X52BAL2.BIN:04:E1",
+    "zh": "<00>泡沫吐息<00>"
+  },
+  {
+    "key": "d512c6ac5af4b207",
+    "location": "X52BAL2.BIN:04:E2",
+    "zh": "<00>酸液 吐息<00>"
+  },
+  {
+    "key": "b400c23568406b54",
+    "location": "X52BAL2.BIN:04:E3",
+    "zh": "<00>混沌<00>"
+  },
+  {
+    "key": "6704592a0d60ffb8",
+    "location": "X52BAL2.BIN:04:E4",
+    "zh": "<00>鳳凰<00>"
+  },
+  {
+    "key": "af0f91eb91098fc7",
+    "location": "X52BAL2.BIN:04:E5",
+    "zh": "<00>溫蒂戈<00>"
+  },
+  {
+    "key": "3ebd3c86bde749c2",
+    "location": "X52BAL2.BIN:04:E6",
+    "zh": "<00>提亞馬特<00>"
+  },
+  {
+    "key": "eae15f8b91fe74a6",
+    "location": "X52BAL2.BIN:04:E7",
+    "zh": "<00>塔納托斯<00>"
+  },
+  {
+    "key": "026684f691544870",
+    "location": "X52BAL2.BIN:04:E8",
+    "zh": "<00>狂暴<00>"
+  },
+  {
+    "key": "7dc43015746369fd",
+    "location": "X52BAL2.BIN:04:E9",
+    "zh": "<00>神聖手杖<00>"
+  },
+  {
+    "key": "838f12c5a32aad27",
+    "location": "X52BAL2.BIN:04:EB",
+    "zh": "<00>*X 雷射<00>"
+  },
+  {
+    "key": "692daf2a0c5bea42",
+    "location": "X52BAL2.BIN:04:EC",
+    "zh": "<00>錘<00>"
+  },
+  {
+    "key": "6244b5c2fda93984",
+    "location": "X52BAL2.BIN:04:ED",
+    "zh": "<00>迴力鏢<00>"
+  },
+  {
+    "key": "a9f1b50fce48f7c1",
+    "location": "X52BAL2.BIN:04:EE",
+    "zh": "<00>恐慌<00>"
+  },
+  {
+    "key": "851aefdedd90ecf2",
+    "location": "X52BAL2.BIN:04:EF",
+    "zh": "<00>地震<00>"
+  },
+  {
+    "key": "64ad5bbc35637859",
+    "location": "X52BAL2.BIN:04:F0",
+    "zh": "<00>落石<00>"
+  },
+  {
+    "key": "bb83e29df4ac95a3",
+    "location": "X52BAL2.BIN:04:F1",
+    "zh": "<00>鮮血手杖<00>"
+  },
+  {
+    "key": "94170353fa10d1e7",
+    "location": "X52BAL2.BIN:04:F4",
+    "zh": "<00>魔像<00>"
+  },
+  {
+    "key": "ac5917b45caf236f",
+    "location": "X52BAL2.BIN:04:FC",
+    "zh": "<00>青銅小刀<00>"
+  },
+  {
+    "key": "94b5845c654419fe",
+    "location": "X52BAL2.BIN:04:FD",
+    "zh": "<00>鋼 短刀<00>"
+  },
+  {
+    "key": "42785f9fba8c4a76",
+    "location": "X52BAL2.BIN:04:FE",
+    "zh": "<00>獵人 短刀<00>"
+  },
+  {
+    "key": "1a9026b293600d85",
+    "location": "X52BAL2.BIN:04:FF",
+    "zh": "<00>鋼 劍<00>"
+  },
+  {
+    "key": "9f8f0394b9f56728",
+    "location": "X52BAL2.BIN:08:03",
+    "zh": "<00>一般飾品<00>"
+  },
+  {
+    "key": "c2530211a9710229",
+    "location": "X52BAL2.BIN:08:04",
+    "zh": "<00><12>使用<14><02><00>"
+  },
+  {
+    "key": "1ba8407538a3e9bb",
+    "location": "X52BAL2.BIN:08:05",
+    "zh": "<00><12>交出道具<14>給<12><02><00>"
+  },
+  {
+    "key": "e1789ce94dd3b96e",
+    "location": "X52BAL2.BIN:08:07",
+    "zh": "<00><12>收回<14><02><00>"
+  },
+  {
+    "key": "c08b678bd4a861b9",
+    "location": "X52BAL2.BIN:08:08",
+    "zh": "<00><12> 把 <14><03>換成了 <14><02><00>"
+  },
+  {
+    "key": "6c18759fb0005604",
+    "location": "X52BAL2.BIN:08:09",
+    "zh": "<00>不能丟棄！<02><00>"
+  },
+  {
+    "key": "92eeac771c96bb4e",
+    "location": "X52BAL2.BIN:08:0A",
+    "zh": "<00>要丟掉「<14>」嗎？<00>"
+  },
+  {
+    "key": "8b913e386eafbd22",
+    "location": "X52BAL2.BIN:08:0B",
+    "zh": "<00><12> 丟掉了 <14><02><00>"
+  },
+  {
+    "key": "bac678b4f5b51f24",
+    "location": "X52BAL2.BIN:08:0C",
+    "zh": "<00><12>不會使用<03>任何野外魔法<02><00>"
+  },
+  {
+    "key": "3e64159bd3068cd2",
+    "location": "X52BAL2.BIN:08:0D",
+    "zh": "<00>道具<14>已裝備<03>不能交給別人<02><00>"
+  },
+  {
+    "key": "fcb89d373bc9ba24",
+    "location": "X52BAL2.BIN:08:0E",
+    "zh": "<00>道具<14>已裝備<03>不能丟棄<02><00>"
+  },
+  {
+    "key": "f0e300078fc8b4ad",
+    "location": "X52BAL2.BIN:08:0F",
+    "zh": "<00>道具<14>已經裝備<02><00>"
+  },
+  {
+    "key": "04d2e4f1cdd98cad",
+    "location": "X52BAL2.BIN:08:11",
+    "zh": "<00><12>裝備<14><00>"
+  },
+  {
+    "key": "60f3af8ca003caa1",
+    "location": "X52BAL2.BIN:08:12",
+    "zh": "<00><12>卸下<14><02><00>"
+  },
+  {
+    "key": "d30f075817e6be4d",
+    "location": "X52BAL2.BIN:08:13",
+    "zh": "<00>無法卸下裝備<02><00>"
+  },
+  {
+    "key": "77441760683edad5",
+    "location": "X52BAL2.BIN:08:14",
+    "zh": "<00>道具<14>遭到詛咒<03>不能交給別人<02><00>"
+  },
+  {
+    "key": "5b41fd60868e83d3",
+    "location": "X52BAL2.BIN:08:18",
+    "zh": "<00><12>可以裝備<14>。<03>要裝備嗎？<1E><00>"
+  },
+  {
+    "key": "d1d0e1685b987935",
+    "location": "X52BAL2.BIN:08:19",
+    "zh": "<00>道具<14>目前<03>已裝備，不能交易<02><00>"
+  },
+  {
+    "key": "77da188633f8322e",
+    "location": "X52BAL2.BIN:08:1A",
+    "zh": "<00><12>無法裝備<14><02><00>"
+  },
+  {
+    "key": "1001661406f2a3f9",
+    "location": "X52BAL2.BIN:08:20",
+    "zh": "<00><12>沒有道具<02><00>"
+  },
+  {
+    "key": "7c1b5fb0ec918d24",
+    "location": "X52BAL2.BIN:08:22",
+    "zh": "<00><14>無法卸下<02><00>"
+  },
+  {
+    "key": "5274802f40c07415",
+    "location": "X52BAL2.BIN:08:23",
+    "zh": "<00><12>收到道具<14>！<00>"
+  },
+  {
+    "key": "2e33127c8b77658a",
+    "location": "X52BAL2.BIN:08:24",
+    "zh": "<00><12> 受詛咒了！<02><00>"
+  },
+  {
+    "key": "aa4af1e84e883bf6",
+    "location": "X52BAL2.BIN:08:26",
+    "zh": "<00><14>不能交給別人<02><00>"
+  },
+  {
+    "key": "b442bf9bb4781a44",
+    "location": "X52BAL2.BIN:08:27",
+    "zh": "<00><14>裂開了！<02><00>"
+  },
+  {
+    "key": "6ded237f6617c0ca",
+    "location": "X52BAL2.BIN:08:28",
+    "zh": "<00><14>碎裂了！<02><00>"
+  },
+  {
+    "key": "2b28692c1c57689e",
+    "location": "X52BAL2.BIN:08:29",
+    "zh": "<00><12>施展咒文<15><02><00>"
+  },
+  {
+    "key": "f054b56d2c36c042",
+    "location": "X52BAL2.BIN:08:2A",
+    "zh": "<00>MP 不足<02><00>"
+  },
+  {
+    "key": "0389bdc493910f06",
+    "location": "X52BAL2.BIN:08:2B",
+    "zh": "<00>咒文取消了！<02><00>"
+  },
+  {
+    "key": "3027e611550b7096",
+    "location": "X52BAL2.BIN:08:2C",
+    "zh": "<00><12>魔力耗盡<03>無法使用魔法！<02><00>"
+  },
+  {
+    "key": "1cc1f05c88140ac1",
+    "location": "X52BAL2.BIN:08:2D",
+    "zh": "<00><12>恢復正常<02><00>"
+  },
+  {
+    "key": "1c0d7be21f85566f",
+    "location": "X52BAL2.BIN:08:38",
+    "zh": "<00>但是什麼也沒發生<02><00>"
+  },
+  {
+    "key": "0c1ac5ca4ee2fefd",
+    "location": "X52BAL2.BIN:08:39",
+    "zh": "<00><12>中毒而死<02><00>"
+  },
+  {
+    "key": "2196888e6df22c7a",
+    "location": "X52BAL2.BIN:08:3B",
+    "zh": "<00><12>精疲力盡……<02><00>"
+  },
+  {
+    "key": "ccdaae205c960407",
+    "location": "X52BAL2.BIN:08:5A",
+    "zh": "<00>後備<00>"
+  },
+  {
+    "key": "27d6212b1c10739f",
+    "location": "X52BAL2.BIN:08:5C",
+    "zh": "<00>寶箱是空的<02><00>"
+  },
+  {
+    "key": "3a74e396c4e54f13",
+    "location": "X52BAL2.BIN:08:5D",
+    "zh": "<00>裡面一片漆黑<02><00>"
+  },
+  {
+    "key": "58ee5cc98b73bf07",
+    "location": "X52BAL2.BIN:08:5E",
+    "zh": "<00>裡面是空的<02><00>"
+  },
+  {
+    "key": "ec47eccbbfa12e23",
+    "location": "X52BAL2.BIN:08:5F",
+    "zh": "<00>這裡<03>沒什麼特別的<02><00>"
+  },
+  {
+    "key": "19713aa54be26e62",
+    "location": "X52BAL2.BIN:08:60",
+    "zh": "<00>什麼也沒找到……<02><00>"
+  },
+  {
+    "key": "0de3b2d8fc8605d8",
+    "location": "X52BAL2.BIN:08:61",
+    "zh": "<00>看起來像是<03>非常堅硬的岩石<02><00>"
+  },
+  {
+    "key": "65e3beacb7aeb5ea",
+    "location": "X52BAL2.BIN:08:62",
+    "zh": "<00>看起來裡面<03>似乎有東西……<02><00>"
+  },
+  {
+    "key": "522308110be7b7b7",
+    "location": "X52BAL2.BIN:08:63",
+    "zh": "<00>確實是座墓碑<02><00>"
+  },
+  {
+    "key": "324a337ddb25210c",
+    "location": "X52BAL2.BIN:08:64",
+    "zh": "<00>長著粗壯的根<02><00>"
+  },
+  {
+    "key": "9868c08d788203b4",
+    "location": "X52BAL2.BIN:08:65",
+    "zh": "<00>什麼也沒有<02><00>"
+  },
+  {
+    "key": "ae655f56a2c68e6e",
+    "location": "X52BAL2.BIN:08:66",
+    "zh": "<00>真是一扇華麗的門<02><00>"
+  },
+  {
+    "key": "b3cab70eb0a8f17c",
+    "location": "X52BAL2.BIN:08:67",
+    "zh": "<00>真是一幅美麗的畫<02><00>"
+  },
+  {
+    "key": "d0fa469942aeccbf",
+    "location": "X52BAL2.BIN:08:68",
+    "zh": "<00>裡面什麼也沒有<02><00>"
+  },
+  {
+    "key": "ae3b41a647a53808",
+    "location": "X52BAL2.BIN:08:69",
+    "zh": "<00>上面積滿灰塵<02><00>"
+  },
+  {
+    "key": "dc31790b427c50e4",
+    "location": "X52BAL2.BIN:08:6A",
+    "zh": "<00>這些書看起來都很艱深<02><00>"
+  },
+  {
+    "key": "8cbc5816ef53afbc",
+    "location": "X52BAL2.BIN:08:6B",
+    "zh": "<00>這是一口石棺<02><00>"
+  },
+  {
+    "key": "d7832e614480a827",
+    "location": "X52BAL2.BIN:08:6C",
+    "zh": "<00>看起來很燙<02><00>"
+  },
+  {
+    "key": "b12a631acc19d8c9",
+    "location": "X52BAL2.BIN:08:6D",
+    "zh": "<00>泛起漂亮的水波<02><00>"
+  },
+  {
+    "key": "0e799d0d520cc55f",
+    "location": "X52BAL2.BIN:08:6E",
+    "zh": "<00>石柱是用石頭做的<02><00>"
+  },
+  {
+    "key": "98f0d16a6311afa5",
+    "location": "X52BAL2.BIN:08:6F",
+    "zh": "<00>摸起來涼涼的<02><00>"
+  },
+  {
+    "key": "91c9ab0a9374520f",
+    "location": "X52BAL2.BIN:08:70",
+    "zh": "<00>看起來無法通行<02><00>"
+  },
+  {
+    "key": "1e94b35b89f445c2",
+    "location": "X52BAL2.BIN:08:71",
+    "zh": "<00>感覺裡面<03>好像有東西……<02><00>"
+  },
+  {
+    "key": "e09b9d82ab723ca2",
+    "location": "X52BAL2.BIN:08:73",
+    "zh": "<00>沒有可疑之處<02><00>"
+  },
+  {
+    "key": "c6c154eee3466544",
+    "location": "X52BAL2.BIN:08:74",
+    "zh": "<00>看起來隨時<03>都會動起來<02><00>"
+  },
+  {
+    "key": "7e10e63115f1c6f1",
+    "location": "X52BAL2.BIN:08:75",
+    "zh": "<00>這裡寫著什麼<02><00>"
+  },
+  {
+    "key": "c74ca4f2fb036b24",
+    "location": "X52BAL2.BIN:08:80",
+    "zh": "<00>散發出<03>一股奇異的感覺<02><00>"
+  },
+  {
+    "key": "b0d62c9fb5c0478b",
+    "location": "X52BAL2.BIN:08:84",
+    "zh": "<00>似乎上鎖了……<02><00>"
+  },
+  {
+    "key": "5dd85e5fd6f06a74",
+    "location": "X52BAL2.BIN:08:88",
+    "zh": "<00><12>使用了<03>道具<14><06><00>"
+  },
+  {
+    "key": "6d200bc6bd035a66",
+    "location": "X52BAL2.BIN:08:89",
+    "zh": "<00>什麼也沒發生<05><00>"
+  },
+  {
+    "key": "2ed0e6873514d99f",
+    "location": "X52BAL2.BIN:08:95",
+    "zh": "<00>物品已滿，無法再攜帶<01><00>"
+  },
+  {
+    "key": "5039bef5f0db2d8f",
+    "location": "X52BAL2.BIN:08:96",
+    "zh": "<00>要丟掉什麼？<01><00>"
+  },
+  {
+    "key": "3c26999e583e3885",
+    "location": "X52BAL2.BIN:08:99",
+    "zh": "<00><12>拿到了「<14>」<02><00>"
+  },
+  {
+    "key": "c539abc23b24f133",
+    "location": "X52BAL2.BIN:08:9D",
+    "zh": "<00>要使用誰的物品？<00>"
+  },
+  {
+    "key": "95b22f968cda7d24",
+    "location": "X52BAL2.BIN:08:9E",
+    "zh": "<00>要使用哪個物品？<00>"
+  },
+  {
+    "key": "a446fa4d35546feb",
+    "location": "X52BAL2.BIN:08:9F",
+    "zh": "<00>要對誰使用？<00>"
+  },
+  {
+    "key": "4d886a13d84140bc",
+    "location": "X52BAL2.BIN:08:A0",
+    "zh": "<00>要給誰物品？<00>"
+  },
+  {
+    "key": "97e5570296a94ec8",
+    "location": "X52BAL2.BIN:08:A1",
+    "zh": "<00>要給哪個物品？<00>"
+  },
+  {
+    "key": "f57e64b29815b09a",
+    "location": "X52BAL2.BIN:08:A2",
+    "zh": "<00>要給誰？<00>"
+  },
+  {
+    "key": "cd397b3d74764111",
+    "location": "X52BAL2.BIN:08:A3",
+    "zh": "<00>要交換哪個物品？<00>"
+  },
+  {
+    "key": "e919356a856795ae",
+    "location": "X52BAL2.BIN:08:A4",
+    "zh": "<00>目前持有 <16><00>"
+  },
+  {
+    "key": "57e7d1fd7eea4cb7",
+    "location": "X52BAL2.BIN:08:A5",
+    "zh": "<00>目前持有 0<00>"
+  },
+  {
+    "key": "bd4a1d9c5780d54b",
+    "location": "X52BAL2.BIN:08:A6",
+    "zh": "<00>要丟掉誰的物品？<00>"
+  },
+  {
+    "key": "4072982d84bd45a3",
+    "location": "X52BAL2.BIN:08:A7",
+    "zh": "<00>要丟掉哪個物品？<00>"
+  },
+  {
+    "key": "165ac43aa49cbd4b",
+    "location": "X52BAL2.BIN:08:A8",
+    "zh": "<00>這個物品不能丟棄<00>"
+  },
+  {
+    "key": "d9a2fa602d1091d1",
+    "location": "X52BAL2.BIN:08:A9",
+    "zh": "<00>真的要丟掉「<14>」嗎？<1E><00>"
+  },
+  {
+    "key": "05fddc90189db5b3",
+    "location": "X52BAL2.BIN:08:AA",
+    "zh": "<00>要更換誰的裝備？<00>"
+  },
+  {
+    "key": "24a68ca6218aed7c",
+    "location": "X52BAL2.BIN:08:AC",
+    "zh": "<00>要裝備哪個物品？<00>"
+  },
+  {
+    "key": "a780fdf3705ea402",
+    "location": "X52BAL2.BIN:08:B3",
+    "zh": "<00>要讓 <12> 裝備「<14>」嗎？<1E><00>"
+  },
+  {
+    "key": "06b1303b5d4f0796",
+    "location": "X52BAL2.BIN:08:B4",
+    "zh": "<00>沒有可裝備的物品<00>"
+  },
+  {
+    "key": "a6939f6c227b8145",
+    "location": "X52BAL2.BIN:08:B5",
+    "zh": "<00>沒有其他可裝備的物品<00>"
+  },
+  {
+    "key": "c8b3d5158d11e01e",
+    "location": "X52BAL2.BIN:08:B7",
+    "zh": "<00>受到詛咒，無法卸下<00>"
+  },
+  {
+    "key": "5d763a7bf64eec55",
+    "location": "X52BAL2.BIN:08:B8",
+    "zh": "<00>要施展誰的法術？<00>"
+  },
+  {
+    "key": "d999df3ee6ee01da",
+    "location": "X52BAL2.BIN:08:B9",
+    "zh": "<00>要施展哪個法術？<00>"
+  },
+  {
+    "key": "99b981702a365b47",
+    "location": "X52BAL2.BIN:08:BA",
+    "zh": "<00>等級？<00>"
+  },
+  {
+    "key": "1ef8597c1f5ac2ab",
+    "location": "X52BAL2.BIN:08:BB",
+    "zh": "<00>要對誰施法？<00>"
+  },
+  {
+    "key": "ec33687cfdf1adb7",
+    "location": "X52BAL2.BIN:08:BD",
+    "zh": "<00>MP 不足！<00>"
+  },
+  {
+    "key": "7eaa753d9a0da674",
+    "location": "X52BAL2.BIN:08:BE",
+    "zh": "<00>沒有任何效果<00>"
+  },
+  {
+    "key": "45c328691981e51d",
+    "location": "X52BAL2.BIN:08:BF",
+    "zh": "<00>無法使用<00>"
+  },
+  {
+    "key": "92a48940fcccb5d7",
+    "location": "X52BAL2.BIN:08:C0",
+    "zh": "<00>要查看誰的狀態？<00>"
+  },
+  {
+    "key": "5fa8981954dc5d06",
+    "location": "X52BAL2.BIN:08:C4",
+    "zh": "<00>要修理誰的物品？<00>"
+  },
+  {
+    "key": "b448b1506487616c",
+    "location": "X52BAL2.BIN:08:C5",
+    "zh": "<00>要修理哪個物品？<00>"
+  },
+  {
+    "key": "126ccd652357489f",
+    "location": "X52BALJI.BIN:09:08",
+    "zh": "<00>數量<00>"
+  },
+  {
+    "key": "13fdfc24ecb1f20c",
+    "location": "X52BALJI.BIN:09:0E",
+    "zh": "<00>不可出售<00>"
+  },
+  {
+    "key": "4098f823a27a6bf8",
+    "location": "X52BALJI.BIN:09:0F",
+    "zh": "<00>未損壞<00>"
+  },
+  {
+    "key": "eb6d6e7a07254a33",
+    "location": "X52BALJI.BIN:09:10",
+    "zh": "<00>本店商品很有特色，<03>全由頂尖<03>巧手打造。請慢慢挑選。<1E><00>"
+  },
+  {
+    "key": "201ee0a25792c5da",
+    "location": "X52BALJI.BIN:09:11",
+    "zh": "<00>哎呀，抱歉，您的金幣<03>不夠。<05><03>要看看別的嗎？<1E><00>"
+  },
+  {
+    "key": "65571916d4bc07ed",
+    "location": "X52BALJI.BIN:09:12",
+    "zh": "<00>要把這個給誰？<1E><00>"
+  },
+  {
+    "key": "01a8c53a633bcb6f",
+    "location": "X52BALJI.BIN:09:13",
+    "zh": "<00>嗯，<12>身上已經<03>帶太多東西了。<03>換別人呢？<1E><00>"
+  },
+  {
+    "key": "c5e1ac915b70de36",
+    "location": "X52BALJI.BIN:09:14",
+    "zh": "<00>嗯，<12>無法裝備這個。<03>這樣可以嗎？<1E><00>"
+  },
+  {
+    "key": "342144a8f80e550e",
+    "location": "X52BALJI.BIN:09:15",
+    "zh": "<00>既然你決定好了，<03>我就交給你。<01><00>"
+  },
+  {
+    "key": "7e7a30c87ea93dde",
+    "location": "X52BALJI.BIN:09:16",
+    "zh": "<00><12>想立刻<03>裝備這個嗎？<1E><00>"
+  },
+  {
+    "key": "9d45a0dcc56cad73",
+    "location": "X52BALJI.BIN:09:17",
+    "zh": "<00>啊……你看起來<03>比以前更威風了。<01><00>"
+  },
+  {
+    "key": "e985bd61c36b0e0b",
+    "location": "X52BALJI.BIN:09:18",
+    "zh": "<00>還需要別的嗎？<1E><00>"
+  },
+  {
+    "key": "57080f184f35cf89",
+    "location": "X52BALJI.BIN:09:19",
+    "zh": "<00>歡迎隨時<03>再來光顧。<02><00>"
+  },
+  {
+    "key": "6e3cb5479b197eda",
+    "location": "X52BALJI.BIN:09:1A",
+    "zh": "<00>武器永遠不嫌多。<03>多備幾把總沒錯。<02><00>"
+  },
+  {
+    "key": "904eb6232b1314a8",
+    "location": "X52BALJI.BIN:09:1B",
+    "zh": "<00>武器<03>永遠不嫌多。<03>你想要哪一把？<1E><00>"
+  },
+  {
+    "key": "622e1dc82752399b",
+    "location": "X52BALJI.BIN:09:1C",
+    "zh": "<00>還想買別的嗎？<1E><00>"
+  },
+  {
+    "key": "63439c8b02932ac5",
+    "location": "X52BALJI.BIN:09:1D",
+    "zh": "<00>要賣掉武器啊？<03>好，拿來我看看。<1E><00>"
+  },
+  {
+    "key": "9c2f06c7a8ee56b4",
+    "location": "X52BALJI.BIN:09:1E",
+    "zh": "<00>「<14>」還裝備著。<03>卸下之前我不能收購。<01><00>"
+  },
+  {
+    "key": "92d2c1962e1103ed",
+    "location": "X52BALJI.BIN:09:1F",
+    "zh": "<00>我用「<14>」收購，<03>付你 <16> 枚金幣。<03>這個價錢你滿意嗎？<1E><00>"
+  },
+  {
+    "key": "47fa61036eb201af",
+    "location": "X52BALJI.BIN:09:20",
+    "zh": "<00>好！我買下了。錢給你。<03>可別一下子就花光喔。<01><00>"
+  },
+  {
+    "key": "29b0c78b621fd5b5",
+    "location": "X52BALJI.BIN:09:21",
+    "zh": "<00>嫌我出的價太低，<03>你大可拿去別處賣。<01><00>"
+  },
+  {
+    "key": "48295b0cc9c6f760",
+    "location": "X52BALJI.BIN:09:22",
+    "zh": "<00>哎呀！這個……<05>嗯，<03>這……<05>還不錯。<03>我給你<16>枚金幣。<1E><00>"
+  },
+  {
+    "key": "cbd48d429dc62d95",
+    "location": "X52BALJI.BIN:09:23",
+    "zh": "<00>好！我收下了。<03>金幣給你。<01><00>"
+  },
+  {
+    "key": "c38387f6875f79ea",
+    "location": "X52BALJI.BIN:09:24",
+    "zh": "<00>可這價格很公道啊……<05><03>唉，算了，拿去別處賣吧。<01><00>"
+  },
+  {
+    "key": "6ace0f26efedab07",
+    "location": "X52BALJI.BIN:09:25",
+    "zh": "<00>還有別的<03>想賣掉嗎？<1E><00>"
+  },
+  {
+    "key": "66105ae1a38de892",
+    "location": "X52BALJI.BIN:09:26",
+    "zh": "<00>很抱歉，我目前的商品<03>都賣光了。請過些時候<03>再來看看。<01><00>"
+  },
+  {
+    "key": "d699c62d9e66ec23",
+    "location": "X52BALJI.BIN:09:27",
+    "zh": "<00>啊哈，你一進門我就知道<03>你們出身不凡，<03>氣質真好。<1E><00>"
+  },
+  {
+    "key": "78be91ba1f3c34e1",
+    "location": "X52BALJI.BIN:09:28",
+    "zh": "<00>嗯，那件商品對你來說<03>似乎太貴了。<05><03>要看看別的嗎？<1E><00>"
+  },
+  {
+    "key": "d88f83e124c1d7b8",
+    "location": "X52BALJI.BIN:09:29",
+    "zh": "<00>可靠的武器是<03>戰士最好的夥伴，對吧？<03>要修理哪一件？<1E><00>"
+  },
+  {
+    "key": "8316c29e16bba1ce",
+    "location": "X52BALJI.BIN:09:2A",
+    "zh": "<00>這件「<14>」看起來沒問題。<03>還有別的要修嗎？<1E><00>"
+  },
+  {
+    "key": "b59bf0bd6e67c6f1",
+    "location": "X52BALJI.BIN:09:2B",
+    "zh": "<00>「<14>」還裝備著。<03>這樣我沒辦法修理。<03>還要修理別的嗎？<1E><00>"
+  },
+  {
+    "key": "4378be3ad8ea9486",
+    "location": "X52BALJI.BIN:09:2C",
+    "zh": "<00>修理「<14>」<03>要花 <16> 枚金幣。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "2e50f90e598dea51",
+    "location": "X52BALJI.BIN:09:2D",
+    "zh": "<00>喔，你改變心意了？<03>好吧，隨你決定。<05><03>還有別的要修嗎？<1E><00>"
+  },
+  {
+    "key": "0e5fcf1e409ba0ac",
+    "location": "X52BALJI.BIN:09:2E",
+    "zh": "<00>我很樂意幫忙，可是你<03>金幣不夠。<05><03>還要修理別的嗎？<1E><00>"
+  },
+  {
+    "key": "66a761881b4d2eba",
+    "location": "X52BALJI.BIN:09:2F",
+    "zh": "<00>好！我來修。<03>把「<14>」交給我。<03>可能得花點時間。<02><00>"
+  },
+  {
+    "key": "e847a1042376d669",
+    "location": "X52BALJI.BIN:09:30",
+    "zh": "<00>修好了！<03>拿去吧。<05><03>還要修理別的嗎？<1E><00>"
+  },
+  {
+    "key": "0f953a232da35ebc",
+    "location": "X52BALJI.BIN:09:31",
+    "zh": "<00>那真可惜。<03>等有空位時<03>再來看看吧。<02><00>"
+  },
+  {
+    "key": "781c37354ee99855",
+    "location": "X52BALJI.BIN:09:32",
+    "zh": "<00>還有別的<03>需要修理嗎？<1E><00>"
+  },
+  {
+    "key": "a8f758de51f4be1b",
+    "location": "X52BALJI.BIN:09:33",
+    "zh": "<00>對了，我差點忘了。<03>我想你一定會喜歡<03>這件商品的品質。<01><00>"
+  },
+  {
+    "key": "e21990c2a4a0d75c",
+    "location": "X52BALJI.BIN:09:35",
+    "zh": "<00>這樣啊……<05>我先把它擺著，<03>等你改變心意再買。<02><00>"
+  },
+  {
+    "key": "88e8921079d52df4",
+    "location": "X52BALJI.BIN:09:36",
+    "zh": "<00>你的金幣不夠。<03>等你存夠了，<03>我會替你留著。<02><00>"
+  },
+  {
+    "key": "faa661ec8de78d97",
+    "location": "X52BALJI.BIN:09:37",
+    "zh": "<00>哎呀，你身上已經<03>帶太多東西了。<03>等有空間再來吧。<02><00>"
+  },
+  {
+    "key": "fc9332b915a98769",
+    "location": "X52BALJI.BIN:09:38",
+    "zh": "<00>我就知道你看得出<03>這件商品的價值。<03>要把它給誰？<1E><00>"
+  },
+  {
+    "key": "d898d081b8bcf8d7",
+    "location": "X52BALJI.BIN:09:39",
+    "zh": "<00>你的舊「<14>」<03>我可以用 <16> 枚金幣收購。<03>要賣給我嗎？<1E><00>"
+  },
+  {
+    "key": "2e1c35a08241060b",
+    "location": "X52BALJI.BIN:09:3C",
+    "zh": "<00>抱歉，那件東西<03>我無論如何也不會出價收購。<01><00>"
+  },
+  {
+    "key": "e5a08ac58a70b861",
+    "location": "X52BALJI.BIN:09:3D",
+    "zh": "<00>若要為長途旅行準備<03>物資，<03>你就來對地方了。<1E><00>"
+  },
+  {
+    "key": "7747ae18f56e1dae",
+    "location": "X52BALJI.BIN:09:3E",
+    "zh": "<00>你的金幣好像不夠<03>買那件物品。<05><03>要看看別的嗎？<1E><00>"
+  },
+  {
+    "key": "84a7c6ed3c930b31",
+    "location": "X52BALJI.BIN:09:40",
+    "zh": "<00><12>身上已經<03>帶太多東西了。<03>還有誰要收？<1E><00>"
+  },
+  {
+    "key": "c1025732227dbeee",
+    "location": "X52BALJI.BIN:09:41",
+    "zh": "<00><12>無法裝備這件物品。<03>這樣可以嗎？<1E><00>"
+  },
+  {
+    "key": "ce654f5fee149bd1",
+    "location": "X52BALJI.BIN:09:42",
+    "zh": "<00>既然如此，<03>我就交給你。<01><00>"
+  },
+  {
+    "key": "398ae2adab408f63",
+    "location": "X52BALJI.BIN:09:43",
+    "zh": "<00>要讓 <12> 裝備這件嗎？<1E><00>"
+  },
+  {
+    "key": "3383778cd6512e42",
+    "location": "X52BALJI.BIN:09:44",
+    "zh": "<00>感覺如何？<03>嗯，穿個幾天<03>就會合腳了。<01><00>"
+  },
+  {
+    "key": "d16602b9d73e8d92",
+    "location": "X52BALJI.BIN:09:45",
+    "zh": "<00>不介意的話，請慢慢<03>再看看<03>附近的商品。<1E><00>"
+  },
+  {
+    "key": "ccb937c08b13c627",
+    "location": "X52BALJI.BIN:09:46",
+    "zh": "<00>需要什麼的話，<03>歡迎再來光顧。<02><00>"
+  },
+  {
+    "key": "f0f1bb1f7ca4eb68",
+    "location": "X52BALJI.BIN:09:47",
+    "zh": "<00>非常感謝<03>您前來光顧。<02><00>"
+  },
+  {
+    "key": "dc5d9f0af7395842",
+    "location": "X52BALJI.BIN:09:48",
+    "zh": "<00>謝謝您選購。<03>相信這些商品<03>一定合您心意。<1E><00>"
+  },
+  {
+    "key": "e43f5812cd5f6de0",
+    "location": "X52BALJI.BIN:09:49",
+    "zh": "<00>還想<03>買些別的嗎？<1E><00>"
+  },
+  {
+    "key": "47af2be2c8c86cab",
+    "location": "X52BALJI.BIN:09:4A",
+    "zh": "<00>你有東西要賣嗎？<03>好，拿來我看看。<1E><00>"
+  },
+  {
+    "key": "42aa12e7edabce6e",
+    "location": "X52BALJI.BIN:09:4B",
+    "zh": "<00>我很想買下它，<03>不過你得先<03>把它卸下來。<01><00>"
+  },
+  {
+    "key": "b8b16cdfbcf21114",
+    "location": "X52BALJI.BIN:09:4C",
+    "zh": "<00>我會出 <16> 枚金幣<03>收購「<14>」。<1E><00>"
+  },
+  {
+    "key": "29462c6b75bb0ccc",
+    "location": "X52BALJI.BIN:09:4D",
+    "zh": "<00>我現在就收下這件物品。<01><00>"
+  },
+  {
+    "key": "29792f2e9ca8af8c",
+    "location": "X52BALJI.BIN:09:4E",
+    "zh": "<00>我想你找不到<03>更好的價錢了。考慮一下，<03>再回來找我吧。<01><00>"
+  },
+  {
+    "key": "4d1ffbe9c44b81d0",
+    "location": "X52BALJI.BIN:09:4F",
+    "zh": "<00>這可真稀有！<03>我出 <16> 枚金幣收購。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "a537eb72af7f6de3",
+    "location": "X52BALJI.BIN:09:50",
+    "zh": "<00>既然如此，現在就<03>成交吧。<01><00>"
+  },
+  {
+    "key": "5bc20681ebbf76ba",
+    "location": "X52BALJI.BIN:09:51",
+    "zh": "<00>真可惜……<03>我最多只能出到這個價。<03>下次再說吧。<01><00>"
+  },
+  {
+    "key": "ee2061c5d75f8415",
+    "location": "X52BALJI.BIN:09:52",
+    "zh": "<00>還有別的東西要賣嗎？<1E><00>"
+  },
+  {
+    "key": "3c3907d51d1411ba",
+    "location": "X52BALJI.BIN:09:53",
+    "zh": "<00>我們的貨運延誤了，<03>或許你可以<03>晚點再來。<01><00>"
+  },
+  {
+    "key": "2e7966f8e10bba7a",
+    "location": "X52BALJI.BIN:09:54",
+    "zh": "<00>你在找<03>什麼特別的東西嗎？<03>慢慢挑吧。<1E><00>"
+  },
+  {
+    "key": "fd479added163bd4",
+    "location": "X52BALJI.BIN:09:55",
+    "zh": "<00>穿起來如何？<03>嗯，穿一陣子就習慣了。<03>一兩天就好。<01><00>"
+  },
+  {
+    "key": "436ec00750e2fe32",
+    "location": "X52BALJI.BIN:09:56",
+    "zh": "<00>我的修理本事全城第一。<03>你帶了什麼來修？<1E><00>"
+  },
+  {
+    "key": "01f2a1054b95d4c9",
+    "location": "X52BALJI.BIN:09:57",
+    "zh": "<00>這件「<14>」<03>看起來沒壞啊。<03>還有別的東西嗎？<1E><00>"
+  },
+  {
+    "key": "c83b87763f0a92db",
+    "location": "X52BALJI.BIN:09:58",
+    "zh": "<00>你得把物品留在這裡，<03>我才能修理。<05><03>還有別的要修嗎？<1E><00>"
+  },
+  {
+    "key": "fff8694804f0c3c0",
+    "location": "X52BALJI.BIN:09:59",
+    "zh": "<00>「<14>」的修理費是<03><16> 枚金幣。<1E><00>"
+  },
+  {
+    "key": "0cf3cdc69ecff5b1",
+    "location": "X52BALJI.BIN:09:5A",
+    "zh": "<00>你可以多比幾家，<03>看看有沒有更好的價錢。<03>我會在這裡等你。<01><00>"
+  },
+  {
+    "key": "d1f69cfb0d4cfda6",
+    "location": "X52BALJI.BIN:09:5B",
+    "zh": "<00>抱歉，修理費要<03>先付清。<05><03>還有別的要修嗎？<1E><00>"
+  },
+  {
+    "key": "feef579cfa64493e",
+    "location": "X52BALJI.BIN:09:5C",
+    "zh": "<00>我這就收下。<03>請等我一下。<02><00>"
+  },
+  {
+    "key": "bd345575df3b4a99",
+    "location": "X52BALJI.BIN:09:5D",
+    "zh": "<00>好了，修完了。<03>跟新的一樣。<05><03>還有別的要修嗎？<1E><00>"
+  },
+  {
+    "key": "5874ad06c67082b7",
+    "location": "X52BALJI.BIN:09:5E",
+    "zh": "<00>如果你願意，<03>我可以先替你保管。<02><00>"
+  },
+  {
+    "key": "01dae100b2347d0a",
+    "location": "X52BALJI.BIN:09:5F",
+    "zh": "<00>還要我<03>修理其他東西嗎？<1E><00>"
+  },
+  {
+    "key": "e81c0ff8f617e24e",
+    "location": "X52BALJI.BIN:09:60",
+    "zh": "<00>啊，軍人啊……<03>你一定是在找<03>那件特別的魔法物品吧。<01><00>"
+  },
+  {
+    "key": "a144ca9be2514d8f",
+    "location": "X52BALJI.BIN:09:61",
+    "zh": "<00>剛進了一件<08><06><14><08><08>，<03>只要 <16> 枚金幣。<03>要買嗎？<1E><00>"
+  },
+  {
+    "key": "7bb539a00e0cbbf0",
+    "location": "X52BALJI.BIN:09:62",
+    "zh": "<00>不想要嗎？要是你<03>改變心意，<03>你知道去哪裡找我。<02><00>"
+  },
+  {
+    "key": "fc8937ebe8d279dc",
+    "location": "X52BALJI.BIN:09:63",
+    "zh": "<00>我明白了……<05>你的金幣不夠。<03>那我先替你<03>留一陣子吧。<02><00>"
+  },
+  {
+    "key": "df69f3f68bf13190",
+    "location": "X52BALJI.BIN:09:64",
+    "zh": "<00>手上拿滿了嗎？<03>等你騰出空間，<03>再來找我吧。<02><00>"
+  },
+  {
+    "key": "4b7aa705da09ca34",
+    "location": "X52BALJI.BIN:09:65",
+    "zh": "<00>你不會失望，<03>我說到做到。<03>要把這個給誰？<1E><00>"
+  },
+  {
+    "key": "cc5c3f60acc07a9b",
+    "location": "X52BALJI.BIN:09:66",
+    "zh": "<00>我出 <16> 枚金幣<03>收購那件「<14>」。<03>要賣給我嗎？<1E><00>"
+  },
+  {
+    "key": "caf64b7b98eb43ad",
+    "location": "X52BALJI.BIN:09:67",
+    "zh": "<00>這是我最後的出價。<03>你若覺得不夠，<03>那我們就談不成了。<02><00>"
+  },
+  {
+    "key": "4946aa86b57f374a",
+    "location": "X52BALJI.BIN:09:68",
+    "zh": "<00>我們的貨運延誤了，<03>或許你可以<03>晚點再來看看。<01><00>"
+  },
+  {
+    "key": "1b671bd62fd10054",
+    "location": "X52BALJI.BIN:09:69",
+    "zh": "<00>啊……很抱歉，<03>這件我不能收購。<01><00>"
+  },
+  {
+    "key": "7fe0e911f0addec9",
+    "location": "X52BALJI.BIN:09:98",
+    "zh": "<00>迷途的孩子，你來得正好。<03>有什麼需要我幫忙？<1E><00>"
+  },
+  {
+    "key": "b22acb6561b7b49b",
+    "location": "X52BALJI.BIN:09:99",
+    "zh": "<00>我明白了……<05>所以你<03>不打算這麼做。<02><00>"
+  },
+  {
+    "key": "b6278730ee27ab00",
+    "location": "X52BALJI.BIN:09:9A",
+    "zh": "<00>嗯……讓我檢查看看<03>有沒有問題。<01><00>"
+  },
+  {
+    "key": "25e343247611441d",
+    "location": "X52BALJI.BIN:09:9B",
+    "zh": "<00>請放心。<03>大家都很健康。<02><00>"
+  },
+  {
+    "key": "fec7f6862ba9bc6c",
+    "location": "X52BALJI.BIN:09:9C",
+    "zh": "<00>啊……<05>你不能捐獻嗎？<05><03>艾爾貝瑟姆，請原諒他們。<02><00>"
+  },
+  {
+    "key": "d14b989d365d15a7",
+    "location": "X52BALJI.BIN:09:9D",
+    "zh": "<00>還有<03>別的願望嗎？<1E><00>"
+  },
+  {
+    "key": "738efc6bdb2fc86d",
+    "location": "X52BALJI.BIN:09:9E",
+    "zh": "<00>願你得到祝福，我的孩子。<03>艾爾貝瑟姆啊，<03>請保護他們度過戰亂。<02><00>"
+  },
+  {
+    "key": "513d31151f79273f",
+    "location": "X52BALJI.BIN:09:9F",
+    "zh": "<00>要記錄<03>你的冒險旅程嗎？<1E><00>"
+  },
+  {
+    "key": "e8e043f356fef153",
+    "location": "X52BALJI.BIN:09:A0",
+    "zh": "<00>冒險紀錄已儲存。<03>隨時都能繼續旅程。<05><03>現在要繼續嗎？<1E><00>"
+  },
+  {
+    "key": "2993a5612fe3e483",
+    "location": "X52BALJI.BIN:09:A1",
+    "zh": "<00>啊，<12><03>失去戰鬥能力了！<01><00>"
+  },
+  {
+    "key": "dc0e78810b6ad474",
+    "location": "X52BALJI.BIN:09:A2",
+    "zh": "<00>要讓 <12> 復活，<03>需要捐獻 <16> 枚金幣。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "6c6170a0da3d17be",
+    "location": "X52BALJI.BIN:09:A3",
+    "zh": "<00>很遺憾，你的金幣<03>不夠捐獻。<03>孩子，我幫不了你。<02><00>"
+  },
+  {
+    "key": "3abc024c7187a0c1",
+    "location": "X52BALJI.BIN:09:A4",
+    "zh": "<00><12>可以如願<03>重返戰場了。<02><00>"
+  },
+  {
+    "key": "06b240ca68a3b9e0",
+    "location": "X52BALJI.BIN:09:A5",
+    "zh": "<00>啊，<12>中毒了！<01><00>"
+  },
+  {
+    "key": "8de6d8caf95ec753",
+    "location": "X52BALJI.BIN:09:A6",
+    "zh": "<00>要治療 <12>，<03>需要捐獻 10 枚金幣。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "49a77e3e99ddb19a",
+    "location": "X52BALJI.BIN:09:A8",
+    "zh": "<00>毒素已從<03><12>體內清除。<02><00>"
+  },
+  {
+    "key": "d88bba8c4bb64a92",
+    "location": "X52BALJI.BIN:09:A9",
+    "zh": "<00>啊，<12>被詛咒了！<01><00>"
+  },
+  {
+    "key": "5c2b61496ecf8756",
+    "location": "X52BALJI.BIN:09:AA",
+    "zh": "<00>要替 <12> 解除詛咒，<03>需要捐獻 <16> 枚金幣。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "ea0fc6c5e0ed4c8f",
+    "location": "X52BALJI.BIN:09:AC",
+    "zh": "<00><12>身上的詛咒<03>已經驅除了。<02><00>"
+  },
+  {
+    "key": "820d27ad1232c896",
+    "location": "X52BALJI.BIN:09:AD",
+    "zh": "<00>要解除詛咒，<03>必須先卸下<03>受詛咒的物品。<01><00>"
+  },
+  {
+    "key": "e9e1de8e3904cbbd",
+    "location": "X52BALJI.BIN:09:AE",
+    "zh": "<00>要讓誰拿著「<14>」？<1E><00>"
+  },
+  {
+    "key": "24debec85fa2514d",
+    "location": "X52BALJI.BIN:09:AF",
+    "zh": "<00>喔，你決定<03>不解除詛咒了。<02><00>"
+  },
+  {
+    "key": "d032072acb3a48a5",
+    "location": "X52BALJI.BIN:09:B1",
+    "zh": "<00>很遺憾，目前沒有人<03>符合轉職條件。<02><00>"
+  },
+  {
+    "key": "845bab961380a49e",
+    "location": "X52BALJI.BIN:09:B2",
+    "zh": "<00>誰要轉職？<1E><00>"
+  },
+  {
+    "key": "a3b1f2bd1fb1d1a5",
+    "location": "X52BALJI.BIN:09:B3",
+    "zh": "<00><12>只能轉職一次。<03>還有誰要轉職？<1E><00>"
+  },
+  {
+    "key": "c55576bd75f66148",
+    "location": "X52BALJI.BIN:09:B4",
+    "zh": "<00><12>目前<03>還不能轉職。<03>還有誰要轉職？<1E><00>"
+  },
+  {
+    "key": "af837317521b52a0",
+    "location": "X52BALJI.BIN:09:B5",
+    "zh": "<00>無法替失去戰鬥能力的人<03>轉職。<03>還有誰要轉職？<1E><00>"
+  },
+  {
+    "key": "9c40e5c246e7b9a1",
+    "location": "X52BALJI.BIN:09:B6",
+    "zh": "<00><12>可以轉職為 <13>。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "edc8cbb10b21b891",
+    "location": "X52BALJI.BIN:09:B7",
+    "zh": "<00>以光明之名……<05><03><13><12>，<03>即將轉職為 <13>！<1E><00>"
+  },
+  {
+    "key": "204e48fd0f9df060",
+    "location": "X52BALJI.BIN:09:B8",
+    "zh": "<00><12>已經<03>轉職為 <13>！<02><00>"
+  },
+  {
+    "key": "eeb7418f0b587537",
+    "location": "X52BALJI.BIN:09:B9",
+    "zh": "<00><12>的魔法會消失。<03>可以嗎？<1E><00>"
+  },
+  {
+    "key": "18328b6b5fa0f92e",
+    "location": "X52BALJI.BIN:09:BA",
+    "zh": "<00>無法轉職<00>"
+  },
+  {
+    "key": "37d950080afca7d7",
+    "location": "X52BALJI.BIN:09:BE",
+    "zh": "<00>個數<00>"
+  },
+  {
+    "key": "fbbbeb6922dce7bf",
+    "location": "X52BALJI.BIN:09:C5",
+    "zh": "<00>你想要什麼？<1E><00>"
+  },
+  {
+    "key": "43c95931a3bc221c",
+    "location": "X52BALJI.BIN:09:C7",
+    "zh": "<00>還要存入其他物品嗎？<1E><00>"
+  },
+  {
+    "key": "1ec59368c8d58217",
+    "location": "X52BALJI.BIN:09:C8",
+    "zh": "<00>你不能再存入<03>另一個「<14>」。<01><00>"
+  },
+  {
+    "key": "fb1e3906414bac73",
+    "location": "X52BALJI.BIN:09:C9",
+    "zh": "<00>這個無法卸下！<01><00>"
+  },
+  {
+    "key": "92f7724c26acad06",
+    "location": "X52BALJI.BIN:09:CD",
+    "zh": "<00>要把這個給誰？<1E><00>"
+  },
+  {
+    "key": "e6ac300acd32f76a",
+    "location": "X52BALJI.BIN:09:CF",
+    "zh": "<00><12>無法使用這個。<03>這樣可以嗎？<1E><00>"
+  },
+  {
+    "key": "bc80dee1d2c9fe80",
+    "location": "X52BALJI.BIN:09:D0",
+    "zh": "<00>如你所願。<01><00>"
+  },
+  {
+    "key": "145e53beb6b5d185",
+    "location": "X52BALJI.BIN:09:D1",
+    "zh": "<00>要讓 <12> 現在裝備這個嗎？<1E><00>"
+  },
+  {
+    "key": "edba9d73662644e0",
+    "location": "X52BALJI.BIN:09:D2",
+    "zh": "<00>我沒有物品可以給你。<02><00>"
+  },
+  {
+    "key": "a2dad3526ba996b6",
+    "location": "X52BALJI.BIN:09:D3",
+    "zh": "<00>要存入<03>「<14>」嗎？<1E><00>"
+  },
+  {
+    "key": "8356991285143fdb",
+    "location": "X52BALJI.BIN:09:D4",
+    "zh": "<00><12>身上帶太多東西了。<03>要把這個給誰？<1E><00>"
+  },
+  {
+    "key": "bbea796d551d7361",
+    "location": "X52BALJI.BIN:09:D6",
+    "zh": "<00>目前沒有待命隊員。<01><00>"
+  },
+  {
+    "key": "66b6a946c99663cd",
+    "location": "X5ANAJI.BIN:08:F4",
+    "zh": "<00>夥伴<00>"
+  },
+  {
+    "key": "c71728b92ba38b8b",
+    "location": "X5BTL202.BIN:08:07",
+    "zh": "<00><12>發動攻擊<00>"
+  },
+  {
+    "key": "08f3bfde30231e38",
+    "location": "X5BTL202.BIN:08:08",
+    "zh": "<00>必殺一擊！<00>"
+  },
+  {
+    "key": "1742f19ce19b561e",
+    "location": "X5BTL202.BIN:08:09",
+    "zh": "<00>造成最大傷害！<00>"
+  },
+  {
+    "key": "bc0f2f510b59b8c1",
+    "location": "X5BTL202.BIN:08:0A",
+    "zh": "<00><12>反擊！<00>"
+  },
+  {
+    "key": "bd2795191d7846fe",
+    "location": "X5BTL202.BIN:08:0C",
+    "zh": "<00>反擊！<00>"
+  },
+  {
+    "key": "fbef00537b91409e",
+    "location": "X5BTL202.BIN:08:0D",
+    "zh": "<00><15> 等級 <16>！<00>"
+  },
+  {
+    "key": "2d179f7d72df2b2f",
+    "location": "X5BTL202.BIN:08:0E",
+    "zh": "<00>必殺<15> 等級 <16>！<00>"
+  },
+  {
+    "key": "6db65fbebf4ca74b",
+    "location": "X5BTL202.BIN:08:0F",
+    "zh": "<00><12>使用了道具：<14><00>"
+  },
+  {
+    "key": "59cb0370e9f8c118",
+    "location": "X5BTL202.BIN:08:10",
+    "zh": "<00>道具<14>裂開了！<00>"
+  },
+  {
+    "key": "05e4de164fecc5cb",
+    "location": "X5BTL202.BIN:08:11",
+    "zh": "<00><12>麻痺了！<00>"
+  },
+  {
+    "key": "495d014e44c73dd9",
+    "location": "X5BTL202.BIN:08:12",
+    "zh": "<00><12>遭詛咒凍結了！<00>"
+  },
+  {
+    "key": "c288fdeb04c248a1",
+    "location": "X5BTL202.BIN:08:13",
+    "zh": "<00><12>求饒了！<00>"
+  },
+  {
+    "key": "61da8d8bf85ac921",
+    "location": "X5BTL202.BIN:08:14",
+    "zh": "<00><12>猛然強力躍起！<00>"
+  },
+  {
+    "key": "6926cf8b9238e1c1",
+    "location": "X5BTL202.BIN:08:15",
+    "zh": "<00>噴出灼熱火焰！<00>"
+  },
+  {
+    "key": "8eb698afbc7e8908",
+    "location": "X5BTL202.BIN:08:16",
+    "zh": "<00>噴出冰冷氣息！<00>"
+  },
+  {
+    "key": "7a752992e6af1552",
+    "location": "X5BTL202.BIN:08:17",
+    "zh": "<00>噴出閃電！<00>"
+  },
+  {
+    "key": "7adc684b5164ac4d",
+    "location": "X5BTL202.BIN:08:18",
+    "zh": "<00>掀起強風！<00>"
+  },
+  {
+    "key": "7e277d03cc624265",
+    "location": "X5BTL202.BIN:08:19",
+    "zh": "<00>召喚邪靈！<00>"
+  },
+  {
+    "key": "d04e64c5e1e896d0",
+    "location": "X5BTL202.BIN:08:1A",
+    "zh": "<00>掀起海嘯！<00>"
+  },
+  {
+    "key": "bb4cc346c62aa8e7",
+    "location": "X5BTL202.BIN:08:1B",
+    "zh": "<00>噴出灼熱酸液！<00>"
+  },
+  {
+    "key": "fe12003a8494c73a",
+    "location": "X5BTL202.BIN:08:1C",
+    "zh": "<00>召喚混沌漩渦！<00>"
+  },
+  {
+    "key": "ae125d05fda2bccf",
+    "location": "X5BTL202.BIN:08:1D",
+    "zh": "<00>噴出水晶碎片！<00>"
+  },
+  {
+    "key": "31af8a8e41e55e45",
+    "location": "X5BTL202.BIN:08:1E",
+    "zh": "<00>噴出冰凍液體！<00>"
+  },
+  {
+    "key": "3562e08b0e9a66b0",
+    "location": "X5BTL202.BIN:08:1F",
+    "zh": "<00>吐出毒泡泡！<00>"
+  },
+  {
+    "key": "8186ac3b06d5fa48",
+    "location": "X5BTL202.BIN:08:20",
+    "zh": "<00>吐出酸泡泡！<00>"
+  },
+  {
+    "key": "7b231e2d6702916e",
+    "location": "X5BTL202.BIN:08:21",
+    "zh": "<00>噴出灼熱瀝青！<00>"
+  },
+  {
+    "key": "45d29db5aad7dd78",
+    "location": "X5BTL202.BIN:08:22",
+    "zh": "<00>噴出煉獄火！<00>"
+  },
+  {
+    "key": "903716664d16971d",
+    "location": "X5BTL202.BIN:08:23",
+    "zh": "<00>吐出刺骨寒氣！<00>"
+  },
+  {
+    "key": "7ca8183ea20baf08",
+    "location": "X5BTL202.BIN:08:25",
+    "zh": "<00><12>受到 <16>點傷害！<00>"
+  },
+  {
+    "key": "488eee7f0c121f73",
+    "location": "X5BTL202.BIN:08:27",
+    "zh": "<00><12>受到 <16>點毒素傷害！<00>"
+  },
+  {
+    "key": "66b2c3ba8839c315",
+    "location": "X5BTL202.BIN:08:28",
+    "zh": "<00><12>受到 <16>點詛咒傷害！<00>"
+  },
+  {
+    "key": "3a899cf4d592a7fb",
+    "location": "X5BTL202.BIN:08:2A",
+    "zh": "<00><12>掉落了寶物！<00>"
+  },
+  {
+    "key": "155a9fdf9d499cbc",
+    "location": "X5BTL202.BIN:08:2B",
+    "zh": "<00><12>被徹底消滅了！<00>"
+  },
+  {
+    "key": "caae48bfdd48ec77",
+    "location": "X5BTL202.BIN:08:2C",
+    "zh": "<00><12>壞掉了……<00>"
+  },
+  {
+    "key": "734fefa75b762512",
+    "location": "X5BTL202.BIN:08:2E",
+    "zh": "<00><12>恢復了 <16>HP！<00>"
+  },
+  {
+    "key": "d3ed0cde4e6ec170",
+    "location": "X5BTL202.BIN:08:2F",
+    "zh": "<00><12>恢復了 <16>MP！<00>"
+  },
+  {
+    "key": "52bc24a141f0fc6d",
+    "location": "X5BTL202.BIN:08:30",
+    "zh": "<00><12>復活了！<00>"
+  },
+  {
+    "key": "addbca84b9256f86",
+    "location": "X5BTL202.BIN:08:31",
+    "zh": "<00><12>受到祝福！<00>"
+  },
+  {
+    "key": "3b0dac2919967a72",
+    "location": "X5BTL202.BIN:08:32",
+    "zh": "<00><12>恢復正常！<00>"
+  },
+  {
+    "key": "77fc9a69082f5cb0",
+    "location": "X5BTL202.BIN:08:33",
+    "zh": "<00><12>身上的魔法效果解除了！<00>"
+  },
+  {
+    "key": "a77e7ef33a014abf",
+    "location": "X5BTL202.BIN:08:34",
+    "zh": "<00><12>恢復所有失去的 HP！<00>"
+  },
+  {
+    "key": "4774541f5d1bf4f8",
+    "location": "X5BTL202.BIN:08:35",
+    "zh": "<00><12>恢復所有失去的 MP！<00>"
+  },
+  {
+    "key": "21e0784d24432249",
+    "location": "X5BTL202.BIN:08:36",
+    "zh": "<00><12>擋下攻擊！<00>"
+  },
+  {
+    "key": "1ed1d677e698162d",
+    "location": "X5BTL202.BIN:08:37",
+    "zh": "<00><12>閃開了！<00>"
+  },
+  {
+    "key": "1b19fe4ffa826f8a",
+    "location": "X5BTL202.BIN:08:38",
+    "zh": "<00>對象無效<12><00>"
+  },
+  {
+    "key": "4829c9df1af772e2",
+    "location": "X5BTL202.BIN:08:3C",
+    "zh": "<00><12>遭到詛咒，無法移動！<00>"
+  },
+  {
+    "key": "b5046dc3d69a0b4a",
+    "location": "X5BTL202.BIN:08:3F",
+    "zh": "<00><16> HP 被吸走了<12>！<00>"
+  },
+  {
+    "key": "ed5f91e963731131",
+    "location": "X5BTL202.BIN:08:40",
+    "zh": "<00><12>吸取了 <16>MP！<00>"
+  },
+  {
+    "key": "541ed67a4bcf852b",
+    "location": "X5BTL202.BIN:08:41",
+    "zh": "<00><16> MP 被吸走了<12>！<00>"
+  },
+  {
+    "key": "f6a4e02110cb5c25",
+    "location": "X5BTL202.BIN:08:49",
+    "zh": "<00><12>升級了！<00>"
+  },
+  {
+    "key": "aee6fb1493d525fc",
+    "location": "X5BTL202.BIN:08:4F",
+    "zh": "<00><12>睡著了！<00>"
+  },
+  {
+    "key": "da8ff77af1f44f9e",
+    "location": "X5BTL202.BIN:08:50",
+    "zh": "<00><12>陷入混亂！<00>"
+  },
+  {
+    "key": "68f8172cc6e23d57",
+    "location": "X5BTL202.BIN:08:51",
+    "zh": "<00><12>陷入幻象！<00>"
+  },
+  {
+    "key": "80a5e26efb781dc3",
+    "location": "X5BTL202.BIN:08:54",
+    "zh": "<00><12>中毒了！<00>"
+  },
+  {
+    "key": "edbb02b395815cf9",
+    "location": "X5BTL202.BIN:08:55",
+    "zh": "<00><12>遭到魅惑！<00>"
+  },
+  {
+    "key": "78fc3a76d0b3e808",
+    "location": "X5BTL202.BIN:08:56",
+    "zh": "<00><12>正與邪靈搏鬥！<00>"
+  },
+  {
+    "key": "866b0504299e5556",
+    "location": "X5BTL202.BIN:08:57",
+    "zh": "<00><12>遭到詛咒！<00>"
+  },
+  {
+    "key": "a749691e396402a5",
+    "location": "X5BTL202.BIN:08:58",
+    "zh": "<00><12>正在祈禱！<00>"
+  },
+  {
+    "key": "c86cd1bb4e85cc23",
+    "location": "X5BTL202.BIN:08:59",
+    "zh": "<00><12>陷入狂暴！<00>"
+  },
+  {
+    "key": "f595de22324536ec",
+    "location": "X5BTL202.BIN:08:5C",
+    "zh": "<00>抗性效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "548f7db8faa6450b",
+    "location": "X5BTL202.BIN:08:5D",
+    "zh": "<00>攻擊效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "96953c7b810f6c22",
+    "location": "X5BTL202.BIN:08:5E",
+    "zh": "<00>支援效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "19f42d1e3fdcc8d6",
+    "location": "X5BTL202.BIN:08:60",
+    "zh": "<00><12>醒來了！<00>"
+  },
+  {
+    "key": "59080bd38968bc5d",
+    "location": "X5BTL202.BIN:08:62",
+    "zh": "<00><12>看穿了幻象！<00>"
+  },
+  {
+    "key": "b60b6bea58218060",
+    "location": "X5BTL202.BIN:08:63",
+    "zh": "<00><12>現在可以使用魔法了！<00>"
+  },
+  {
+    "key": "a748f733eecb604c",
+    "location": "X5BTL202.BIN:08:64",
+    "zh": "<00><12>不再麻痺！<00>"
+  },
+  {
+    "key": "b2b4461f19913302",
+    "location": "X5BTL202.BIN:08:65",
+    "zh": "<00><12>不再中毒！<00>"
+  },
+  {
+    "key": "3ddc353c1b31e12e",
+    "location": "X5BTL202.BIN:08:66",
+    "zh": "<00><12>不再受魅惑！<00>"
+  },
+  {
+    "key": "9e31e77259ea5f2c",
+    "location": "X5BTL202.BIN:08:67",
+    "zh": "<00><12>擊敗了邪靈！<00>"
+  },
+  {
+    "key": "bccca9e086f9eb38",
+    "location": "X5BTL202.BIN:08:68",
+    "zh": "<00><12>解除了詛咒！<00>"
+  },
+  {
+    "key": "6773fd361df9b305",
+    "location": "X5BTL202.BIN:08:69",
+    "zh": "<00><12>停止祈禱！<00>"
+  },
+  {
+    "key": "86ab193c36815124",
+    "location": "X5BTL202.BIN:08:6C",
+    "zh": "<00>安撫效果在<12>身上消退了！<06><00>"
+  },
+  {
+    "key": "80ca6ee84611e216",
+    "location": "X5BTL202.BIN:08:6D",
+    "zh": "<00>抗性效果在<12>身上消退了！<06><00>"
+  },
+  {
+    "key": "48bf31319a8afb85",
+    "location": "X5BTL202.BIN:08:6E",
+    "zh": "<00>攻擊效果在<12>身上消退了！<06><00>"
+  },
+  {
+    "key": "bf416b34cbc5a52f",
+    "location": "X5BTL202.BIN:08:6F",
+    "zh": "<00>支援效果在<12>身上消退了！<06><00>"
+  },
+  {
+    "key": "f577c85a84d9bc43",
+    "location": "X5BTL202.BIN:08:70",
+    "zh": "<00>緩速效果在<12>身上消退了！<06><00>"
+  },
+  {
+    "key": "a7289e7dfa7bb2a4",
+    "location": "X5BTL202.BIN:08:71",
+    "zh": "<00><12>醒來了！<06><00>"
+  },
+  {
+    "key": "d4272872c6320066",
+    "location": "X5BTL202.BIN:08:73",
+    "zh": "<00><12>看穿了幻象！<06><00>"
+  },
+  {
+    "key": "46252f90059a86c6",
+    "location": "X5BTL202.BIN:08:74",
+    "zh": "<00><12>現在可以使用魔法了！<06><00>"
+  },
+  {
+    "key": "215e6f67c3f07e42",
+    "location": "X5BTL202.BIN:08:75",
+    "zh": "<00><12>不再麻痺！<06><00>"
+  },
+  {
+    "key": "f38639cd0ab175f2",
+    "location": "X5BTL202.BIN:08:76",
+    "zh": "<00><12>不再中毒！<06><00>"
+  },
+  {
+    "key": "f9abd6d7e4a48e96",
+    "location": "X5BTL202.BIN:08:77",
+    "zh": "<00><12>不再受魅惑！<06><00>"
+  },
+  {
+    "key": "21325c46958e688f",
+    "location": "X5BTL202.BIN:08:78",
+    "zh": "<00><12>擊敗了邪靈！<06><00>"
+  },
+  {
+    "key": "9d5aeda509ada147",
+    "location": "X5BTL202.BIN:08:79",
+    "zh": "<00><12>解除了詛咒！<06><00>"
+  },
+  {
+    "key": "1cc024b249760c8e",
+    "location": "X5BTL202.BIN:08:7A",
+    "zh": "<00><12>停止祈禱！<06><00>"
+  },
+  {
+    "key": "fd097538baa8bd4f",
+    "location": "X5BTL202.BIN:08:7B",
+    "zh": "<00><12>恢復了自制力！<06><00>"
+  },
+  {
+    "key": "dccbef29b5552b51",
+    "location": "X5BTL202.BIN:08:7D",
+    "zh": "<00><12>恢復了 <16>HP！<06><00>"
+  },
+  {
+    "key": "bac0d9690e4a6b76",
+    "location": "X5BTL202.BIN:08:7E",
+    "zh": "<00><12>恢復了 <16>MP！<06><00>"
+  },
+  {
+    "key": "d4e7a62bed8e2953",
+    "location": "X5BTL202.BIN:08:7F",
+    "zh": "<00><12>精疲力盡……<06><00>"
+  },
+  {
+    "key": "56ca3d77df3082a4",
+    "location": "X5BTL202.BIN:08:80",
+    "zh": "<00>毒素造成 <16>點傷害，對象：<12>！<06><00>"
+  },
+  {
+    "key": "ab5bf50636a504eb",
+    "location": "X5BTL202.BIN:08:81",
+    "zh": "<00><12>睡著了！<06><00>"
+  },
+  {
+    "key": "1018663740a6fa1c",
+    "location": "X5BTL202.BIN:08:82",
+    "zh": "<00>詛咒造成 <16>點傷害，對象：<12>！<06><00>"
+  },
+  {
+    "key": "bf09d68ea1e7184f",
+    "location": "X5BTL202.BIN:08:85",
+    "zh": "<00><12>丟下了道具 <14>！<00>"
+  },
+  {
+    "key": "0d2c14ba41719c32",
+    "location": "X5BTL202.BIN:08:8A",
+    "zh": "<00><12>找到道具：<14><00>"
+  },
+  {
+    "key": "6f619b422cee8001",
+    "location": "X5BTL202.BIN:08:8B",
+    "zh": "<00>最大 HP 提升 <16>！<00>"
+  },
+  {
+    "key": "7efc427ca0f4c19c",
+    "location": "X5BTL202.BIN:08:8C",
+    "zh": "<00>最大 MP 提升 <16>！<00>"
+  },
+  {
+    "key": "34a18bf664cd627b",
+    "location": "X5BTL202.BIN:08:8D",
+    "zh": "<00>攻擊力提升 <16>！<00>"
+  },
+  {
+    "key": "c1979f3d47a54964",
+    "location": "X5BTL202.BIN:08:8E",
+    "zh": "<00>防禦力提升 <16>！<00>"
+  },
+  {
+    "key": "6457f7142a5ca121",
+    "location": "X5BTL202.BIN:08:8F",
+    "zh": "<00>敏捷提升 <16>！<00>"
+  },
+  {
+    "key": "010beba2cd419393",
+    "location": "X5BTL202.BIN:08:90",
+    "zh": "<00>運氣提升 <16>！<00>"
+  },
+  {
+    "key": "11b1d43d7db792c8",
+    "location": "X5BTL202.BIN:08:91",
+    "zh": "<00>你很強！！<00>"
+  },
+  {
+    "key": "8f6851d3318c6ade",
+    "location": "X5BTL202.BIN:08:95",
+    "zh": "<00>我軍同伴的友情下降了！<00>"
+  },
+  {
+    "key": "b7be742c1a02e7b0",
+    "location": "X5BTL202.BIN:08:98",
+    "zh": "<00><12> 神情恍惚<00>"
+  },
+  {
+    "key": "c6f0cf60fc12dca5",
+    "location": "X5BTL202.BIN:08:9C",
+    "zh": "<00><12> 看起來一頭霧水<00>"
+  },
+  {
+    "key": "b18640180f473187",
+    "location": "X5BTL202.BIN:08:A1",
+    "zh": "<00>咦……我在做什麼？<00>"
+  },
+  {
+    "key": "e4f44ae16c5594f8",
+    "location": "X5BTL202.BIN:08:A2",
+    "zh": "<00><12> 完全恍神<00>"
+  },
+  {
+    "key": "d8d4f6e1d06a21a0",
+    "location": "X5BTL202.BIN:08:A5",
+    "zh": "<00>呀！優格，你也太可愛了吧！<00>"
+  },
+  {
+    "key": "3d146068068149bb",
+    "location": "X5BTL202.BIN:08:A6",
+    "zh": "<00><12> 出現幻覺<00>"
+  },
+  {
+    "key": "ecb96508d30c0469",
+    "location": "X5BTL202.BIN:08:A7",
+    "zh": "<00>好熱。也許我該把這個脫掉。<00>"
+  },
+  {
+    "key": "26db6e68f5e230c7",
+    "location": "X5BTL202.BIN:08:A8",
+    "zh": "<00>男子們突然分心了……<00>"
+  },
+  {
+    "key": "fa69325440911b89",
+    "location": "X5BTL202.BIN:08:A9",
+    "zh": "<00>帝國所作所為真的有正當性嗎？<00>"
+  },
+  {
+    "key": "03ffb7feec6c6ba6",
+    "location": "X5BTL202.BIN:08:AA",
+    "zh": "<00><12> 陷入沉思<00>"
+  },
+  {
+    "key": "4feaf009209b2be3",
+    "location": "X5BTL202.BIN:08:AC",
+    "zh": "<00><12> 困惑不已<00>"
+  },
+  {
+    "key": "a8a1369a9c357ba4",
+    "location": "X5BTL202.BIN:08:AD",
+    "zh": "<00><12> 施展攻擊法術……<00>"
+  },
+  {
+    "key": "8cf4cac094800ddd",
+    "location": "X5BTL202.BIN:08:AE",
+    "zh": "<00>……感覺力量增強了<00>"
+  },
+  {
+    "key": "16d9aa4ab02ee3b4",
+    "location": "X5BTL202.BIN:08:B2",
+    "zh": "<00><12> 裝死<00>"
+  },
+  {
+    "key": "61eb88571f09d4cf",
+    "location": "X5BTL202.BIN:08:B7",
+    "zh": "<00>沒有目標……<02><00>"
+  },
+  {
+    "key": "8a992773a4625718",
+    "location": "X5BTL202.BIN:08:B8",
+    "zh": "<00>不會任何魔法……<02><00>"
+  },
+  {
+    "key": "1c624c8911969f54",
+    "location": "X5BTL202.BIN:08:B9",
+    "zh": "<00>MP 不足……<02><00>"
+  },
+  {
+    "key": "ee4eabd0b71ac3a2",
+    "location": "X5BTL202.BIN:08:BA",
+    "zh": "<00>身上沒有可用的道具……<02><00>"
+  },
+  {
+    "key": "fba7e75ce77cdbe3",
+    "location": "X5BTL202.BIN:08:BC",
+    "zh": "<00>沒有裝備武器……<02><00>"
+  },
+  {
+    "key": "c9d5b3368afd1da2",
+    "location": "X5BTL202.BIN:08:BD",
+    "zh": "<00>使用那個也不會有作用……<02><00>"
+  },
+  {
+    "key": "f1bb704302bd7805",
+    "location": "X5BTL202.BIN:08:BE",
+    "zh": "<00>壞掉了……<02><00>"
+  },
+  {
+    "key": "b0dd0306744722d1",
+    "location": "X5BTL202.BIN:08:C0",
+    "zh": "<00><12> 將 <14><03>交給<12><02><00>"
+  },
+  {
+    "key": "8eb7cf70b1208f04",
+    "location": "X5BTL202.BIN:08:C2",
+    "zh": "<00><12> 拿起了 <14><02><00>"
+  },
+  {
+    "key": "93dcb840f69b7954",
+    "location": "X5BTL202.BIN:08:C6",
+    "zh": "<00>不能丟掉 <14>！<01><00>"
+  },
+  {
+    "key": "2001d1f5e9be90a1",
+    "location": "X5BTL202.BIN:08:C7",
+    "zh": "<00>要丟掉 <14> 嗎？<1E><00>"
+  },
+  {
+    "key": "7cdf723c8d747b55",
+    "location": "X5BTL202.BIN:08:C9",
+    "zh": "<00>要查看誰的裝備？<00>"
+  },
+  {
+    "key": "6a01412f6d9a7312",
+    "location": "X5BTL202.BIN:08:CA",
+    "zh": "<00>要更換哪個道具？<00>"
+  },
+  {
+    "key": "9ce173b110c5983b",
+    "location": "X5BTL202.BIN:08:CC",
+    "zh": "<00>未裝備<00>"
+  },
+  {
+    "key": "f976298848195b28",
+    "location": "X5BTL202.BIN:08:CD",
+    "zh": "<00>無法裝備<00>"
+  },
+  {
+    "key": "8f2b1037c8b0e8bc",
+    "location": "X5BTL202.BIN:08:CE",
+    "zh": "<00>卸下<00>"
+  },
+  {
+    "key": "220a3207527f3766",
+    "location": "X5BTL202.BIN:08:D1",
+    "zh": "<00>種類不符！<00>"
+  },
+  {
+    "key": "5c0ae1189991dcde",
+    "location": "X5BTL202.BIN:08:D2",
+    "zh": "<00>要讓 <12> 裝備 <14> 嗎？<1E><00>"
+  },
+  {
+    "key": "98ce89430d97e3ad",
+    "location": "X5BTL202.BIN:08:D4",
+    "zh": "<00>轉職後<00>"
+  },
+  {
+    "key": "bd151e265f7a20be",
+    "location": "X5BTL202.BIN:08:D6",
+    "zh": "<00>無法卸下受詛咒的道具<02><00>"
+  },
+  {
+    "key": "cff7a27b06c24689",
+    "location": "X5BTL202.BIN:08:D7",
+    "zh": "<00><12> 找到了 <14><06><00>"
+  },
+  {
+    "key": "5bffc1281a5e885d",
+    "location": "X5BTL202.BIN:08:D8",
+    "zh": "<00>……已經拿太多了<06><00>"
+  },
+  {
+    "key": "048e3767f95dad57",
+    "location": "X5BTL202.BIN:08:D9",
+    "zh": "<00><12> 收下了 <14><06><00>"
+  },
+  {
+    "key": "d14b2b8675d92a9c",
+    "location": "X5BTL202.BIN:08:DA",
+    "zh": "<00>要丟掉什麼來換取 <14>？<1E><00>"
+  },
+  {
+    "key": "d22acca974d92c35",
+    "location": "X5BTL202.BIN:08:DB",
+    "zh": "<00>丟掉了 <14>，<03>拿起了 <14><06><00>"
+  },
+  {
+    "key": "6f9381d42885ee8f",
+    "location": "X5BTL202.BIN:08:DC",
+    "zh": "<00>放棄了 <14><06><00>"
+  },
+  {
+    "key": "ec414159877e8832",
+    "location": "X5BTL202.BIN:08:DD",
+    "zh": "<00>什麼也沒找到……<06><00>"
+  },
+  {
+    "key": "df478643ecf9cfcd",
+    "location": "X5BTL202.BIN:08:DE",
+    "zh": "<00><12> 打不開寶箱……<06><00>"
+  },
+  {
+    "key": "1818b4907042db3d",
+    "location": "X5BTL202.BIN:08:E1",
+    "zh": "<00>要放棄 <14> 嗎？<1E><00>"
+  },
+  {
+    "key": "990a2f71361bb2ba",
+    "location": "X5BTL202.BIN:08:E2",
+    "zh": "<00><12> 出現了！<06><00>"
+  },
+  {
+    "key": "8f0e3fad17e99f50",
+    "location": "X5BTL202.BIN:08:E3",
+    "zh": "<00>要記錄進度嗎？<1E><00>"
+  },
+  {
+    "key": "6cfa5392233ca226",
+    "location": "X5BTL202.BIN:08:E4",
+    "zh": "<00>要繼續冒險嗎？<1E><00>"
+  },
+  {
+    "key": "2b156fcec4296eaf",
+    "location": "X5BTL202.BIN:08:E5",
+    "zh": "<00>地形<00>"
+  },
+  {
+    "key": "6e65964ffb2e0b98",
+    "location": "X5BTL202.BIN:09:2B",
+    "zh": "<00>遺跡崩塌了<02><00>"
+  },
+  {
+    "key": "c94af93d77ce5f5d",
+    "location": "X5BTL203.BIN:09:1B",
+    "zh": "<00><12>往遺跡裡窺探了一下<02><00>"
+  },
+  {
+    "key": "1e61fb74426a4fb5",
+    "location": "X5BTL205.BIN:09:45",
+    "zh": "<00>……<02><00>"
+  },
+  {
+    "key": "683becf05fe39292",
+    "location": "X5BTL205.BIN:09:61",
+    "zh": "<00>門關得緊緊的<02><00>"
+  },
+  {
+    "key": "edb421b790b48edf",
+    "location": "X5BTL218.BIN:09:3D",
+    "zh": "<00>無<00>"
+  },
+  {
+    "key": "b4f6d1e6cf96fe91",
+    "location": "X5BTL227.BIN:09:6C",
+    "zh": "<00>！！！<02><00>"
+  },
+  {
+    "key": "0cf538903a433e65",
+    "location": "X5SARA23.BIN:08:E0",
+    "zh": "<00>大門緊緊關著<02><00>"
+  },
+  {
+    "key": "a6ed5b0ee30a5fbf",
+    "location": "X5SARA24.BIN:08:E0",
+    "zh": "<00>薩拉班德<00>"
+  },
+  {
+    "key": "3856a03aaaa519d5",
+    "location": "X5SHOP_T.BIN:08:E3",
+    "zh": "<00>要讓 <12>立刻裝備嗎？<1E><00>"
+  },
+  {
+    "key": "c09b5e2b5c2818dd",
+    "location": "X5SHOP_T.BIN:08:F0",
+    "zh": "<00>價格<00>"
+  }
+]

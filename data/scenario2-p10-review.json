@@ -1,0 +1,1338 @@
+{
+  "schema_version": 1,
+  "release": "S2-P10",
+  "records": 102,
+  "new_keys": 92,
+  "scopes": [
+    {
+      "bank": "X5DUSTY.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "FF"
+    },
+    {
+      "bank": "X5DUSTY.BIN",
+      "page": "09",
+      "first": "00",
+      "last": "31"
+    }
+  ],
+  "decisions": {
+    "translated-p10": 92,
+    "retain-original-punctuation": 8,
+    "previously-translated": 2
+  },
+  "entries": [
+    {
+      "key": "7ed844c4e1d4f4c8",
+      "location": "X5DUSTY.BIN:08:CC",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:08:CD",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "096927c0123cbfc2",
+      "location": "X5DUSTY.BIN:08:CE",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fff9ef44e04b28b6",
+      "location": "X5DUSTY.BIN:08:CF",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<11>",
+        "<16>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ef3c808e1712e4bc",
+      "location": "X5DUSTY.BIN:08:D0",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e30c44b5a3727d45",
+      "location": "X5DUSTY.BIN:08:D1",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ed441cdc5e56d02f",
+      "location": "X5DUSTY.BIN:08:D2",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e1b7d2fcab3212ee",
+      "location": "X5DUSTY.BIN:08:D3",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:08:D4",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "50384ccbf935d3db",
+      "location": "X5DUSTY.BIN:08:D5",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1e61fb74426a4fb5",
+      "location": "X5DUSTY.BIN:08:D6",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5278cb6e3d1ccead",
+      "location": "X5DUSTY.BIN:08:D7",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<36>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ac5394e0d7b1b5d",
+      "location": "X5DUSTY.BIN:08:D8",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7349a6ad348fc260",
+      "location": "X5DUSTY.BIN:08:D9",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "baff6b1f009f0a1c",
+      "location": "X5DUSTY.BIN:08:DA",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "983e83bea9c3d001",
+      "location": "X5DUSTY.BIN:08:DB",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "669123ce472c166a",
+      "location": "X5DUSTY.BIN:08:DC",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "016a8dfa3417c5d5",
+      "location": "X5DUSTY.BIN:08:DD",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e19196ee23b23359",
+      "location": "X5DUSTY.BIN:08:DE",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<07>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2b7d9bed1121ecef",
+      "location": "X5DUSTY.BIN:08:DF",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<06>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ae85ef96c905b66",
+      "location": "X5DUSTY.BIN:08:E0",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1198003f21bec4b9",
+      "location": "X5DUSTY.BIN:08:E1",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0C>",
+        "<10>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0b7c064948bea96e",
+      "location": "X5DUSTY.BIN:08:E2",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0C>",
+        "<10>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ea09b800bd28c2f",
+      "location": "X5DUSTY.BIN:08:E3",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c3eac52d43ee1690",
+      "location": "X5DUSTY.BIN:08:E4",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9531fbac77117479",
+      "location": "X5DUSTY.BIN:08:E5",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f45f99c828a3e846",
+      "location": "X5DUSTY.BIN:08:E6",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e1dac118c1042103",
+      "location": "X5DUSTY.BIN:08:E7",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "188edb1ab4fbbe15",
+      "location": "X5DUSTY.BIN:08:E8",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7526a52bf7c5f787",
+      "location": "X5DUSTY.BIN:08:E9",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "322fc5df8c0bebe7",
+      "location": "X5DUSTY.BIN:08:EA",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac25f80ee48f4ef0",
+      "location": "X5DUSTY.BIN:08:EB",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b437003bfa0d393a",
+      "location": "X5DUSTY.BIN:08:EC",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "11a8a51384b34dcf",
+      "location": "X5DUSTY.BIN:08:ED",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "13cc0172c9f0d349",
+      "location": "X5DUSTY.BIN:08:EE",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "130630c3c0598422",
+      "location": "X5DUSTY.BIN:08:EF",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6bbe63af45cc3ef6",
+      "location": "X5DUSTY.BIN:08:F0",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "994be4529c10a8a9",
+      "location": "X5DUSTY.BIN:08:F1",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e25d0640a6c37bc4",
+      "location": "X5DUSTY.BIN:08:F2",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ffa12c3657fc81da",
+      "location": "X5DUSTY.BIN:08:F3",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0fd19ddf8fb9a106",
+      "location": "X5DUSTY.BIN:08:F4",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "edc87a50dd5c1daf",
+      "location": "X5DUSTY.BIN:08:F5",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4532f316042f1130",
+      "location": "X5DUSTY.BIN:08:F6",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7b76d01ced9cfaf9",
+      "location": "X5DUSTY.BIN:08:F7",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0C>",
+        "<10>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1b58bc61b0e8b32",
+      "location": "X5DUSTY.BIN:08:F8",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "54fe72b1183d3d16",
+      "location": "X5DUSTY.BIN:08:F9",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c1aeded57139f787",
+      "location": "X5DUSTY.BIN:08:FA",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5fc1cf5371f4f90f",
+      "location": "X5DUSTY.BIN:08:FB",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0c6357245b5d1aaa",
+      "location": "X5DUSTY.BIN:08:FC",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d3249665f056c574",
+      "location": "X5DUSTY.BIN:08:FD",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ee5097ceb80dddf",
+      "location": "X5DUSTY.BIN:08:FE",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "249841afe4f28b39",
+      "location": "X5DUSTY.BIN:08:FF",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f055b00beb2b8199",
+      "location": "X5DUSTY.BIN:09:00",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "756e696d3cc2361f",
+      "location": "X5DUSTY.BIN:09:01",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b0d26360537d84a5",
+      "location": "X5DUSTY.BIN:09:02",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "44720a18460367ff",
+      "location": "X5DUSTY.BIN:09:03",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5ffae7e896935a05",
+      "location": "X5DUSTY.BIN:09:04",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "00dddf6f08816f2f",
+      "location": "X5DUSTY.BIN:09:05",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:09:06",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3fb8744e1c5ea748",
+      "location": "X5DUSTY.BIN:09:07",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<11>",
+        "<36>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cbb8fd8e45dcc965",
+      "location": "X5DUSTY.BIN:09:08",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "aefe52aeeae46c53",
+      "location": "X5DUSTY.BIN:09:09",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7714e09a23594e7d",
+      "location": "X5DUSTY.BIN:09:0A",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e756562f9469fda7",
+      "location": "X5DUSTY.BIN:09:0B",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "706f8055cf9eff83",
+      "location": "X5DUSTY.BIN:09:0C",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0f28196b09812119",
+      "location": "X5DUSTY.BIN:09:0D",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "434b7fe943f5fd99",
+      "location": "X5DUSTY.BIN:09:0E",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4e077186f5e93a58",
+      "location": "X5DUSTY.BIN:09:0F",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c12a25fcccefd6d",
+      "location": "X5DUSTY.BIN:09:10",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f22d326714e8b5fa",
+      "location": "X5DUSTY.BIN:09:11",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a4d5b6d77ce24d1b",
+      "location": "X5DUSTY.BIN:09:12",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b70ebf6b3599c2bd",
+      "location": "X5DUSTY.BIN:09:13",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "124d10779be3c171",
+      "location": "X5DUSTY.BIN:09:14",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ad723548c22a5ca",
+      "location": "X5DUSTY.BIN:09:15",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dca92b330a014cdd",
+      "location": "X5DUSTY.BIN:09:16",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<06>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "01ab11ade4f7f191",
+      "location": "X5DUSTY.BIN:09:17",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<11>",
+        "<1B>",
+        "<07>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "256f0df4a6df8cf3",
+      "location": "X5DUSTY.BIN:09:18",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<05>",
+        "<11>",
+        "<1B>",
+        "<01>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2007f383b7dd412c",
+      "location": "X5DUSTY.BIN:09:19",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84a97469447b9709",
+      "location": "X5DUSTY.BIN:09:1A",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "599f939ef4011f47",
+      "location": "X5DUSTY.BIN:09:1B",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cc0120402d049a18",
+      "location": "X5DUSTY.BIN:09:1C",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:09:1D",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9c1ac3bc0bd07e90",
+      "location": "X5DUSTY.BIN:09:1E",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f21e4f8dcdacef83",
+      "location": "X5DUSTY.BIN:09:1F",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d98aaad9c0d0a88d",
+      "location": "X5DUSTY.BIN:09:20",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:09:21",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8b315d104dfece40",
+      "location": "X5DUSTY.BIN:09:22",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ff7eec9c7ef643d",
+      "location": "X5DUSTY.BIN:09:23",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:09:24",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9b15b8fb455008c8",
+      "location": "X5DUSTY.BIN:09:25",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f3ba7687efbbfa9e",
+      "location": "X5DUSTY.BIN:09:26",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "42c77983b4f68fd5",
+      "location": "X5DUSTY.BIN:09:27",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84e6c7e712bfc646",
+      "location": "X5DUSTY.BIN:09:28",
+      "decision": "retain-original-punctuation",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "35c1fb060c860c58",
+      "location": "X5DUSTY.BIN:09:29",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<11>",
+        "<2A>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ab77c5fd0fd1b63e",
+      "location": "X5DUSTY.BIN:09:2A",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e9bd88a0bb45fb5d",
+      "location": "X5DUSTY.BIN:09:2B",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1bdea302e940c2e8",
+      "location": "X5DUSTY.BIN:09:2C",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "95a2b7afd94339ad",
+      "location": "X5DUSTY.BIN:09:2D",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3b85b830bf184658",
+      "location": "X5DUSTY.BIN:09:2E",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6016847832491b50",
+      "location": "X5DUSTY.BIN:09:2F",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0490c4d3dbf25273",
+      "location": "X5DUSTY.BIN:09:30",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "80715f4656bc9fc5",
+      "location": "X5DUSTY.BIN:09:31",
+      "decision": "translated-p10",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-and-capacity-verified-gameplay-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": "塵土村巴桑達／希拉夫事件、居民、伯納德調查與加入、前往鐵路切換點及地點／動物提示。純標點保留；正常事件與加入條件尚待遊玩驗證。",
+  "compiled_banks": [
+    {
+      "bank": "X5DUSTY.BIN",
+      "sha256": "8e248bd95054f936655678d9a553ece34a55e78a658b2b6293ccc31489b74dcd",
+      "bytes": 59332,
+      "capacity_remaining": 6204
+    }
+  ],
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5DUSTY.BIN:09:18",
+      "X5DUSTY.BIN:08:DE"
+    ],
+    "checks": [
+      "name-reference",
+      "paging",
+      "colored-speaker-heading"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "callback_errors": [],
+    "scope": "opening-and-first-battle-only"
+  }
+}

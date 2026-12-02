@@ -1,0 +1,1006 @@
+{
+  "schema_version": 1,
+  "release": "S2-P196",
+  "records": 90,
+  "new_keys": 23,
+  "scopes": [
+    {
+      "bank": "X5BTL227.BIN",
+      "page": "06",
+      "first": "60",
+      "last": "B9"
+    }
+  ],
+  "decisions": {
+    "retain-original-character-title": 22,
+    "translated-p196": 25,
+    "defer-common-label-for-capacity": 15,
+    "retain-original-placeholder-or-punctuation": 3,
+    "previously-translated": 24,
+    "retain-original-technical-label": 1
+  },
+  "entries": [
+    {
+      "key": "e64acb3b1161e2bc",
+      "location": "X5BTL227.BIN:06:60",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fca256da91577cbc",
+      "location": "X5BTL227.BIN:06:61",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e70bdb9eb4753867",
+      "location": "X5BTL227.BIN:06:62",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f22f53b4f6eefcf7",
+      "location": "X5BTL227.BIN:06:63",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a428611c7b192ada",
+      "location": "X5BTL227.BIN:06:64",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9efe2fa3a4bad2a8",
+      "location": "X5BTL227.BIN:06:65",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8732d328c7169e30",
+      "location": "X5BTL227.BIN:06:66",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ba63216b2cb92c7",
+      "location": "X5BTL227.BIN:06:67",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5d53cf1fa151cfbb",
+      "location": "X5BTL227.BIN:06:68",
+      "decision": "retain-original-placeholder-or-punctuation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0eab15ac25efc8f",
+      "location": "X5BTL227.BIN:06:69",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8ea043aecedab919",
+      "location": "X5BTL227.BIN:06:6A",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fc867fb9347d811d",
+      "location": "X5BTL227.BIN:06:6B",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5826555ffe329c01",
+      "location": "X5BTL227.BIN:06:6C",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4e40690f2ed2e622",
+      "location": "X5BTL227.BIN:06:6D",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8a6360a2b15d2354",
+      "location": "X5BTL227.BIN:06:6E",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bb4bc59772a0c7b5",
+      "location": "X5BTL227.BIN:06:6F",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b5110a44b97ee390",
+      "location": "X5BTL227.BIN:06:70",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6f9e0f4a9a6f551a",
+      "location": "X5BTL227.BIN:06:71",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "14e9b993a33a058c",
+      "location": "X5BTL227.BIN:06:72",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8d9a5c9de1ee2c6a",
+      "location": "X5BTL227.BIN:06:73",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c04aa31d09e35627",
+      "location": "X5BTL227.BIN:06:74",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a59ace7381345ea",
+      "location": "X5BTL227.BIN:06:75",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2c4dcdae7c25505",
+      "location": "X5BTL227.BIN:06:76",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2c4dcdae7c25505",
+      "location": "X5BTL227.BIN:06:77",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2c4dcdae7c25505",
+      "location": "X5BTL227.BIN:06:78",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2c4dcdae7c25505",
+      "location": "X5BTL227.BIN:06:79",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d2c4dcdae7c25505",
+      "location": "X5BTL227.BIN:06:7A",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5d53cf1fa151cfbb",
+      "location": "X5BTL227.BIN:06:7B",
+      "decision": "retain-original-placeholder-or-punctuation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8475e5c63963a1ee",
+      "location": "X5BTL227.BIN:06:7C",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5d53cf1fa151cfbb",
+      "location": "X5BTL227.BIN:06:7D",
+      "decision": "retain-original-placeholder-or-punctuation",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "435769bea9b2130b",
+      "location": "X5BTL227.BIN:06:7E",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "473ddab7b4f8e5f1",
+      "location": "X5BTL227.BIN:06:7F",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "51f266c967997dc1",
+      "location": "X5BTL227.BIN:06:80",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f83d86dcecace87f",
+      "location": "X5BTL227.BIN:06:81",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b730edeb4b05f9bf",
+      "location": "X5BTL227.BIN:06:82",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dbef19e638ad1767",
+      "location": "X5BTL227.BIN:06:83",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "69fb1bb6b8420d3c",
+      "location": "X5BTL227.BIN:06:84",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1d459eb971929a23",
+      "location": "X5BTL227.BIN:06:85",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6d4b6566d7faee3f",
+      "location": "X5BTL227.BIN:06:86",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f22f53b4f6eefcf7",
+      "location": "X5BTL227.BIN:06:87",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6704592a0d60ffb8",
+      "location": "X5BTL227.BIN:06:88",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "af0f91eb91098fc7",
+      "location": "X5BTL227.BIN:06:89",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3ebd3c86bde749c2",
+      "location": "X5BTL227.BIN:06:8A",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "eae15f8b91fe74a6",
+      "location": "X5BTL227.BIN:06:8B",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0524e5205978f25e",
+      "location": "X5BTL227.BIN:06:8C",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "daee6473498151b5",
+      "location": "X5BTL227.BIN:06:8D",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7613669df37ea64d",
+      "location": "X5BTL227.BIN:06:8E",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "945aa96e28b1be00",
+      "location": "X5BTL227.BIN:06:8F",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cdb7f08e2a667e9e",
+      "location": "X5BTL227.BIN:06:90",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "690b5852c396334b",
+      "location": "X5BTL227.BIN:06:91",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c8c4506032fd4b45",
+      "location": "X5BTL227.BIN:06:92",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0cee81186dea302",
+      "location": "X5BTL227.BIN:06:93",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1dd425caf9d7d87",
+      "location": "X5BTL227.BIN:06:94",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9abf1ae59eb93104",
+      "location": "X5BTL227.BIN:06:95",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f442e10a2343c336",
+      "location": "X5BTL227.BIN:06:96",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "62fd91bc7fb3f492",
+      "location": "X5BTL227.BIN:06:97",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d6ce86bfacb42cc3",
+      "location": "X5BTL227.BIN:06:98",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f654f7e9664edd5a",
+      "location": "X5BTL227.BIN:06:99",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "14e9b993a33a058c",
+      "location": "X5BTL227.BIN:06:9A",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f840d50cfe6140f5",
+      "location": "X5BTL227.BIN:06:9B",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f840d50cfe6140f5",
+      "location": "X5BTL227.BIN:06:9C",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "35e22fa01790f2dd",
+      "location": "X5BTL227.BIN:06:9D",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ee230466f696523a",
+      "location": "X5BTL227.BIN:06:9E",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "38c241cf35fcb560",
+      "location": "X5BTL227.BIN:06:9F",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c64f7dd964125ded",
+      "location": "X5BTL227.BIN:06:A0",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8c4aac15d906d235",
+      "location": "X5BTL227.BIN:06:A1",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9b9301f2d4cb6407",
+      "location": "X5BTL227.BIN:06:A2",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "50fd8d5b58a834c4",
+      "location": "X5BTL227.BIN:06:A3",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "94b24e5283fb50bf",
+      "location": "X5BTL227.BIN:06:A4",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1eed569c949d0c1a",
+      "location": "X5BTL227.BIN:06:A5",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f9770c0a6006468f",
+      "location": "X5BTL227.BIN:06:A6",
+      "decision": "defer-common-label-for-capacity",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "453d3db16901aec4",
+      "location": "X5BTL227.BIN:06:A7",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a6753c764d3924d3",
+      "location": "X5BTL227.BIN:06:A8",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "97e3df237b466871",
+      "location": "X5BTL227.BIN:06:A9",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "35f6634d002db230",
+      "location": "X5BTL227.BIN:06:AA",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "61b236c55c4f522f",
+      "location": "X5BTL227.BIN:06:AB",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "def59cc443622d2b",
+      "location": "X5BTL227.BIN:06:AC",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bce8bbfca463e9d2",
+      "location": "X5BTL227.BIN:06:AD",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bd2050411c904453",
+      "location": "X5BTL227.BIN:06:AE",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fe46b5bbd76d3359",
+      "location": "X5BTL227.BIN:06:AF",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "90e7761650837e9e",
+      "location": "X5BTL227.BIN:06:B0",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6c6205ae69fdd590",
+      "location": "X5BTL227.BIN:06:B1",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1dd425caf9d7d87",
+      "location": "X5BTL227.BIN:06:B2",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c255c11b8e673155",
+      "location": "X5BTL227.BIN:06:B3",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bce8bbfca463e9d2",
+      "location": "X5BTL227.BIN:06:B4",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac645856d3ca0f91",
+      "location": "X5BTL227.BIN:06:B5",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bcc3dd9782ed0280",
+      "location": "X5BTL227.BIN:06:B6",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e4e2b6640059431d",
+      "location": "X5BTL227.BIN:06:B7",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "10f65a72a02d46fa",
+      "location": "X5BTL227.BIN:06:B8",
+      "decision": "translated-p196",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e57b4c6f2ac11b39",
+      "location": "X5BTL227.BIN:06:B9",
+      "decision": "retain-original-technical-label",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "後期敵兵、血雨團、兵器與首領標籤；原控制碼與姓名儲存保留，選定譯文採累積容量量測，實際裝備／技能介面待驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5BTL227.BIN",
+    "sha256": "49200945d90c646c0c44f8ba741f4724102006a79f31cf2c13af977d13993678",
+    "font_slots": 1338,
+    "bytes": 65228,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 994,
+    "translated_records": 1733,
+    "chinese_glyphs": 1114,
+    "capacity_remaining": 308,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P203",
+  "cumulative_build": {
+    "release": "S2-P203",
+    "directory": "build/scenario2/S2-P203-final",
+    "target_sha256": "f207133ab4fc3528c1b9f2bcf0025c2c70d3acf35a957a3fefc5c0ab5f3ce4e1",
+    "patch_sha256": "db2ac976125b63deaeda48287a63de80dec6195d58c93756331cdec59a2dcab0",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P203",
+    "mode": "opening-display-harness",
+    "coverage": "representative-label-or-description-only",
+    "locations": [
+      "X5BTL227.BIN:06:A9"
+    ],
+    "checks": [
+      "standalone-label-or-description",
+      "native-font",
+      "preview-only-terminal-wait"
+    ],
+    "build_directory": "build/scenario2/P196-display-preview",
+    "directory": "build/scenario2/P196-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P196-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "78ce39d6c8be4113c4c7279b8e66aee1076990d17d7f270809a8ecf3d12808f9",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 23,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96,
+    "scope": "standalone-display-preview-only"
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P203-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P203-smoke-continuation/frame-003599.png",
+    "continuation_frames": 3600,
+    "continuation_directory": "build/scenario2/S2-P203-smoke-continuation"
+  },
+  "runtime_pending": [
+    "normal-equipment-list-and-item-description-panels",
+    "normal-battle-enemy-labels-and-skill-name-panels",
+    "item-variable-references-and-all-weapon-families",
+    "summon-and-critical-technique-activation-and-effects",
+    "story-key-map-orb-use-and-guardian-events",
+    "capacity-deferred-common-labels",
+    "normal-scene-events",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "後期敵兵、血雨團、兵器與首領標籤",
+      "ranges": [
+        {
+          "bank": "X5BTL227.BIN",
+          "page": "06",
+          "first": "60",
+          "last": "B9"
+        }
+      ]
+    }
+  ],
+  "capacity_deferred": [
+    {
+      "key": "e70bdb9eb4753867",
+      "location": "X5BTL227.BIN:06:62",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "f22f53b4f6eefcf7",
+      "location": "X5BTL227.BIN:06:63",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "dbef19e638ad1767",
+      "location": "X5BTL227.BIN:06:83",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "69fb1bb6b8420d3c",
+      "location": "X5BTL227.BIN:06:84",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "f22f53b4f6eefcf7",
+      "location": "X5BTL227.BIN:06:87",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "945aa96e28b1be00",
+      "location": "X5BTL227.BIN:06:8F",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "690b5852c396334b",
+      "location": "X5BTL227.BIN:06:91",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "c8c4506032fd4b45",
+      "location": "X5BTL227.BIN:06:92",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "62fd91bc7fb3f492",
+      "location": "X5BTL227.BIN:06:97",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "35e22fa01790f2dd",
+      "location": "X5BTL227.BIN:06:9D",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "38c241cf35fcb560",
+      "location": "X5BTL227.BIN:06:9F",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "c64f7dd964125ded",
+      "location": "X5BTL227.BIN:06:A0",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "8c4aac15d906d235",
+      "location": "X5BTL227.BIN:06:A1",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "9b9301f2d4cb6407",
+      "location": "X5BTL227.BIN:06:A2",
+      "decision": "defer-common-label-for-capacity"
+    },
+    {
+      "key": "f9770c0a6006468f",
+      "location": "X5BTL227.BIN:06:A6",
+      "decision": "defer-common-label-for-capacity"
+    }
+  ],
+  "scope_note": "共用文字會套用至所有含同一來源鍵的文字庫；最終 85 庫皆量測通過。預覽只確認代表標籤／說明字型與換頁，實際裝備欄、敵兵名稱欄與技能介面仍待實測。保留與容量暫緩項目不計已完成翻譯。",
+  "preview_wait_note": "標籤與道具說明原由外層介面等待，僅開場預覽副本補末頁等待；公開譯文與普通映像保留來源尾碼。"
+}

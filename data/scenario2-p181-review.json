@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "release": "S2-P181",
+  "records": 58,
+  "new_keys": 1,
+  "scopes": [
+    {
+      "bank": "X5JINMEI.BIN",
+      "page": "05",
+      "first": "00",
+      "last": "39"
+    }
+  ],
+  "decisions": {
+    "previously-translated": 5,
+    "retain-original-character-title": 40,
+    "retain-original-dynamic-name-reference": 12,
+    "translated-p181": 1
+  },
+  "entries": [
+    {
+      "key": "babd72c96b2ad6cb",
+      "location": "X5JINMEI.BIN:05:00",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3a59ace7381345ea",
+      "location": "X5JINMEI.BIN:05:01",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f79aed135d4fc0e2",
+      "location": "X5JINMEI.BIN:05:02",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "981afcc7874b2854",
+      "location": "X5JINMEI.BIN:05:03",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0eab15ac25efc8f",
+      "location": "X5JINMEI.BIN:05:04",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c71ffba3b111f878",
+      "location": "X5JINMEI.BIN:05:05",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "efb1ea31c0f31e58",
+      "location": "X5JINMEI.BIN:05:06",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2B>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7c327ab34f894ca3",
+      "location": "X5JINMEI.BIN:05:07",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<32>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e64acb3b1161e2bc",
+      "location": "X5JINMEI.BIN:05:08",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f248d5fe0b79ea3f",
+      "location": "X5JINMEI.BIN:05:09",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "33fe7b30c868b2d4",
+      "location": "X5JINMEI.BIN:05:0A",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "33fe7b30c868b2d4",
+      "location": "X5JINMEI.BIN:05:0B",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ac645856d3ca0f91",
+      "location": "X5JINMEI.BIN:05:0C",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ee382a2ff81cca4",
+      "location": "X5JINMEI.BIN:05:0D",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1eed569c949d0c1a",
+      "location": "X5JINMEI.BIN:05:0E",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a168428803ad997d",
+      "location": "X5JINMEI.BIN:05:0F",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a0cee81186dea302",
+      "location": "X5JINMEI.BIN:05:10",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bd2050411c904453",
+      "location": "X5JINMEI.BIN:05:11",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bd2050411c904453",
+      "location": "X5JINMEI.BIN:05:12",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d46cdccc4e4e6bd2",
+      "location": "X5JINMEI.BIN:05:13",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<3C>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ea0712c3731a1c3f",
+      "location": "X5JINMEI.BIN:05:14",
+      "decision": "translated-p181",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0f9376665fe62d37",
+      "location": "X5JINMEI.BIN:05:15",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f442e10a2343c336",
+      "location": "X5JINMEI.BIN:05:16",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f64bc72ef194a006",
+      "location": "X5JINMEI.BIN:05:17",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<36>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fe46b5bbd76d3359",
+      "location": "X5JINMEI.BIN:05:18",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fe46b5bbd76d3359",
+      "location": "X5JINMEI.BIN:05:19",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fbff83c42bd91363",
+      "location": "X5JINMEI.BIN:05:1A",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "94b24e5283fb50bf",
+      "location": "X5JINMEI.BIN:05:1B",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a1dd425caf9d7d87",
+      "location": "X5JINMEI.BIN:05:1C",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "08ed7c4efb73c9b7",
+      "location": "X5JINMEI.BIN:05:1D",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8a6360a2b15d2354",
+      "location": "X5JINMEI.BIN:05:1E",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "10476a4179e31145",
+      "location": "X5JINMEI.BIN:05:1F",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b5110a44b97ee390",
+      "location": "X5JINMEI.BIN:05:20",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9abf1ae59eb93104",
+      "location": "X5JINMEI.BIN:05:21",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9abf1ae59eb93104",
+      "location": "X5JINMEI.BIN:05:22",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9abf1ae59eb93104",
+      "location": "X5JINMEI.BIN:05:23",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "51f266c967997dc1",
+      "location": "X5JINMEI.BIN:05:24",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "51f266c967997dc1",
+      "location": "X5JINMEI.BIN:05:25",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4ba63216b2cb92c7",
+      "location": "X5JINMEI.BIN:05:26",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "cd46a74340b14042",
+      "location": "X5JINMEI.BIN:05:27",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "bb4bc59772a0c7b5",
+      "location": "X5JINMEI.BIN:05:28",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e464a0db2c31f63e",
+      "location": "X5JINMEI.BIN:05:29",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8732d328c7169e30",
+      "location": "X5JINMEI.BIN:05:2A",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "46787f11d514fe06",
+      "location": "X5JINMEI.BIN:05:2B",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "50d4e33ca8e91105",
+      "location": "X5JINMEI.BIN:05:2C",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5fbd3806485a2e29",
+      "location": "X5JINMEI.BIN:05:2D",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<33>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5fbd3806485a2e29",
+      "location": "X5JINMEI.BIN:05:2E",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<33>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a41cdca3fb6f980a",
+      "location": "X5JINMEI.BIN:05:2F",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0362231312e92264",
+      "location": "X5JINMEI.BIN:05:30",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "337050e29e0c50b8",
+      "location": "X5JINMEI.BIN:05:31",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c255c11b8e673155",
+      "location": "X5JINMEI.BIN:05:32",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "94a69636244a6a9f",
+      "location": "X5JINMEI.BIN:05:33",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "45aa7214eeca658f",
+      "location": "X5JINMEI.BIN:05:34",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "45aa7214eeca658f",
+      "location": "X5JINMEI.BIN:05:35",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "45aa7214eeca658f",
+      "location": "X5JINMEI.BIN:05:36",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "45aa7214eeca658f",
+      "location": "X5JINMEI.BIN:05:37",
+      "decision": "retain-original-dynamic-name-reference",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ead509754fb4bf5b",
+      "location": "X5JINMEI.BIN:05:38",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5e33c9b448914634",
+      "location": "X5JINMEI.BIN:05:39",
+      "decision": "retain-original-character-title",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "人物百科角色標題與原名保留覆核，新增神像標題；姓名儲存與動態姓名參照保留。"
+  ],
+  "compiled_bank": {
+    "bank": "X5JINMEI.BIN",
+    "sha256": "33a3056721005ef77b20502644b548597fbdffffa0cc6328daf6e23f92eadecf",
+    "font_slots": 1339,
+    "bytes": 56148,
+    "max_record": 74,
+    "tree_pool_bytes_saved": 891,
+    "translated_records": 941,
+    "chinese_glyphs": 1115,
+    "capacity_remaining": 9388,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P183",
+  "cumulative_build": {
+    "release": "S2-P183",
+    "directory": "build/scenario2/S2-P183-final",
+    "target_sha256": "51dd24ca5e99b5a2fe9234f1743abfa190bf91bfd9090fa4dabbd07ac2e1ce98",
+    "patch_sha256": "4247a95fb468a5e850b561c8dddb668aaf8c2a94b072fa262f5812b107bc1df5",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P183",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5JINMEI.BIN:05:14"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P181-display-preview",
+    "directory": "build/scenario2/P181-display-probe",
+    "additional_page_directories": [],
+    "evidence_images": [
+      "build/scenario2/P181-display-probe/frame-005399.png"
+    ],
+    "visually_reviewed": true,
+    "selected_translation_sha256": "28940b3ad4a8509e1cd045113655a4683a45e5556b44de67e837567949aed4ab",
+    "preview_footer_adapted": true,
+    "normal_scene_gameplay_verified": false
+  },
+  "layout_audit": {
+    "new_keys": 1,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P183-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P183-smoke-continuation/frame-003000.png",
+    "continuation_directory": "build/scenario2/S2-P183-smoke-continuation",
+    "continuation_frames": 3600,
+    "continuation_note": "由同一普通 CUE 的 36000 幀狀態檔續跑，以較密集擷取確認傷害與中毒訊息；並非一般遊戲存讀檔驗證。"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "stella-retreat-command-transfer-truce-and-survival-flags",
+    "forge-material-selection-payment-and-delivery",
+    "treasury-guardian-and-ship-cannon-events",
+    "encyclopedia-real-panel-layout-and-page-navigation",
+    "encyclopedia-unlock-survival-death-and-inheritance-variants",
+    "normal-name-and-class-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "人物百科角色標題",
+      "ranges": [
+        {
+          "bank": "X5JINMEI.BIN",
+          "page": "05",
+          "first": "00",
+          "last": "39"
+        }
+      ]
+    }
+  ],
+  "encyclopedia_note": "百科傳記、標題、所屬與職銜／種族分開覆核。預覽若原本由外層介面等待，僅在替代顯示副本補末頁等待並移除尾端空換行；公開譯文及普通映像未採用這項預覽尾碼調整。原百科面板、翻頁與解鎖條件仍待實測。",
+  "scope_note": "本批新增神像標題 1 鍵；35 個新增角色姓名標題維持原文，避免全庫同鍵替換造成三個緊庫超限。既有共用譯文沿用、動態姓名參照及原姓名儲存不變。"
+}

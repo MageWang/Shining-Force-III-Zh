@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-17",
+  "release": "S2-P216",
+  "translated_keys_screened": 6881,
+  "compiled_records_screened": 160482,
+  "dialogue_width_findings": 0,
+  "caller_dependent_width_candidates": 9,
+  "number_candidates_reviewed": 36,
+  "latin_phrase_candidates": 0,
+  "terminology_decisions": [
+    {
+      "key": "5e8669a889f3e7b9",
+      "location": "X52BAL2.BIN:00:67",
+      "actual_zh": "治療",
+      "approved_zh": "治癒",
+      "decision": "retain-context-specific-verb",
+      "reason_zh": "此處是治療動作／計數欄位，不是技能專名；保留治療，與技能名治癒分別處理。"
+    },
+    {
+      "key": "ac5917b45caf236f",
+      "location": "X52BAL2.BIN:04:FC",
+      "actual_zh": "青銅 短刀",
+      "approved_zh": "青銅小刀",
+      "decision": "corrected-to-shared-terminology",
+      "reason_zh": "已修訂為共用名詞青銅小刀，數值與道具識別不變。"
+    },
+    {
+      "key": "10b234fbbff50c61",
+      "location": "X52BAL2.BIN:00:A7",
+      "actual_zh": "治療",
+      "approved_zh": "治癒",
+      "decision": "retain-context-specific-verb",
+      "reason_zh": "此處是治療動作／計數欄位，不是技能專名；保留治療，與技能名治癒分別處理。"
+    },
+    {
+      "key": "7ebe6a7cb1e040dd",
+      "location": "X5BTL227.BIN:05:F9",
+      "actual_zh": "企鵝喙",
+      "approved_zh": "企鵝嘴",
+      "decision": "retain-s2-approved-equipment-term",
+      "reason_zh": "第二部鳥喙武器統一用喙，與潘可鳥喙一致；已記入第二部字典。"
+    },
+    {
+      "key": "27157b96765ee7e5",
+      "location": "X5BTL227.BIN:02:38",
+      "actual_zh": "鐵路切換點",
+      "approved_zh": "切換點",
+      "decision": "retain-qualified-place-name",
+      "reason_zh": "此處為鐵路地名，保留鐵路切換點的完整限定用法，已記入第二部字典。"
+    }
+  ],
+  "number_decisions": [
+    {
+      "key": "5309a11846aa28db",
+      "location": "X52BAL2.BIN:04:04",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "四種屬性的 4 以中文字四表達，+5 與 10 MP 仍保留。"
+    },
+    {
+      "key": "6afd74099be5d9c3",
+      "location": "X52BAL2.BIN:04:55",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源連字號表示射程範圍 1 至 3，不是負數；譯文以 1–3 表示相同範圍。"
+    },
+    {
+      "key": "dd2980ac162852a0",
+      "location": "X5JINMEI.BIN:04:57",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "dca92b330a014cdd",
+      "location": "X5DUSTY.BIN:09:16",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "142b4f97b8cfcdf6",
+      "location": "X5ELBEJI.BIN:09:04",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "ea28727c580d0719",
+      "location": "X5AIROIN.BIN:08:F5",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "ebb52dabc89a5ef9",
+      "location": "X5AIROJI.BIN:08:F3",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "774da961dfe5607a",
+      "location": "X5SUWAN.BIN:09:03",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源提高 20 percent 譯為提高兩成，為相同比例。"
+    },
+    {
+      "key": "584262e87cb7b0fd",
+      "location": "X5SWA_CT.BIN:08:D6",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "40a520888d222ccd",
+      "location": "X5SWND.BIN:08:D3",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "c21ccb0e2e7fe9f6",
+      "location": "X5SWND.BIN:08:DA",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "3758bfbb416a248a",
+      "location": "X5BTL218.BIN:09:2E",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "404a387a202d555c",
+      "location": "X5BTL218.BIN:09:2F",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "000a5bd7e5927c3a",
+      "location": "X5BTL218.BIN:09:30",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "e75d6606fa5d8cf0",
+      "location": "X5BTL218.BIN:09:31",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "d7693597c15a31c4",
+      "location": "X5BTL218.BIN:09:32",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "31647bae061e7150",
+      "location": "X5BTL218.BIN:09:33",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "b5c4c1e2373fae4c",
+      "location": "X5BTL224.BIN:08:F2",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "c94a4d60bcd77eda",
+      "location": "X5BTL224.BIN:08:F4",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "3e98879ff4169a73",
+      "location": "X5STAMP.BIN:08:EF",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "016ed9931d947653",
+      "location": "X5FNKA.BIN:09:19",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "4fc5a35e8e757e10",
+      "location": "X5FNJIN.BIN:08:E9",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "c8f08aa0b23aecb9",
+      "location": "X5DUIN1.BIN:08:DC",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "397e83feb5598918",
+      "location": "X5SOUTO.BIN:08:EC",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "c74125807afda886",
+      "location": "X5S_WJI5.BIN:09:08",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "385dcce7d112ca50",
+      "location": "X5BTL63.BIN:08:F6",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "d33bc4269cddf577",
+      "location": "X5BTL63.BIN:09:1A",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "4f08dfdd85b044d2",
+      "location": "X5ENDING.BIN:09:2D",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "7ff19cdcf1ef4f4a",
+      "location": "X5JINMEI.BIN:04:A9",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "25647f084fab87a1",
+      "location": "X5JINMEI.BIN:04:BB",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "011db1d318466fec",
+      "location": "X5JINMEI.BIN:04:FC",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "c42b3280daff22c2",
+      "location": "X5JINMEI.BIN:04:FD",
+      "decision": "equivalent-number-expression",
+      "reason_zh": "來源阿拉伯數字以對應中文數字、千年或序號表達；逐筆核對數值相同。"
+    },
+    {
+      "key": "f8d0196996026fd8",
+      "location": "X52BAL2.BIN:04:51",
+      "decision": "explicit-positive-regeneration-value",
+      "reason_zh": "每回合恢復 2／3 HP 或 MP 改寫為每回合 HP／MP +2／+3；正號明示恢復，數值與觸發條件相同。"
+    },
+    {
+      "key": "91b68257d4569358",
+      "location": "X52BAL2.BIN:04:69",
+      "decision": "explicit-positive-regeneration-value",
+      "reason_zh": "每回合恢復 2／3 HP 或 MP 改寫為每回合 HP／MP +2／+3；正號明示恢復，數值與觸發條件相同。"
+    },
+    {
+      "key": "4bed7d5bbd62ede7",
+      "location": "X52BAL2.BIN:04:6A",
+      "decision": "explicit-positive-regeneration-value",
+      "reason_zh": "每回合恢復 2／3 HP 或 MP 改寫為每回合 HP／MP +2／+3；正號明示恢復，數值與觸發條件相同。"
+    },
+    {
+      "key": "3b634a467905e1fa",
+      "location": "X52BAL2.BIN:04:76",
+      "decision": "explicit-positive-regeneration-value",
+      "reason_zh": "每回合恢復 2／3 HP 或 MP 改寫為每回合 HP／MP +2／+3；正號明示恢復，數值與觸發條件相同。"
+    }
+  ],
+  "text_revisions": [
+    {
+      "key": "5309a11846aa28db",
+      "location": "X52BAL2.BIN:04:04",
+      "before": "<00>戒指：四屬性抗性 +5；每回合恢復 10 MP（使用時）<00>",
+      "after": "<00>戒指：四屬性抗性+5（使用：每回合MP+10）<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 328,
+      "after_width": 278,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "79d76c4c9947e013",
+      "location": "X52BAL2.BIN:04:0D",
+      "before": "<00>戒指：攻擊力 +15；使用時可施展雷電 Lv.2；遭到詛咒<00>",
+      "after": "<00>戒指：攻擊+15；使用雷電2級；詛咒<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 338,
+      "after_width": 227,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "0cfaa5a1f9e4b6f0",
+      "location": "X52BAL2.BIN:04:36",
+      "before": "<00>劍：火、雷與風屬性抗性 +30；使用時可召喚鳳凰 Lv.2<00>",
+      "after": "<00>劍：火、雷、風抗性+30；使用鳳凰2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 338,
+      "after_width": 241,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "f8d0196996026fd8",
+      "location": "X52BAL2.BIN:04:51",
+      "before": "<00>斧：特殊攻擊；使用時可施展靈氣 Lv.1；每回合恢復 2 HP<00>",
+      "after": "<00>斧：特殊攻擊；使用靈氣1級；每回合HP+2<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 357,
+      "after_width": 262,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "6bdd94c4b853bd27",
+      "location": "X52BAL2.BIN:04:60",
+      "before": "<00>手套：必殺 +5；反擊 +5；特殊攻擊；使用時可施展攻擊 Lv.1<00>",
+      "after": "<00>手套：必殺+5、反擊+5；特殊攻擊；使用攻擊1級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 378,
+      "after_width": 304,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "da6ff02362112281",
+      "location": "X52BAL2.BIN:04:61",
+      "before": "<00>手套：必殺 +5；反擊 +5；雷屬性抗性 +40；使用時可施展雷電 Lv.2<00>",
+      "after": "<00>手套：必殺+5、反擊+5、雷抗性+40；用雷電2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 420,
+      "after_width": 299,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "91b68257d4569358",
+      "location": "X52BAL2.BIN:04:69",
+      "before": "<00>法杖：特殊攻擊；附帶睡眠 Lv.1；每回合恢復 2 MP<00>",
+      "after": "<00>法杖：特殊攻擊、附帶睡眠1級；每回合MP+2<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 316,
+      "after_width": 277,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "4bed7d5bbd62ede7",
+      "location": "X52BAL2.BIN:04:6A",
+      "before": "<00>法杖：特殊攻擊；使用時可施展奪魂 Lv.2；每回合恢復 3 HP<00>",
+      "after": "<00>法杖：特殊攻擊；使用奪魂2級；每回合HP+3<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 371,
+      "after_width": 276,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "3b634a467905e1fa",
+      "location": "X52BAL2.BIN:04:76",
+      "before": "<00>箭：特殊攻擊；使用時可施展狂暴 Lv.1；每回合恢復 3 HP<00>",
+      "after": "<00>箭：特殊攻擊；使用狂暴1級；每回合HP+3<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 357,
+      "after_width": 262,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "37d77ffa787f4d37",
+      "location": "X52BAL2.BIN:04:A2",
+      "before": "<00>安卡：光屬性抗性 +20；暗屬性抗性 +10；使用時可召喚塔納托斯 Lv.2<00>",
+      "after": "<00>安卡：光抗性+20、暗抗性+10；用塔納托斯2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 436,
+      "after_width": 292,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "46aeeb40b0755eae",
+      "location": "X5BTL227.BIN:04:0C",
+      "before": "<00>戒指：攻擊+10、必殺+10；使用烈焰2級，受詛咒<00>",
+      "after": "<00>戒指：攻擊+10、必殺+10；使用烈焰2級；詛咒<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 306,
+      "after_width": 292,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    }
+  ],
+  "original_ui_verification_status": "representative-original-panels-passed-full-coverage-pending",
+  "notes": [
+    "204 pixels 與 304 pixels 為既有對話／未知呼叫的篩選條件，不把未知介面寬度當成已證實溢出。",
+    "數值控制保守預留會產生長字串候選，實際數值與名稱長度需由呼叫介面驗證。",
+    "未更動控制序列、數值、道具 ID 或遊戲效果；兩項名稱修訂均保持既有字形集合。",
+    "道具、技能與後期呼叫仍需分階段實測；一般存讀檔及繼承不列作本輪完成。",
+    "P216 將 11 筆裝備說明縮至 227～304 pixels；先測得原長字串裁切，再以 304／299-pixel 替代文字確認原介面完整顯示。",
+    "三個短尾頁篩選候選已覆核：兩個含動態欄位，一個為完整停頓尾句；不代表原交換事件或後期劇情已實測。"
+  ],
+  "caller_dependent_candidates": [
+    {
+      "key": "0a878655193832b3",
+      "location": "X52BAL2.BIN:08:10",
+      "screened_width": 358,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "a780fdf3705ea402",
+      "location": "X52BAL2.BIN:08:B3",
+      "screened_width": 314,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "488eee7f0c121f73",
+      "location": "X5BTL202.BIN:08:27",
+      "screened_width": 309,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "66b2c3ba8839c315",
+      "location": "X5BTL202.BIN:08:28",
+      "screened_width": 309,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "b0421931c1efa500",
+      "location": "X5BTL202.BIN:08:47",
+      "screened_width": 315,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "88f14ad6629bde79",
+      "location": "X5BTL202.BIN:08:48",
+      "screened_width": 316,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "56ca3d77df3082a4",
+      "location": "X5BTL202.BIN:08:80",
+      "screened_width": 365,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "1018663740a6fa1c",
+      "location": "X5BTL202.BIN:08:82",
+      "screened_width": 365,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    },
+    {
+      "key": "ed47cfe732a82ee0",
+      "location": "X5BTL230.BIN:08:E7",
+      "screened_width": 332,
+      "screening_limit": 304,
+      "status": "pending-original-dynamic-caller"
+    }
+  ],
+  "automatic_page_balancing": {
+    "changed_records": 318,
+    "changed_keys": 43,
+    "payload_and_control_arguments_preserved": true,
+    "original_wait_points_preserved": true,
+    "page_wait_counts_preserved": true,
+    "short_tail_candidates_before": 40,
+    "short_tail_candidates_after": 3
+  },
+  "remaining_short_tail_candidates": [],
+  "final_original_ui_evidence": [
+    "build/scenario2/P216-ui-reviewed/step-0012.png",
+    "build/scenario2/P216-ui-reviewed/step-0014.png",
+    "build/scenario2/P216-ui-reviewed/step-0016.png",
+    "build/scenario2/P216-ui-reviewed/step-0018.png",
+    "build/scenario2/P216-ui-reviewed/step-0032.png",
+    "build/scenario2/P216-ui-reviewed/step-0040.png"
+  ],
+  "original_ui_historical_evidence": {
+    "release": "S2-P214",
+    "directory": "build/scenario2/P215-ui-session-live",
+    "screens": {
+      "item_description": "step-0022.png",
+      "discard_confirmation": "step-0030.png",
+      "compact_status": "step-0050.png",
+      "status_tabs": "step-0054.png",
+      "spells_resistance": "step-0058.png",
+      "items_equipment": "step-0060.png"
+    },
+    "old_herb_name_rechecked_in_final_status_and_equipment": true
+  },
+  "longest_enemy_panel_fixture": {
+    "directory": "build/scenario2/P215-long-enemy-fixture",
+    "evidence": "build/scenario2/P215-long-enemy-probe/frame-035999.png",
+    "label_width": 126,
+    "all_labels_screened": 365,
+    "only_enemy_name_replaced": true,
+    "normal_boss_battle_verified": false
+  },
+  "final_item_description_and_discard_confirmation_verified": true,
+  "reviewed_description_width_candidates": [
+    {
+      "key": "5309a11846aa28db",
+      "location": "X52BAL2.BIN:04:04",
+      "before": "<00>戒指：四屬性抗性 +5；每回合恢復 10 MP（使用時）<00>",
+      "after": "<00>戒指：四屬性抗性+5（使用：每回合MP+10）<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 328,
+      "after_width": 278,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "79d76c4c9947e013",
+      "location": "X52BAL2.BIN:04:0D",
+      "before": "<00>戒指：攻擊力 +15；使用時可施展雷電 Lv.2；遭到詛咒<00>",
+      "after": "<00>戒指：攻擊+15；使用雷電2級；詛咒<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 338,
+      "after_width": 227,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "0cfaa5a1f9e4b6f0",
+      "location": "X52BAL2.BIN:04:36",
+      "before": "<00>劍：火、雷與風屬性抗性 +30；使用時可召喚鳳凰 Lv.2<00>",
+      "after": "<00>劍：火、雷、風抗性+30；使用鳳凰2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 338,
+      "after_width": 241,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "f8d0196996026fd8",
+      "location": "X52BAL2.BIN:04:51",
+      "before": "<00>斧：特殊攻擊；使用時可施展靈氣 Lv.1；每回合恢復 2 HP<00>",
+      "after": "<00>斧：特殊攻擊；使用靈氣1級；每回合HP+2<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 357,
+      "after_width": 262,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "6bdd94c4b853bd27",
+      "location": "X52BAL2.BIN:04:60",
+      "before": "<00>手套：必殺 +5；反擊 +5；特殊攻擊；使用時可施展攻擊 Lv.1<00>",
+      "after": "<00>手套：必殺+5、反擊+5；特殊攻擊；使用攻擊1級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 378,
+      "after_width": 304,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "da6ff02362112281",
+      "location": "X52BAL2.BIN:04:61",
+      "before": "<00>手套：必殺 +5；反擊 +5；雷屬性抗性 +40；使用時可施展雷電 Lv.2<00>",
+      "after": "<00>手套：必殺+5、反擊+5、雷抗性+40；用雷電2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 420,
+      "after_width": 299,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "91b68257d4569358",
+      "location": "X52BAL2.BIN:04:69",
+      "before": "<00>法杖：特殊攻擊；附帶睡眠 Lv.1；每回合恢復 2 MP<00>",
+      "after": "<00>法杖：特殊攻擊、附帶睡眠1級；每回合MP+2<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 316,
+      "after_width": 277,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "4bed7d5bbd62ede7",
+      "location": "X52BAL2.BIN:04:6A",
+      "before": "<00>法杖：特殊攻擊；使用時可施展奪魂 Lv.2；每回合恢復 3 HP<00>",
+      "after": "<00>法杖：特殊攻擊；使用奪魂2級；每回合HP+3<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 371,
+      "after_width": 276,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "3b634a467905e1fa",
+      "location": "X52BAL2.BIN:04:76",
+      "before": "<00>箭：特殊攻擊；使用時可施展狂暴 Lv.1；每回合恢復 3 HP<00>",
+      "after": "<00>箭：特殊攻擊；使用狂暴1級；每回合HP+3<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 357,
+      "after_width": 262,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "37d77ffa787f4d37",
+      "location": "X52BAL2.BIN:04:A2",
+      "before": "<00>安卡：光屬性抗性 +20；暗屬性抗性 +10；使用時可召喚塔納托斯 Lv.2<00>",
+      "after": "<00>安卡：光抗性+20、暗抗性+10；用塔納托斯2級<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 436,
+      "after_width": 292,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    },
+    {
+      "key": "46aeeb40b0755eae",
+      "location": "X5BTL227.BIN:04:0C",
+      "before": "<00>戒指：攻擊+10、必殺+10；使用烈焰2級，受詛咒<00>",
+      "after": "<00>戒指：攻擊+10、必殺+10；使用烈焰2級；詛咒<00>",
+      "controls_equal": true,
+      "numbers_equal": true,
+      "before_width": 306,
+      "after_width": 292,
+      "reason_zh": "精簡介面用語；保留全部屬性、數值、等級、詛咒、使用條件與每回合恢復資訊。",
+      "decision": "condensed-for-single-line-description-ui",
+      "individual_original_item_acquisition_verified": false
+    }
+  ],
+  "reviewed_short_tail_candidates": [
+    {
+      "key": "df8b4810668920ec",
+      "location": "X52BAL2.BIN:08:06",
+      "decision": "literal-only-screen-false-positive-dynamic-fields",
+      "reason_zh": "末頁含人物與物品欄位，不能只按交換的三個固定字判斷短尾頁；保留原兩句交換語意。",
+      "original_caller_verified": false,
+      "substitute_dialogue_evidence": []
+    },
+    {
+      "key": "491aeaa34065bdfa",
+      "location": "X52BAL2.BIN:08:1F",
+      "decision": "literal-only-screen-false-positive-dynamic-fields",
+      "reason_zh": "末頁含人物與物品欄位，不能只按交換的三個固定字判斷短尾頁；保留原兩句交換語意。",
+      "original_caller_verified": false,
+      "substitute_dialogue_evidence": []
+    },
+    {
+      "key": "4ad8b8cee299322b",
+      "location": "X5BTL227.BIN:09:D4",
+      "decision": "intentional-paused-complete-clause",
+      "reason_zh": "人民……唔……是完整停頓尾句，原停頓控制保留；兩頁替代顯示已確認。",
+      "original_caller_verified": false,
+      "substitute_dialogue_evidence": [
+        "build/scenario2/P216-tail-probe/frame-005399.png",
+        "build/scenario2/P216-tail-next/frame-000599.png"
+      ]
+    }
+  ],
+  "raw_short_tail_screen_flags": 3,
+  "unresolved_short_tail_screen_candidates": 0,
+  "original_exchange_callers_pending": [
+    "X52BAL2.BIN:08:06",
+    "X52BAL2.BIN:08:1F"
+  ],
+  "ui_description_profiles": {
+    "equipment_footer_width": 304,
+    "item_tooltip_width": 304,
+    "confirmation": "representative-native-substitute-text-boundary-tests",
+    "all_individual_original_items_verified": false
+  },
+  "p215_name_revisions": [
+    {
+      "key": "ac5917b45caf236f",
+      "location": "X52BAL2.BIN:04:FC",
+      "before": "<00>青銅 短刀<00>",
+      "after": "<00>青銅小刀<00>",
+      "reason_zh": "依共用字典統一青銅小刀，去除舊版名稱中的分隔空格；不改道具識別或效果。"
+    },
+    {
+      "key": "2bc4d85fc6080b5c",
+      "location": "X52BAL2.BIN:05:4F",
+      "before": "<00>藥用草藥<00>",
+      "after": "<00>藥草<00>",
+      "reason_zh": "原物品與丟棄確認介面核對後，將冗複的藥用草藥統一為劇情既有藥草；數值、道具 ID 與效果不變。"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "release": "S2-P73",
+  "records": 19,
+  "new_keys": 19,
+  "scopes": [
+    {
+      "bank": "X5ST2IN.BIN",
+      "page": "09",
+      "first": "14",
+      "last": "26"
+    }
+  ],
+  "decisions": {
+    "translated-p73": 19
+  },
+  "entries": [
+    {
+      "key": "55f883e8e982cd57",
+      "location": "X5ST2IN.BIN:09:14",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8a4dc6c54f983d5e",
+      "location": "X5ST2IN.BIN:09:15",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<06>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f210c13f1132ad0c",
+      "location": "X5ST2IN.BIN:09:16",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c8b6660e7534b1e3",
+      "location": "X5ST2IN.BIN:09:17",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9cdfbb2f980b8a3b",
+      "location": "X5ST2IN.BIN:09:18",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e9e31e010c91fafa",
+      "location": "X5ST2IN.BIN:09:19",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fa9a0f0e14bc609f",
+      "location": "X5ST2IN.BIN:09:1A",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "611a9b6b228251cf",
+      "location": "X5ST2IN.BIN:09:1B",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7a7e6f60c8f4e1c4",
+      "location": "X5ST2IN.BIN:09:1C",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "de3767d45352740f",
+      "location": "X5ST2IN.BIN:09:1D",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d8b6b81d79ac885a",
+      "location": "X5ST2IN.BIN:09:1E",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ae9ca0b7b3ab43e7",
+      "location": "X5ST2IN.BIN:09:1F",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7b71b7138f378a23",
+      "location": "X5ST2IN.BIN:09:20",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "04c7187db8e6d5c8",
+      "location": "X5ST2IN.BIN:09:21",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9a5ca6cab15e17c8",
+      "location": "X5ST2IN.BIN:09:22",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0143b440558d4759",
+      "location": "X5ST2IN.BIN:09:23",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1f5b43004ecfe69f",
+      "location": "X5ST2IN.BIN:09:24",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e3de11be0272734c",
+      "location": "X5ST2IN.BIN:09:25",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "98871f9594d2d278",
+      "location": "X5ST2IN.BIN:09:26",
+      "decision": "translated-p73",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "巨神戰車啟動後的車站、遺跡與書籍；依來源分組，保留控制序列；原場景事件與旗標待遊玩驗證。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ST2IN.BIN",
+    "sha256": "9f263110c25a76dcbfd11eb66f618dded7a48edff84046ad96e18d2a875368b3",
+    "font_slots": 1352,
+    "bytes": 63724,
+    "max_record": 80,
+    "tree_pool_bytes_saved": 946,
+    "translated_records": 1206,
+    "chinese_glyphs": 1128,
+    "capacity_remaining": 1812,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P83",
+  "cumulative_build": {
+    "release": "S2-P83",
+    "directory": "build/scenario2/S2-P83-final-v3",
+    "target_sha256": "149a2c1da22c3c63e81087cc92b4f126b25cd8ecf01ee9f91147cd79124a7671",
+    "patch_sha256": "0c39b7d36512f00bd5967d50919c0d9ed6c7167b25cff0a13297db0a38df4020",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P83",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ST2IN.BIN:09:23"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P73-display-preview",
+    "directory": "build/scenario2/P73-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P73-display-page2"
+    ],
+    "normal_scene_gameplay_verified": false,
+    "selected_translation_sha256": "35518ef341d872021ba0244e27cf594df75606b4f462d02b315c284498a338cc",
+    "translation_revision": "pre-P70-reflow-selected-text-unchanged"
+  },
+  "layout_audit": {
+    "new_keys": 19,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P83-smoke-v3/frame-030720.png",
+    "damage": "build/scenario2/S2-P83-smoke-v3/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "rescue-and-death-branches",
+    "confuse-spell-release-and-joining-flags",
+    "emperor-question-flags",
+    "brig-key-and-sinking-deadline",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "release": "S2-P11",
+  "records": 16,
+  "new_keys": 15,
+  "scopes": [
+    {
+      "bank": "X5DUSJI.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "DB"
+    }
+  ],
+  "decisions": {
+    "translated-p11": 15,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "c86c23324d474457",
+      "location": "X5DUSJI.BIN:08:CC",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1c8a3667dbf4c6eb",
+      "location": "X5DUSJI.BIN:08:CD",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0ce9caccb65bc3cd",
+      "location": "X5DUSJI.BIN:08:CE",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "077329dfc385afcf",
+      "location": "X5DUSJI.BIN:08:CF",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<17>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "fbf0e7232a88e8d7",
+      "location": "X5DUSJI.BIN:08:D0",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<36>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3524c312d7ce803e",
+      "location": "X5DUSJI.BIN:08:D1",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<19>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a78882d8b9d9c292",
+      "location": "X5DUSJI.BIN:08:D2",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3d3f393d49c56008",
+      "location": "X5DUSJI.BIN:08:D3",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "85b769d0cfb25f65",
+      "location": "X5DUSJI.BIN:08:D4",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<01>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c3849ac8ae4630ed",
+      "location": "X5DUSJI.BIN:08:D5",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "8e0062a5e766d144",
+      "location": "X5DUSJI.BIN:08:D6",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6997d58b77664ba5",
+      "location": "X5DUSJI.BIN:08:D7",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "383dd34923e6982c",
+      "location": "X5DUSJI.BIN:08:D8",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<36>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6b24264022e7c0f4",
+      "location": "X5DUSJI.BIN:08:D9",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "89ef735649250c4e",
+      "location": "X5DUSJI.BIN:08:DA",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "91e2a31a95055e9d",
+      "location": "X5DUSJI.BIN:08:DB",
+      "decision": "translated-p11",
+      "controls": [
+        "<00>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-and-capacity-verified-gameplay-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": "塵土村總部同伴與動物對話，銜接鐵路切換點、解毒及邊防軍情報；正常同伴狀態與事件條件尚待遊玩驗證。",
+  "compiled_banks": [
+    {
+      "bank": "X5DUSJI.BIN",
+      "sha256": "0fe4c76701eeba0f7afee261131e9ec901ecafce2b1c7dfa31902b11e1dc6161",
+      "bytes": 54200,
+      "capacity_remaining": 11336
+    }
+  ],
+  "revised_in_release": "S2-P13",
+  "layout_revision_locations": [
+    "X5DUSJI.BIN:08:D2"
+  ],
+  "display_preview": {
+    "tested_release": "S2-P13",
+    "mode": "opening-display-harness",
+    "locations": [
+      "X5DUSJI.BIN:08:D2"
+    ],
+    "checks": [
+      "name-reference",
+      "paging"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only",
+    "historical_snapshot": true
+  }
+}

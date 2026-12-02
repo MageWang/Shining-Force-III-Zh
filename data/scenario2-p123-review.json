@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "release": "S2-P123",
+  "records": 28,
+  "new_keys": 27,
+  "scopes": [
+    {
+      "bank": "X5S_RM53.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E7"
+    }
+  ],
+  "decisions": {
+    "translated-p123": 27,
+    "previously-translated": 1
+  },
+  "entries": [
+    {
+      "key": "71f339c8129a5e76",
+      "location": "X5S_RM53.BIN:08:CC",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e93393fb9a896f1a",
+      "location": "X5S_RM53.BIN:08:CD",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "1d8b10b5a674a886",
+      "location": "X5S_RM53.BIN:08:CE",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f2bf46f5c9bc20d2",
+      "location": "X5S_RM53.BIN:08:CF",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d08a302ff1ed28ee",
+      "location": "X5S_RM53.BIN:08:D0",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0338f01b67c0536f",
+      "location": "X5S_RM53.BIN:08:D1",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e05efc4288aac6dc",
+      "location": "X5S_RM53.BIN:08:D2",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "93b6a50ccb355b8c",
+      "location": "X5S_RM53.BIN:08:D3",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "56aac37d6a519018",
+      "location": "X5S_RM53.BIN:08:D4",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6df4c82ea10dad97",
+      "location": "X5S_RM53.BIN:08:D5",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "7ac15121959d5765",
+      "location": "X5S_RM53.BIN:08:D6",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d0f70482b625688c",
+      "location": "X5S_RM53.BIN:08:D7",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "27db532f72fa549d",
+      "location": "X5S_RM53.BIN:08:D8",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "92b03c1a51cccf2d",
+      "location": "X5S_RM53.BIN:08:D9",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "52630c96c2bb1602",
+      "location": "X5S_RM53.BIN:08:DA",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c387e1828cde674d",
+      "location": "X5S_RM53.BIN:08:DB",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "729f7e924f7d3d16",
+      "location": "X5S_RM53.BIN:08:DC",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "01642d2db2373c92",
+      "location": "X5S_RM53.BIN:08:DD",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "630c9ac96a6bd049",
+      "location": "X5S_RM53.BIN:08:DE",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "dd0378e63ea41104",
+      "location": "X5S_RM53.BIN:08:DF",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "da93588d458b8987",
+      "location": "X5S_RM53.BIN:08:E0",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "84bcae592fd5655d",
+      "location": "X5S_RM53.BIN:08:E1",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ca2040a679a7681c",
+      "location": "X5S_RM53.BIN:08:E2",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "91ab43cbddca4aec",
+      "location": "X5S_RM53.BIN:08:E3",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<25>",
+        "<03>",
+        "<11>",
+        "<26>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "c726293438412887",
+      "location": "X5S_RM53.BIN:08:E4",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<11>",
+        "<15>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9f43571740133d5d",
+      "location": "X5S_RM53.BIN:08:E5",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3916cd159900c3ce",
+      "location": "X5S_RM53.BIN:08:E6",
+      "decision": "translated-p123",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5f7f91d4c38fe50b",
+      "location": "X5S_RM53.BIN:08:E7",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "交易所糧食與撤離、警備隊出身、戀人及兄弟生死版本；保留來源控制序列，不同時期與分歧分列，原場景旗標待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5S_RM53.BIN",
+    "sha256": "800080a7c1d98c3f21dfd22269c879e31ac0e9c22a77c7edb21a645ecfa36615",
+    "font_slots": 1203,
+    "bytes": 56744,
+    "max_record": 81,
+    "tree_pool_bytes_saved": 1185,
+    "translated_records": 1143,
+    "chinese_glyphs": 979,
+    "capacity_remaining": 8792,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "capacity_checked_in_release": "S2-P123",
+  "cumulative_build": {
+    "release": "S2-P123",
+    "directory": "build/scenario2/S2-P123-final",
+    "target_sha256": "cbdb924463728c4a847501c6f7f6368ab4f346b0957bcce16e62f72ed2c238a5",
+    "patch_sha256": "1c6c54953e59e55a26360df9afcf8ad862ffbc4c5d62fc31348424880b5a80b9",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "build_release": "S2-P123",
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5S_RM53.BIN:08:D8"
+    ],
+    "checks": [
+      "dialogue-layout",
+      "source-controls-and-name-references"
+    ],
+    "build_directory": "build/scenario2/P123-display-preview",
+    "directory": "build/scenario2/P123-display-probe",
+    "additional_page_directories": [
+      "build/scenario2/P123-display-page2"
+    ],
+    "selected_translation_sha256": "1067c719d3f4553c3710b631c78a5291b11c671c04461ed38e7cb64bdfab6f2d",
+    "normal_scene_gameplay_verified": false,
+    "evidence_images": [
+      "build/scenario2/P123-display-probe/frame-005399.png",
+      "build/scenario2/P123-display-page2/frame-000599.png"
+    ],
+    "visually_reviewed": true
+  },
+  "layout_audit": {
+    "new_keys": 27,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  },
+  "normal_smoke": {
+    "frames": 36000,
+    "scope": "opening-and-first-battle-only",
+    "callback_errors": [],
+    "menu": "build/scenario2/S2-P123-smoke/frame-030720.png",
+    "damage": "build/scenario2/S2-P123-smoke/frame-035999.png"
+  },
+  "runtime_pending": [
+    "normal-scene-events",
+    "pier-survival-death-and-inheritance-flags",
+    "knight-and-brother-joining-flags",
+    "arrest-secret-door-key-and-rescue-flags",
+    "flowers-memento-knife-inventory-and-delivery",
+    "forge-order-temper-payment-and-equipment-selection",
+    "emperor-letter-and-return-to-battle-flags",
+    "rogan-rescue-outcomes",
+    "normal-location-label-ui",
+    "full-battle",
+    "normal-save-load",
+    "inheritance"
+  ],
+  "scene_groups": [
+    {
+      "role": "交易所與糧食、商人離去",
+      "range": "08:CC..D7"
+    },
+    {
+      "role": "戀人生死不同版本、警備隊出身",
+      "range": "08:D8..DF"
+    },
+    {
+      "role": "家屬與士兵戰後反應",
+      "range": "08:E0..E7"
+    }
+  ]
+}

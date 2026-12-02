@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "release": "S2-P28",
+  "records": 25,
+  "new_keys": 23,
+  "scopes": [
+    {
+      "bank": "X5ELBESM.BIN",
+      "page": "08",
+      "first": "CC",
+      "last": "E4"
+    }
+  ],
+  "decisions": {
+    "translated-p28": 23,
+    "previously-translated": 2
+  },
+  "entries": [
+    {
+      "key": "fc40b1ba928c9199",
+      "location": "X5ELBESM.BIN:08:CC",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "93248d046266f03e",
+      "location": "X5ELBESM.BIN:08:CD",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6b2be3611141d6b5",
+      "location": "X5ELBESM.BIN:08:CE",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "b180f73f6cd2b2b6",
+      "location": "X5ELBESM.BIN:08:CF",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "062556952348c58f",
+      "location": "X5ELBESM.BIN:08:D0",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3c6b864a93da28df",
+      "location": "X5ELBESM.BIN:08:D1",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "f607bb6c97b7a997",
+      "location": "X5ELBESM.BIN:08:D2",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "4e42edfe18b8dc91",
+      "location": "X5ELBESM.BIN:08:D3",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2b621e9a472cd01c",
+      "location": "X5ELBESM.BIN:08:D4",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<05>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "3d01cc51bc16fc58",
+      "location": "X5ELBESM.BIN:08:D5",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e90784a04926579a",
+      "location": "X5ELBESM.BIN:08:D6",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "6719291a92bc0fee",
+      "location": "X5ELBESM.BIN:08:D7",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<09>",
+        "<04>",
+        "<08>",
+        "<06>",
+        "<07>",
+        "<03>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "9ee558d665e7cf9f",
+      "location": "X5ELBESM.BIN:08:D8",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "40802d1e503f1e98",
+      "location": "X5ELBESM.BIN:08:D9",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a3fc62a3fabce24c",
+      "location": "X5ELBESM.BIN:08:DA",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<2A>",
+        "<03>",
+        "<03>",
+        "<11>",
+        "<15>",
+        "<01>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "a5383644fcd4bfcc",
+      "location": "X5ELBESM.BIN:08:DB",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "98d366581bbec6f4",
+      "location": "X5ELBESM.BIN:08:DC",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<05>",
+        "<0F>",
+        "<05>",
+        "<05>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "e7d4e00c8c2a6fc1",
+      "location": "X5ELBESM.BIN:08:DD",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<11>",
+        "<29>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "ce4313e008f5479c",
+      "location": "X5ELBESM.BIN:08:DE",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<1E>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "2da312b3e90712f0",
+      "location": "X5ELBESM.BIN:08:DF",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<0F>",
+        "<05>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0e4a66ca999bf98c",
+      "location": "X5ELBESM.BIN:08:E0",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<05>",
+        "<03>",
+        "<01>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "0abb63d84db67743",
+      "location": "X5ELBESM.BIN:08:E1",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "5833864f655b2d2a",
+      "location": "X5ELBESM.BIN:08:E2",
+      "decision": "translated-p28",
+      "controls": [
+        "<00>",
+        "<03>",
+        "<03>",
+        "<03>",
+        "<02>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "27785edb36a2deb7",
+      "location": "X5ELBESM.BIN:08:E3",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    },
+    {
+      "key": "d5a8838c90a4b2bb",
+      "location": "X5ELBESM.BIN:08:E4",
+      "decision": "previously-translated",
+      "controls": [
+        "<00>",
+        "<00>"
+      ]
+    }
+  ],
+  "status": "source-controls-capacity-roundtrip-and-representative-display-verified-runtime-pending",
+  "normal_scene_gameplay_verified": false,
+  "notes": [
+    "艾爾貝瑟姆村民的不信任、神殿爆炸、核心與神子下落，以及戰後取得信任的對話。",
+    "前後狀態都保留；正常村民調查、問答與信任旗標仍待實測。"
+  ],
+  "compiled_bank": {
+    "bank": "X5ELBESM.BIN",
+    "sha256": "78b9b3b3f908b452bb312d0bcbf9527119b513db3195ea58f2c66a72096c7d63",
+    "font_slots": 1143,
+    "bytes": 54772,
+    "max_record": 76,
+    "tree_pool_bytes_saved": 1157,
+    "translated_records": 1139,
+    "chinese_glyphs": 919,
+    "capacity_remaining": 10764,
+    "font_layout": "26-byte-original-plus-24-byte-wide",
+    "wide_advance": 14,
+    "original_font_preserved": true,
+    "name_storage_preserved": true
+  },
+  "normal_build": {
+    "directory": "build/scenario2/S2-P28-final",
+    "target_sha256": "6793ece6ef5b4d4a4dcac3d5f7d0261c5b156ca0efc9cde8f15770b129f4a2f3",
+    "patch_sha256": "ececc3d73cdb2845d83615d6a0f6a9a6ea9a78bb030f10c3db7d5e0d0e1e03a3",
+    "audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047",
+    "bps_roundtrip": true,
+    "reproducible": true
+  },
+  "display_preview": {
+    "mode": "opening-display-harness",
+    "coverage": "representative-only",
+    "locations": [
+      "X5ELBESM.BIN:08:D7"
+    ],
+    "checks": [
+      "colored-heading",
+      "paging"
+    ],
+    "normal_scene_gameplay_verified": false
+  },
+  "normal_smoke": {
+    "frames": 9900,
+    "callback_errors": [],
+    "scope": "opening-only"
+  },
+  "layout_audit": {
+    "new_keys": 23,
+    "punctuation_only_or_short_page_findings": 0,
+    "editable_hero_width": 96
+  }
+}
