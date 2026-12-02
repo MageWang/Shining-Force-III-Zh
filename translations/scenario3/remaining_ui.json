@@ -1,0 +1,152 @@
+[
+  {
+    "key": "9886a60047451a86",
+    "location": "X5IWAOKA.BIN:00:0C",
+    "zh": "<00><08><07>存檔需要<16>格記憶體。<03>請到土星主機控制面板的<03>記憶體管理畫面清出空間。<02><00>"
+  },
+  {
+    "key": "8f087c737626c728",
+    "location": "X5IWAOKA.BIN:00:2D",
+    "zh": "<00>篇章<00>"
+  },
+  {
+    "key": "8ab476ef7b02cb4d",
+    "location": "X5IWAOKA.BIN:00:3C",
+    "zh": "<00><10>拿不下了，<03>便交給<12>：<03><14>。<02><00>"
+  },
+  {
+    "key": "bfd97a002d36bfa5",
+    "location": "X5IWAOKA.BIN:00:3D",
+    "zh": "<00><12>找到<14><1E><00>"
+  },
+  {
+    "key": "8c85886b96b38a96",
+    "location": "X5IWAOKA.BIN:00:55",
+    "zh": "<00>開火！<00>"
+  },
+  {
+    "key": "261f228b8727e40a",
+    "location": "X5IWAOKA.BIN:00:63",
+    "zh": "<00>職業不符<00>"
+  },
+  {
+    "key": "3fe730bfd756b408",
+    "location": "X5IWAOKA.BIN:00:70",
+    "zh": "<00><10>必須留下<00>"
+  },
+  {
+    "key": "64ea7f7583d2af8a",
+    "location": "X5IWAOKA.BIN:00:75",
+    "zh": "<00>生命<16><00>"
+  },
+  {
+    "key": "a29b74fcbeaaa66c",
+    "location": "X5IWAOKA.BIN:00:76",
+    "zh": "<00>魔力<16><00>"
+  },
+  {
+    "key": "75ab76c412e63fbf",
+    "location": "X5IWAOKA.BIN:00:7C",
+    "zh": "<00><08><07>片假名<00>"
+  },
+  {
+    "key": "af601c5d11d3d7c5",
+    "location": "X5IWAOKA.BIN:00:81",
+    "zh": "<00><08><07>攻<07><00>"
+  },
+  {
+    "key": "365a1626aa15abbb",
+    "location": "X5IWAOKA.BIN:00:82",
+    "zh": "<00><08><07>防<07><00>"
+  },
+  {
+    "key": "0b56c7aea6e925f3",
+    "location": "X5IWAOKA.BIN:00:83",
+    "zh": "<00><08><07>敏<07><00>"
+  },
+  {
+    "key": "83c7f6af131c6efa",
+    "location": "X5IWAOKA.BIN:00:84",
+    "zh": "<00><08><07>態<07><00>"
+  },
+  {
+    "key": "2f6168808c5da03a",
+    "location": "X5IWAOKA.BIN:00:86",
+    "zh": "<00><08><07>技<07><00>"
+  },
+  {
+    "key": "cbf2a9f982df5369",
+    "location": "X5IWAOKA.BIN:00:87",
+    "zh": "<00><08><07>運<07><00>"
+  },
+  {
+    "key": "6ec34db425df3d5c",
+    "location": "X5IWAOKA.BIN:00:8A",
+    "zh": "<00><08><07>經驗<07><00>"
+  },
+  {
+    "key": "f5b1d0d92666c1a0",
+    "location": "X5IWAOKA.BIN:00:A9",
+    "zh": "<00><08><04>火<00>"
+  },
+  {
+    "key": "db46ac8152364b0a",
+    "location": "X5IWAOKA.BIN:00:AA",
+    "zh": "<00><08><02>冰<00>"
+  },
+  {
+    "key": "87728ea2a6376d7b",
+    "location": "X5IWAOKA.BIN:00:AB",
+    "zh": "<00><08><07>雷<00>"
+  },
+  {
+    "key": "0c346c3699487833",
+    "location": "X5IWAOKA.BIN:00:AC",
+    "zh": "<00><08><05>風<00>"
+  },
+  {
+    "key": "90bfeefd3d7b25f3",
+    "location": "X5IWAOKA.BIN:00:AD",
+    "zh": "<00><08><08>光<00>"
+  },
+  {
+    "key": "319e0a61c87a0f70",
+    "location": "X5IWAOKA.BIN:00:AE",
+    "zh": "<00><08><0F>暗<08><08><00>"
+  },
+  {
+    "key": "8f011268bf969bac",
+    "location": "X5IWAOKA.BIN:00:AF",
+    "zh": "<00><08><07>武器種類<07><00>"
+  },
+  {
+    "key": "6a22f623d1d370aa",
+    "location": "X5IWAOKA.BIN:00:BB",
+    "zh": "<00><08><07>金幣總額<00>"
+  },
+  {
+    "key": "a8140b21780eab6b",
+    "location": "X5IWAOKA.BIN:00:BC",
+    "zh": "<00><08><07>射程<07><00>"
+  },
+  {
+    "key": "b2f17ab4f247e4e8",
+    "location": "X5IWAOKA.BIN:00:D4",
+    "zh": "<00>卸下受詛咒的<03>裝備<00>"
+  },
+  {
+    "key": "3b7f35900f8af0ed",
+    "location": "X5IWAOKA.BIN:00:DC",
+    "zh": "<00>沉默，無法施法<00>"
+  },
+  {
+    "key": "5d4c576af079626d",
+    "location": "X5IWAOKA.BIN:00:E0",
+    "zh": "<00>戰鬥中隨機麻痺或失血<00>"
+  },
+  {
+    "key": "cff8eae4854eb618",
+    "location": "X5IWAOKA.BIN:00:EC",
+    "zh": "<00>攜帶道具<00>"
+  }
+]

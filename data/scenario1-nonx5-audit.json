@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-03",
+  "baseline_release": "B30-R2",
+  "source_sha256": "e41ce410d792064cda2421d16a96a613a885f814a169cc5515eb0aff4cbed147",
+  "target_sha256": "85dc919e5d2eb9dc6a8a0ca59779cdea5a17b52ae77dc488e46acfd9854c612e",
+  "summary": {
+    "disc_files": 1192,
+    "x5_files_excluded": 82,
+    "nonx5_files": 1110,
+    "extensions": {
+      "(none)": 1,
+      ".BIN": 673,
+      ".CHP": 66,
+      ".CHR": 108,
+      ".CPK": 35,
+      ".DAT": 76,
+      ".ENV": 1,
+      ".FNT": 1,
+      ".MPD": 109,
+      ".SEQ": 20,
+      ".SPR": 6,
+      ".TON": 11,
+      ".TXT": 3
+    },
+    "media_files_not_string_scanned": 67,
+    "ascii_candidates": 30,
+    "ascii_candidate_files": 7,
+    "sprite_files_previewed": 6,
+    "preview_regions": 12,
+    "disc_modified": false,
+    "runtime_verified": false
+  },
+  "comparison": {
+    "same_file_set": true,
+    "unchanged_nonx5_files": 1109,
+    "changed_nonx5_files": [
+      "X003.BIN"
+    ],
+    "ascii_candidates_identical": true,
+    "sprite_previews_identical": true
+  },
+  "candidate_counts_by_file": {
+    "BAL_5.MPD": 1,
+    "X013.BIN": 2,
+    "X014.BIN": 1,
+    "X018.BIN": 8,
+    "X046.BIN": 8,
+    "X049.BIN": 1,
+    "X1ENDING.BIN": 9
+  },
+  "original_text_embedded": false,
+  "previews_embedded": false,
+  "graphics_patch_integrated": false,
+  "proposed_zh_glyphs_checked": 53,
+  "proposed_zh_missing_glyphs": 0,
+  "limits": [
+    "Keyword candidates are not confirmed visible text.",
+    "35 CPK movies, 20 SEQ, 11 TON and VOICE.DAT were not ASCII-scanned.",
+    "No decompression, non-ASCII text decoding or runtime placement validation."
+  ],
+  "follow_up": {
+    "sttl_prefix_identified": "12 identical 48x48 End tiles",
+    "end_and_program_labels": "held_pending_user_review",
+    "chapter_assets": "compiled_local_preview",
+    "title_graphics": "verified_in_emulator",
+    "current_sprite_preview_regions": 13,
+    "validation": "data/graphics-preview-validation.json"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "file": "X003.BIN",
+  "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+  "evidence_file_offsets": {
+    "0x21d2": "919b38178f1067f3",
+    "0x21e0": "e1180217",
+    "0x21e6": "e50e",
+    "0x233c": "0020000c",
+    "0x21fe": "e11a",
+    "0x2340": "00200000"
+  },
+  "low_glyph_table": {
+    "header_offset": 0,
+    "code_min": 32,
+    "code_max": 255,
+    "stride_bytes": 26,
+    "width_word": true
+  },
+  "high_glyph_table": {
+    "header_offset": 12,
+    "code_min": 256,
+    "stride_bytes": 24,
+    "rows": 12,
+    "base_width_pixels": 14,
+    "style_may_add_one_pixel": true
+  },
+  "engine_changed": false,
+  "font_source": "bundled BDF raster rows; no width word in high table",
+  "initial_failure": "Wrong table pointer and 26-byte stride read Huffman bytes as glyphs; corrected using native format.",
+  "describes": "Unmodified English v24 reader; retain historical source-format evidence.",
+  "current_integration": "data/scenario3-packed-validation.json"
+}

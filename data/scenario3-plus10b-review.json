@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-04",
+  "baseline_unique_translations": 2287,
+  "denominator_unique_source_keys": 8047,
+  "requested_percentage_points": 10,
+  "required_new_unique_keys": 805,
+  "new_unique_keys": 805,
+  "total_unique_translations": 3092,
+  "coverage_percent": 38.42425748726233,
+  "increase_percentage_points": 10.003728097427613,
+  "selected_positions": 1250,
+  "groups": [
+    {
+      "set": "reserve_battles",
+      "selected_positions": 182,
+      "new_unique_keys": 174,
+      "banks": [
+        "X5BTL317.BIN",
+        "X5BTL318.BIN"
+      ]
+    },
+    {
+      "set": "maya_heritage",
+      "selected_positions": 432,
+      "new_unique_keys": 242,
+      "banks": [
+        "X5MAYA.BIN",
+        "X5MAYAIN.BIN",
+        "X5MAYA_J.BIN"
+      ]
+    },
+    {
+      "set": "northern_route",
+      "selected_positions": 305,
+      "new_unique_keys": 260,
+      "banks": [
+        "X5BTL320.BIN",
+        "X5BTL324.BIN",
+        "X5BTL325.BIN",
+        "X5DLMA_J.BIN"
+      ]
+    },
+    {
+      "set": "dormant_towns",
+      "selected_positions": 331,
+      "new_unique_keys": 129,
+      "banks": [
+        "X5DLMAIN.BIN",
+        "X5DLMANT.BIN",
+        "X5DLMA_C.BIN"
+      ]
+    }
+  ],
+  "previous_private_reviewed_keys_activated": 174,
+  "source_key_errors": 0,
+  "control_or_glyph_errors": 0,
+  "static_default_name_width_flags": 0,
+  "static_width_budget_px": 204,
+  "custom_names_and_dynamic_fields_runtime_verified": false,
+  "new_banks_runtime_verified": false,
+  "new_deferred_positions": 0,
+  "previous_deferred_positions_not_counted": 24,
+  "scope": "Translation-data coverage only; not story, gameplay or delivery completion.",
+  "encoding_or_placeholder_errors": 0,
+  "unexpected_roman_words": 0,
+  "contextual_interpretation_review": [
+    "MAYA:0A:0E and MAYAIN:09:90: protect knowledge from Remotest interpreted using related source context; Japanese original not checked."
+  ],
+  "newly_translated_unique_keys": 631
+}

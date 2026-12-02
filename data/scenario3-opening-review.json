@@ -1,0 +1,211 @@
+{
+  "review_date": "2026-11-03",
+  "bank": "X5DREAM.BIN",
+  "range": "09:68-09:9F",
+  "records": 56,
+  "source_key_and_controls_verified": true,
+  "draft_model": "gpt-6-luna",
+  "editorial_changes": [
+    {
+      "key": "6ae2dfdda563c6c2",
+      "location": "X5DREAM.BIN:09:69",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "fb7a665e85a4ed8e",
+      "location": "X5DREAM.BIN:09:6A",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "792e46a1b44d16c1",
+      "location": "X5DREAM.BIN:09:6B",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "cac505af4787e49d",
+      "location": "X5DREAM.BIN:09:6D",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "527b581a48769a0b",
+      "location": "X5DREAM.BIN:09:6E",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "4d01e29230bf2d53",
+      "location": "X5DREAM.BIN:09:6F",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "456c4c0e88f92496",
+      "location": "X5DREAM.BIN:09:70",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "de88dd5c4f0f9297",
+      "location": "X5DREAM.BIN:09:71",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "b13675160eb05caf",
+      "location": "X5DREAM.BIN:09:72",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "7b73970f084dea08",
+      "location": "X5DREAM.BIN:09:73",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "bc1a67e1420ca8f7",
+      "location": "X5DREAM.BIN:09:76",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "0c4442805e382489",
+      "location": "X5DREAM.BIN:09:77",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "5fdd8d6bd7d2e354",
+      "location": "X5DREAM.BIN:09:78",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "fc410de7de9d46df",
+      "location": "X5DREAM.BIN:09:79",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "6f18277e22f284c5",
+      "location": "X5DREAM.BIN:09:7A",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "e07a06171c47d40b",
+      "location": "X5DREAM.BIN:09:7B",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "1032bee3e3464da8",
+      "location": "X5DREAM.BIN:09:7D",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "9ecc9fd4536e94c9",
+      "location": "X5DREAM.BIN:09:7F",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "07054dd86acf6170",
+      "location": "X5DREAM.BIN:09:80",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "797c6980f0b6ebc3",
+      "location": "X5DREAM.BIN:09:81",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "24f3b74f3bf9befc",
+      "location": "X5DREAM.BIN:09:82",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "abbee37ff80566ce",
+      "location": "X5DREAM.BIN:09:83",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "da1766ab4e2685e1",
+      "location": "X5DREAM.BIN:09:85",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "9d2e2b60b0e0b2d7",
+      "location": "X5DREAM.BIN:09:86",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "73c5e8c8a23dd201",
+      "location": "X5DREAM.BIN:09:87",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "f9511e2f6493ff79",
+      "location": "X5DREAM.BIN:09:89",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "b5f2cc98823dedc3",
+      "location": "X5DREAM.BIN:09:8B",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "1ad6f992d07793ec",
+      "location": "X5DREAM.BIN:09:8C",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "33ed36c94f3a8dc4",
+      "location": "X5DREAM.BIN:09:8D",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "33cfd75588c8d6d9",
+      "location": "X5DREAM.BIN:09:8E",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "6e28cfc87653de2c",
+      "location": "X5DREAM.BIN:09:8F",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "fb7ee3356f29b099",
+      "location": "X5DREAM.BIN:09:90",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "456b21917a5ac39d",
+      "location": "X5DREAM.BIN:09:91",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "5a410857116dc55d",
+      "location": "X5DREAM.BIN:09:92",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "2dd558344700e4e0",
+      "location": "X5DREAM.BIN:09:94",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "5af0f219f34828c3",
+      "location": "X5DREAM.BIN:09:99",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "f5baffa69b03ccf9",
+      "location": "X5DREAM.BIN:09:9B",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "98fa066bed5cccbb",
+      "location": "X5DREAM.BIN:09:9C",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    },
+    {
+      "key": "abb1e52249b67ae2",
+      "location": "X5DREAM.BIN:09:9D",
+      "notes": "校正文意、中文語序與動態姓名周邊空白，控制碼完整保留。"
+    }
+  ],
+  "name_page_modified": false,
+  "save_inheritance_verified": false,
+  "provisional_terms": [
+    "史黛拉",
+    "萊茵賽德"
+  ]
+}

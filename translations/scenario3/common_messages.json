@@ -1,0 +1,967 @@
+[
+  {
+    "key": "0f55e4d12d70f375",
+    "location": "X5IWAOKA.BIN:08:19",
+    "zh": "<00>詛咒海妖<00>"
+  },
+  {
+    "key": "6ace0eb5e1c8b6cd",
+    "location": "X5IWAOKA.BIN:08:1A",
+    "zh": "<00>眩惑詛咒<00>"
+  },
+  {
+    "key": "0e7fbc85384485df",
+    "location": "X5IWAOKA.BIN:08:1C",
+    "zh": "<00>一般武器<00>"
+  },
+  {
+    "key": "7727eac26cfd51f8",
+    "location": "X5IWAOKA.BIN:08:2A",
+    "zh": "<00>翼<00>"
+  },
+  {
+    "key": "bdb4c6db9848fae6",
+    "location": "X5IWAOKA.BIN:08:4D",
+    "zh": "<00>爪<00>"
+  },
+  {
+    "key": "9a66fe5dbe626df4",
+    "location": "X5IWAOKA.BIN:08:4E",
+    "zh": "<00>手套<00>"
+  },
+  {
+    "key": "7aa05c87d864a0a6",
+    "location": "X5IWAOKA.BIN:08:59",
+    "zh": "<00>安卡<00>"
+  },
+  {
+    "key": "a8c14b0c56c4e11f",
+    "location": "X5IWAOKA.BIN:08:62",
+    "zh": "<00>弩箭<00>"
+  },
+  {
+    "key": "e4d25a9b3b684839",
+    "location": "X5IWAOKA.BIN:08:6B",
+    "zh": "<00>喙<00>"
+  },
+  {
+    "key": "f0d077b454e19a76",
+    "location": "X5IWAOKA.BIN:08:93",
+    "zh": "<00>寶珠<00>"
+  },
+  {
+    "key": "72d666d7ffb4bbd4",
+    "location": "X5IWAOKA.BIN:08:94",
+    "zh": "<00>戒指<00>"
+  },
+  {
+    "key": "f9d33eaeab45f69e",
+    "location": "X5IWAOKA.BIN:08:95",
+    "zh": "<00>護腕<00>"
+  },
+  {
+    "key": "0eed62518c6f2d32",
+    "location": "X5IWAOKA.BIN:08:96",
+    "zh": "<00>頭環<00>"
+  },
+  {
+    "key": "8f407e5ba1faed18",
+    "location": "X5IWAOKA.BIN:08:97",
+    "zh": "<00>頭盔<00>"
+  },
+  {
+    "key": "c2530211a9710229",
+    "location": "X5IWAOKA.BIN:08:9D",
+    "zh": "<00><12>使用<14><02><00>"
+  },
+  {
+    "key": "1ba8407538a3e9bb",
+    "location": "X5IWAOKA.BIN:08:9E",
+    "zh": "<00><12>將<14>交給<12><02><00>"
+  },
+  {
+    "key": "e1789ce94dd3b96e",
+    "location": "X5IWAOKA.BIN:08:A0",
+    "zh": "<00><12>收回<14><02><00>"
+  },
+  {
+    "key": "6c18759fb0005604",
+    "location": "X5IWAOKA.BIN:08:A2",
+    "zh": "<00>不能丟棄！<02><00>"
+  },
+  {
+    "key": "bac678b4f5b51f24",
+    "location": "X5IWAOKA.BIN:08:A5",
+    "zh": "<00><12>不會<03>任何野外魔法<02><00>"
+  },
+  {
+    "key": "3e64159bd3068cd2",
+    "location": "X5IWAOKA.BIN:08:A6",
+    "zh": "<00><14>已裝備，<03>不能交給別人<02><00>"
+  },
+  {
+    "key": "fcb89d373bc9ba24",
+    "location": "X5IWAOKA.BIN:08:A7",
+    "zh": "<00><14>已裝備，<03>不能丟棄<02><00>"
+  },
+  {
+    "key": "f0e300078fc8b4ad",
+    "location": "X5IWAOKA.BIN:08:A8",
+    "zh": "<00><14>已經裝備了<02><00>"
+  },
+  {
+    "key": "e33ee841df3cf655",
+    "location": "X5IWAOKA.BIN:08:A9",
+    "zh": "<00><12>卸下<14><03>並裝備<14><00>"
+  },
+  {
+    "key": "04d2e4f1cdd98cad",
+    "location": "X5IWAOKA.BIN:08:AA",
+    "zh": "<00><12>裝備<14><00>"
+  },
+  {
+    "key": "60f3af8ca003caa1",
+    "location": "X5IWAOKA.BIN:08:AB",
+    "zh": "<00><12>卸下<14><02><00>"
+  },
+  {
+    "key": "d30f075817e6be4d",
+    "location": "X5IWAOKA.BIN:08:AC",
+    "zh": "<00>無法卸下裝備<02><00>"
+  },
+  {
+    "key": "77441760683edad5",
+    "location": "X5IWAOKA.BIN:08:AD",
+    "zh": "<00><14>受到詛咒，<03>不能交給別人<02><00>"
+  },
+  {
+    "key": "765b14101f6d397c",
+    "location": "X5IWAOKA.BIN:08:AE",
+    "zh": "<00><14>受到詛咒，<03>不能交換<02><00>"
+  },
+  {
+    "key": "87a2723016fabb96",
+    "location": "X5IWAOKA.BIN:08:AF",
+    "zh": "<00><14>受到詛咒，<03>不能丟棄<02><00>"
+  },
+  {
+    "key": "6f1fbd123fcc94b5",
+    "location": "X5IWAOKA.BIN:08:B0",
+    "zh": "<00><14>受到詛咒，<03>不能卸下<02><00>"
+  },
+  {
+    "key": "5b41fd60868e83d3",
+    "location": "X5IWAOKA.BIN:08:B1",
+    "zh": "<00><12>能裝備<14>。<03>要裝備嗎？<1E><00>"
+  },
+  {
+    "key": "d1d0e1685b987935",
+    "location": "X5IWAOKA.BIN:08:B2",
+    "zh": "<00><14>目前<03>已裝備，不能交換<02><00>"
+  },
+  {
+    "key": "77da188633f8322e",
+    "location": "X5IWAOKA.BIN:08:B3",
+    "zh": "<00><12>無法裝備<14><02><00>"
+  },
+  {
+    "key": "5d6f048bc1f9ecbc",
+    "location": "X5IWAOKA.BIN:08:B4",
+    "zh": "<00><12>取出<12>的<14><02><00>"
+  },
+  {
+    "key": "b7c51793328a40da",
+    "location": "X5IWAOKA.BIN:08:B5",
+    "zh": "<00><12>已倒下，<03>無法使用<14><02><00>"
+  },
+  {
+    "key": "491aeaa34065bdfa",
+    "location": "X5IWAOKA.BIN:08:B8",
+    "zh": "<00>將<12>的<14><03>換成<12>的<14><02><00>"
+  },
+  {
+    "key": "1001661406f2a3f9",
+    "location": "X5IWAOKA.BIN:08:B9",
+    "zh": "<00><12>沒有道具<02><00>"
+  },
+  {
+    "key": "dc05b4a1dfd7e8e5",
+    "location": "X5IWAOKA.BIN:08:BA",
+    "zh": "<00>沒有可以交付的對象<02><00>"
+  },
+  {
+    "key": "7c1b5fb0ec918d24",
+    "location": "X5IWAOKA.BIN:08:BB",
+    "zh": "<00><14>無法卸下<02><00>"
+  },
+  {
+    "key": "5274802f40c07415",
+    "location": "X5IWAOKA.BIN:08:BC",
+    "zh": "<00><12>收到<14>！<00>"
+  },
+  {
+    "key": "aa4af1e84e883bf6",
+    "location": "X5IWAOKA.BIN:08:BF",
+    "zh": "<00><14>不能交給別人<02><00>"
+  },
+  {
+    "key": "b442bf9bb4781a44",
+    "location": "X5IWAOKA.BIN:08:C0",
+    "zh": "<00><14>裂開了！<02><00>"
+  },
+  {
+    "key": "6ded237f6617c0ca",
+    "location": "X5IWAOKA.BIN:08:C1",
+    "zh": "<00><14>碎裂了！<02><00>"
+  },
+  {
+    "key": "2b28692c1c57689e",
+    "location": "X5IWAOKA.BIN:08:C2",
+    "zh": "<00><12>施展<15><02><00>"
+  },
+  {
+    "key": "f054b56d2c36c042",
+    "location": "X5IWAOKA.BIN:08:C3",
+    "zh": "<00>魔力不足<02><00>"
+  },
+  {
+    "key": "0389bdc493910f06",
+    "location": "X5IWAOKA.BIN:08:C4",
+    "zh": "<00>咒文取消了！<02><00>"
+  },
+  {
+    "key": "3027e611550b7096",
+    "location": "X5IWAOKA.BIN:08:C5",
+    "zh": "<00><12>已倒下，<03>無法使用魔法！<02><00>"
+  },
+  {
+    "key": "1cc1f05c88140ac1",
+    "location": "X5IWAOKA.BIN:08:C6",
+    "zh": "<00><12>恢復正常<02><00>"
+  },
+  {
+    "key": "d245f7d082d4196b",
+    "location": "X5IWAOKA.BIN:08:C7",
+    "zh": "<00><12>的攻擊提升<16>！<02><00>"
+  },
+  {
+    "key": "b19c2b46195a7905",
+    "location": "X5IWAOKA.BIN:08:C8",
+    "zh": "<00><12>的防禦提升<16>！<02><00>"
+  },
+  {
+    "key": "993fb6c0b9ebe59f",
+    "location": "X5IWAOKA.BIN:08:C9",
+    "zh": "<00><12>的敏捷提升<16>！<02><00>"
+  },
+  {
+    "key": "e8652d0d7ab44eb9",
+    "location": "X5IWAOKA.BIN:08:CA",
+    "zh": "<00><12>的移動提升<16>！<02><00>"
+  },
+  {
+    "key": "5875c2d833ca306c",
+    "location": "X5IWAOKA.BIN:08:CB",
+    "zh": "<00><12>的運氣提升<16>！<02><00>"
+  },
+  {
+    "key": "963393fdf38a7702",
+    "location": "X5IWAOKA.BIN:08:CC",
+    "zh": "<00><12>的生命上限提升<16>！<02><00>"
+  },
+  {
+    "key": "d224f6218a27f250",
+    "location": "X5IWAOKA.BIN:08:CD",
+    "zh": "<00><12>的魔力上限提升<16>！<02><00>"
+  },
+  {
+    "key": "8e3f8167002dfa30",
+    "location": "X5IWAOKA.BIN:08:CE",
+    "zh": "<00><12>現在是<09><04><08><06>等級<16><08><08><09><01>！<02><00>"
+  },
+  {
+    "key": "69016564f5fb5646",
+    "location": "X5IWAOKA.BIN:08:CF",
+    "zh": "<00>學會<09><04><08><06><15><08><08><09><01>咒文！<02><00>"
+  },
+  {
+    "key": "355ed65dd8e91294",
+    "location": "X5IWAOKA.BIN:08:D0",
+    "zh": "<00><09><04><08><06><15><08><08><09><01>咒文現在是<09><04><08><06>等級<16><08><08><09><01>！<02><00>"
+  },
+  {
+    "key": "1c0d7be21f85566f",
+    "location": "X5IWAOKA.BIN:08:D1",
+    "zh": "<00>但什麼也沒發生<02><00>"
+  },
+  {
+    "key": "0c1ac5ca4ee2fefd",
+    "location": "X5IWAOKA.BIN:08:D2",
+    "zh": "<00><12>因中毒倒下<02><00>"
+  },
+  {
+    "key": "6fdc4158b8c4d636",
+    "location": "X5IWAOKA.BIN:08:D3",
+    "zh": "<00><12>軍敗北了<02><00>"
+  },
+  {
+    "key": "6545b8f7d41dbf6a",
+    "location": "X5IWAOKA.BIN:08:D4",
+    "zh": "<00><12>筋疲力盡<02><00>"
+  },
+  {
+    "key": "9c8f74d6687e5063",
+    "location": "X5IWAOKA.BIN:08:D6",
+    "zh": "<00><10>打開<03>寶箱<01><00>"
+  },
+  {
+    "key": "e812856383b24b3c",
+    "location": "X5IWAOKA.BIN:08:D7",
+    "zh": "<00><10>往<03>花瓶裡看<01><00>"
+  },
+  {
+    "key": "452ce8dc484ac9ab",
+    "location": "X5IWAOKA.BIN:08:D8",
+    "zh": "<00><10>往<03>木桶裡看<01><00>"
+  },
+  {
+    "key": "5b4940e42a10e8ad",
+    "location": "X5IWAOKA.BIN:08:D9",
+    "zh": "<00><10>檢查牆壁<01><00>"
+  },
+  {
+    "key": "4fd05999361185be",
+    "location": "X5IWAOKA.BIN:08:DA",
+    "zh": "<00><10>搜尋<03>正前方<01><00>"
+  },
+  {
+    "key": "a1f071a884c2be7c",
+    "location": "X5IWAOKA.BIN:08:DB",
+    "zh": "<00><10>仔細<03>查看岩石<01><00>"
+  },
+  {
+    "key": "6fc8967b81e6e9dd",
+    "location": "X5IWAOKA.BIN:08:DC",
+    "zh": "<00><10>往<03>洞裡看<01><00>"
+  },
+  {
+    "key": "2112c11b0c66716b",
+    "location": "X5IWAOKA.BIN:08:DD",
+    "zh": "<00><10>檢查<03>墓碑<01><00>"
+  },
+  {
+    "key": "db3c2dc2c376cb6d",
+    "location": "X5IWAOKA.BIN:08:DE",
+    "zh": "<00><10>檢查樹木<01><00>"
+  },
+  {
+    "key": "3215d4c420a244fd",
+    "location": "X5IWAOKA.BIN:08:DF",
+    "zh": "<00><10>往<03>灌木叢裡看<01><00>"
+  },
+  {
+    "key": "db5dbb6177dc7c95",
+    "location": "X5IWAOKA.BIN:08:E0",
+    "zh": "<00><10>檢查門<01><00>"
+  },
+  {
+    "key": "6f81675479b824b0",
+    "location": "X5IWAOKA.BIN:08:E1",
+    "zh": "<00><10>檢查畫作<01><00>"
+  },
+  {
+    "key": "433ee7d82f26b3cd",
+    "location": "X5IWAOKA.BIN:08:E2",
+    "zh": "<00><10>檢查箱子<01><00>"
+  },
+  {
+    "key": "efff3663b52b01dc",
+    "location": "X5IWAOKA.BIN:08:E3",
+    "zh": "<00><10>檢查床鋪<01><00>"
+  },
+  {
+    "key": "d19110a06106080d",
+    "location": "X5IWAOKA.BIN:08:E4",
+    "zh": "<00><10>檢查書櫃<01><00>"
+  },
+  {
+    "key": "893de94349c3538d",
+    "location": "X5IWAOKA.BIN:08:E5",
+    "zh": "<00><10>檢查<03>石棺<01><00>"
+  },
+  {
+    "key": "b9d7786792b08d01",
+    "location": "X5IWAOKA.BIN:08:E6",
+    "zh": "<00><10>檢查壁爐<01><00>"
+  },
+  {
+    "key": "d42d22fdccc07d47",
+    "location": "X5IWAOKA.BIN:08:E7",
+    "zh": "<00><10>往<03>水裡看<01><00>"
+  },
+  {
+    "key": "d323390be4af1a17",
+    "location": "X5IWAOKA.BIN:08:E8",
+    "zh": "<00><10>檢查<03>石柱<01><00>"
+  },
+  {
+    "key": "2d3f2ef99ec759e3",
+    "location": "X5IWAOKA.BIN:08:E9",
+    "zh": "<00><10>檢查<03>石筍<01><00>"
+  },
+  {
+    "key": "71ca4ece985e855a",
+    "location": "X5IWAOKA.BIN:08:EA",
+    "zh": "<00><10>檢查<03>擋板<01><00>"
+  },
+  {
+    "key": "64f891c6d85b58fd",
+    "location": "X5IWAOKA.BIN:08:EB",
+    "zh": "<00><10>往<03>噴泉裡看<01><00>"
+  },
+  {
+    "key": "c2761b803f648abe",
+    "location": "X5IWAOKA.BIN:08:EC",
+    "zh": "<00><10>檢查爐灶<01><00>"
+  },
+  {
+    "key": "b76d1755834e8b0f",
+    "location": "X5IWAOKA.BIN:08:ED",
+    "zh": "<00><10>檢查桌子<01><00>"
+  },
+  {
+    "key": "27a3cfa8121d0d73",
+    "location": "X5IWAOKA.BIN:08:EE",
+    "zh": "<00><10>檢查<03>石像<01><00>"
+  },
+  {
+    "key": "401808dba1118564",
+    "location": "X5IWAOKA.BIN:08:EF",
+    "zh": "<00><10>讀取<03>石上的文字<01><00>"
+  },
+  {
+    "key": "9b830a70026ef347",
+    "location": "X5IWAOKA.BIN:08:F0",
+    "zh": "<00><10>檢查抽屜<01><00>"
+  },
+  {
+    "key": "bd6a0f342036709b",
+    "location": "X5IWAOKA.BIN:08:F1",
+    "zh": "<00><10>檢查架子<01><00>"
+  },
+  {
+    "key": "e212940f87a2d031",
+    "location": "X5IWAOKA.BIN:08:F2",
+    "zh": "<00><10>往桶裡看<01><00>"
+  },
+  {
+    "key": "27d6212b1c10739f",
+    "location": "X5IWAOKA.BIN:08:F5",
+    "zh": "<00>寶箱是空的<02><00>"
+  },
+  {
+    "key": "58ee5cc98b73bf07",
+    "location": "X5IWAOKA.BIN:08:F7",
+    "zh": "<00>裡面是空的<02><00>"
+  },
+  {
+    "key": "ec47eccbbfa12e23",
+    "location": "X5IWAOKA.BIN:08:F8",
+    "zh": "<00>看不出有<03>什麼特別之處<02><00>"
+  },
+  {
+    "key": "0de3b2d8fc8605d8",
+    "location": "X5IWAOKA.BIN:08:FA",
+    "zh": "<00>看來是塊<03>非常堅硬的岩石<02><00>"
+  },
+  {
+    "key": "65e3beacb7aeb5ea",
+    "location": "X5IWAOKA.BIN:08:FB",
+    "zh": "<00>裡面似乎<03>藏著什麼東西……<02><00>"
+  },
+  {
+    "key": "522308110be7b7b7",
+    "location": "X5IWAOKA.BIN:08:FC",
+    "zh": "<00>確實是一座墓碑<02><00>"
+  },
+  {
+    "key": "324a337ddb25210c",
+    "location": "X5IWAOKA.BIN:08:FD",
+    "zh": "<00>長著粗壯的根<02><00>"
+  },
+  {
+    "key": "9868c08d788203b4",
+    "location": "X5IWAOKA.BIN:08:FE",
+    "zh": "<00>什麼也沒有<02><00>"
+  },
+  {
+    "key": "ae655f56a2c68e6e",
+    "location": "X5IWAOKA.BIN:08:FF",
+    "zh": "<00>真是一扇華麗的門<02><00>"
+  },
+  {
+    "key": "a215cc5735d2adb4",
+    "location": "X5BTL314.BIN:08:25",
+    "zh": "<00>匕首<00>"
+  },
+  {
+    "key": "91a3120a8bdad576",
+    "location": "X5BTL314.BIN:08:4F",
+    "zh": "<00>指虎<00>"
+  },
+  {
+    "key": "0799f5b41aaad570",
+    "location": "X5BTL314.BIN:08:9E",
+    "zh": "<00><15>等級<16><00>"
+  },
+  {
+    "key": "c71728b92ba38b8b",
+    "location": "X5BTL314.BIN:08:A0",
+    "zh": "<00><12>發動攻擊<00>"
+  },
+  {
+    "key": "08f3bfde30231e38",
+    "location": "X5BTL314.BIN:08:A1",
+    "zh": "<00>必殺一擊！<00>"
+  },
+  {
+    "key": "1742f19ce19b561e",
+    "location": "X5BTL314.BIN:08:A2",
+    "zh": "<00>最大傷害攻擊！<00>"
+  },
+  {
+    "key": "bc0f2f510b59b8c1",
+    "location": "X5BTL314.BIN:08:A3",
+    "zh": "<00><12>反擊！<00>"
+  },
+  {
+    "key": "bd2795191d7846fe",
+    "location": "X5BTL314.BIN:08:A5",
+    "zh": "<00>反擊！<00>"
+  },
+  {
+    "key": "fbef00537b91409e",
+    "location": "X5BTL314.BIN:08:A6",
+    "zh": "<00><15>等級<16>！<00>"
+  },
+  {
+    "key": "2d179f7d72df2b2f",
+    "location": "X5BTL314.BIN:08:A7",
+    "zh": "<00>必殺<15>等級<16>！<00>"
+  },
+  {
+    "key": "6db65fbebf4ca74b",
+    "location": "X5BTL314.BIN:08:A8",
+    "zh": "<00><12>使用<14><00>"
+  },
+  {
+    "key": "59cb0370e9f8c118",
+    "location": "X5BTL314.BIN:08:A9",
+    "zh": "<00><14>裂開了！<00>"
+  },
+  {
+    "key": "05e4de164fecc5cb",
+    "location": "X5BTL314.BIN:08:AA",
+    "zh": "<00><12>麻痺了！<00>"
+  },
+  {
+    "key": "495d014e44c73dd9",
+    "location": "X5BTL314.BIN:08:AB",
+    "zh": "<00><12>受詛咒而動彈不得！<00>"
+  },
+  {
+    "key": "c288fdeb04c248a1",
+    "location": "X5BTL314.BIN:08:AC",
+    "zh": "<00><12>求饒了！<00>"
+  },
+  {
+    "key": "61da8d8bf85ac921",
+    "location": "X5BTL314.BIN:08:AD",
+    "zh": "<00><12>猛力躍起！<00>"
+  },
+  {
+    "key": "6926cf8b9238e1c1",
+    "location": "X5BTL314.BIN:08:AE",
+    "zh": "<00>噴出灼熱火焰！<00>"
+  },
+  {
+    "key": "8eb698afbc7e8908",
+    "location": "X5BTL314.BIN:08:AF",
+    "zh": "<00>噴出冰凍氣流！<00>"
+  },
+  {
+    "key": "7a752992e6af1552",
+    "location": "X5BTL314.BIN:08:B0",
+    "zh": "<00>噴出閃電！<00>"
+  },
+  {
+    "key": "7adc684b5164ac4d",
+    "location": "X5BTL314.BIN:08:B1",
+    "zh": "<00>掀起強風！<00>"
+  },
+  {
+    "key": "7e277d03cc624265",
+    "location": "X5BTL314.BIN:08:B2",
+    "zh": "<00>召喚邪靈！<00>"
+  },
+  {
+    "key": "d04e64c5e1e896d0",
+    "location": "X5BTL314.BIN:08:B3",
+    "zh": "<00>掀起海嘯！<00>"
+  },
+  {
+    "key": "bb4cc346c62aa8e7",
+    "location": "X5BTL314.BIN:08:B4",
+    "zh": "<00>噴出灼熱酸液！<00>"
+  },
+  {
+    "key": "fe12003a8494c73a",
+    "location": "X5BTL314.BIN:08:B5",
+    "zh": "<00>召喚混沌漩渦！<00>"
+  },
+  {
+    "key": "ae125d05fda2bccf",
+    "location": "X5BTL314.BIN:08:B6",
+    "zh": "<00>噴出水晶碎片！<00>"
+  },
+  {
+    "key": "31af8a8e41e55e45",
+    "location": "X5BTL314.BIN:08:B7",
+    "zh": "<00>噴出冰凍液體！<00>"
+  },
+  {
+    "key": "0518567dce01e70f",
+    "location": "X5BTL314.BIN:08:B8",
+    "zh": "<00>吐出毒性泡沫！<00>"
+  },
+  {
+    "key": "6e5be74ddf4fc452",
+    "location": "X5BTL314.BIN:08:B9",
+    "zh": "<00>吐出酸性泡沫！<00>"
+  },
+  {
+    "key": "7b231e2d6702916e",
+    "location": "X5BTL314.BIN:08:BA",
+    "zh": "<00>噴出灼熱瀝青！<00>"
+  },
+  {
+    "key": "45d29db5aad7dd78",
+    "location": "X5BTL314.BIN:08:BB",
+    "zh": "<00>噴出煉獄火焰！<00>"
+  },
+  {
+    "key": "903716664d16971d",
+    "location": "X5BTL314.BIN:08:BC",
+    "zh": "<00>吐出刺骨寒氣！<00>"
+  },
+  {
+    "key": "1501bae6ebee2a87",
+    "location": "X5BTL314.BIN:08:BD",
+    "zh": "<00><12>已力竭……<00>"
+  },
+  {
+    "key": "7ca8183ea20baf08",
+    "location": "X5BTL314.BIN:08:BE",
+    "zh": "<00><12>受到<16>點傷害！<00>"
+  },
+  {
+    "key": "488eee7f0c121f73",
+    "location": "X5BTL314.BIN:08:C0",
+    "zh": "<00><12>受到<16>點中毒傷害！<00>"
+  },
+  {
+    "key": "66b2c3ba8839c315",
+    "location": "X5BTL314.BIN:08:C1",
+    "zh": "<00><12>受到<16>點詛咒傷害！<00>"
+  },
+  {
+    "key": "37df340af7b5ac8c",
+    "location": "X5BTL314.BIN:08:C2",
+    "zh": "<00><12>的靈魂被吸走了！<00>"
+  },
+  {
+    "key": "3a899cf4d592a7fb",
+    "location": "X5BTL314.BIN:08:C3",
+    "zh": "<00><12>掉落了寶物！<00>"
+  },
+  {
+    "key": "155a9fdf9d499cbc",
+    "location": "X5BTL314.BIN:08:C4",
+    "zh": "<00><12>被徹底消滅了！<00>"
+  },
+  {
+    "key": "caae48bfdd48ec77",
+    "location": "X5BTL314.BIN:08:C5",
+    "zh": "<00><12>壞掉了……<00>"
+  },
+  {
+    "key": "58a2317ca1249167",
+    "location": "X5BTL314.BIN:08:C6",
+    "zh": "<00><12>的魔法被封印了！<00>"
+  },
+  {
+    "key": "734fefa75b762512",
+    "location": "X5BTL314.BIN:08:C7",
+    "zh": "<00><12>恢復<16>點生命！<00>"
+  },
+  {
+    "key": "d3ed0cde4e6ec170",
+    "location": "X5BTL314.BIN:08:C8",
+    "zh": "<00><12>恢復<16>點魔力！<00>"
+  },
+  {
+    "key": "52bc24a141f0fc6d",
+    "location": "X5BTL314.BIN:08:C9",
+    "zh": "<00><12>復活了！<00>"
+  },
+  {
+    "key": "addbca84b9256f86",
+    "location": "X5BTL314.BIN:08:CA",
+    "zh": "<00><12>受到祝福！<00>"
+  },
+  {
+    "key": "3b0dac2919967a72",
+    "location": "X5BTL314.BIN:08:CB",
+    "zh": "<00><12>恢復正常！<00>"
+  },
+  {
+    "key": "77fc9a69082f5cb0",
+    "location": "X5BTL314.BIN:08:CC",
+    "zh": "<00><12>解除了魔法效果！<00>"
+  },
+  {
+    "key": "a77e7ef33a014abf",
+    "location": "X5BTL314.BIN:08:CD",
+    "zh": "<00><12>完全恢復生命！<00>"
+  },
+  {
+    "key": "4774541f5d1bf4f8",
+    "location": "X5BTL314.BIN:08:CE",
+    "zh": "<00><12>完全恢復魔力！<00>"
+  },
+  {
+    "key": "21e0784d24432249",
+    "location": "X5BTL314.BIN:08:CF",
+    "zh": "<00><12>擋下攻擊！<00>"
+  },
+  {
+    "key": "1ed1d677e698162d",
+    "location": "X5BTL314.BIN:08:D0",
+    "zh": "<00><12>閃開了！<00>"
+  },
+  {
+    "key": "1b19fe4ffa826f8a",
+    "location": "X5BTL314.BIN:08:D1",
+    "zh": "<00>無法影響<12><00>"
+  },
+  {
+    "key": "4829c9df1af772e2",
+    "location": "X5BTL314.BIN:08:D5",
+    "zh": "<00><12>受詛咒而無法動彈！<00>"
+  },
+  {
+    "key": "899d9c6aa154c2d1",
+    "location": "X5BTL314.BIN:08:D6",
+    "zh": "<00><12>的攻擊落空！<00>"
+  },
+  {
+    "key": "0e17095694dc543c",
+    "location": "X5BTL314.BIN:08:D7",
+    "zh": "<00><12>吸取<16>點生命！<00>"
+  },
+  {
+    "key": "b5046dc3d69a0b4a",
+    "location": "X5BTL314.BIN:08:D8",
+    "zh": "<00><16>點生命被吸離<12>！<00>"
+  },
+  {
+    "key": "541ed67a4bcf852b",
+    "location": "X5BTL314.BIN:08:DA",
+    "zh": "<00><16>點魔力被吸離<12>！<00>"
+  },
+  {
+    "key": "f344de4128b2e85b",
+    "location": "X5BTL314.BIN:08:DB",
+    "zh": "<00><12>的攻擊提升<16>！<00>"
+  },
+  {
+    "key": "5fdbd938f349f1f6",
+    "location": "X5BTL314.BIN:08:DC",
+    "zh": "<00><12>的防禦提升<16>！<00>"
+  },
+  {
+    "key": "37d358a1906e65dd",
+    "location": "X5BTL314.BIN:08:DD",
+    "zh": "<00><12>的敏捷提升<16>！<00>"
+  },
+  {
+    "key": "04f5cae7ca05cf38",
+    "location": "X5BTL314.BIN:08:DE",
+    "zh": "<00><12>的移動提升<16>！<00>"
+  },
+  {
+    "key": "f2e695158d18cb66",
+    "location": "X5BTL314.BIN:08:DF",
+    "zh": "<00><12>的運氣提升<16>！<00>"
+  },
+  {
+    "key": "b0421931c1efa500",
+    "location": "X5BTL314.BIN:08:E0",
+    "zh": "<00><12>的生命上限提升<16>！<00>"
+  },
+  {
+    "key": "88f14ad6629bde79",
+    "location": "X5BTL314.BIN:08:E1",
+    "zh": "<00><12>的魔力上限提升<16>！<00>"
+  },
+  {
+    "key": "026f9fbe69370074",
+    "location": "X5BTL314.BIN:08:E2",
+    "zh": "<00><12>提升一個等級！<00>"
+  },
+  {
+    "key": "bf5a599ef151bf61",
+    "location": "X5BTL314.BIN:08:E3",
+    "zh": "<00>穿透<12>的魔法屏障！<00>"
+  },
+  {
+    "key": "9b84d8cac940f7c6",
+    "location": "X5BTL314.BIN:08:E4",
+    "zh": "<00><12>的魔法防禦提升！<00>"
+  },
+  {
+    "key": "71a381fe34f9fef5",
+    "location": "X5BTL314.BIN:08:E5",
+    "zh": "<00><12>的攻擊提升！<00>"
+  },
+  {
+    "key": "bd2722661f6495a5",
+    "location": "X5BTL314.BIN:08:E6",
+    "zh": "<00><12>的防禦與敏捷提升！<00>"
+  },
+  {
+    "key": "36aa59557d7f47e5",
+    "location": "X5BTL314.BIN:08:E7",
+    "zh": "<00><12>的防禦與敏捷降低！<00>"
+  },
+  {
+    "key": "aee6fb1493d525fc",
+    "location": "X5BTL314.BIN:08:E8",
+    "zh": "<00><12>睡著了！<00>"
+  },
+  {
+    "key": "da8ff77af1f44f9e",
+    "location": "X5BTL314.BIN:08:E9",
+    "zh": "<00><12>陷入混亂！<00>"
+  },
+  {
+    "key": "68f8172cc6e23d57",
+    "location": "X5BTL314.BIN:08:EA",
+    "zh": "<00><12>陷入幻象！<00>"
+  },
+  {
+    "key": "80a5e26efb781dc3",
+    "location": "X5BTL314.BIN:08:ED",
+    "zh": "<00><12>中毒了！<00>"
+  },
+  {
+    "key": "edbb02b395815cf9",
+    "location": "X5BTL314.BIN:08:EE",
+    "zh": "<00><12>受到魅惑！<00>"
+  },
+  {
+    "key": "78fc3a76d0b3e808",
+    "location": "X5BTL314.BIN:08:EF",
+    "zh": "<00><12>正與邪靈搏鬥！<00>"
+  },
+  {
+    "key": "866b0504299e5556",
+    "location": "X5BTL314.BIN:08:F0",
+    "zh": "<00><12>受到詛咒！<00>"
+  },
+  {
+    "key": "a749691e396402a5",
+    "location": "X5BTL314.BIN:08:F1",
+    "zh": "<00><12>正在吟唱！<00>"
+  },
+  {
+    "key": "c86cd1bb4e85cc23",
+    "location": "X5BTL314.BIN:08:F2",
+    "zh": "<00><12>陷入狂暴！<00>"
+  },
+  {
+    "key": "29b9a85454e77f7b",
+    "location": "X5BTL314.BIN:08:F3",
+    "zh": "<00><12>雙腳凍在原地！<00>"
+  },
+  {
+    "key": "ce79734bc032eeb4",
+    "location": "X5BTL314.BIN:08:F4",
+    "zh": "<00>……已經無法再戰！<00>"
+  },
+  {
+    "key": "f595de22324536ec",
+    "location": "X5BTL314.BIN:08:F5",
+    "zh": "<00>抗性效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "548f7db8faa6450b",
+    "location": "X5BTL314.BIN:08:F6",
+    "zh": "<00>攻擊效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "96953c7b810f6c22",
+    "location": "X5BTL314.BIN:08:F7",
+    "zh": "<00>支援效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "6a7db4a972070a03",
+    "location": "X5BTL314.BIN:08:F8",
+    "zh": "<00>緩速效果在<12>身上消退了！<00>"
+  },
+  {
+    "key": "19f42d1e3fdcc8d6",
+    "location": "X5BTL314.BIN:08:F9",
+    "zh": "<00><12>醒來了！<00>"
+  },
+  {
+    "key": "7f3abff666561ad9",
+    "location": "X5BTL314.BIN:08:FA",
+    "zh": "<00><12>恢復神智！<00>"
+  },
+  {
+    "key": "59080bd38968bc5d",
+    "location": "X5BTL314.BIN:08:FB",
+    "zh": "<00><12>看穿了幻象！<00>"
+  },
+  {
+    "key": "b60b6bea58218060",
+    "location": "X5BTL314.BIN:08:FC",
+    "zh": "<00><12>現在能使用魔法了！<00>"
+  },
+  {
+    "key": "a748f733eecb604c",
+    "location": "X5BTL314.BIN:08:FD",
+    "zh": "<00><12>不再麻痺！<00>"
+  },
+  {
+    "key": "b2b4461f19913302",
+    "location": "X5BTL314.BIN:08:FE",
+    "zh": "<00><12>不再中毒！<00>"
+  },
+  {
+    "key": "3ddc353c1b31e12e",
+    "location": "X5BTL314.BIN:08:FF",
+    "zh": "<00><12>不再受魅惑！<00>"
+  },
+  {
+    "key": "35eb861a9ccd88bd",
+    "location": "X5FED89.BIN:08:EF",
+    "zh": "<00>但你已經拿不下了<02><00>"
+  },
+  {
+    "key": "7317aaa45a9d2c8e",
+    "location": "X5NEOPRO.BIN:08:FC",
+    "zh": "<00><10>無法打開它……<02><00>"
+  }
+]

@@ -37,7 +37,7 @@ def package(source, build_dir, destination, prefix):
         raise ValueError('Test packages must stay in ignored build/ or dist/')
     if not re.fullmatch(r'SF3-[A-Za-z0-9._-]+', prefix):
         raise ValueError('Expected a simple SF3- prefixed package name')
-    release = manifest()
+    release = manifest("B30-R2")
     require_source(source, release)
     report = json.loads((build_dir / 'verification.json').read_text(encoding='utf-8'))
     if not report.get('source_unchanged') or not report.get('audio_included') or report.get('bps_roundtrip') != 'OK':

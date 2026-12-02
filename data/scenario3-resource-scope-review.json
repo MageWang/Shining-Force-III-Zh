@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "status": "read_only_scope_inventory_completed_with_unresolved_translation_and_runtime_scope",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "new_translation_keys": 0,
+  "new_pending_translation_keys": 0,
+  "active_keys": 7416,
+  "pending_keys": 206,
+  "preserved_keys": 422,
+  "unresolved_keys": 3,
+  "unresolved_tokens": [
+    "SU",
+    "es",
+    "kk"
+  ],
+  "bank_or_wording_changes": false,
+  "capacity_work_performed": false,
+  "runtime_executed": false,
+  "formal_release_created": false,
+  "inventory": {
+    "disc_files": 1184,
+    "x5_banks": 75,
+    "nonx5_files": 1109,
+    "extensions": {
+      "(none)": 1,
+      ".BIN": 538,
+      ".CHP": 126,
+      ".CHR": 118,
+      ".CPK": 3,
+      ".DAT": 173,
+      ".ENV": 1,
+      ".FNT": 1,
+      ".MPD": 98,
+      ".SEQ": 30,
+      ".SPR": 5,
+      ".TON": 12,
+      ".TXT": 3
+    },
+    "keyword_ascii_candidates": 81,
+    "keyword_ascii_files": 19,
+    "program_nul_terminated_candidates": 2903,
+    "program_candidate_files": 36
+  },
+  "private_inventory_canonical_sha256": "3fd393d57610b4f07e0b94b93f1f3a558611b0b0c17479090255f8f2b93b3e84",
+  "media": [
+    {
+      "file": "F33OP.CPK",
+      "sha256": "2f9980f7ff69d2212acb2398f863482954b70341855c963857e318ea00fe5d21",
+      "film_version": "1.09",
+      "samples": 1931,
+      "video_frames": 1525,
+      "audio_streams": 1,
+      "subtitle_streams": 0,
+      "width": 320,
+      "height": 224,
+      "table_ticks_per_second": 600,
+      "table_last_frame_end_seconds": 101.66666666666667,
+      "ffprobe_format_duration": "101.666576",
+      "full_video_decode_errors": 0,
+      "contact_sheet": "op-contact.png",
+      "sample_interval_frames": 30,
+      "sample_count": 51,
+      "visual_review_complete": true,
+      "limits": "Sampled frames cannot exclude brief burned-in text; container stream inventory cannot exclude game-rendered overlays or subtitles.",
+      "visual_review_scope": "sampled_frames_only",
+      "observation": "Sampled frames show studio attribution, the main series title and copyright. No dialogue subtitles observed in the samples."
+    },
+    {
+      "file": "F33ED.CPK",
+      "sha256": "bff9bd72e400130e4281877bc57a983d268255d3d7e6ab7c16ae9c3320e44d45",
+      "film_version": "1.09",
+      "samples": 2403,
+      "video_frames": 2403,
+      "audio_streams": 0,
+      "subtitle_streams": 0,
+      "width": 240,
+      "height": 112,
+      "table_ticks_per_second": 2997,
+      "table_last_frame_end_seconds": 79.37804471137804,
+      "ffprobe_format_duration": "0.801802",
+      "full_video_decode_errors": 0,
+      "contact_sheet": "ed-contact.png",
+      "sample_interval_frames": 30,
+      "sample_count": 81,
+      "visual_review_complete": true,
+      "limits": "Sampled frames cannot exclude brief burned-in text; container stream inventory cannot exclude game-rendered overlays or subtitles.",
+      "visual_review_scope": "sampled_frames_only",
+      "observation": "Sampled frames show animation; no readable dialogue text observed in the samples."
+    },
+    {
+      "file": "SEGALOGO.CPK",
+      "sha256": "700617a6725f74021c6aaab2963c40c0f1a4c09e5ff70869f8435ea302634d60",
+      "film_version": "1.09",
+      "samples": 90,
+      "video_frames": 90,
+      "audio_streams": 0,
+      "subtitle_streams": 0,
+      "width": 320,
+      "height": 224,
+      "table_ticks_per_second": 600,
+      "table_last_frame_end_seconds": 6.0,
+      "ffprobe_format_duration": "0.150000",
+      "full_video_decode_errors": 0,
+      "contact_sheet": "sega-contact.png",
+      "sample_interval_frames": 15,
+      "sample_count": 6,
+      "visual_review_complete": true,
+      "limits": "Sampled frames cannot exclude brief burned-in text; container stream inventory cannot exclude game-rendered overlays or subtitles.",
+      "visual_review_scope": "sampled_frames_only",
+      "observation": "Sampled frames show the SEGA brand mark; preserve attribution."
+    }
+  ],
+  "spr_resources": [
+    {
+      "file": "LOGO.SPR",
+      "bytes": 143360,
+      "sha256": "e36c82062bc0ebb0f6e5ffc72a8500a2b5ec00afe773ce311653734170dd248f",
+      "review": "read_only_rgb555_preview",
+      "status": "two_existing_logo_fields_pending_graphics_integration",
+      "runtime_verified": false
+    },
+    {
+      "file": "STTL1.SPR",
+      "bytes": 442368,
+      "sha256": "2e1822c5fab3c17dbc2708aa0ff67fd1a252bb2702ad9db738fdff8b7d8ed0b7",
+      "review": "read_only_rgb555_preview",
+      "status": "six_existing_chapter_drafts_end_prefix_held",
+      "runtime_verified": false
+    },
+    {
+      "file": "ENDING.SPR",
+      "bytes": 286720,
+      "sha256": "3cb8ef024f5a08b3ba7c509b74a3c7db64bed43d4bf63877d428473c1d2c2a8f",
+      "review": "read_only_rgb555_preview",
+      "status": "two_character_illustrations_no_text_observed",
+      "runtime_verified": false
+    },
+    {
+      "file": "ENDLOGO.SPR",
+      "bytes": 143360,
+      "sha256": "4781915b44631747d2b0fc994dae9ba6d7555cf0785f0a19b6e5cad339c5ed61",
+      "review": "read_only_rgb555_preview",
+      "status": "end_held_pending_user_review",
+      "runtime_verified": false
+    },
+    {
+      "file": "NOWLOAD.SPR",
+      "bytes": 12288,
+      "sha256": "c63193deedbe57fa698c9bc629b90cea4334c5ce2973f1d9178e99aa342914cf",
+      "review": "read_only_rgb555_preview",
+      "status": "preserve_upstream_translation_credit",
+      "runtime_verified": false
+    }
+  ],
+  "existing_graphics_draft_fields": 14,
+  "ancillary_text_files": [
+    {
+      "file": "ABSTRACT.TXT",
+      "bytes": 4710,
+      "sha256": "d1e9aec6b55a4543a75e3db6e676f8b09fdc73b1b18ee3ff5ec6a6694ce48d32",
+      "encoding": "cp932",
+      "decoded_characters": 2501,
+      "content_kind": "dated_developer_notes",
+      "source_modified": false,
+      "translated": false,
+      "runtime_use_established": false,
+      "scope": "Ancillary disc documents; not included in the X5 text-key translation metric. No claim of runtime non-use."
+    },
+    {
+      "file": "BIBLIOGR.TXT",
+      "bytes": 911,
+      "sha256": "bf56876c60295898e55c3c5fb320ff89b7df5ae178ec91aef7967bf0f70d3e8a",
+      "encoding": "cp932",
+      "decoded_characters": 619,
+      "content_kind": "series_bibliography",
+      "source_modified": false,
+      "translated": false,
+      "runtime_use_established": false,
+      "scope": "Ancillary disc documents; not included in the X5 text-key translation metric. No claim of runtime non-use."
+    },
+    {
+      "file": "COPYRIGH.TXT",
+      "bytes": 46,
+      "sha256": "7ef703a977bf266ab59d30ac84bd11be7ee0cc7a7ef0759c7670d38243bebe7f",
+      "encoding": "cp932",
+      "decoded_characters": 46,
+      "content_kind": "copyright_notice",
+      "source_modified": false,
+      "translated": false,
+      "runtime_use_established": false,
+      "scope": "Ancillary disc documents; not included in the X5 text-key translation metric. No claim of runtime non-use."
+    }
+  ],
+  "held_program_candidates": [
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Cfg",
+      "offsets": [
+        17572
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "12P",
+      "offsets": [
+        17576
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Snd",
+      "offsets": [
+        17580
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Lod",
+      "offsets": [
+        17584
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Sav",
+      "offsets": [
+        17588
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Itm",
+      "offsets": [
+        17592
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Prm",
+      "offsets": [
+        17596
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Flg",
+      "offsets": [
+        17600
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X003.BIN",
+      "file_sha256": "55e55217e64e2bef9369c60c9d8758acc41c104d7bdbd2cce1dd85ac54407aba",
+      "label": "Scn",
+      "offsets": [
+        17604
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X014.BIN",
+      "file_sha256": "8894b66b11d3d7a41587b2aaca7a928f7919e1ecd53945a4617477e95376f718",
+      "label": "Skill",
+      "offsets": [
+        21144
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X014.BIN",
+      "file_sha256": "8894b66b11d3d7a41587b2aaca7a928f7919e1ecd53945a4617477e95376f718",
+      "label": "No Wait",
+      "offsets": [
+        6724
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X014.BIN",
+      "file_sha256": "8894b66b11d3d7a41587b2aaca7a928f7919e1ecd53945a4617477e95376f718",
+      "label": "Sousa On ",
+      "offsets": [
+        11312
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X014.BIN",
+      "file_sha256": "8894b66b11d3d7a41587b2aaca7a928f7919e1ecd53945a4617477e95376f718",
+      "label": "Sousa Off",
+      "offsets": [
+        11324
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "Name",
+      "offsets": [
+        948
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "Team",
+      "offsets": [
+        956
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "Class",
+      "offsets": [
+        964
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "Level",
+      "offsets": [
+        972
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "Skill",
+      "offsets": [
+        980
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "MUSIC ",
+      "offsets": [
+        2664
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "JINGLE",
+      "offsets": [
+        2672
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "VOICE ",
+      "offsets": [
+        2688
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X018.BIN",
+      "file_sha256": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae",
+      "label": "All Item Honjin",
+      "offsets": [
+        3456
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X032.BIN",
+      "file_sha256": "4c0e30e793bfda6988727d791bcce255672ac12080c3d23bd60910c8284564d6",
+      "label": "Cleared",
+      "offsets": [
+        1332
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X032.BIN",
+      "file_sha256": "4c0e30e793bfda6988727d791bcce255672ac12080c3d23bd60910c8284564d6",
+      "label": "UNKNOWN",
+      "offsets": [
+        1340
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X032.BIN",
+      "file_sha256": "4c0e30e793bfda6988727d791bcce255672ac12080c3d23bd60910c8284564d6",
+      "label": "BROKEN FILE",
+      "offsets": [
+        3680
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X032.BIN",
+      "file_sha256": "4c0e30e793bfda6988727d791bcce255672ac12080c3d23bd60910c8284564d6",
+      "label": "COMPLETE",
+      "offsets": [
+        14628
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X032.BIN",
+      "file_sha256": "4c0e30e793bfda6988727d791bcce255672ac12080c3d23bd60910c8284564d6",
+      "label": "Secret File",
+      "offsets": [
+        14652
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X032.BIN",
+      "file_sha256": "4c0e30e793bfda6988727d791bcce255672ac12080c3d23bd60910c8284564d6",
+      "label": "DEBUG ON   ",
+      "offsets": [
+        25328
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "Voice OFF",
+      "offsets": [
+        84
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "ITEM",
+      "offsets": [
+        1364,
+        5060
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "MAGIC",
+      "offsets": [
+        1372,
+        5068
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "ATTACK",
+      "offsets": [
+        1380,
+        5092
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "GUARD",
+      "offsets": [
+        1388
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "DAMAGE",
+      "offsets": [
+        1396
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "TAIKI",
+      "offsets": [
+        1404
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "HANGEKI",
+      "offsets": [
+        1348,
+        5076
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "ATTACK2",
+      "offsets": [
+        1356,
+        5084
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "Attack",
+      "offsets": [
+        6432
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "Hangeki",
+      "offsets": [
+        6440
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X046.BIN",
+      "file_sha256": "d439b599c1b96f45675aea640e6bd2395fd2718d372650f4dc34974be56e74ad",
+      "label": "Clip",
+      "offsets": [
+        9412
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    },
+    {
+      "file": "X049.BIN",
+      "file_sha256": "cb9ab08dab41d91c6d4451c3b67ddf45f04e14ae35dd873d2d207dcf344d2a59",
+      "label": "Start",
+      "offsets": [
+        500
+      ],
+      "status": "held_pending_user_review",
+      "runtime_visibility_verified": false
+    }
+  ],
+  "su_followup": {
+    "method": "Concrete operand provenance and one interprocedural status-byte producer trace; no prior CFG rerun.",
+    "input_hashes": {
+      "X017.BIN": "0d9956de5d84d8644fa789c324abd836ca698802716ff35633346fcf495771a4",
+      "X018.BIN": "18e1a423f359c952e8f32e3540e4323a8a826cc222059bfd143dfeb415a3d6ae"
+    },
+    "previous_unknown_calls": 246,
+    "selected_calls_adjudicated": 17,
+    "remaining_previous_unknown_calls": 229,
+    "other_width_size_unknown_calls_unchanged": 17,
+    "local_exclusions": [
+      {
+        "file": "X017.BIN",
+        "call_offset": "0xFEE",
+        "local_formula": "zero_extend_u8(actor[0x78]) + 0x19F",
+        "contains_0085": false
+      },
+      {
+        "file": "X017.BIN",
+        "call_offset": "0x15D6",
+        "local_formula": "zero_extend_u8(actor[0x78]) + 0x19F",
+        "contains_0085": false
+      },
+      {
+        "file": "X017.BIN",
+        "call_offset": "0x53A2",
+        "local_formula": "zero_extend_u8(actor[0x78]) + 0x19F",
+        "contains_0085": false
+      },
+      {
+        "file": "X017.BIN",
+        "call_offset": "0x19E0",
+        "local_formula": "zero_extend_u8(stack list entry) + 0x4D2",
+        "contains_0085": false
+      },
+      {
+        "file": "X017.BIN",
+        "call_offset": "0x1B84",
+        "local_formula": "(value & 0x1FF) + 0x51C",
+        "contains_0085": false
+      },
+      {
+        "file": "X017.BIN",
+        "call_offset": "0x20B0",
+        "local_formula": "(value & 0x1FF) + 0x51C",
+        "contains_0085": false
+      },
+      {
+        "file": "X017.BIN",
+        "call_offset": "0x1F3C",
+        "local_formula": "producer 1..10; 8->9, >8 adds 2; then +0xC2",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x510",
+        "local_formula": "zero_extend_u8(actor[0x78]) + 0x19F",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x674",
+        "local_formula": "zero_extend_u8(actor[0x78]) + 0x19F",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1A6A",
+        "local_formula": "zero_extend_u8(field) + 0x111",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1A94",
+        "local_formula": "zero_extend_u8(field) + 0x113",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1B10",
+        "local_formula": "zero_extend_u8(field) + 0x117",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1B32",
+        "local_formula": "zero_extend_u8(field) + 0x111",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1B6C",
+        "local_formula": "zero_extend_u8(field) + 0x111",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1B8C",
+        "local_formula": "zero_extend_u8(field) + 0x111",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1C14",
+        "local_formula": "zero_extend_u8(field) + 0x111",
+        "contains_0085": false
+      },
+      {
+        "file": "X018.BIN",
+        "call_offset": "0x1C5E",
+        "local_formula": "zero_extend_u8(field) + 0x119",
+        "contains_0085": false
+      }
+    ],
+    "result": "unresolved_no_new_translation",
+    "limitations": [
+      "Only these selected previous unknown calls were adjudicated.",
+      "This report does not claim all callers, native reachability, or runtime behavior are established.",
+      "Remaining unknown indirect/global/parameter calls and bounded-analysis omissions still prevent a no-use conclusion.",
+      "No new evidence associates source 00:85 with Support or Succumb. Retain SU as unresolved.",
+      "No game execution, hooks, RAM edits, game file edits, public edits, engine or library changes."
+    ]
+  },
+  "unchanged_input_and_image_check": {
+    "date": "2026-11-26",
+    "unchanged_active_input_fingerprints": 46,
+    "unchanged_active_and_pending_translation_files": 45,
+    "combined_input_files_unchanged_from_HEAD": 48,
+    "active_image_sha256": "f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e",
+    "new_runtime_executed": false,
+    "runtime_evidence_date": "2026-11-13"
+  },
+  "limitations": [
+    "Inventorying all files does not decode all compressed resources or prove all text is known.",
+    "ASCII heuristics include false positives and omit short, non-ASCII or encoded strings.",
+    "Program candidate labels have verified source bytes, not verified runtime callsites or player visibility.",
+    "No subtitle streams reported by ffprobe does not exclude burned-in text or game-rendered overlays.",
+    "Visual video review samples 138 frames, not all 4,018 frames. Full decode validates decodability, not absence of brief text.",
+    "FILM table timestamps are used for sample positions. ffprobe format durations for ED and SEGA disagree with table timing; do not truncate at those values.",
+    "Ancillary TXT notes are not translated or added to the gameplay key denominator; their runtime use remains unestablished.",
+    "End, embedded program labels and credits remain held. No source images, engine, emulator settings or saves modified.",
+    "Known translation structural checks retain their 2026-11-20 evidence date; runtime evidence retains 2026-11-13."
+  ],
+  "public_content_check": {
+    "indexed_files": 201,
+    "issues": 0,
+    "build_inputs_changed": false,
+    "bank_rebuild_repeated": false,
+    "new_runtime_executed": false
+  },
+  "later_review_correction": {
+    "date": "2026-11-26",
+    "finding": "STTL1 last region is Final Chapter, not a blank banner; corrected during integration.",
+    "current_evidence": "data/scenario3-integration-validation.json"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "status": "reviewed_companion_document_drafts_not_integrated",
+  "counts_toward_x5_keys": false,
+  "active_translation_keys_added": 0,
+  "pending_x5_keys_added": 0,
+  "source_track_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "journal_source": {
+    "file": "ABSTRACT.TXT",
+    "encoding": "cp932",
+    "bytes": 4710,
+    "sha256": "d1e9aec6b55a4543a75e3db6e676f8b09fdc73b1b18ee3ff5ec6a6694ce48d32"
+  },
+  "journal": [
+    {
+      "date": "1996-12-04",
+      "source_span_utf8_sha256": "e1ddb9103c6999dd2ebbbbc63e8b5c49bb7efc7a11142536ccd9d0f4a35d1e6b",
+      "source_start_line": 1,
+      "source_end_line": 9,
+      "source_characters": 248,
+      "zh": "那款昔日在 SEGA Mega Drive 上風靡一時的名作《Shining Force》！\n從長眠中甦醒，終於要在 Saturn 登場。\n截至 1996 年 12 月，還什麼都沒定案，\n《Shining Force》系列最新作《Shining Force III》（暫名）開始製作！\n就像《Shining the Holy Ark》在製作過程中改了標題一樣，\n《Shining Force III》接下來會變成什麼樣，完全不知道！\n總之先懷著熱切期待的心情看下去吧！目標是 97 年度發售！\n說不定《Shining Force I》、《Shining Force II》也有可能重製……\n（96/12/04 Y.TAGUCHI）"
+    },
+    {
+      "date": "1997-05-19",
+      "source_span_utf8_sha256": "20d6b1d757ead542bdbb2792871872439c927a1b1fbc98258c692035efbd911c",
+      "source_start_line": 11,
+      "source_end_line": 20,
+      "source_characters": 326,
+      "zh": "距離上次留言已經過了將近半年。不知不覺間，它變成了三部曲。\n而且第一部預定在年底發售。\n系統程式方面，經過《Shining the Holy Ark》海外版和各種測試程式，徹底研究硬體之後，\n性能有了大幅提升。尤其是 CD-ROM 相關部分，速度提升了約 200%！（本公司比較值）\n音效系統也加入了新功能，圖像方面也嘗試了各種提升繪製效率的方法。\n新開發的多邊形動畫工具和地圖製作系統，完成度也相當出色。\n這次的系統也許值得自豪一下。\n不過，遊戲部分的程式還沒進展到可以玩的階段……\n（97/5/19 Y.TAGUCHI）"
+    },
+    {
+      "date": "1997-11-13",
+      "source_span_utf8_sha256": "263ff6d2bfaf3ad849891f1598bdf57f7b67a6827d2c9687d52a32485b542c8a",
+      "source_start_line": 22,
+      "source_end_line": 25,
+      "source_characters": 86,
+      "zh": "不知不覺間，母片交付的日子就快到了。\n看來應該能順利完成。\n詳細情況等發售後再寫到首頁上吧。\n（97/11/13 Y.TAGUCHI）"
+    },
+    {
+      "date": "1998-06-11",
+      "source_span_utf8_sha256": "2c196b67fb1c8c6b0abd4da3c0313cf2d3dae499c57165bb7d65bda5cd0f1a5b",
+      "source_start_line": 27,
+      "source_end_line": 42,
+      "source_characters": 560,
+      "zh": "哎呀，故事也來到第三部，終於迎來完結的時刻了。\n《Shining Force III》第二部時，我忙著趕進度，完全忘了寫這份製作筆記，\n所以這次會好好寫。至於怎樣才算好好寫，先不管了。\n很遺憾，《Shining Force I》和《II》在 Saturn 上重製一事，最後不了了之。\n原因是開發時程和人力的問題。像 SEGA AGES 使用的移植指引，\n因為 ROM 卡匣的容量問題，無法原樣套用；但若以 CD 存取為前提來製作，\n那就不只是移植，簡直得整個重做。既然如此，與其把精力花在那上面，\n不如集中投入第三部，最後就這麼決定了。\n也曾提議把移植工作外包，不過如前所述，技術上的問題實在太多，\n很遺憾，也沒有廠商願意接手。\n就在這些事情進行之際，SEGA 發表了新主機「Dreamcast」。\n明明說好等第三部推出後才發表的……不過，第三部\n會在 Saturn 上推出喔。移植到新主機嗎？目前還沒這麼打算。是的。\n硬要翻成日文，大概是「夢的空殼」，聽起來真不吉利。那「夢的鑄型」呢？\n「夢的角色分配」也有，但意思不一樣了。\n（98/6/11 Y.TAGUCHI）"
+    },
+    {
+      "date": "1998-08-07",
+      "source_span_utf8_sha256": "b18ad85086b385981e5d29bebec165cfe88681c9bb5fc238d7f1996c72def727",
+      "source_start_line": 44,
+      "source_end_line": 51,
+      "source_characters": 155,
+      "zh": "最近 SEGA 的廣告，我怎麼樣都喜歡不起來。\n話說回來，距離母片完成只剩十天。\n今年看來也沒辦法在盂蘭盆節放暑假了。\n不，搞不好連暑假都放不成？\n昨天收到了劇情的結局部分。\n現在真是一團忙亂。\n啊！伺服器磁碟空間滿了！！！\n（98/8/7 Y.TAGUCHI）"
+    },
+    {
+      "date": "1998-08-20",
+      "source_span_utf8_sha256": "4068dbb9e1b1f47ad0ddd4fa7f6f691ca660e690658181ba4629e481eff2d382",
+      "source_start_line": 53,
+      "source_end_line": 78,
+      "source_characters": 810,
+      "zh": "母片完成前一天。技術方面的牢騷。\n這一年來，我們一直為音效驅動程式的故障所苦。\n到了現在，總算找出了它發生的時機，記錄於此，供日後參考。\n至於究竟是誰、為了什麼要參考，這時候就先不管了。\n這個音效驅動程式最多可以同時播放八個音序。\n不過，在啟用效果處理的狀態下，受限於發聲數量和處理能力，實際上\n頂多只能應付一首曲子加上效果音。\n每個音序都可以控制音量、暫停、繼續等操作；但例如暫停正在播放的曲子，\n再播放另一首曲子時，不知道是不是負載累積了，或是破壞了內部工作區，\n詳情不明，但可同時發聲的聲部數會逐漸減少，結果就會發生效果音不出聲、\n曲子只剩下寥寥幾個音等各種故障。\n一開始我以為是握手失敗，導致請求被漏接，但看來似乎不是。（即使真是如此，\n也同樣無可救藥。）\n直到《Shining Force III》第二部為止，我們都是用「戰鬥地圖音樂暫停 →\n戰鬥場景音樂＋效果音 → 地圖音樂恢復」這種組合；如今看來，這正是\n音效問題的元凶。\n到了第三部，戰鬥場景結束後，地圖音樂不再從進入戰鬥場景時\n的位置恢復播放，這項功能被乾脆地砍掉了，改成照常從曲子的開頭重新播放，\n原因就在於此。\n另外，立體聲與單聲道的切換，在音序播放途中無法正常運作。\n要確保切換確實套用到音序上，似乎必須先停止音序，再重新播放。\nDreamcast 上請做個像樣的音效驅動程式吧。\n反正大概也不會再用了。\n（98/8/20 Y.TAGUCHI）"
+    },
+    {
+      "date": "1998-08-23",
+      "source_span_utf8_sha256": "5157366f96f14842a54d1ed66b279f4f5da70c94e790cebda9c7c2ec0bdba216",
+      "source_start_line": 80,
+      "source_end_line": 86,
+      "source_characters": 229,
+      "zh": "雖然已經過了預定的母片完成日，總算還是完成了。\n另外還加了一個附加功能，可以接續第三部的通關資料（？）\n重新開始遊玩第三部。用這份資料開始時，角色一開始就已轉職為\n最上級職業，還會帶著理應不可能持有的道具，因此劇情上也會出現前後不一致的地方；\n不過，這終究只是供人玩玩的功能，別想得太認真。\n好啦，接下來輪到 Premium Disc 了。（待續）\n（98/8/23 Y.TAGUCHI）"
+    }
+  ],
+  "bibliography_source": {
+    "file": "BIBLIOGR.TXT",
+    "encoding": "cp932",
+    "bytes": 911,
+    "sha256": "bf56876c60295898e55c3c5fb320ff89b7df5ae178ec91aef7967bf0f70d3e8a"
+  },
+  "bibliography": [
+    {
+      "source_line": 1,
+      "source_line_cp932_sha256": "58fe7ec7d7fffb4d8d3cc24bc516b562c40e8eb19f0ff48781c13dfda9e4a8e0",
+      "platform": "Mega Drive",
+      "title_zh": "Shining and the Darkness",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1991
+    },
+    {
+      "source_line": 2,
+      "source_line_cp932_sha256": "e8ab26d765a3044c3097701599d29f73b12f967c88d7aabed31256f6a5ecdda1",
+      "platform": "Mega Drive",
+      "title_zh": "Shining Force：諸神的遺產",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1992
+    },
+    {
+      "source_line": 3,
+      "source_line_cp932_sha256": "f524ec947a1a041b855125bfe1425feff6d6f652d20b830453811cd4da56db36",
+      "platform": "Game Gear",
+      "title_zh": "Shining Force 外傳＃1：遠征邪神之國",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1992
+    },
+    {
+      "source_line": 4,
+      "source_line_cp932_sha256": "130dfabcf01e3883c6bea34b3b6d91900dbc639de4d88d65fb8c71471a629fec",
+      "platform": "Game Gear",
+      "title_zh": "Shining Force 外傳＃2：邪神覺醒",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1993
+    },
+    {
+      "source_line": 5,
+      "source_line_cp932_sha256": "04eb54b90a43bc3ad957e2cd401818b353c730dd2edc29d1edb1f54812a26224",
+      "platform": "Mega Drive",
+      "title_zh": "Shining Force II：古代的封印",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1993
+    },
+    {
+      "source_line": 6,
+      "source_line_cp932_sha256": "90af34c8f921162f38365d77b257812b63e3a3768f598be9f228c06ee1f51a9c",
+      "platform": "Mega-CD",
+      "title_zh": "Shining Force CD",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1994
+    },
+    {
+      "source_line": 7,
+      "source_line_cp932_sha256": "bf86a357c577c350d58435ce7351e9e87e378f776ed032bdc0a94c9fd706bf10",
+      "platform": "Game Gear",
+      "title_zh": "Shining Force 外傳＃3：最終衝突",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1995
+    },
+    {
+      "source_line": 8,
+      "source_line_cp932_sha256": "33b536e593bb9e0391c63d8687d292ee75eb60ffc9a3cdca8c1b9901945e73af",
+      "platform": "SEGA Saturn",
+      "title_zh": "Shining Wisdom",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1995
+    },
+    {
+      "source_line": 9,
+      "source_line_cp932_sha256": "9e9e2e5f9f5ca4493232e5c95f146931b5177391735eb995bdfaf89d012536c2",
+      "platform": "SEGA Saturn",
+      "title_zh": "Shining the Holy Ark",
+      "credited_company": "SONIC",
+      "source_year": 1996
+    },
+    {
+      "source_line": 10,
+      "source_line_cp932_sha256": "97c3c51611377bb30a0fc4c85274131201d8d99d35513c091d0588e45f7201a6",
+      "platform": "SEGA Saturn",
+      "title_zh": "Shining Force III 第一部：王都的巨神",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1997
+    },
+    {
+      "source_line": 11,
+      "source_line_cp932_sha256": "0072680ffce81fd8d432775ac598727c96715c4abe4c1a49459851fff08b0fbd",
+      "platform": "SEGA Saturn",
+      "title_zh": "Shining Force III 第二部：被盯上的神子",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1997
+    },
+    {
+      "source_line": 12,
+      "source_line_cp932_sha256": "bdcf3d66474013002752e2ec6a6864340e9919f4ec765637c93705704d654e33",
+      "platform": "SEGA Saturn",
+      "title_zh": "Shining Force III 第三部：冰壁的邪神",
+      "credited_company": "SEGA ENTERPRISES",
+      "source_year": 1997
+    }
+  ],
+  "footer": {
+    "original_urls_preserved": true,
+    "planning_and_development_zh": "企劃・開發：Camelot株式會社"
+  },
+  "copyright_notice": {
+    "file": "COPYRIGH.TXT",
+    "status": "preserve_original_notice",
+    "sha256": "7ef703a977bf266ab59d30ac84bd11be7ee0cc7a7ef0759c7670d38243bebe7f"
+  },
+  "review": {
+    "draft_agent": "gpt-6-luna",
+    "root_reviewed_all_seven_journal_entries": true,
+    "root_translated_twelve_bibliography_rows": true,
+    "journal_entries": 7,
+    "bibliography_rows": 12,
+    "cjk_characters": 1402,
+    "unique_cjk_characters": 476,
+    "cjk_font_missing": 0,
+    "utf8_readback_checked": true,
+    "semantic_corrections": [
+      "Keep Scenario 3 distinct from the whole Shining Force III trilogy, especially same-scenario clear-data restart.",
+      "Audio processing effects are distinct from sound effects; preserve uncertainty about the driver failure cause.",
+      "Keep 200% and fiscal-year wording without converting either to a different numerical claim.",
+      "Correct Dreamcast casting wordplay and retain the source bibliography year, including 1997 for its third-part entry."
+    ]
+  },
+  "limits": [
+    "Ancillary disc document translations; game UI and dialogue key metrics remain unchanged.",
+    "Historical developer statements are not new tests, emulator configuration advice, or evidence of trilogy save compatibility.",
+    "Bibliography subtitles translate the Japanese source document, not the different English-v24 release subtitles.",
+    "No original TXT, X5 bank, image, font, engine, emulator configuration or save has been modified.",
+    "File runtime use is not established. Copyright notices, original URLs and author attribution are preserved."
+  ]
+}

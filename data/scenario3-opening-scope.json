@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "source": {
+    "game": "Shining Force III Scenario 3",
+    "edition": "English v24",
+    "track": "Track 1",
+    "sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a"
+  },
+  "scope": "Opening/early script triage only; not a whole-story classification.",
+  "opening_evidence": {
+    "direct_disc_text": true,
+    "load_table_reference": true,
+    "runtime_confirmed": true,
+    "x002_table_address": "0x57D0",
+    "entries": [
+      {
+        "load_list_entry": 1,
+        "label": "DREAM",
+        "bank": "X5DREAM.BIN",
+        "x002_offset": "0x57E0"
+      },
+      {
+        "load_list_entry": 2,
+        "label": "COMPLETE",
+        "bank": "X5DREAM.BIN",
+        "x002_offset": "0x57F0"
+      }
+    ],
+    "runtime_scope": "Final prototype RAM bank match at frame 1200; selected opening dialogue visually checked. Later branches and event order remain unverified."
+  },
+  "first_translation_batch": {
+    "bank": "X5DREAM.BIN",
+    "locations": [
+      "09:68-09:9F"
+    ],
+    "record_count": 56,
+    "globally_unique_source_records": 56,
+    "approximate_english_words": 418,
+    "role_labels": [
+      "Gabriel",
+      "Fey",
+      "hero-name placeholders"
+    ],
+    "content_types": [
+      "opening dialogue",
+      "prior-scenario history questions",
+      "hero descriptions and naming prompts"
+    ],
+    "status": "56 reviewed translations integrated into DREAM internal prototype; selected opening dialogue visually verified; full branch coverage pending"
+  },
+  "candidate_banks": [
+    {
+      "bank": "X5DREAM.BIN",
+      "purpose": "opening candidate confirmed by S3 LoadList entry 1; includes unique page 9 opening block",
+      "evidence": "disc text + S3 load table + final prototype RAM bank match and opening screenshots"
+    },
+    {
+      "bank": "X5SAMPLE.BIN",
+      "purpose": "test/sample candidate; same page 9 records are shared globally",
+      "evidence": "disc text + table rows identify test maps; not opening evidence"
+    },
+    {
+      "bank": "X5OP201.BIN",
+      "purpose": "dialogue candidate checked; page 8 includes shared equipment prompts",
+      "evidence": "disc text; opening route not established"
+    },
+    {
+      "bank": "X5BTL399.BIN",
+      "purpose": "S3 LoadList BTL301 entry resolves this first-battle common-text bank",
+      "evidence": "Load table plus runtime RAM hash at continuation frame 35700; flagship deck battle start visually confirmed"
+    }
+  ],
+  "opening_julian_gracia_donhort": {
+    "status": "early flagship scene located in X5HNSNOP.BIN",
+    "evidence": "RAM bank hash and source dialogue/portraits; Gracia/Donhort use original dynamic name arguments 20/21, Julian uses 08",
+    "name_policy": "Editable player-name records remain unchanged; no Scenario 1 offsets reused."
+  },
+  "classification_cautions": {
+    "DREAM_page_8": "shared skill text",
+    "DREAM_page_9": "mixed: opening block 09:68-09:9F is distinct; other page 9 rows include common scene descriptions",
+    "BTL304_page_9": "contains shared battle messages",
+    "BTL304_page_10": "only some trial story text",
+    "OP201_page_8": "equipment prompts; not proof of story scope"
+  },
+  "excluded_from_this_task": [
+    "end text",
+    "hard-coded program text"
+  ],
+  "translation_name_policy": "Do not infer Chinese character names in this triage.",
+  "followup_batches": [
+    {
+      "translation": "dream_extra",
+      "bank": "X5DREAM.BIN",
+      "range": "09:A0-09:CC",
+      "records": 45,
+      "status": "reviewed and compiled; includes naming, farewell and load/completion dialogue"
+    },
+    {
+      "translation": "flagship",
+      "bank": "X5HNSNOP.BIN",
+      "range": "09:66-09:CC",
+      "records": 103,
+      "status": "reviewed and compiled; full event/branch coverage pending"
+    }
+  ],
+  "runtime_route": {
+    "discovery_image_sha256": "e95b30544d7e2282dbb95ea5bf88a90f5e1c865d476e13cf74094ffdee1b390c",
+    "fresh_boot": [
+      {
+        "frame": 1200,
+        "bank": "X5DREAM.BIN"
+      },
+      {
+        "frame": 19200,
+        "bank": "X5HNSNOP.BIN"
+      }
+    ],
+    "continuation": {
+      "state_origin_frame": 20400,
+      "matches": [
+        {
+          "frame_since_continuation": 300,
+          "bank": "X5HNSNOP.BIN"
+        },
+        {
+          "frame_since_continuation": 35700,
+          "bank": "X5BTL399.BIN"
+        }
+      ]
+    },
+    "visual_scope": "Flagship deck opening dialogue and first battle start. No battle completion or post-battle route verified."
+  },
+  "latest_three_bank_validation": {
+    "target_sha256": "b0347f11991d2cee2641e836b05cf14d88949a15d0a792ec093e918d22e84d6a",
+    "fresh_boot_frames": 56400,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 19200,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 55800,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "battle_message_continuation_frames": 400,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical original three-bank image only. Current translation-pass changes all three banks; fresh evidence is in latest_integrated_validation."
+  },
+  "latest_ten_bank_validation": {
+    "target_sha256": "4bf6939e9d0b5ab6e05d6c1ad300261d08f2700967456608b140cf284c4329d6",
+    "fresh_boot_frames": 6000,
+    "new_seven_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical ten-bank prototype; latest sixteen-bank validation is recorded separately."
+  },
+  "latest_sixteen_bank_validation": {
+    "target_sha256": "a6267572e704923836ae5d3a98720725b5b99832ec15b4abeaebda78da7e05f9",
+    "fresh_boot_frames": 6000,
+    "previous_ten_bank_bytes_identical": true,
+    "new_six_banks_gameplay_verified": false,
+    "previous_seven_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical sixteen-bank prototype; latest integrated image evidence is separate."
+  },
+  "latest_integrated_validation": {
+    "bank_count": 71,
+    "target_sha256": "f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 0,
+    "modified_previous_banks": [
+      "X5ASBRK3.BIN",
+      "X5ASCASL.BIN",
+      "X5ASPI_H.BIN",
+      "X5BARRIE.BIN",
+      "X5BEER.BIN",
+      "X5BEERIN.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5BTL304.BIN",
+      "X5BTL305.BIN",
+      "X5BTL309.BIN",
+      "X5BTL311.BIN",
+      "X5BTL313.BIN",
+      "X5BTL314.BIN",
+      "X5BTL317.BIN",
+      "X5BTL318.BIN",
+      "X5BTL320.BIN",
+      "X5BTL324.BIN",
+      "X5BTL325.BIN",
+      "X5BTL399.BIN",
+      "X5BTL91.BIN",
+      "X5BTL92.BIN",
+      "X5BTLA3.BIN",
+      "X5BTLA5.BIN",
+      "X5BTLAHL.BIN",
+      "X5BUBBLE.BIN",
+      "X5DLMAIN.BIN",
+      "X5DLMANT.BIN",
+      "X5DLMA_C.BIN",
+      "X5DLMA_J.BIN",
+      "X5DREAM.BIN",
+      "X5DST_C.BIN",
+      "X5DST_I.BIN",
+      "X5DST_J.BIN",
+      "X5DST_T.BIN",
+      "X5FED89.BIN",
+      "X5FEDEND.BIN",
+      "X5FNKA01.BIN",
+      "X5FNKA6.BIN",
+      "X5FUTTO.BIN",
+      "X5FUT_CJ.BIN",
+      "X5GL_C.BIN",
+      "X5GL_J.BIN",
+      "X5GUILD.BIN",
+      "X5HARBOR.BIN",
+      "X5HNEND2.BIN",
+      "X5HNSNOP.BIN",
+      "X5HOWLET.BIN",
+      "X5HOW_J.BIN",
+      "X5IWAOKA.BIN",
+      "X5JINMEI.BIN",
+      "X5LEMIN2.BIN",
+      "X5LEMO1C.BIN",
+      "X5LEMO2C.BIN",
+      "X5LEMO2J.BIN",
+      "X5LEMO3J.BIN",
+      "X5LEMOIN.BIN",
+      "X5LEMON.BIN",
+      "X5LEMONC.BIN",
+      "X5LEMO_C.BIN",
+      "X5LEMO_J.BIN",
+      "X5MAYA.BIN",
+      "X5MAYAIN.BIN",
+      "X5MAYA_J.BIN",
+      "X5NEOPRO.BIN",
+      "X5NISI.BIN",
+      "X5OHRAL.BIN",
+      "X5OHRA_J.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN",
+      "X5Z_AS.BIN"
+    ],
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "selected_item_name_and_description_verified": true,
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "Current translation-pass samples only; all-bank, pending-draft and complete-menu verification remain pending.",
+    "evidence": "data/scenario3-prototype-validation.json"
+  },
+  "previous_twenty_seven_bank_validation": {
+    "bank_count": 27,
+    "target_sha256": "8a60877b7c246a01d36efe4d12d90a2c5b3fa27e1a25a5298f70c49a665927a7",
+    "fresh_boot_frames": 6000,
+    "previous_sixteen_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_thirteen_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical 27-bank prototype; latest integrated image evidence is separate."
+  },
+  "previous_thirty_nine_bank_validation": {
+    "bank_count": 39,
+    "target_sha256": "4337d6e2f4ba0b0cc02381e2a537d926df7cf20a5edcde52195e2df8f4269b69",
+    "fresh_boot_frames": 6000,
+    "previous_twenty_seven_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_twenty_four_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical 39-bank prototype; latest integrated image evidence is separate."
+  },
+  "previous_fifty_bank_validation": {
+    "bank_count": 50,
+    "target_sha256": "f1a94ea9ec4c6b7760141e204320e0782ecb5083c71c68359c0036d519914a5d",
+    "fresh_boot_frames": 6000,
+    "previous_thirty_nine_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_thirty_six_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical 50-bank prototype; latest integrated image evidence is separate."
+  },
+  "previous_sixty_one_bank_validation": {
+    "bank_count": 61,
+    "target_sha256": "630cc2d3579c1e6cfe6a39ea4aa6fdad3a7f24b3cc49cb87f9da8c0df263088c",
+    "fresh_boot_frames": 6000,
+    "previous_fifty_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_forty_seven_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical 61-bank prototype; latest integrated image evidence is separate."
+  },
+  "previous_sixty_seven_bank_validation": {
+    "bank_count": 67,
+    "target_sha256": "cd55f1f120a863ec56ddb00a10df0189c9365bef93791c59747835e937403960",
+    "fresh_boot_frames": 6000,
+    "previous_sixty_one_bank_bytes_identical": true,
+    "new_scene_banks_gameplay_verified": false,
+    "previous_fifty_eight_scene_banks_gameplay_verified": false,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical +10E 67-bank prototype; latest common-text expansion changes two banks."
+  },
+  "previous_plus10f_validation": {
+    "bank_count": 67,
+    "target_sha256": "ee53993a8f46907cf14e821ac27e5a8d35e2f64007e31c001d3c283e24d89964",
+    "fresh_boot_frames": 6000,
+    "unchanged_previous_bank_count": 65,
+    "modified_previous_banks": [
+      "X5BTLA3.BIN",
+      "X5LEMONC.BIN"
+    ],
+    "historical_three_runtime_banks_identical": true,
+    "new_scene_banks_added": 0,
+    "common_text_menus_verified": false,
+    "scene_banks_awaiting_gameplay_verification": 64,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical +10F prototype; latest expanded branches and dossier evidence is separate."
+  },
+  "previous_plus10g_validation": {
+    "bank_count": 71,
+    "target_sha256": "0c14917e4ef03b152dc75c61032d13734a22e2ef20cc09cd3ba3d48cb84a45fb",
+    "fresh_boot_frames": 6000,
+    "unchanged_previous_bank_count": 59,
+    "modified_previous_banks": [
+      "X5BTL304.BIN",
+      "X5BTL314.BIN",
+      "X5BTL399.BIN",
+      "X5BTLAHL.BIN",
+      "X5DST_C.BIN",
+      "X5FED89.BIN",
+      "X5FUTTO.BIN",
+      "X5IWAOKA.BIN"
+    ],
+    "new_banks": [
+      "X5JINMEI.BIN",
+      "X5NEOPRO.BIN",
+      "X5OP201.BIN",
+      "X5SAMPLE.BIN"
+    ],
+    "historical_dream_and_flagship_banks_identical": true,
+    "historical_first_battle_bank_identical": false,
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 69,
+    "evidence": "data/scenario3-prototype-validation.json",
+    "scope": "Historical +10G image; H and I evidence are recorded separately."
+  },
+  "previous_rollout_h_validation": {
+    "bank_count": 71,
+    "target_sha256": "5e426e3318b3a0f7beb1dd826a4a849cfacb9e390c611babc4debf39f254a779",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 68,
+    "modified_previous_banks": [
+      "X5BTL399.BIN",
+      "X5DST_I.BIN",
+      "X5HNSNOP.BIN"
+    ],
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "Historical H image; I and J fresh samples are recorded separately.",
+    "evidence": "data/scenario3-prototype-validation.json"
+  },
+  "previous_rollout_i_validation": {
+    "bank_count": 71,
+    "target_sha256": "ae01fb249c7c4ade22749f6927e8eca1ba23c7afd50471ba2f189b96864725e5",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 66,
+    "modified_previous_banks": [
+      "X5DST_C.BIN",
+      "X5DST_J.BIN",
+      "X5DST_T.BIN",
+      "X5HARBOR.BIN",
+      "X5HNEND2.BIN"
+    ],
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "selected_item_name_and_description_verified": true,
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "Historical I image and its own fresh samples; J and current translation-pass evidence are separate.",
+    "evidence": "data/scenario3-prototype-validation.json"
+  },
+  "previous_rollout_j_validation": {
+    "bank_count": 71,
+    "target_sha256": "fbe70a50918a1440b51ac1328871558de60a725c409f4593d458dcfb3f505ae9",
+    "fresh_boot_frames": 23700,
+    "fresh_boot_state_in_used": false,
+    "fresh_boot_trace": [
+      {
+        "frame": 1200,
+        "file": "X5DREAM.BIN"
+      },
+      {
+        "frame": 6600,
+        "file": "X5HNSNOP.BIN"
+      },
+      {
+        "frame": 23100,
+        "file": "X5BTL399.BIN"
+      }
+    ],
+    "unchanged_previous_bank_count": 65,
+    "modified_previous_banks": [
+      "X5ASPI_H.BIN",
+      "X5BEER.BIN",
+      "X5BEER_C.BIN",
+      "X5BEER_J.BIN",
+      "X5FEDEND.BIN",
+      "X5HOW_J.BIN"
+    ],
+    "new_banks": [],
+    "first_battle_start_verified": true,
+    "selected_battle_common_message_verified": "X5BTL399.BIN:09:50",
+    "selected_item_name_and_description_verified": true,
+    "common_text_menus_verified": false,
+    "integrated_banks_without_current_gameplay_or_menu_verification": 68,
+    "scope": "Historical J image; translation-pass changes all three early banks and records its own fresh samples.",
+    "evidence": "data/scenario3-prototype-validation.json"
+  }
+}

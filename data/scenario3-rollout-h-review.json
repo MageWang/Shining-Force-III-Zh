@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "baseline_unique_translation_keys": 7390,
+  "new_unique_keys": 24,
+  "total_unique_translation_keys": 7414,
+  "unique_source_key_denominator": 8047,
+  "coverage_percent": 92.13371442773705,
+  "increase_percentage_points": 0.298247794209022,
+  "resolved_prior_deferred_keys": 24,
+  "remaining_deferred_keys": 0,
+  "new_rollout_positions_without_new_translation_keys": 2305,
+  "new_translation_positions": 24,
+  "total_additional_positions": 2329,
+  "unchanged_existing_translation_texts": true,
+  "new_translation_set": "destonia_interiors_extra",
+  "affected_banks": [
+    "X5BTL399.BIN",
+    "X5DST_I.BIN",
+    "X5HNSNOP.BIN"
+  ],
+  "new_banks": [],
+  "whole_category_rollout": [
+    {
+      "bank": "X5HNSNOP.BIN",
+      "new_positions": 941,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 696,
+      "remaining_unapplied_unique_keys": 619
+    },
+    {
+      "bank": "X5BTL399.BIN",
+      "new_positions": 1364,
+      "applied_whole_categories": [
+        "advanced_items",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 186,
+      "remaining_unapplied_unique_keys": 174
+    },
+    {
+      "bank": "X5DREAM.BIN",
+      "new_positions": 0,
+      "applied_whole_categories": [],
+      "remaining_unapplied_positions": 1637,
+      "remaining_unapplied_unique_keys": 1437
+    }
+  ],
+  "dream_unchanged": true,
+  "ui_shared_glyph_count_unchanged": 283,
+  "page1_unchanged": true,
+  "engine_unchanged": true,
+  "save_data_unchanged": true,
+  "source_key_errors": 0,
+  "control_glyph_encoding_or_known_width_errors": 0,
+  "scope": "Translation-data coverage and explicit rollout only; runtime samples are separate and do not establish full-bank or full-scenario completion."
+}

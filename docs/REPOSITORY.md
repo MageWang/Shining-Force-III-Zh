@@ -1,8 +1,8 @@
 # 公開儲存庫與本機資料
 
-公開儲存庫以 Scenario 1 B30-R2 BPS 補丁為基準；第二部普通可玩版為 S2-P216 局部原型，已原樣整合 P213 的 130 鍵草稿，共 6,881 鍵。有效整合資料為 `translations/scenario2/complete-text-p214.json`；P213 草稿保留歷史紀錄。`data/scenario2-glyph-orders.json` 保存雜湊鎖定的無損字碼順序，完整流程見 `data/scenario2-translation-workflow.json`。補丁及映像目前只留本機 `build/`，尚無完整第二、三部補丁。
+第一部預設為 B30-R3，R2 補丁與清單保留供回溯；每版均直接套用英文 v24。第二部普通測試版為 S2-P216，6,881 個中文鍵與已知圖片已整合；第三部保留遠端既有的 7,560 個啟用鍵及字模整合成果。
 
-P216 新增純說明介面預覽、11 筆長說明修訂及逐項覆核；P215 新增第二部圖像整合工具、UI／非 X5 覆核資料及[圖片與介面紀錄](SCENARIO2_GRAPHICS_UI.md)。完整檢查仍只留本機 `build/scenario2/`，不提交來源、截圖、BIN／CUE 或狀態檔。
+第二部固定字碼表、逐批覆核與工作流程見 `data/scenario2-glyph-orders.json`、`data/scenario2-p216-review.json`、`data/scenario2-translation-workflow.json`；第三部見[整合紀錄](SCENARIO3-INTEGRATION-PACKED.md)。第二、三部測試成品及遊玩證據均只留本機排除目錄。R3 圖像使用 `data/scenario1-graphics.json`；舊 R2 額外圖片試作另存 `data/scenario1-graphics-experimental.json`，不取代 R3 的範圍決定。
 
 ```text
 README.md                使用方式
@@ -10,6 +10,7 @@ LICENSE / NOTICE.md      工具及第三方授權範圍
 patches/scenario1/       只有 BPS，不含成品光碟
 translations/scenario1/  34 份有效譯文，去除重複覆寫及英文原文
 translations/scenario2/  第二部共用 UI、戰鬥、命名／序章與分批劇情譯文
+translations/scenario3/  第三部啟用譯文；待稿另存 scenario3-pending/
 data/                   版本清單、名詞字典、固定姓名字碼
 assets/fonts/           兩套必要 BDF 與完整隨附授權
 tools/                  獨立套用、重建及公開內容檢查工具

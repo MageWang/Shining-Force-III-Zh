@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "scope": "Repository integration of local Scenario 2 work and existing remote Scenario 1/3 work; no new game release.",
+  "remote_base": "c705c7c118aec42bf81b9d5532fdd431bc5424fb",
+  "local_progress_snapshot": "49d91aa6abfeeeab498bea903146af38f77ee50e",
+  "releases": {
+    "scenario1_current": "B30-R3",
+    "scenario1_archived": "B30-R2",
+    "scenario2": "S2-P216",
+    "scenario3": "existing-2026-11-27-packed-font-integration"
+  },
+  "checks": {
+    "unit_tests": 93,
+    "unit_tests_passed": true,
+    "scenario1_current_and_archived_manifest_checks_passed": true,
+    "scenario1_r3_rebuild_target_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+    "scenario1_r3_rebuild_patch_sha256": "0fac6570a1e74fbd2f15c6fbf4de4ac8c3e88436fe471f5b735e69e79e197e91",
+    "scenario2_measured_banks": 85,
+    "scenario2_measure_matches_previous_p216_bank_hashes": true,
+    "scenario2_minimum_remaining_bytes": 284,
+    "scenario3_translation_files_unchanged_from_remote": 47,
+    "all_three_source_key_audits_passed": true
+  },
+  "active_chinese_keys": {
+    "scenario1": 5325,
+    "scenario2": 6881,
+    "scenario3": 7560
+  },
+  "aggregate_data_audit": {
+    "matching_chinese_keys": 19766,
+    "source_keys": 21344,
+    "not_gameplay_completion": true
+  },
+  "graphics_scope": {
+    "current_r3_profile": "data/scenario1-graphics.json",
+    "archived_r2_experiment": "data/scenario1-graphics-experimental.json",
+    "r3_held_end_and_embedded_scope_unchanged": true
+  },
+  "pending": {
+    "scenario2_dynamic_width_callers": 9,
+    "scenario2_exchange_callers": 2,
+    "scenario3_drafts": 62,
+    "scenario3_unresolved_labels": [
+      "SU",
+      "es",
+      "kk"
+    ],
+    "other_textures": true,
+    "original_chapter_and_ending_transitions": true,
+    "complete_gameplay": true,
+    "normal_save_load": true,
+    "trilogy_inheritance": true
+  },
+  "native_gameplay_tests_added_today": false
+}

@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from sf3patch import bps
 from check_public_tree import inspect_entry
-from sf3patch.project import verify
+from sf3patch.project import verify, manifest
 
 
 def patch_for(source, target, actions):
@@ -51,6 +51,17 @@ class BpsTests(unittest.TestCase):
 
 
 class PublicTreeTests(unittest.TestCase):
+    def test_archived_release_keeps_the_original_patch(self):
+        current, previous = manifest(), manifest('B30-R2')
+        self.assertEqual(current['source_sha256'], previous['source_sha256'])
+        self.assertNotEqual(current['patch_sha256'], previous['patch_sha256'])
+        self.assertNotIn('graphics', previous)
+        self.assertEqual(verify('B30-R2')['release'], 'B30-R2')
+
+    def test_manifest_selector_rejects_paths(self):
+        with self.assertRaises(ValueError):
+            manifest('../../private')
+
     def test_release_hashes_and_schema(self):
         self.assertEqual(verify()['banks'], 82)
 

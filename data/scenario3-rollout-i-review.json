@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "baseline_commit": "04cd6c6",
+  "baseline_unique_translation_keys": 7414,
+  "new_unique_keys": 0,
+  "total_unique_translation_keys": 7414,
+  "unique_source_key_denominator": 8047,
+  "coverage_percent": 92.13371442773705,
+  "increase_percentage_points": 0,
+  "new_rollout_positions_without_new_translation_keys": 6176,
+  "total_additional_positions": 6176,
+  "unchanged_existing_translation_texts": true,
+  "affected_banks": [
+    "X5DST_C.BIN",
+    "X5DST_J.BIN",
+    "X5DST_T.BIN",
+    "X5HARBOR.BIN",
+    "X5HNEND2.BIN"
+  ],
+  "new_banks": [],
+  "whole_category_rollout": [
+    {
+      "bank": "X5DST_C.BIN",
+      "new_positions": 629,
+      "applied_whole_categories": [
+        "battle_common",
+        "common_messages",
+        "equipment_effects",
+        "field_interactions",
+        "remaining_ui",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 1057,
+      "remaining_unapplied_unique_keys": 953
+    },
+    {
+      "bank": "X5DST_J.BIN",
+      "new_positions": 1158,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 484,
+      "remaining_unapplied_unique_keys": 449
+    },
+    {
+      "bank": "X5DST_T.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    },
+    {
+      "bank": "X5HARBOR.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    },
+    {
+      "bank": "X5HNEND2.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 175,
+      "remaining_unapplied_unique_keys": 164
+    }
+  ],
+  "opening_flagship_and_first_battle_banks_unchanged": true,
+  "ui_shared_glyph_count_unchanged": 283,
+  "page1_unchanged": true,
+  "engine_unchanged": true,
+  "save_data_unchanged": true,
+  "source_key_errors": 0,
+  "control_glyph_encoding_or_known_width_errors": 0,
+  "scope": "Existing translation rollout at explicit positions; no new source-key translation coverage. Runtime samples and unverified banks are recorded separately."
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-03",
+  "draft_model": "gpt-6-luna",
+  "bank": "X5DREAM.BIN",
+  "range": "09:A0-09:CC",
+  "records": 45,
+  "source_and_controls_verified": true,
+  "editorial_changes": [
+    {
+      "key": "605635a8ad510f1f",
+      "location": "X5DREAM.BIN:09:A0",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "c771f2778497616e",
+      "location": "X5DREAM.BIN:09:A9",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "3566a05520683adc",
+      "location": "X5DREAM.BIN:09:AD",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "3448f0d4ace025af",
+      "location": "X5DREAM.BIN:09:AE",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "4e5f29f2b9cd56ca",
+      "location": "X5DREAM.BIN:09:B0",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "d28a1a4be00d1bec",
+      "location": "X5DREAM.BIN:09:BC",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "29782da2b4e4e88e",
+      "location": "X5DREAM.BIN:09:BE",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "73a209ad33107031",
+      "location": "X5DREAM.BIN:09:BF",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "80fb0f89908aa014",
+      "location": "X5DREAM.BIN:09:C8",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "91b1c47457f949af",
+      "location": "X5DREAM.BIN:09:CB",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    },
+    {
+      "key": "b108269b525a7571",
+      "location": "X5DREAM.BIN:09:CC",
+      "notes": "覆核語意、專有名詞與斷行，保留完整來源控制順序。"
+    }
+  ],
+  "untranslated_review_candidates": [
+    {
+      "location": "X5DREAM.BIN:09:CD",
+      "reason": "短字元殘段，語意與可達性未確認，保留來源。"
+    }
+  ],
+  "runtime_full_branch_coverage": false,
+  "static_layout_review": {
+    "records": 45,
+    "base_cjk_width_pixels": 14,
+    "review_budget_pixels": 204,
+    "max_estimated_line_pixels": 182,
+    "over_budget_records": 0,
+    "basis": "Original default ASCII name widths; other dynamic substitutions reserve 96 pixels. Styles and custom names still require runtime checks."
+  }
+}

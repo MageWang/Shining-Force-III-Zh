@@ -1,0 +1,1216 @@
+{
+  "schema_version": 1,
+  "game": "Shining Force III Scenario 3",
+  "base": "English v24",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "volume": "SHINING_FORCE_3_3",
+  "x5_bank_count": 75,
+  "record_count": 189125,
+  "page_0_7_records": 153443,
+  "page_8_plus_records": 35682,
+  "parse_failures": [],
+  "banks": [
+    {
+      "name": "X5ASBRK3.BIN",
+      "lba": 117788,
+      "size": 45308,
+      "sha256": "255347871f7de5620abf3fd01bb9083cc772421d5b7b74002ada19c066ba6754",
+      "records": 2625,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 577,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142416
+      }
+    },
+    {
+      "name": "X5ASCASL.BIN",
+      "lba": 117767,
+      "size": 42424,
+      "sha256": "5f25c0670fa6f759c5c356ae0be40071993177a0df30ec92eda5b468b81d9e73",
+      "records": 2506,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 458,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2139536
+      }
+    },
+    {
+      "name": "X5ASPI_H.BIN",
+      "lba": 117811,
+      "size": 39496,
+      "sha256": "cc55b1ca6c00f18647a18daa2a10f5b3ad8f639224da00cdc5c8188bb0140786",
+      "records": 2510,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 462,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2136608
+      }
+    },
+    {
+      "name": "X5BARRIE.BIN",
+      "lba": 117436,
+      "size": 45004,
+      "sha256": "f86f07abe90bfed55ccd9ce06a7d9dc79d7c52fa517da3681a9cadcd7085d988",
+      "records": 2620,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 572,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142112
+      }
+    },
+    {
+      "name": "X5BEER.BIN",
+      "lba": 117563,
+      "size": 38616,
+      "sha256": "715ab9061dac968791dd7a45d5f9253b87db87d835e41723c33be6f7f5a4a204",
+      "records": 2460,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 412,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135728
+      }
+    },
+    {
+      "name": "X5BEERIN.BIN",
+      "lba": 117582,
+      "size": 45452,
+      "sha256": "38b0b5e86d7cbd8091e1a6163c683a630f7a62af7d3a1c2d983fcd20c285f3ed",
+      "records": 2636,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 588,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142560
+      }
+    },
+    {
+      "name": "X5BEER_C.BIN",
+      "lba": 117605,
+      "size": 37384,
+      "sha256": "4a09c27361a4d6720224d1ad82803c4f0c9ccf1535a0c3ddd938b515f0a7096e",
+      "records": 2463,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 415,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134496
+      }
+    },
+    {
+      "name": "X5BEER_J.BIN",
+      "lba": 117624,
+      "size": 37432,
+      "sha256": "f6e48a66e59add9e3b056aaad796b9086e5b64386fa818a82ce1fbde59b81d41",
+      "records": 2463,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 415,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134544
+      }
+    },
+    {
+      "name": "X5BTL304.BIN",
+      "lba": 116971,
+      "size": 41884,
+      "sha256": "b573a4f3e7336c1d4e023cc68fb90e750825f5d53011ca9b9c2dfb51cb2c5e7d",
+      "records": 2571,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 523,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2138992
+      }
+    },
+    {
+      "name": "X5BTL305.BIN",
+      "lba": 116992,
+      "size": 43100,
+      "sha256": "be1897dbf5598afb860eff6d50e49b466cdf3c57e1fd33804597841c57a99914",
+      "records": 2596,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 548,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140208
+      }
+    },
+    {
+      "name": "X5BTL309.BIN",
+      "lba": 117014,
+      "size": 36920,
+      "sha256": "71fcec39ff48f24999e93795e64ba1630608d336e0b4a08eeab79f116facb869",
+      "records": 2467,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 419,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2134032
+      }
+    },
+    {
+      "name": "X5BTL311.BIN",
+      "lba": 117033,
+      "size": 43292,
+      "sha256": "5f768c8e2e44b28dab90af1c566324d467654a9d230be8f2d268fa6ee531fe3f",
+      "records": 2572,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 524,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140400
+      }
+    },
+    {
+      "name": "X5BTL313.BIN",
+      "lba": 117055,
+      "size": 43356,
+      "sha256": "e8ecc6c2193bd76517b2ff3ab4ca60b76ecb8c0567ca869fa4f1cfec4d7008d9",
+      "records": 2606,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 558,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140464
+      }
+    },
+    {
+      "name": "X5BTL314.BIN",
+      "lba": 117077,
+      "size": 37192,
+      "sha256": "23778a9b84198a192e43aec0048e4a30aebacf648690b64e5d305180cb01ff2a",
+      "records": 2483,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 435,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2134304
+      }
+    },
+    {
+      "name": "X5BTL317.BIN",
+      "lba": 117096,
+      "size": 41000,
+      "sha256": "51e72289af4b4782316aa833ed8d027884d77700466ae94ed92e1a0f6e7e90cc",
+      "records": 2528,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 480,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2138112
+      }
+    },
+    {
+      "name": "X5BTL318.BIN",
+      "lba": 117117,
+      "size": 40072,
+      "sha256": "7a03ee89effea3698e4af453aab3c2d4c70ebe8c9beedb87aee2a263adbe8e7e",
+      "records": 2532,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 484,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2137184
+      }
+    },
+    {
+      "name": "X5BTL320.BIN",
+      "lba": 117137,
+      "size": 38440,
+      "sha256": "a757a75781917273b8b09e96d28f21c4dc9a66109df1ff2a76414521c9c79a8e",
+      "records": 2499,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 451,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135552
+      }
+    },
+    {
+      "name": "X5BTL324.BIN",
+      "lba": 117156,
+      "size": 38920,
+      "sha256": "6ba9f341ddc3cffc231a09fd21449b4a1e4db38cb507561290da7a9bbab943fa",
+      "records": 2491,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 443,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2136032
+      }
+    },
+    {
+      "name": "X5BTL325.BIN",
+      "lba": 117176,
+      "size": 39224,
+      "sha256": "9c9ab15872863b9c07a77ec1c6f28bb0b95caa4716e7e9f10bbadb4433745f4b",
+      "records": 2516,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 468,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2136336
+      }
+    },
+    {
+      "name": "X5BTL399.BIN",
+      "lba": 117218,
+      "size": 38248,
+      "sha256": "b80dc658dea36b4ef8dcc7009eeaf7af376de4e37c0aa10ecdc8dd3bae8aa223",
+      "records": 2484,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 436,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135360
+      }
+    },
+    {
+      "name": "X5BTL89.BIN",
+      "lba": 117662,
+      "size": 35592,
+      "sha256": "dfadf2c42ef361cdbc7c4f27a1659b9e4f068705e611d93dcaca47c01bfc454d",
+      "records": 2435,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 387,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2132704
+      }
+    },
+    {
+      "name": "X5BTL91.BIN",
+      "lba": 117680,
+      "size": 44284,
+      "sha256": "ffe86ee18e0e908925b069a0a9e260fdfb4bb46ac14f16169b6336115368a44c",
+      "records": 2573,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 525,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141392
+      }
+    },
+    {
+      "name": "X5BTL92.BIN",
+      "lba": 117702,
+      "size": 45260,
+      "sha256": "0e5d45bf1d11465a77ed66193ab29beba2564213414c96e325c5e88683d9cf62",
+      "records": 2605,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 557,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142368
+      }
+    },
+    {
+      "name": "X5BTL99.BIN",
+      "lba": 116953,
+      "size": 35496,
+      "sha256": "b0b5d4483f38a3756192645bd2b95a3dd7d4932771dd868a0a419f57b59263a1",
+      "records": 2440,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 392,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2132608
+      }
+    },
+    {
+      "name": "X5BTLA3.BIN",
+      "lba": 118316,
+      "size": 36088,
+      "sha256": "b95c682d1bde58bfb224b2cad2eb4d673a0401d9376885fea60051322aac0229",
+      "records": 2430,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 382,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2133200
+      }
+    },
+    {
+      "name": "X5BTLA5.BIN",
+      "lba": 118334,
+      "size": 42556,
+      "sha256": "48ff6efc7854ae333b27aedd27ab350f8e78d3ba290afcf219ef6a41937220a8",
+      "records": 2565,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 517,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103376,
+        "36": 2139664
+      }
+    },
+    {
+      "name": "X5BTLAHL.BIN",
+      "lba": 118293,
+      "size": 45180,
+      "sha256": "f0efb687d44865f69dad2441e3cba67e4b29f31a929998647f444e6b2cb2f779",
+      "records": 2659,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 611,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142288
+      }
+    },
+    {
+      "name": "X5BUBBLE.BIN",
+      "lba": 117643,
+      "size": 38680,
+      "sha256": "f331d408bd82e6d9b3686ee2958ab30799244ba0d733ba6d0634335d18105699",
+      "records": 2454,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 406,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135792
+      }
+    },
+    {
+      "name": "X5DLMAIN.BIN",
+      "lba": 117999,
+      "size": 45276,
+      "sha256": "e9e0e4069ea954a05b3807e97174fd30c12407bb656e0befa922b79c78e6156d",
+      "records": 2601,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 553,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142384
+      }
+    },
+    {
+      "name": "X5DLMANT.BIN",
+      "lba": 117979,
+      "size": 40216,
+      "sha256": "219ccbed9a1ff12257376f96ac3ac3ea8f4a10f3aa724af8955d671ad9200156",
+      "records": 2488,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 440,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2137328
+      }
+    },
+    {
+      "name": "X5DLMA_C.BIN",
+      "lba": 118022,
+      "size": 37368,
+      "sha256": "4699fb9ee98eaa247db0a65a91f690a8302cda71d43ad9fbfa2033f18f9a4251",
+      "records": 2463,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 415,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134480
+      }
+    },
+    {
+      "name": "X5DLMA_J.BIN",
+      "lba": 118041,
+      "size": 41672,
+      "sha256": "e6a4a3532a9c4b2e065733d08265ae5a188b07a62865f3a0e0f77b2e63f9856f",
+      "records": 2529,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 481,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2138784
+      }
+    },
+    {
+      "name": "X5DREAM.BIN",
+      "lba": 116910,
+      "size": 39208,
+      "sha256": "ac94b7a7136cf7d1f96ee1b5e9978ce6ad75616744a136d2d4c5ac5812670d82",
+      "records": 2510,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 462,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103392,
+        "36": 2136320
+      }
+    },
+    {
+      "name": "X5DST_C.BIN",
+      "lba": 117337,
+      "size": 44604,
+      "sha256": "8fc0e91c7df60238597d09dca831e389b06a003d0dbd1765675b9d94fb787864",
+      "records": 2584,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 536,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141712
+      }
+    },
+    {
+      "name": "X5DST_I.BIN",
+      "lba": 117378,
+      "size": 44844,
+      "sha256": "58d3b8543996259d82be9bd26e42501adc521c8b4821b50f27076248cc966144",
+      "records": 2569,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 521,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141952
+      }
+    },
+    {
+      "name": "X5DST_J.BIN",
+      "lba": 117317,
+      "size": 40904,
+      "sha256": "bd3eb01237ada3b65df268e21d3a37099900fcf9db83ff0f8ec155d6336b6b6c",
+      "records": 2515,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 467,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2138016
+      }
+    },
+    {
+      "name": "X5DST_T.BIN",
+      "lba": 117359,
+      "size": 38424,
+      "sha256": "f7838b0fe69d5c1fe069e9b6556267ef7e9312e65955de8a6df01090c4fc9916",
+      "records": 2459,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 411,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135536
+      }
+    },
+    {
+      "name": "X5FED89.BIN",
+      "lba": 117725,
+      "size": 37400,
+      "sha256": "93dab3ef3a8e8454c706e1f9cefce598f96a33427f05d95aa7a88bcbab4a8107",
+      "records": 2400,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 352,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2134512
+      }
+    },
+    {
+      "name": "X5FEDEND.BIN",
+      "lba": 118274,
+      "size": 37176,
+      "sha256": "65c351bc5fc0edba302a9c028ae49fecf679f9918dc347fe4a601e0bf910d583",
+      "records": 2440,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 392,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134288
+      }
+    },
+    {
+      "name": "X5FNKA01.BIN",
+      "lba": 117277,
+      "size": 44284,
+      "sha256": "d75a96c82bd48d6925e08fb96745a02ec0b27087e0237ec4491b711479dba26e",
+      "records": 2622,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 574,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141392
+      }
+    },
+    {
+      "name": "X5FNKA6.BIN",
+      "lba": 118062,
+      "size": 43868,
+      "sha256": "60d078535194dcb29e46766c4cbc8d23ad8e1d8b104ba94a4bd29079961c1d7e",
+      "records": 2633,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 585,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140976
+      }
+    },
+    {
+      "name": "X5FUTTO.BIN",
+      "lba": 117458,
+      "size": 45804,
+      "sha256": "eac48ef769415902062413ee7cc76d78dc774eb37d31244a15d53952ac886d1b",
+      "records": 2643,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 595,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142912
+      }
+    },
+    {
+      "name": "X5FUT_CJ.BIN",
+      "lba": 117481,
+      "size": 39128,
+      "sha256": "43ec71bd2a203721ed0b9667625bbdbc2c50a29e212bbb3738b73af4710e5c6c",
+      "records": 2513,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 465,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2136240
+      }
+    },
+    {
+      "name": "X5GL_C.BIN",
+      "lba": 117523,
+      "size": 39064,
+      "sha256": "788816f60813d5f1a34d7d15c622f74edb3aab2a4f204a326f2de29ef1b48da6",
+      "records": 2499,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 451,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2136176
+      }
+    },
+    {
+      "name": "X5GL_J.BIN",
+      "lba": 117543,
+      "size": 40536,
+      "sha256": "693f97e9d6fdf441030bef2452c03b24dea074cb60ed0d6f460631121b5b61ff",
+      "records": 2506,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 458,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2137648
+      }
+    },
+    {
+      "name": "X5GUILD.BIN",
+      "lba": 117501,
+      "size": 43980,
+      "sha256": "104aeac7d808119d3895d11527fa0037b6d3ae610a9cd5e6dd2cd7ddc7aff0c8",
+      "records": 2593,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 545,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141088
+      }
+    },
+    {
+      "name": "X5HARBOR.BIN",
+      "lba": 117418,
+      "size": 36392,
+      "sha256": "f586ebac85db8ce4ea7887614d01bdc85fedcdbd416b351dbdd177ff067b222e",
+      "records": 2426,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 378,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2133504
+      }
+    },
+    {
+      "name": "X5HNEND2.BIN",
+      "lba": 117299,
+      "size": 36216,
+      "sha256": "2e759fa54e7eb2c0e250d34ee939f094e788ffcac08dda7f8ab886d44d79d1b6",
+      "records": 2431,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 383,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2133328
+      }
+    },
+    {
+      "name": "X5HNSNOP.BIN",
+      "lba": 117237,
+      "size": 41768,
+      "sha256": "d7bea80adc70c6c3f58acfea31204d937df3995aa837a991d5cda4bda96c9edc",
+      "records": 2509,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 461,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2138880
+      }
+    },
+    {
+      "name": "X5HOWLET.BIN",
+      "lba": 117873,
+      "size": 45596,
+      "sha256": "3787c412250c41fee4b071e4f901dcaf2620a07ec35769ac4868331014f20ec5",
+      "records": 2662,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 614,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142704
+      }
+    },
+    {
+      "name": "X5HOW_J.BIN",
+      "lba": 117896,
+      "size": 38616,
+      "sha256": "6b6d5a9ad4c05ceb5be446fb1f3a82ac0d0f8ace60acbe79d0d96167340b2ac5",
+      "records": 2478,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 430,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135728
+      }
+    },
+    {
+      "name": "X5IWAOKA.BIN",
+      "lba": 117400,
+      "size": 36216,
+      "sha256": "db2388c5efc7ad7f9e7b4f1bb8b2e6dc357f889d42a8fa27e0ab35b59c64f127",
+      "records": 2428,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 380,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2133328
+      }
+    },
+    {
+      "name": "X5JINMEI.BIN",
+      "lba": 116868,
+      "size": 38000,
+      "sha256": "56654d7cac61cad69448a85b68f7bb8e9472d785ff2aad5be7e0a174011cc665",
+      "records": 1891,
+      "page_0_7_records": 1891,
+      "page_8_plus_records": 0,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2135120
+      }
+    },
+    {
+      "name": "X5KANSHO.BIN",
+      "lba": 118395,
+      "size": 35144,
+      "sha256": "89279b4d6ff789b549e9febce076a0d42629d4a5142a9d7002a9177a34d62697",
+      "records": 2407,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 359,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2132256
+      }
+    },
+    {
+      "name": "X5LEMIN2.BIN",
+      "lba": 118126,
+      "size": 45036,
+      "sha256": "ea4667b8a74a96d3489af7bfd349377bcfdd68753a499175a90dddbe70a4f19e",
+      "records": 2607,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 559,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142144
+      }
+    },
+    {
+      "name": "X5LEMO1C.BIN",
+      "lba": 118170,
+      "size": 37848,
+      "sha256": "97136414d71ef402533d3d6e33bdeb3e3daec3ed0b31b580ecb42dbead2c6845",
+      "records": 2471,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 423,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134960
+      }
+    },
+    {
+      "name": "X5LEMO2C.BIN",
+      "lba": 118189,
+      "size": 40440,
+      "sha256": "23363e55c80cca35264ee2cb71e05d189c753d713dfa9c384bb7cde10f5974f2",
+      "records": 2513,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 465,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2137552
+      }
+    },
+    {
+      "name": "X5LEMO2J.BIN",
+      "lba": 118231,
+      "size": 43000,
+      "sha256": "705dc8ae3cfded6f8bab94fd9b2c114461e03c624ed1666d6a54ba82f887d7f1",
+      "records": 2550,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 502,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103376,
+        "36": 2140112
+      }
+    },
+    {
+      "name": "X5LEMO3J.BIN",
+      "lba": 118252,
+      "size": 43436,
+      "sha256": "04a48622ee26e295ce2ffc809ce9ba9c0ff8b00ca70612c0cc8129caf1658177",
+      "records": 2564,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 516,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140544
+      }
+    },
+    {
+      "name": "X5LEMOIN.BIN",
+      "lba": 118103,
+      "size": 45756,
+      "sha256": "191f88c6217a16599292a9a323ae88e66c9d342a5fb0f313ae06ce3ea7e0c063",
+      "records": 2620,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 572,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142864
+      }
+    },
+    {
+      "name": "X5LEMON.BIN",
+      "lba": 117196,
+      "size": 43740,
+      "sha256": "fc437259148cd6741e8e203c85fa759dafda9445437798affcba5b8c0ea3747c",
+      "records": 2613,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 565,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140848
+      }
+    },
+    {
+      "name": "X5LEMONC.BIN",
+      "lba": 118084,
+      "size": 37464,
+      "sha256": "9f77005c7fa21b68c82de8e47846f23d263c8dfa652f8699d7e6f8e1f173c58c",
+      "records": 2438,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 390,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134576
+      }
+    },
+    {
+      "name": "X5LEMO_C.BIN",
+      "lba": 118148,
+      "size": 44860,
+      "sha256": "bbf69c8167c1835cf363f3a984446e069b2e561c7f4671a177512a03bb9499ec",
+      "records": 2617,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 569,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141968
+      }
+    },
+    {
+      "name": "X5LEMO_J.BIN",
+      "lba": 118209,
+      "size": 43852,
+      "sha256": "5f2e8c20c9d3f0e594c8ada5f6d599104d625f9308bd0db2e3b251e1c8f572af",
+      "records": 2583,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 535,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140960
+      }
+    },
+    {
+      "name": "X5MAYA.BIN",
+      "lba": 117915,
+      "size": 43628,
+      "sha256": "cd4fe087db215bbd4348ff431b123fc087febde6feeef9fc1342a9da1365478c",
+      "records": 2575,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 527,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2140736
+      }
+    },
+    {
+      "name": "X5MAYAIN.BIN",
+      "lba": 117937,
+      "size": 44348,
+      "sha256": "04ce680b06df6df88a23145b15a237281bf79fddfc9bfe04f6a1d9470720d412",
+      "records": 2597,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 549,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141456
+      }
+    },
+    {
+      "name": "X5MAYA_J.BIN",
+      "lba": 117959,
+      "size": 39032,
+      "sha256": "c39ea6029afa0441f397d3e0b129f89dc58f73425b03446a5024ad93a76f173c",
+      "records": 2483,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 435,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2136144
+      }
+    },
+    {
+      "name": "X5NEOPRO.BIN",
+      "lba": 118377,
+      "size": 34952,
+      "sha256": "8bb8f45bf9d343e2d5af77398149c2eda1344d95b56f24064f73593bf0e0843a",
+      "records": 2397,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 349,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103344,
+        "36": 2132064
+      }
+    },
+    {
+      "name": "X5NISI.BIN",
+      "lba": 118355,
+      "size": 44332,
+      "sha256": "642aa9783ab511ff1f7d6ab2bf537d5335ef47ca7066b58afca38923900889ba",
+      "records": 2638,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 590,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2141440
+      }
+    },
+    {
+      "name": "X5OHRAL.BIN",
+      "lba": 117831,
+      "size": 45788,
+      "sha256": "e67f209f6312d998cf4ed6ca43e6eddc9253a6818572c6d38810f6ce6f2cbaa4",
+      "records": 2658,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 610,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142896
+      }
+    },
+    {
+      "name": "X5OHRA_J.BIN",
+      "lba": 117854,
+      "size": 37672,
+      "sha256": "c6af722b5d01fa0e6feec5c765a1d119e57082ce6f557c0fe2a6eea7b01082b4",
+      "records": 2467,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 419,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134784
+      }
+    },
+    {
+      "name": "X5OP201.BIN",
+      "lba": 117258,
+      "size": 37348,
+      "sha256": "d8398645d60186c759f596ce7a035358db18fc079e65e6d2edcacbcfef01a68f",
+      "records": 2171,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 123,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2134464
+      }
+    },
+    {
+      "name": "X5SAMPLE.BIN",
+      "lba": 116887,
+      "size": 45484,
+      "sha256": "dcf8cf7c1eaa8473e60a686d5213c062b7480af5934fbcb75c4d33056ead6732",
+      "records": 2693,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 645,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142592
+      }
+    },
+    {
+      "name": "X5SHOP_T.BIN",
+      "lba": 116930,
+      "size": 45468,
+      "sha256": "c44fada99d0a0ccdcad4c56bd3b4f611938ed2c7c670f24de265061fb4afa6e9",
+      "records": 2692,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 644,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142576
+      }
+    },
+    {
+      "name": "X5Z_AS.BIN",
+      "lba": 117744,
+      "size": 45180,
+      "sha256": "b9752cea310c3da0ff5342968a54e86939abeb47dd0d2957a3d974916aa15f96",
+      "records": 2590,
+      "page_0_7_records": 2048,
+      "page_8_plus_records": 542,
+      "header_pointer_offsets": {
+        "0": 2097200,
+        "12": 2103024,
+        "24": 2103360,
+        "36": 2142288
+      }
+    }
+  ],
+  "opening_bank_candidates": [
+    "X5DREAM.BIN",
+    "X5SAMPLE.BIN"
+  ],
+  "battle_bank_filenames": [
+    "X5BTL304.BIN",
+    "X5BTL305.BIN",
+    "X5BTL309.BIN",
+    "X5BTL311.BIN",
+    "X5BTL313.BIN",
+    "X5BTL314.BIN",
+    "X5BTL317.BIN",
+    "X5BTL318.BIN",
+    "X5BTL320.BIN",
+    "X5BTL324.BIN",
+    "X5BTL325.BIN",
+    "X5BTL399.BIN",
+    "X5BTL89.BIN",
+    "X5BTL91.BIN",
+    "X5BTL92.BIN",
+    "X5BTL99.BIN",
+    "X5BTLA3.BIN",
+    "X5BTLA5.BIN",
+    "X5BTLAHL.BIN"
+  ],
+  "page_layout_observations": [
+    {
+      "bank": "X5DREAM.BIN",
+      "page_8": "FrostBlade/MetalJacket shared skills",
+      "page_9": "generic field descriptions",
+      "classification": "structural; broader script mapping pending"
+    },
+    {
+      "bank": "X5BTL304.BIN",
+      "page_8": "shared skills",
+      "page_9": "shared battle messages",
+      "page_10": "distinct trial story",
+      "classification": "structural; broader script mapping pending"
+    },
+    {
+      "bank": "X5OP201.BIN",
+      "page_8": "equipment prompts",
+      "classification": "different page layout; broader script mapping pending"
+    }
+  ],
+  "roundtrip_build_checks": {
+    "X5DREAM.BIN": {
+      "records": 2510,
+      "font_bytes": 5824,
+      "font_slots": 224,
+      "bytes": 39488,
+      "max_record": 109,
+      "read_words_matches_source": true,
+      "within_65536": true
+    },
+    "X5BTL304.BIN": {
+      "records": 2571,
+      "font_bytes": 5824,
+      "font_slots": 224,
+      "bytes": 42188,
+      "max_record": 118,
+      "read_words_matches_source": true,
+      "within_65536": true
+    }
+  },
+  "scenario1_exact_raw_key_overlap": {
+    "status": "calculated",
+    "scenario1_unique_keys": 5550,
+    "scenario3_unique_keys": 8047,
+    "shared_keys": 1502,
+    "scenario1_records_excluded_words_over_255": 0,
+    "scenario3_records_excluded_words_over_255": 0,
+    "note": "key overlap count only; no Scenario 1 translations copied"
+  },
+  "local_context_export": "build/scenario3-inventory/context.json (original decoded words; local only)",
+  "status": "inventory only; Scenario 3 is not localized or playable as a patched build",
+  "source_audio_sha256": "f5b6d03d99bb85f42066a4691df5b43cc4e64f792e434e38d68ebf15f10ea047"
+}

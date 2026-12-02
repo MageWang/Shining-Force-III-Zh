@@ -32,9 +32,9 @@ def previews(out, resources, config):
 
 
 def run(args):
-    checked = verify()
-    release = manifest()
-    config = json.loads((ROOT / 'data/scenario1-graphics.json').read_text(encoding='utf-8'))
+    checked = verify("B30-R2")
+    release = manifest("B30-R2")
+    config = json.loads((ROOT / 'data/scenario1-graphics-experimental.json').read_text(encoding='utf-8'))
     source, out = args.source.resolve(), args.out.resolve()
     if not out.is_relative_to(ROOT / 'build'):
         raise ValueError('Graphics research outputs must be inside ignored build/')

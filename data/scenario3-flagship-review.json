@@ -1,0 +1,314 @@
+{
+  "date": "2026-11-03",
+  "draft_model": "gpt-6-luna",
+  "bank": "X5HNSNOP.BIN",
+  "range": "09:66-09:CC",
+  "records": 103,
+  "source_and_controls_verified": true,
+  "editorial_changes": [
+    {
+      "key": "4e5c8fcecefb7226",
+      "location": "X5HNSNOP.BIN:09:66",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "4eb0d26cda32ac5b",
+      "location": "X5HNSNOP.BIN:09:67",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "5a915708e82d8f4a",
+      "location": "X5HNSNOP.BIN:09:68",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "fa81613cdbb08bd4",
+      "location": "X5HNSNOP.BIN:09:6A",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "72c4d3db0df10327",
+      "location": "X5HNSNOP.BIN:09:6C",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "5cdc3bd52f900aa7",
+      "location": "X5HNSNOP.BIN:09:6F",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "eb2690547c156f90",
+      "location": "X5HNSNOP.BIN:09:70",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "08816a6b8b67d308",
+      "location": "X5HNSNOP.BIN:09:71",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "bf0e588f16958534",
+      "location": "X5HNSNOP.BIN:09:72",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "e6e61930bac732b1",
+      "location": "X5HNSNOP.BIN:09:74",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "c3801b198fd73d66",
+      "location": "X5HNSNOP.BIN:09:75",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "1dae223f87ef0c82",
+      "location": "X5HNSNOP.BIN:09:76",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "35b665d783917920",
+      "location": "X5HNSNOP.BIN:09:7B",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "86cdacf6c0d22488",
+      "location": "X5HNSNOP.BIN:09:7C",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "8ff65060041b55d3",
+      "location": "X5HNSNOP.BIN:09:7D",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "2dcc2f83907968e4",
+      "location": "X5HNSNOP.BIN:09:7F",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "8ccbfe58283fd53c",
+      "location": "X5HNSNOP.BIN:09:82",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "eaf909e535f667fa",
+      "location": "X5HNSNOP.BIN:09:83",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "58f366af526f35f6",
+      "location": "X5HNSNOP.BIN:09:85",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "e0608d1305f57f14",
+      "location": "X5HNSNOP.BIN:09:88",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "7dd5bc659325674e",
+      "location": "X5HNSNOP.BIN:09:89",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "e5c0236ded0600bd",
+      "location": "X5HNSNOP.BIN:09:8D",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "b5d1d8f60e8d6969",
+      "location": "X5HNSNOP.BIN:09:8F",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "32f2e5035b1d495b",
+      "location": "X5HNSNOP.BIN:09:90",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "ac09230be0f80595",
+      "location": "X5HNSNOP.BIN:09:92",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "866b3db23b009e30",
+      "location": "X5HNSNOP.BIN:09:93",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "a76c4d8fa59a23d4",
+      "location": "X5HNSNOP.BIN:09:95",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "bfb6180a0b2fab6b",
+      "location": "X5HNSNOP.BIN:09:97",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "9843929456d670ba",
+      "location": "X5HNSNOP.BIN:09:98",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "8f3de46385f8e811",
+      "location": "X5HNSNOP.BIN:09:99",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "4508e3e23224c36f",
+      "location": "X5HNSNOP.BIN:09:9D",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "a874083e29666ddd",
+      "location": "X5HNSNOP.BIN:09:9E",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "6067c1c6eaf67b3b",
+      "location": "X5HNSNOP.BIN:09:A0",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "55c82814e1aa14f6",
+      "location": "X5HNSNOP.BIN:09:A5",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "0a969375be8616f2",
+      "location": "X5HNSNOP.BIN:09:A6",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "3864284242e1f1e2",
+      "location": "X5HNSNOP.BIN:09:AB",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "46c334157ddad80c",
+      "location": "X5HNSNOP.BIN:09:AD",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "f71299f14d90f424",
+      "location": "X5HNSNOP.BIN:09:AE",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "8d70aa9a0861e2ef",
+      "location": "X5HNSNOP.BIN:09:AF",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "6abc327d8441a6d7",
+      "location": "X5HNSNOP.BIN:09:B0",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "db3c8c50a2fd9fef",
+      "location": "X5HNSNOP.BIN:09:B1",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "32c9f877683515e4",
+      "location": "X5HNSNOP.BIN:09:B2",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "1e8fd7c04d0aaf2c",
+      "location": "X5HNSNOP.BIN:09:B3",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "e30f6db9df6e8bce",
+      "location": "X5HNSNOP.BIN:09:B7",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "184215d8ee40769c",
+      "location": "X5HNSNOP.BIN:09:B8",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "b772e71c03ceac3a",
+      "location": "X5HNSNOP.BIN:09:BC",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "8ff489703ceba308",
+      "location": "X5HNSNOP.BIN:09:BD",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "3091b9e9f05a5bc2",
+      "location": "X5HNSNOP.BIN:09:BF",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "449e3b6c94b67b09",
+      "location": "X5HNSNOP.BIN:09:C0",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "094eb6b6459ccf38",
+      "location": "X5HNSNOP.BIN:09:C2",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "1a3dede1df4cd7c9",
+      "location": "X5HNSNOP.BIN:09:C3",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "5ed05bbd689e81a6",
+      "location": "X5HNSNOP.BIN:09:C4",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "17540830751ef0ea",
+      "location": "X5HNSNOP.BIN:09:C5",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "caff28f35ee3726b",
+      "location": "X5HNSNOP.BIN:09:C6",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "1cf2fa178539e860",
+      "location": "X5HNSNOP.BIN:09:C8",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "e344f32c287edb41",
+      "location": "X5HNSNOP.BIN:09:C9",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "f2d88e34eebcf482",
+      "location": "X5HNSNOP.BIN:09:CA",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "cbf086e64ae345dc",
+      "location": "X5HNSNOP.BIN:09:CB",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    },
+    {
+      "key": "052aa796a968dca9",
+      "location": "X5HNSNOP.BIN:09:CC",
+      "notes": "覆核語意與稱謂，縮短超寬句段並保留來源控制順序。"
+    }
+  ],
+  "runtime_full_branch_coverage": false,
+  "static_layout_review": {
+    "records": 103,
+    "base_cjk_width_pixels": 14,
+    "review_budget_pixels": 204,
+    "max_estimated_line_pixels": 196,
+    "over_budget_records": 0,
+    "basis": "Original default ASCII name widths; other dynamic substitutions reserve 96 pixels. Styles and custom names still require runtime checks."
+  }
+}

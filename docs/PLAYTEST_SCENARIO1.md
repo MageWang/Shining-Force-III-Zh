@@ -1,5 +1,7 @@
 # 第一部本機測試版（2026-11-01）
 
+本頁保留早期 R2 圖片試作／測試包紀錄；目前第一部預設為 [B30-R3](SCENARIO1-HANDOFF.md)，其圖像與待確認範圍依發布清單另行管理。
+
 可玩包位於 `dist/scenario1-test-20261101/`。請在既有 Saturn 模擬器載入 `SF3-Scenario1-ZH-Test-20261101.cue`，兩份 BIN 必須保持同目錄。包內附 `PLAYTEST.txt`、`test-manifest.json` 與 `checksums.sha256`，不附模擬器或 BIOS。
 
 內容為 B30-R2 文字，加上六章圖片、章末「完」、讀取提示、標題副標、開始提示及結尾「完」。credit 職務與署名、210 筆保留項目及 FSS 標籤依使用者決定維持原文。固定公開 R2 補丁不變；本測試包是另行整合的版本。

@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "baseline_commit": "d47f19c",
+  "baseline_unique_translation_keys": 7414,
+  "new_unique_keys": 0,
+  "total_unique_translation_keys": 7414,
+  "unique_source_key_denominator": 8047,
+  "coverage_percent": 92.13371442773705,
+  "increase_percentage_points": 0,
+  "new_rollout_positions_without_new_translation_keys": 8778,
+  "total_additional_positions": 8778,
+  "unchanged_existing_translation_texts": true,
+  "affected_banks": [
+    "X5ASPI_H.BIN",
+    "X5BEER.BIN",
+    "X5BEER_C.BIN",
+    "X5BEER_J.BIN",
+    "X5FEDEND.BIN",
+    "X5HOW_J.BIN"
+  ],
+  "new_banks": [],
+  "whole_category_rollout": [
+    {
+      "bank": "X5BEER.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    },
+    {
+      "bank": "X5BEER_C.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    },
+    {
+      "bank": "X5BEER_J.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    },
+    {
+      "bank": "X5HOW_J.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 204,
+      "remaining_unapplied_unique_keys": 192
+    },
+    {
+      "bank": "X5ASPI_H.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    },
+    {
+      "bank": "X5FEDEND.BIN",
+      "new_positions": 1463,
+      "applied_whole_categories": [
+        "advanced_items",
+        "battle_common",
+        "common_messages",
+        "enemy_names",
+        "equipment_effects",
+        "field_interactions",
+        "item_names",
+        "remaining_ui",
+        "special_moves",
+        "ui"
+      ],
+      "remaining_unapplied_positions": 174,
+      "remaining_unapplied_unique_keys": 163
+    }
+  ],
+  "opening_flagship_and_first_battle_banks_unchanged": true,
+  "ui_shared_glyph_count_unchanged": 283,
+  "page1_unchanged": true,
+  "engine_unchanged": true,
+  "save_data_unchanged": true,
+  "source_key_errors": 0,
+  "control_glyph_encoding_or_known_width_errors": 0,
+  "scope": "Existing translation rollout at explicit positions; no new source-key translation coverage. Runtime samples and unverified banks are recorded separately.",
+  "capacity_research": {
+    "production_encoder_modified": false,
+    "scenario1_output_changed": false,
+    "engine_modified": false,
+    "runtime_verified": false,
+    "case_count": 10,
+    "trial_modes_per_case": 2,
+    "all_roundtrips_passed": true,
+    "scope": "Private exact Huffman blob sharing study only; not production output or new active bindings.",
+    "cases": [
+      {
+        "bank": "X5DST_C.BIN",
+        "categories": [],
+        "new_positions": 0,
+        "plain_bytes": 64956,
+        "pair_sharing_bytes": 64720,
+        "component_sharing_bytes": 64124
+      },
+      {
+        "bank": "X5DST_C.BIN",
+        "categories": [
+          "advanced_items"
+        ],
+        "new_positions": 72,
+        "plain_bytes": 65644,
+        "pair_sharing_bytes": 65424,
+        "component_sharing_bytes": 64848
+      },
+      {
+        "bank": "X5DST_C.BIN",
+        "categories": [
+          "item_names"
+        ],
+        "new_positions": 243,
+        "plain_bytes": 66668,
+        "pair_sharing_bytes": 66564,
+        "component_sharing_bytes": 66136
+      },
+      {
+        "bank": "X5DST_C.BIN",
+        "categories": [
+          "advanced_items",
+          "item_names"
+        ],
+        "new_positions": 315,
+        "plain_bytes": 67088,
+        "pair_sharing_bytes": 67028,
+        "component_sharing_bytes": 66580
+      },
+      {
+        "bank": "X5DST_J.BIN",
+        "categories": [],
+        "new_positions": 0,
+        "plain_bytes": 65308,
+        "pair_sharing_bytes": 65272,
+        "component_sharing_bytes": 64816
+      },
+      {
+        "bank": "X5DST_J.BIN",
+        "categories": [
+          "special_moves"
+        ],
+        "new_positions": 305,
+        "plain_bytes": 66952,
+        "pair_sharing_bytes": 66912,
+        "component_sharing_bytes": 66540
+      },
+      {
+        "bank": "X5HNSNOP.BIN",
+        "categories": [],
+        "new_positions": 0,
+        "plain_bytes": 65076,
+        "pair_sharing_bytes": 64984,
+        "component_sharing_bytes": 64588
+      },
+      {
+        "bank": "X5HNSNOP.BIN",
+        "categories": [
+          "enemy_names"
+        ],
+        "new_positions": 217,
+        "plain_bytes": 66720,
+        "pair_sharing_bytes": 66688,
+        "component_sharing_bytes": 66208
+      },
+      {
+        "bank": "X5HNSNOP.BIN",
+        "categories": [
+          "special_moves"
+        ],
+        "new_positions": 305,
+        "plain_bytes": 67236,
+        "pair_sharing_bytes": 67196,
+        "component_sharing_bytes": 66740
+      },
+      {
+        "bank": "X5HNSNOP.BIN",
+        "categories": [
+          "enemy_names",
+          "special_moves"
+        ],
+        "new_positions": 522,
+        "plain_bytes": 68548,
+        "pair_sharing_bytes": 68540,
+        "component_sharing_bytes": 68176
+      }
+    ]
+  }
+}

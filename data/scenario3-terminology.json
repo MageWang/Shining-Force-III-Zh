@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "language": "zh-TW",
+  "entries": [
+    {
+      "english": "Fey",
+      "approved_zh_tw": "菲",
+      "status": "inherited"
+    },
+    {
+      "english": "Gabriel",
+      "approved_zh_tw": "加百列",
+      "status": "inherited"
+    },
+    {
+      "english": "Fiale",
+      "approved_zh_tw": "菲亞雷",
+      "status": "inherited"
+    },
+    {
+      "english": "Ship Key",
+      "approved_zh_tw": "船鑰匙",
+      "status": "inherited"
+    },
+    {
+      "english": "Elbesem",
+      "approved_zh_tw": "艾爾貝瑟姆",
+      "status": "inherited"
+    },
+    {
+      "english": "Baby Dragon",
+      "approved_zh_tw": "幼龍",
+      "status": "provisional"
+    },
+    {
+      "english": "Stella",
+      "approved_zh_tw": "史黛拉",
+      "status": "provisional"
+    },
+    {
+      "english": "Rhineside",
+      "approved_zh_tw": "萊茵賽德",
+      "status": "provisional"
+    },
+    {
+      "english": "Domino",
+      "approved_zh_tw": "多米諾",
+      "status": "provisional"
+    },
+    {
+      "english": "Bresby",
+      "approved_zh_tw": "布雷斯比",
+      "status": "provisional"
+    },
+    {
+      "english": "Rainbloods",
+      "approved_zh_tw": "血雨眾",
+      "status": "provisional"
+    },
+    {
+      "english": "Besem",
+      "approved_zh_tw": "貝瑟姆",
+      "status": "provisional"
+    },
+    {
+      "english": "Staff of Besem",
+      "approved_zh_tw": "貝瑟姆法杖",
+      "status": "provisional"
+    },
+    {
+      "english": "Holy Ark",
+      "approved_zh_tw": "聖方舟",
+      "status": "provisional"
+    },
+    {
+      "english": "Premium Disc",
+      "approved_zh_tw": "特典光碟",
+      "status": "provisional"
+    },
+    {
+      "english": "Walcuray",
+      "approved_zh_tw": "瓦爾庫雷",
+      "status": "inherited"
+    },
+    {
+      "english": "Thousand Year Kingdom",
+      "approved_zh_tw": "千年王國",
+      "status": "inherited"
+    },
+    {
+      "english": "Bulzome Sect",
+      "approved_zh_tw": "布爾佐姆教團",
+      "status": "project-consistency"
+    },
+    {
+      "english": "Mishaela",
+      "approved_zh_tw": "米莎艾拉",
+      "status": "provisional"
+    },
+    {
+      "english": "Father Scholar",
+      "approved_zh_tw": "學者神父",
+      "status": "provisional"
+    },
+    {
+      "english": "Steel",
+      "approved_zh_tw": "斯蒂爾",
+      "status": "provisional"
+    },
+    {
+      "english": "Melinda",
+      "approved_zh_tw": "梅琳達",
+      "status": "provisional"
+    },
+    {
+      "english": "Isabella",
+      "approved_zh_tw": "伊莎貝拉",
+      "status": "provisional"
+    },
+    {
+      "english": "Harem",
+      "approved_zh_tw": "哈雷姆",
+      "status": "provisional"
+    },
+    {
+      "english": "Guarder",
+      "approved_zh_tw": "格達",
+      "status": "provisional"
+    },
+    {
+      "english": "Barrier Fortress",
+      "approved_zh_tw": "屏障要塞",
+      "status": "provisional"
+    },
+    {
+      "english": "Ohora Hole",
+      "approved_zh_tw": "歐霍拉洞穴",
+      "status": "provisional"
+    },
+    {
+      "english": "Protect Milk",
+      "approved_zh_tw": "守護牛奶",
+      "status": "provisional"
+    },
+    {
+      "english": "Jonny",
+      "approved_zh_tw": "強尼",
+      "status": "provisional"
+    },
+    {
+      "english": "Foothill",
+      "approved_zh_tw": "山麓村",
+      "status": "provisional"
+    },
+    {
+      "english": "Sacred Dragon Relic",
+      "approved_zh_tw": "聖龍遺物",
+      "status": "provisional"
+    },
+    {
+      "english": "Sacred Dragon cave",
+      "approved_zh_tw": "聖龍洞穴",
+      "status": "provisional"
+    },
+    {
+      "english": "Snow fairies",
+      "approved_zh_tw": "雪妖精",
+      "status": "provisional"
+    },
+    {
+      "english": "Snow witch",
+      "approved_zh_tw": "雪魔女",
+      "status": "provisional"
+    },
+    {
+      "english": "Remotest",
+      "approved_zh_tw": "雷莫提斯特",
+      "status": "provisional"
+    },
+    {
+      "english": "Ancient Road",
+      "approved_zh_tw": "古道",
+      "status": "provisional"
+    },
+    {
+      "english": "Orichalcum",
+      "approved_zh_tw": "山銅",
+      "status": "provisional"
+    },
+    {
+      "english": "Bowlet",
+      "approved_zh_tw": "鮑雷特山",
+      "status": "provisional"
+    },
+    {
+      "english": "Defenda",
+      "approved_zh_tw": "迪芬達",
+      "status": "provisional"
+    },
+    {
+      "english": "Great Lighthouse",
+      "approved_zh_tw": "大燈塔",
+      "status": "provisional"
+    },
+    {
+      "english": "Dragon Graveyard",
+      "approved_zh_tw": "龍之墓園",
+      "status": "provisional"
+    },
+    {
+      "english": "Dark Staff",
+      "approved_zh_tw": "暗之法杖",
+      "status": "provisional"
+    },
+    {
+      "english": "Godchild",
+      "approved_zh_tw": "神子",
+      "status": "provisional"
+    },
+    {
+      "english": "Bulzome Temple",
+      "approved_zh_tw": "布爾佐姆神殿",
+      "status": "provisional"
+    },
+    {
+      "english": "champions of the light",
+      "approved_zh_tw": "光之勇士",
+      "status": "provisional"
+    },
+    {
+      "english": "Evolution",
+      "approved_zh_tw": "進化",
+      "status": "provisional"
+    },
+    {
+      "english": "Destonia Castle",
+      "approved_zh_tw": "德斯托尼亞城堡",
+      "status": "provisional"
+    },
+    {
+      "english": "Maya",
+      "approved_zh_tw": "瑪雅村",
+      "status": "provisional"
+    },
+    {
+      "english": "Aural",
+      "approved_zh_tw": "奧拉爾",
+      "status": "provisional"
+    },
+    {
+      "english": "Ark Hill",
+      "approved_zh_tw": "方舟之丘",
+      "status": "provisional"
+    },
+    {
+      "english": "Oracle",
+      "approved_zh_tw": "神諭者",
+      "status": "provisional"
+    },
+    {
+      "english": "Legendary Expedition",
+      "approved_zh_tw": "傳說遠征",
+      "status": "provisional"
+    },
+    {
+      "english": "Oneanera",
+      "approved_zh_tw": "歐妮安娜",
+      "status": "provisional"
+    },
+    {
+      "english": "Bishop",
+      "approved_zh_tw": "主教",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Pawn",
+      "approved_zh_tw": "兵卒",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Rook",
+      "approved_zh_tw": "城車",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "King",
+      "approved_zh_tw": "國王",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Queen",
+      "approved_zh_tw": "皇后",
+      "status": "provisional",
+      "notes": "僅指血雨眾的西洋棋稱號；一般王族或職稱依句意翻譯。"
+    },
+    {
+      "english": "Yagyuu Shinkage",
+      "approved_zh_tw": "柳生新陰流",
+      "status": "provisional"
+    },
+    {
+      "english": "Sekishusai",
+      "approved_zh_tw": "石舟齋",
+      "status": "provisional"
+    },
+    {
+      "english": "Muneyoshi",
+      "approved_zh_tw": "宗義",
+      "status": "provisional"
+    },
+    {
+      "english": "Hyogo",
+      "approved_zh_tw": "兵庫",
+      "status": "provisional"
+    },
+    {
+      "english": "Holy River",
+      "approved_zh_tw": "聖河",
+      "status": "provisional"
+    },
+    {
+      "english": "Spirit",
+      "approved_zh_tw": "靈",
+      "status": "provisional",
+      "notes": "特有力量暫譯「靈」，與一般spirit／spirits的鬥志或靈體依上下文區分。"
+    },
+    {
+      "english": "Thousand Year War",
+      "approved_zh_tw": "千年戰爭",
+      "status": "provisional"
+    },
+    {
+      "english": "Dormant",
+      "approved_zh_tw": "多爾曼特",
+      "status": "provisional"
+    },
+    {
+      "english": "Juggernaut",
+      "approved_zh_tw": "賈格納特",
+      "status": "provisional"
+    },
+    {
+      "english": "Kudan",
+      "approved_zh_tw": "庫丹",
+      "status": "provisional"
+    },
+    {
+      "english": "Navigator",
+      "approved_zh_tw": "領航員",
+      "status": "provisional"
+    },
+    {
+      "english": "Creator",
+      "approved_zh_tw": "創造者",
+      "status": "provisional"
+    },
+    {
+      "english": "Etsuko",
+      "approved_zh_tw": "悅子",
+      "status": "provisional"
+    },
+    {
+      "english": "Yogi",
+      "approved_zh_tw": "優吉",
+      "status": "provisional"
+    },
+    {
+      "english": "Arthur",
+      "approved_zh_tw": "亞瑟",
+      "status": "provisional"
+    },
+    {
+      "english": "Rodi",
+      "approved_zh_tw": "羅迪",
+      "status": "provisional"
+    },
+    {
+      "english": "Melody",
+      "approved_zh_tw": "梅樂蒂",
+      "status": "provisional"
+    },
+    {
+      "english": "Spirit Bearer",
+      "approved_zh_tw": "靈之承載者",
+      "status": "provisional"
+    },
+    {
+      "english": "True Innovator",
+      "approved_zh_tw": "真正的創新者",
+      "status": "provisional"
+    },
+    {
+      "english": "clay doll",
+      "approved_zh_tw": "泥偶",
+      "status": "provisional"
+    },
+    {
+      "english": "spores of light",
+      "approved_zh_tw": "光之孢子",
+      "status": "provisional"
+    },
+    {
+      "english": "Orga",
+      "approved_zh_tw": "奧爾加",
+      "status": "provisional"
+    },
+    {
+      "english": "Frozen Sea",
+      "approved_zh_tw": "冰封海",
+      "status": "provisional"
+    },
+    {
+      "english": "Dormant Volcano",
+      "approved_zh_tw": "多爾曼特火山",
+      "status": "provisional"
+    },
+    {
+      "english": "Knight",
+      "approved_zh_tw": "騎士",
+      "status": "provisional"
+    },
+    {
+      "english": "High Priestess",
+      "approved_zh_tw": "高階女祭司",
+      "status": "provisional"
+    },
+    {
+      "english": "Shaman",
+      "approved_zh_tw": "薩滿",
+      "status": "provisional"
+    },
+    {
+      "english": "Monument of Evolution",
+      "approved_zh_tw": "進化紀念碑",
+      "status": "provisional"
+    },
+    {
+      "english": "Cyos",
+      "approved_zh_tw": "西奧斯",
+      "status": "provisional"
+    },
+    {
+      "english": "Swampland",
+      "approved_zh_tw": "沼澤地",
+      "status": "provisional"
+    },
+    {
+      "english": "Justice Sword",
+      "approved_zh_tw": "正義之劍",
+      "status": "provisional"
+    },
+    {
+      "english": "Queen Worm",
+      "approved_zh_tw": "蠕蟲女王",
+      "status": "provisional"
+    },
+    {
+      "english": "Art of Trinity",
+      "approved_zh_tw": "三位一體之術",
+      "status": "provisional"
+    },
+    {
+      "english": "Keeper",
+      "approved_zh_tw": "守護者",
+      "status": "provisional",
+      "notes": "雷莫提斯特迎接遠征隊的NPC專稱；與Guarder人格達區分，名稱頁保持原樣。"
+    },
+    {
+      "english": "Shining Force",
+      "approved_zh_tw": "光明軍團",
+      "status": "provisional"
+    },
+    {
+      "english": "Force of Light",
+      "approved_zh_tw": "光之勇士",
+      "status": "provisional",
+      "notes": "角色晉升語境；一般光明力量依上下文譯為光之力。"
+    },
+    {
+      "english": "Sacred Stone",
+      "approved_zh_tw": "聖石",
+      "status": "provisional"
+    },
+    {
+      "english": "Dark Priest",
+      "approved_zh_tw": "黑暗祭司",
+      "status": "provisional"
+    },
+    {
+      "english": "Ruin of the Wise",
+      "approved_zh_tw": "智者遺跡",
+      "status": "provisional"
+    },
+    {
+      "english": "Godspeak",
+      "approved_zh_tw": "神諭峰",
+      "status": "provisional"
+    },
+    {
+      "english": "Baba",
+      "approved_zh_tw": "芭芭",
+      "status": "provisional"
+    },
+    {
+      "english": "Grandma Baba",
+      "approved_zh_tw": "芭芭奶奶",
+      "status": "provisional"
+    },
+    {
+      "english": "Dragon from the Empire",
+      "approved_zh_tw": "帝國之龍",
+      "status": "provisional"
+    },
+    {
+      "english": "Chaos Ring",
+      "approved_zh_tw": "混沌戒指",
+      "status": "provisional"
+    },
+    {
+      "english": "Final Rapier",
+      "approved_zh_tw": "最終細劍",
+      "status": "provisional"
+    },
+    {
+      "english": "Cold Blood",
+      "approved_zh_tw": "冷血",
+      "status": "provisional"
+    },
+    {
+      "english": "Light Quarrel",
+      "approved_zh_tw": "輕型弩箭",
+      "status": "provisional",
+      "notes": "依同組Middle／Heavy弩箭對照，暫採重量級別，不作光屬性解讀。"
+    },
+    {
+      "english": "Light Anchor",
+      "approved_zh_tw": "輕型錨",
+      "status": "provisional",
+      "notes": "依同組Heavy Anchor對照，暫採重量級別，不作光屬性解讀。"
+    },
+    {
+      "english": "Sacred Stones of Light",
+      "approved_zh_tw": "光之聖石",
+      "status": "provisional"
+    },
+    {
+      "english": "Lesser Vandals",
+      "approved_zh_tw": "下級凡達爾",
+      "status": "provisional"
+    },
+    {
+      "english": "Lookover Tower",
+      "approved_zh_tw": "瞭望城塔",
+      "status": "provisional",
+      "notes": "沿用既有Lookover瞭望城的地名。"
+    },
+    {
+      "english": "River of a Thousand Miles",
+      "approved_zh_tw": "千里河",
+      "status": "provisional",
+      "notes": "本輪劇情使用的河川別稱；Holy River仍沿用聖河。"
+    },
+    {
+      "english": "Penko",
+      "approved_zh_tw": "潘可",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Thor",
+      "approved_zh_tw": "索爾",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Zephyrus",
+      "approved_zh_tw": "傑菲羅斯",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Wendigo",
+      "approved_zh_tw": "溫蒂戈",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Proserpina",
+      "approved_zh_tw": "普羅瑟彼娜",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Shining",
+      "approved_zh_tw": "閃耀",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Chaos Gate",
+      "approved_zh_tw": "混沌之門",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Slow",
+      "approved_zh_tw": "緩速",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Blaze",
+      "approved_zh_tw": "烈焰",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Freeze",
+      "approved_zh_tw": "冰凍",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Spark",
+      "approved_zh_tw": "雷電",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Blessing",
+      "approved_zh_tw": "祝福",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Hot Rod Shell",
+      "approved_zh_tw": "霍特羅德砲彈",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Halberod",
+      "approved_zh_tw": "魔法戟杖",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Keppyoudo",
+      "approved_zh_tw": "冰結道",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "MP Commander",
+      "approved_zh_tw": "憲兵指揮官",
+      "status": "provisional",
+      "notes": "本輪共用名稱與效果說明統一；暫譯待實際演出覆核，不改ID或存檔。"
+    },
+    {
+      "english": "Stump",
+      "approved_zh_tw": "史坦普",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    },
+    {
+      "english": "Guardiana",
+      "approved_zh_tw": "格迪安娜",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    },
+    {
+      "english": "Half Centaur",
+      "approved_zh_tw": "半人馬混血",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    },
+    {
+      "english": "Destonia Refinery",
+      "approved_zh_tw": "德斯托尼亞精煉廠",
+      "status": "provisional",
+      "notes": "本輪事典／地點顯示文字統一；暫譯，保持原ID與玩家姓名。"
+    }
+  ],
+  "notes": "專有名詞供本專案統一用字，暫定項非官方譯名；玩家可改名欄位保留原格式。"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "fully_applied",
+  "reason": "2026-11-27：無損18-byte中文字模與第三部專用讀取補丁，全部完整共用類別通過64KiB。",
+  "common_owner_categories": [
+    "remaining_ui",
+    "ui",
+    "common_messages",
+    "battle_common",
+    "equipment_effects",
+    "field_interactions",
+    "item_names",
+    "advanced_items",
+    "enemy_names",
+    "special_moves"
+  ],
+  "position_count": 0,
+  "bank_count": 0,
+  "bindings": [],
+  "warning": "This file is not read by the active compiler. Do not merge it without capacity and runtime checks. The two final_ui labels were accepted separately in all installed banks.",
+  "integration_nov26_applied_positions": 1238,
+  "applied_2026_11_27": {
+    "position_count": 51871,
+    "bank_count": 38,
+    "validation": "data/scenario3-packed-validation.json"
+  }
+}

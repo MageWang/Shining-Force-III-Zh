@@ -1,0 +1,822 @@
+[
+  {
+    "key": "92dfc8038ed5c9cb",
+    "location": "X5IWAOKA.BIN:02:00",
+    "zh": "<00>獨角獸女王<00>"
+  },
+  {
+    "key": "2203274a41cce127",
+    "location": "X5IWAOKA.BIN:02:01",
+    "zh": "<00>聖龍<00>"
+  },
+  {
+    "key": "3e9eb4d41d781a49",
+    "location": "X5IWAOKA.BIN:02:02",
+    "zh": "<00>獅王<00>"
+  },
+  {
+    "key": "2008914f15ad45df",
+    "location": "X5IWAOKA.BIN:02:03",
+    "zh": "<00>天馬領主<00>"
+  },
+  {
+    "key": "3d39c73c2e7350e3",
+    "location": "X5IWAOKA.BIN:02:04",
+    "zh": "<00>教授<00>"
+  },
+  {
+    "key": "a422fa18bcdab147",
+    "location": "X5IWAOKA.BIN:02:05",
+    "zh": "<00>大將<00>"
+  },
+  {
+    "key": "143380d4748bae5a",
+    "location": "X5IWAOKA.BIN:02:06",
+    "zh": "<00>光之妖精<00>"
+  },
+  {
+    "key": "790dd7183e16fda9",
+    "location": "X5IWAOKA.BIN:02:07",
+    "zh": "<00>女巫<00>"
+  },
+  {
+    "key": "ad3fa06e39055b8d",
+    "location": "X5IWAOKA.BIN:02:08",
+    "zh": "<00>狂騎士<00>"
+  },
+  {
+    "key": "9ad8d5bfc2b58d6a",
+    "location": "X5IWAOKA.BIN:02:09",
+    "zh": "<00>隱士<00>"
+  },
+  {
+    "key": "c28c7a83a4192bd2",
+    "location": "X5IWAOKA.BIN:02:0A",
+    "zh": "<00>開場動畫<00>"
+  },
+  {
+    "key": "23780ee3916c91de",
+    "location": "X5IWAOKA.BIN:02:0B",
+    "zh": "<00>沉睡的智者<00>"
+  },
+  {
+    "key": "9082bfdbe12dd7ec",
+    "location": "X5IWAOKA.BIN:02:0D",
+    "zh": "<00>結局<00>"
+  },
+  {
+    "key": "d088110419c1fbc5",
+    "location": "X5IWAOKA.BIN:02:0E",
+    "zh": "<00>旗艦甲板<00>"
+  },
+  {
+    "key": "3df9c331d6517f0a",
+    "location": "X5IWAOKA.BIN:02:0F",
+    "zh": "<00>德斯托尼亞港<00>"
+  },
+  {
+    "key": "7cfb6456b104ea72",
+    "location": "X5IWAOKA.BIN:02:10",
+    "zh": "<00>恐怖的瓦爾庫雷<00>"
+  },
+  {
+    "key": "926ebdf3b087da6b",
+    "location": "X5IWAOKA.BIN:02:11",
+    "zh": "<00>風之戈利亞特<00>"
+  },
+  {
+    "key": "43e8f1b12be3dc31",
+    "location": "X5IWAOKA.BIN:02:12",
+    "zh": "<00>大洞窟<00>"
+  },
+  {
+    "key": "5cdbde57dc5286c2",
+    "location": "X5IWAOKA.BIN:02:13",
+    "zh": "<00>龍之墓園<00>"
+  },
+  {
+    "key": "26a98805cae49121",
+    "location": "X5IWAOKA.BIN:02:14",
+    "zh": "<00>獸王咆哮<00>"
+  },
+  {
+    "key": "b0aadd6aede154c3",
+    "location": "X5IWAOKA.BIN:02:15",
+    "zh": "<00>邊境要塞<00>"
+  },
+  {
+    "key": "40eb302ab31bc47c",
+    "location": "X5IWAOKA.BIN:02:16",
+    "zh": "<00>埋伏<00>"
+  },
+  {
+    "key": "2fe6659ee67786b7",
+    "location": "X5IWAOKA.BIN:02:17",
+    "zh": "<00>大燈塔<00>"
+  },
+  {
+    "key": "b4bf405033306c1d",
+    "location": "X5IWAOKA.BIN:02:18",
+    "zh": "<00>為愛而活的將軍<00>"
+  },
+  {
+    "key": "b0dc651a50f3ccab",
+    "location": "X5IWAOKA.BIN:02:19",
+    "zh": "<00>追擊<00>"
+  },
+  {
+    "key": "a53302def373ba40",
+    "location": "X5IWAOKA.BIN:02:1A",
+    "zh": "<00>父與子<00>"
+  },
+  {
+    "key": "f4a63316d9cc750b",
+    "location": "X5IWAOKA.BIN:02:1B",
+    "zh": "<00>北方遠征<00>"
+  },
+  {
+    "key": "1372e27e227ca338",
+    "location": "X5IWAOKA.BIN:02:1C",
+    "zh": "<00>長河<00>"
+  },
+  {
+    "key": "17e5fe9ae79c16ec",
+    "location": "X5IWAOKA.BIN:02:1D",
+    "zh": "<00>分道揚鑣<00>"
+  },
+  {
+    "key": "a8f735e66b582de8",
+    "location": "X5IWAOKA.BIN:02:1E",
+    "zh": "<00>血雨眾再現<00>"
+  },
+  {
+    "key": "26c8237ad5d98587",
+    "location": "X5IWAOKA.BIN:02:1F",
+    "zh": "<00>黑暗中蠢動<00>"
+  },
+  {
+    "key": "c1dcc2157235684a",
+    "location": "X5IWAOKA.BIN:02:20",
+    "zh": "<00>第一試煉<00>"
+  },
+  {
+    "key": "e93926885faed772",
+    "location": "X5IWAOKA.BIN:02:21",
+    "zh": "<00>第二試煉<00>"
+  },
+  {
+    "key": "42403cd8cdfdd034",
+    "location": "X5IWAOKA.BIN:02:22",
+    "zh": "<00>雪魔女<00>"
+  },
+  {
+    "key": "068c4512083dc048",
+    "location": "X5IWAOKA.BIN:02:23",
+    "zh": "<00>另一個凡達爾<00>"
+  },
+  {
+    "key": "91f550f072db6421",
+    "location": "X5IWAOKA.BIN:02:25",
+    "zh": "<00>忍者之道<00>"
+  },
+  {
+    "key": "d18d0008e95af1b4",
+    "location": "X5IWAOKA.BIN:02:26",
+    "zh": "<00>岩漿逼近<00>"
+  },
+  {
+    "key": "f6ea9860120a8990",
+    "location": "X5IWAOKA.BIN:02:28",
+    "zh": "<00>黑暗祭司的陷阱<00>"
+  },
+  {
+    "key": "b81083942218e91f",
+    "location": "X5IWAOKA.BIN:02:29",
+    "zh": "<00>光明軍團<00>"
+  },
+  {
+    "key": "4f075ec9f58f795f",
+    "location": "X5IWAOKA.BIN:02:2A",
+    "zh": "<00>布爾佐姆神殿<00>"
+  },
+  {
+    "key": "58028135fe64b357",
+    "location": "X5IWAOKA.BIN:02:2B",
+    "zh": "<00>遺跡 1<00>"
+  },
+  {
+    "key": "3a5be7ec331db2c4",
+    "location": "X5IWAOKA.BIN:02:2C",
+    "zh": "<00>遺跡 2<00>"
+  },
+  {
+    "key": "cd40a9dc8c438525",
+    "location": "X5IWAOKA.BIN:02:2D",
+    "zh": "<00>遺跡 4<00>"
+  },
+  {
+    "key": "a314e238a0a3073b",
+    "location": "X5IWAOKA.BIN:02:2E",
+    "zh": "<00>遺跡 6<00>"
+  },
+  {
+    "key": "38aacef962cda2ab",
+    "location": "X5IWAOKA.BIN:02:2F",
+    "zh": "<00>遺跡 8<00>"
+  },
+  {
+    "key": "bce25a7e3855bcf7",
+    "location": "X5IWAOKA.BIN:02:30",
+    "zh": "<00>遺跡 9<00>"
+  },
+  {
+    "key": "15b77b988c92a5b5",
+    "location": "X5IWAOKA.BIN:02:31",
+    "zh": "<00>遺跡 10<00>"
+  },
+  {
+    "key": "f73cfd85d00ae0fd",
+    "location": "X5IWAOKA.BIN:02:32",
+    "zh": "<00>遺跡 3<00>"
+  },
+  {
+    "key": "808c820a2124620c",
+    "location": "X5IWAOKA.BIN:02:33",
+    "zh": "<00>遺跡 5<00>"
+  },
+  {
+    "key": "276c6361b0f78c65",
+    "location": "X5IWAOKA.BIN:02:34",
+    "zh": "<00>遺跡 7<00>"
+  },
+  {
+    "key": "9cd0ff368059d14e",
+    "location": "X5IWAOKA.BIN:02:35",
+    "zh": "<00>開場<00>"
+  },
+  {
+    "key": "6cbadb8bd0bdea7b",
+    "location": "X5IWAOKA.BIN:02:36",
+    "zh": "<00>旗艦教堂<00>"
+  },
+  {
+    "key": "20c7c89bc782c83d",
+    "location": "X5IWAOKA.BIN:02:37",
+    "zh": "<00>旗艦總部<00>"
+  },
+  {
+    "key": "36e37c795fb97e01",
+    "location": "X5IWAOKA.BIN:02:38",
+    "zh": "<00>旗艦龍室<00>"
+  },
+  {
+    "key": "07076c864c936f58",
+    "location": "X5IWAOKA.BIN:02:39",
+    "zh": "<00>旗艦事件<00>"
+  },
+  {
+    "key": "a7e0dc5897a9f749",
+    "location": "X5IWAOKA.BIN:02:3B",
+    "zh": "<00>德斯托尼亞港戰鬥<00>"
+  },
+  {
+    "key": "aa3d4c318a33fa27",
+    "location": "X5IWAOKA.BIN:02:3D",
+    "zh": "<00>德斯托尼亞精煉廠<00>"
+  },
+  {
+    "key": "ba2055cdcac14be4",
+    "location": "X5IWAOKA.BIN:02:3E",
+    "zh": "<00>德斯托尼亞室內<00>"
+  },
+  {
+    "key": "6f6f2e168407f36e",
+    "location": "X5IWAOKA.BIN:02:3F",
+    "zh": "<00>德斯托尼亞總部<00>"
+  },
+  {
+    "key": "577e9c28a6e688ad",
+    "location": "X5IWAOKA.BIN:02:40",
+    "zh": "<00>德斯托尼亞教堂<00>"
+  },
+  {
+    "key": "a159f7986c0fb8d6",
+    "location": "X5IWAOKA.BIN:02:41",
+    "zh": "<00>德斯托尼亞平原<00>"
+  },
+  {
+    "key": "3adb4eccb87fb221",
+    "location": "X5IWAOKA.BIN:02:42",
+    "zh": "<00>山麓村<00>"
+  },
+  {
+    "key": "f4c33a5948f8937f",
+    "location": "X5IWAOKA.BIN:02:43",
+    "zh": "<00>山麓村室內<00>"
+  },
+  {
+    "key": "323c821d8bb3cefe",
+    "location": "X5IWAOKA.BIN:02:44",
+    "zh": "<00>山麓村教堂<00>"
+  },
+  {
+    "key": "71dab164753ce6a8",
+    "location": "X5IWAOKA.BIN:02:45",
+    "zh": "<00>山麓村總部<00>"
+  },
+  {
+    "key": "864bd620f5c7408a",
+    "location": "X5IWAOKA.BIN:02:46",
+    "zh": "<00>格達<00>"
+  },
+  {
+    "key": "a33c545e434b7da0",
+    "location": "X5IWAOKA.BIN:02:47",
+    "zh": "<00>格達室內<00>"
+  },
+  {
+    "key": "82961a738c5bcdac",
+    "location": "X5IWAOKA.BIN:02:48",
+    "zh": "<00>綠洲<00>"
+  },
+  {
+    "key": "18aa6694d19f14e4",
+    "location": "X5IWAOKA.BIN:02:49",
+    "zh": "<00>格達教堂<00>"
+  },
+  {
+    "key": "8154d29068f4258c",
+    "location": "X5IWAOKA.BIN:02:4A",
+    "zh": "<00>格達總部<00>"
+  },
+  {
+    "key": "11194fa24a3e9238",
+    "location": "X5IWAOKA.BIN:02:4B",
+    "zh": "<00>拜爾索爾<00>"
+  },
+  {
+    "key": "b78e71fbf6b40659",
+    "location": "X5IWAOKA.BIN:02:4C",
+    "zh": "<00>拜爾索爾室內<00>"
+  },
+  {
+    "key": "1b736c6aa81487c1",
+    "location": "X5IWAOKA.BIN:02:4D",
+    "zh": "<00>拜爾索爾莊園<00>"
+  },
+  {
+    "key": "56c8467cd4f71a75",
+    "location": "X5IWAOKA.BIN:02:4E",
+    "zh": "<00>拜爾索爾教堂<00>"
+  },
+  {
+    "key": "d399fa07778d1eec",
+    "location": "X5IWAOKA.BIN:02:4F",
+    "zh": "<00>拜爾索爾總部<00>"
+  },
+  {
+    "key": "54aff4ac57f21a1b",
+    "location": "X5IWAOKA.BIN:02:50",
+    "zh": "<00>大燈塔平原<00>"
+  },
+  {
+    "key": "6f906031e399eb38",
+    "location": "X5IWAOKA.BIN:02:51",
+    "zh": "<00>西阿斯皮亞平原<00>"
+  },
+  {
+    "key": "dceb42de053aef56",
+    "location": "X5IWAOKA.BIN:02:52",
+    "zh": "<00>阿斯皮亞城牆<00>"
+  },
+  {
+    "key": "e0f118cd9bb850da",
+    "location": "X5IWAOKA.BIN:02:53",
+    "zh": "<00>阿斯皮亞<00>"
+  },
+  {
+    "key": "2b590f999243d6e0",
+    "location": "X5IWAOKA.BIN:02:55",
+    "zh": "<00>阿斯皮亞城堡吊橋<00>"
+  },
+  {
+    "key": "f1c6e0d67858f4d7",
+    "location": "X5IWAOKA.BIN:02:57",
+    "zh": "<00>阿斯皮亞屋頂<00>"
+  },
+  {
+    "key": "b94258c270de8de0",
+    "location": "X5IWAOKA.BIN:02:58",
+    "zh": "<00>阿斯皮亞室內<00>"
+  },
+  {
+    "key": "b0bfdc2bb7200611",
+    "location": "X5IWAOKA.BIN:02:59",
+    "zh": "<00>阿斯皮亞室內 2<00>"
+  },
+  {
+    "key": "5035c91499fdd0fb",
+    "location": "X5IWAOKA.BIN:02:5A",
+    "zh": "<00>阿斯皮亞會議室<00>"
+  },
+  {
+    "key": "77f6dac2b47ebba9",
+    "location": "X5IWAOKA.BIN:02:5B",
+    "zh": "<00>阿斯皮亞總部<00>"
+  },
+  {
+    "key": "f8fc8e5d7abb2531",
+    "location": "X5IWAOKA.BIN:02:5C",
+    "zh": "<00>阿斯皮亞教堂<00>"
+  },
+  {
+    "key": "ea615d5c82efdf5f",
+    "location": "X5IWAOKA.BIN:02:5D",
+    "zh": "<00>長城以北<00>"
+  },
+  {
+    "key": "b501a340ef9fda2b",
+    "location": "X5IWAOKA.BIN:02:5E",
+    "zh": "<00>奧拉爾村<00>"
+  },
+  {
+    "key": "f0ed8f3117bc5760",
+    "location": "X5IWAOKA.BIN:02:5F",
+    "zh": "<00>奧拉爾室內<00>"
+  },
+  {
+    "key": "c6b8b90a4eaeb7b4",
+    "location": "X5IWAOKA.BIN:02:60",
+    "zh": "<00>奧拉爾洞窟<00>"
+  },
+  {
+    "key": "485f88a2d43c60a7",
+    "location": "X5IWAOKA.BIN:02:61",
+    "zh": "<00>奧拉爾教堂<00>"
+  },
+  {
+    "key": "7695649d28d711ba",
+    "location": "X5IWAOKA.BIN:02:62",
+    "zh": "<00>奧拉爾總部<00>"
+  },
+  {
+    "key": "790bb06266db46e0",
+    "location": "X5IWAOKA.BIN:02:63",
+    "zh": "<00>瑪雅村平原<00>"
+  },
+  {
+    "key": "e01eed9bdcb0e5a2",
+    "location": "X5IWAOKA.BIN:02:64",
+    "zh": "<00>鮑雷特山小屋<00>"
+  },
+  {
+    "key": "d84db5c62f0a44c1",
+    "location": "X5IWAOKA.BIN:02:66",
+    "zh": "<00>鮑雷特山總部<00>"
+  },
+  {
+    "key": "11211c395d06804c",
+    "location": "X5IWAOKA.BIN:02:67",
+    "zh": "<00>瑪雅村<00>"
+  },
+  {
+    "key": "c199c5dc4c7fe374",
+    "location": "X5IWAOKA.BIN:02:68",
+    "zh": "<00>瑪雅村室內<00>"
+  },
+  {
+    "key": "af0a9ddac1323c63",
+    "location": "X5IWAOKA.BIN:02:69",
+    "zh": "<00>瑪雅長老之家<00>"
+  },
+  {
+    "key": "07068beea2ee573a",
+    "location": "X5IWAOKA.BIN:02:6A",
+    "zh": "<00>世嘉室<00>"
+  },
+  {
+    "key": "bad97f5ce485e299",
+    "location": "X5IWAOKA.BIN:02:6B",
+    "zh": "<00>瑪雅村教堂<00>"
+  },
+  {
+    "key": "cc6ddbeaf57fdf3b",
+    "location": "X5IWAOKA.BIN:02:6C",
+    "zh": "<00>瑪雅村總部<00>"
+  },
+  {
+    "key": "3383618e0754b851",
+    "location": "X5IWAOKA.BIN:02:6E",
+    "zh": "<00>長老之家屋頂<00>"
+  },
+  {
+    "key": "6f6d6bb113acb076",
+    "location": "X5IWAOKA.BIN:02:6F",
+    "zh": "<00>長老之家屋頂 2<00>"
+  },
+  {
+    "key": "9fd50ca3df857582",
+    "location": "X5IWAOKA.BIN:02:70",
+    "zh": "<00>多爾曼特村<00>"
+  },
+  {
+    "key": "07dc447aaa904d2d",
+    "location": "X5IWAOKA.BIN:02:71",
+    "zh": "<00>多爾曼特溫泉<00>"
+  },
+  {
+    "key": "d18813698e6025e8",
+    "location": "X5IWAOKA.BIN:02:72",
+    "zh": "<00>多爾曼特室內<00>"
+  },
+  {
+    "key": "80b3f8061a447e5e",
+    "location": "X5IWAOKA.BIN:02:73",
+    "zh": "<00>多爾曼特教堂<00>"
+  },
+  {
+    "key": "ee7604c3f49d45f3",
+    "location": "X5IWAOKA.BIN:02:74",
+    "zh": "<00>多爾曼特<11><0D>總部<00>"
+  },
+  {
+    "key": "639a86d302cafecc",
+    "location": "X5IWAOKA.BIN:02:75",
+    "zh": "<00>多爾曼特<11><01>總部<00>"
+  },
+  {
+    "key": "9a4c9d5d23d06e03",
+    "location": "X5IWAOKA.BIN:02:76",
+    "zh": "<00>旗艦<00>"
+  },
+  {
+    "key": "3f0dcc339530ba3d",
+    "location": "X5IWAOKA.BIN:02:77",
+    "zh": "<00>北方旗艦甲板<00>"
+  },
+  {
+    "key": "abc02acf4d4089c8",
+    "location": "X5IWAOKA.BIN:02:78",
+    "zh": "<00>北方旗艦室內<00>"
+  },
+  {
+    "key": "265af18e0585d563",
+    "location": "X5IWAOKA.BIN:02:79",
+    "zh": "<00>北方旗艦龍室<00>"
+  },
+  {
+    "key": "850bac22937b1bb9",
+    "location": "X5IWAOKA.BIN:02:7A",
+    "zh": "<00>雷莫提斯特<00>"
+  },
+  {
+    "key": "5349c304dd0d7ed7",
+    "location": "X5IWAOKA.BIN:02:7B",
+    "zh": "<00>雷莫提斯特室內<00>"
+  },
+  {
+    "key": "e34f4af89826b338",
+    "location": "X5IWAOKA.BIN:02:7C",
+    "zh": "<00>雷莫提斯特室內2<00>"
+  },
+  {
+    "key": "7947a9fadf4135fd",
+    "location": "X5IWAOKA.BIN:02:7D",
+    "zh": "<00>雷莫提斯特教堂<00>"
+  },
+  {
+    "key": "db0fb299158fc584",
+    "location": "X5IWAOKA.BIN:02:7E",
+    "zh": "<00>雷莫提斯特<11><01>總部<00>"
+  },
+  {
+    "key": "6c6acabae8c8b3d9",
+    "location": "X5IWAOKA.BIN:02:7F",
+    "zh": "<00>雷莫提斯特<11><15>總部<00>"
+  },
+  {
+    "key": "2c208f610a7f23ed",
+    "location": "X5IWAOKA.BIN:02:80",
+    "zh": "<00>雷莫提斯特<11><0D>總部<00>"
+  },
+  {
+    "key": "b9780f97bccc14fe",
+    "location": "X5IWAOKA.BIN:02:81",
+    "zh": "<00>雷莫提斯特大神殿<00>"
+  },
+  {
+    "key": "3dd9513ef025a11b",
+    "location": "X5IWAOKA.BIN:02:82",
+    "zh": "<00>雷莫提斯特室內3<00>"
+  },
+  {
+    "key": "f91281d31e46e482",
+    "location": "X5IWAOKA.BIN:02:83",
+    "zh": "<00>雷莫提斯特室內4<00>"
+  },
+  {
+    "key": "42f8f57e6954c160",
+    "location": "X5IWAOKA.BIN:02:84",
+    "zh": "<00>雷莫提斯特大神殿2<00>"
+  },
+  {
+    "key": "854833acf961fe12",
+    "location": "X5IWAOKA.BIN:02:85",
+    "zh": "<00>雷莫提斯特教堂2<00>"
+  },
+  {
+    "key": "f352f2ca9c5f6b00",
+    "location": "X5IWAOKA.BIN:02:87",
+    "zh": "<00>德斯托尼亞山谷<00>"
+  },
+  {
+    "key": "917016ed6e998211",
+    "location": "X5IWAOKA.BIN:02:88",
+    "zh": "<00>德斯托尼亞城堡<00>"
+  },
+  {
+    "key": "234f8bb71be120a2",
+    "location": "X5IWAOKA.BIN:02:89",
+    "zh": "<00>德斯托尼亞城堡室內<00>"
+  },
+  {
+    "key": "66809c3ec70d109d",
+    "location": "X5IWAOKA.BIN:02:8C",
+    "zh": "<00>屏障平原<00>"
+  },
+  {
+    "key": "361783e895311e56",
+    "location": "X5IWAOKA.BIN:02:8D",
+    "zh": "<00>屏障要塞<00>"
+  },
+  {
+    "key": "a11a1a79789099e8",
+    "location": "X5IWAOKA.BIN:02:8E",
+    "zh": "<00>格達平原<00>"
+  },
+  {
+    "key": "0c1be62f76b7e165",
+    "location": "X5IWAOKA.BIN:02:8F",
+    "zh": "<00>大燈塔橋<00>"
+  },
+  {
+    "key": "eb12f8f6c097f0b6",
+    "location": "X5IWAOKA.BIN:02:91",
+    "zh": "<00>拜爾索爾平原<00>"
+  },
+  {
+    "key": "1fa2dd8e9dc6835a",
+    "location": "X5IWAOKA.BIN:02:92",
+    "zh": "<00>拜爾索爾平原2<00>"
+  },
+  {
+    "key": "b5e4708f24308a9e",
+    "location": "X5IWAOKA.BIN:02:93",
+    "zh": "<00>布魯圖斯之戰<00>"
+  },
+  {
+    "key": "85c0862888d45966",
+    "location": "X5IWAOKA.BIN:02:94",
+    "zh": "<00>北方大長城<00>"
+  },
+  {
+    "key": "2c107a5280e998d0",
+    "location": "X5IWAOKA.BIN:02:95",
+    "zh": "<00>南奧拉爾平原<00>"
+  },
+  {
+    "key": "bb758c283515ee57",
+    "location": "X5IWAOKA.BIN:02:97",
+    "zh": "<00>方舟之丘沙漠<00>"
+  },
+  {
+    "key": "d191912a0fd28d7a",
+    "location": "X5IWAOKA.BIN:02:98",
+    "zh": "<00>方舟之丘山道<00>"
+  },
+  {
+    "key": "cb78e1e816462ffd",
+    "location": "X5IWAOKA.BIN:02:99",
+    "zh": "<00>方舟之丘山道2<00>"
+  },
+  {
+    "key": "b2209e8b6bff5bb4",
+    "location": "X5IWAOKA.BIN:02:9A",
+    "zh": "<00>方舟之丘神殿<00>"
+  },
+  {
+    "key": "4a777637bde08dea",
+    "location": "X5IWAOKA.BIN:02:9B",
+    "zh": "<00>蓋爾姆之戰<00>"
+  },
+  {
+    "key": "ff99ca57433be15d",
+    "location": "X5IWAOKA.BIN:02:9C",
+    "zh": "<00>南多爾曼特平原<00>"
+  },
+  {
+    "key": "8a461af2e86bf191",
+    "location": "X5IWAOKA.BIN:02:9D",
+    "zh": "<00>南多爾曼特洞窟<00>"
+  },
+  {
+    "key": "020f80169039d937",
+    "location": "X5IWAOKA.BIN:02:9E",
+    "zh": "<00>火山山脈<00>"
+  },
+  {
+    "key": "5c6933dc4be3bd9f",
+    "location": "X5IWAOKA.BIN:02:9F",
+    "zh": "<00>冰封海<00>"
+  },
+  {
+    "key": "da7fe986d28a3932",
+    "location": "X5IWAOKA.BIN:02:A0",
+    "zh": "<00>雷莫提斯特之前<00>"
+  },
+  {
+    "key": "130ddd735382c3af",
+    "location": "X5IWAOKA.BIN:02:A1",
+    "zh": "<00>西塔<00>"
+  },
+  {
+    "key": "e4cc95453bdb3fac",
+    "location": "X5IWAOKA.BIN:02:A2",
+    "zh": "<00>東塔<00>"
+  },
+  {
+    "key": "db1b261b38f510cc",
+    "location": "X5IWAOKA.BIN:02:A4",
+    "zh": "<00>布爾佐姆神殿2<00>"
+  },
+  {
+    "key": "efc97f41a81d8986",
+    "location": "X5IWAOKA.BIN:02:A6",
+    "zh": "<00>訓練洞窟<00>"
+  },
+  {
+    "key": "557087b55230eb68",
+    "location": "X5IWAOKA.BIN:02:A7",
+    "zh": "<00>德斯托尼亞遺跡<00>"
+  },
+  {
+    "key": "e9341de1901e7641",
+    "location": "X5IWAOKA.BIN:02:A8",
+    "zh": "<00>山麓村遺跡<00>"
+  },
+  {
+    "key": "4b7ff98b0cb3f860",
+    "location": "X5IWAOKA.BIN:02:A9",
+    "zh": "<00>多爾曼特遺跡<00>"
+  },
+  {
+    "key": "1882e1b03485eb1f",
+    "location": "X5IWAOKA.BIN:02:AA",
+    "zh": "<00>拜爾索爾遺跡<00>"
+  },
+  {
+    "key": "03faa8608ea089db",
+    "location": "X5IWAOKA.BIN:02:AB",
+    "zh": "<00>黑暗遺跡<00>"
+  },
+  {
+    "key": "c45622489e6b8c42",
+    "location": "X5IWAOKA.BIN:02:AC",
+    "zh": "<00>礦坑遺跡<00>"
+  },
+  {
+    "key": "1b8e4bb7cbf8978b",
+    "location": "X5IWAOKA.BIN:02:AD",
+    "zh": "<00>特殊戰鬥<00>"
+  },
+  {
+    "key": "76e3dbd99bd1431c",
+    "location": "X5IWAOKA.BIN:02:AE",
+    "zh": "<00>尾聲<00>"
+  },
+  {
+    "key": "f90a7987c098f722",
+    "location": "X5FED89.BIN:02:6C",
+    "zh": "<00>多爾曼特泉<00>"
+  },
+  {
+    "key": "03384ec8020f419d",
+    "location": "X5FED89.BIN:02:6F",
+    "zh": "<00>多爾曼特<11><08>總部<00>"
+  },
+  {
+    "key": "75fa3b1d5661d53e",
+    "location": "X5FED89.BIN:02:83",
+    "zh": "<00>瑪雅村<00>"
+  },
+  {
+    "key": "a4edac595a9d8339",
+    "location": "X5FED89.BIN:02:8F",
+    "zh": "<00>聖龍遺跡<00>"
+  },
+  {
+    "key": "9a1c24656ce8de16",
+    "location": "X5NEOPRO.BIN:02:2A",
+    "zh": "<00>布爾佐姆神殿懸崖<00>"
+  }
+]

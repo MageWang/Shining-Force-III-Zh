@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "release": "B30-R2",
+  "release": "B30-R3",
   "game": "Shining Force III Scenario 1",
   "base": "English v24",
-  "prefix": "SF3-Scenario1-ZH-B30-R2",
+  "prefix": "SF3-Scenario1-ZH-B30-R3",
   "source_sha256": "e41ce410d792064cda2421d16a96a613a885f814a169cc5515eb0aff4cbed147",
-  "target_sha256": "85dc919e5d2eb9dc6a8a0ca59779cdea5a17b52ae77dc488e46acfd9854c612e",
-  "patch": "patches/scenario1/SF3-Scenario1-ZH-B30-R2.bps",
-  "patch_sha256": "f56197d29488ebf5f3e59a3131cb8c0df6a6c784ed9f351920c8c107dfddd51e",
+  "target_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+  "patch": "patches/scenario1/SF3-Scenario1-ZH-B30-R3.bps",
+  "patch_sha256": "0fac6570a1e74fbd2f15c6fbf4de4ac8c3e88436fe471f5b735e69e79e197e91",
   "banks": [
     "X5ASPI_1.BIN",
     "X5ASPI_2.BIN",
@@ -219,8 +219,9 @@
   "source_inputs_embedded": false,
   "fully_localized": false,
   "known_limits": [
-    "Image/non-X5 text audit pending",
-    "Full gameplay and normal-save/trilogy inheritance unverified",
+    "End artwork and embedded program labels held for user confirmation",
+    "Six chapter transitions, full playthrough, normal-save continuation and trilogy inheritance unverified",
+    "Other image/compressed/non-X5 text remains under audit",
     "173 retained source codes, 2 FSS labels, 6 PC placeholder names",
     "Player-editable names retain ASCII storage"
   ],
@@ -308,5 +309,24 @@
     "X5TWN114.BIN",
     "X5YAKATA.BIN"
   ],
-  "source_audio_sha256": "6bed8e1f830b32833676b75bc3cec9c831b44e8f0789a37eb4c1a0efb9d25e1e"
+  "source_audio_sha256": "6bed8e1f830b32833676b75bc3cec9c831b44e8f0789a37eb4c1a0efb9d25e1e",
+  "phase": "scenario1-handoff",
+  "patch_metadata": {
+    "game": "Shining Force III Scenario 1",
+    "base": "English v24",
+    "language": "zh-TW",
+    "milestone": "B30-R3 Scenario 1 phase handoff"
+  },
+  "graphics": {
+    "profiles": "data/scenario1-graphics.json",
+    "policy": "data/graphics-policy.json",
+    "asset_order": [
+      "LOGO.SPR",
+      "STTL1.SPR"
+    ],
+    "asset_sha256": {
+      "LOGO.SPR": "37d82750b4be16e03b7358794167842ba07dd52262b1931ca94602c85c3bf20f",
+      "STTL1.SPR": "73651164cf092fbf2f86667bd535a21eb4c85718b5ef84f9442529147f63ed61"
+    }
+  }
 }

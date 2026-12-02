@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "allowed_graphics_files": [
+    "STTL1.SPR",
+    "LOGO.SPR"
+  ],
+  "held_graphics_files": [
+    "ENDLOGO.SPR",
+    "ENDING.SPR",
+    "NOWLOAD.SPR"
+  ],
+  "protected_ranges": {
+    "STTL1.SPR": [
+      [
+        0,
+        55296
+      ]
+    ]
+  },
+  "logo_edit_rectangles": [
+    {
+      "id": "scenario",
+      "x": 109,
+      "y": 92,
+      "width": 104,
+      "height": 17,
+      "text_zh": "第三部",
+      "scale": 1
+    },
+    {
+      "id": "subtitle",
+      "x": 42,
+      "y": 113,
+      "width": 238,
+      "height": 34,
+      "text_zh": "布爾佐姆崛起",
+      "scale": 2
+    }
+  ],
+  "held_categories": [
+    "ending_end_artwork",
+    "program_embedded_labels",
+    "staff_credit_labels"
+  ],
+  "asset_order": [
+    "STTL1.SPR",
+    "LOGO.SPR"
+  ],
+  "review_document": "docs/PENDING-USER-REVIEW.md",
+  "authorized_stage": "scenario3_internal_test_image",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a"
+}

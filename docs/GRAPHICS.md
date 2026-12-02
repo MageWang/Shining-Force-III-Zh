@@ -1,5 +1,7 @@
 # 第一部圖像研究與試作工具
 
+本頁保留早期 R2 圖片試作／測試包紀錄；目前第一部預設為 [B30-R3](SCENARIO1-HANDOFF.md)，其圖像與待確認範圍依發布清單另行管理。
+
 工作清單及驗證狀態見 [GRAPHICS_WORKLIST.md](GRAPHICS_WORKLIST.md)。這是獨立於固定 B30-R2 的實驗流程，尚未作為正式版本發布。
 
 ## 本機抽出及預覽
@@ -25,7 +27,7 @@ python tools/sf3_graphics.py extract --source "PATH/Track 1.bin" --out build/gra
 | `X1OPMOV.BIN` | `0x145C` 起 1,968 bytes，內容與前項相同；兩處一起替換 |
 | `ENDLOGO.SPR` | 320×224；只修改右下 88×66 的結尾標籤面板，原作字標與其它像素不變 |
 
-章節圖 i（從 1 起算）位於 `55296 + (i - 1) * 55296`，空白卷軸位於 `387072`。新章節圖取用來源檔中的空白卷軸，中文文字與排版只存於 `data/scenario1-graphics.json`；工具不內嵌遊戲背景。章名沿用專案字典的地名，仍須人工覆核。中文由既有已附授權的 BDF 字型產生。
+章節圖 i（從 1 起算）位於 `55296 + (i - 1) * 55296`，空白卷軸位於 `387072`。新章節圖取用來源檔中的空白卷軸，中文文字與排版只存於 `data/scenario1-graphics-experimental.json`；工具不內嵌遊戲背景。章名沿用專案字典的地名，仍須人工覆核。中文由既有已附授權的 BDF 字型產生。
 
 開始提示只修改解壓圖像中間第 8 至 23 列；其它列不變。重壓內容必須放得進原 1,968-byte 預留區，剩餘以零補齊；原程式與指標資料不搬移。工具驗證原圖雜湊與重壓往返，拒絕資料超限、截斷、引用越界或輸出超限。格式研究參考 [SF3Tools 的壓縮格式實作](https://github.com/Synival/sf3tools/blob/main/CommonLib/Utils/Compression.cs)；專案使用獨立的配對索引壓縮搜尋實作。
 

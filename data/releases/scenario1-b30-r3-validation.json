@@ -1,0 +1,92 @@
+{
+  "release": "B30-R3",
+  "track1_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+  "patch_sha256": "0fac6570a1e74fbd2f15c6fbf4de4ac8c3e88436fe471f5b735e69e79e197e91",
+  "patch_bytes": 6407760,
+  "all_checks_passed": true,
+  "static": {
+    "source_sha256": "e41ce410d792064cda2421d16a96a613a885f814a169cc5515eb0aff4cbed147",
+    "output_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+    "changed_sectors": 2722,
+    "banks": 82,
+    "all_checks_passed": true,
+    "checks": [
+      "source and output SHA-256",
+      "BPS exact output reproduction",
+      "BPS wrong-source rejection",
+      "BPS damaged-patch rejection",
+      "changed-sector EDC/ECC",
+      "ISO directory/file readback",
+      "all banks below 64 KiB",
+      "context Huffman 16-bit decoding",
+      "unchanged audio track",
+      "CUE references both prefixed tracks"
+    ]
+  },
+  "boundaries": {
+    "release": "B30-R3",
+    "source_sha256": "e41ce410d792064cda2421d16a96a613a885f814a169cc5515eb0aff4cbed147",
+    "track1_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+    "all_checks_passed": true,
+    "files_checked": 1192,
+    "text_banks_checked": 82,
+    "player_name_records_checked": 1968,
+    "unchanged_files_outside_allowlist": 1107,
+    "graphics_checked": [
+      "LOGO.SPR",
+      "STTL1.SPR"
+    ],
+    "end_and_embedded_labels_preserved": true,
+    "boot_and_identity_preserved": true,
+    "audio_unchanged": true,
+    "source_unchanged": true,
+    "normal_save_runtime_verified": false,
+    "trilogy_inheritance_verified": false
+  },
+  "runtime": {
+    "version": "B30-R3",
+    "track1_sha256": "0787d0776b1e30ad08a1fba5270ce1532b0f39ca3671f12dca3939dd2c52362b",
+    "emulator": "Beetle Saturn libretro via libretro_probe.py",
+    "core_sha256": "9ab54def86bb8716d05ecbbd9a43bdbe5d528c3fb7baf73b3bda4908d642de65",
+    "fresh_boot_frames": 6000,
+    "observations": [
+      {
+        "check": "Chinese title on final R3 CUE",
+        "result": "passed",
+        "evidence": "runtime-evidence/fresh-boot-chinese-title.png",
+        "evidence_frame": 2100,
+        "evidence_sha256": "6522fa2526e8e22249323bcf578ed027899c59fa0f0b9e69816db1d0fe391e5c"
+      },
+      {
+        "check": "Chinese opening dialogue on final R3 CUE",
+        "result": "passed",
+        "evidence": "runtime-evidence/fresh-boot-chinese-dialogue.png",
+        "evidence_frame": 4200,
+        "evidence_sha256": "5a30f37b1417de04d582609ecdb3fb3d2f86e66f5dece7365b88fabb7af45bf9"
+      }
+    ],
+    "not_yet_verified": [
+      "Six actual chapter transitions",
+      "Full routes and ending gameplay",
+      "R2 normal-save continuation in the game",
+      "Scenario 1 to 2 to 3 completion-save inheritance"
+    ]
+  },
+  "launcher_synthetic_tests_passed": true,
+  "patcher_synthetic_tests_passed": true,
+  "public_rebuild_matches": true,
+  "archived_r2_rebuild_matches": true,
+  "standalone_apply_matches": true,
+  "phase": "scenario1-handoff",
+  "held_items": [
+    "End artwork",
+    "embedded program labels"
+  ],
+  "source_images_saves_or_screenshots_embedded": false,
+  "limits": [
+    "full playthrough",
+    "six chapter transitions",
+    "normal-save runtime continuation",
+    "trilogy completion-save inheritance"
+  ]
+}

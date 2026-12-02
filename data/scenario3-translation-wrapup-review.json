@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "status": "ancillary_translation_drafts_reviewed_three_x5_tokens_still_unresolved",
+  "new_active_x5_keys": 0,
+  "new_pending_x5_keys": 0,
+  "ancillary_journal_entries": 7,
+  "ancillary_bibliography_rows": 12,
+  "ancillary_footer_credit_drafted": true,
+  "counts_toward_x5_keys": false,
+  "active_keys": 7416,
+  "pending_x5_keys": 206,
+  "preserved_keys": 422,
+  "unresolved_tokens": [
+    "SU",
+    "es",
+    "kk"
+  ],
+  "ancillary_draft_file": "data/scenario3-disc-notes-drafts.json",
+  "ancillary_draft_canonical_sha256": "03aaf73b1dc74fc7f5ec88bd09aeaa19aea5046c3be91393a5cb13ae6231048a",
+  "ancillary_review": {
+    "draft_agent": "gpt-6-luna",
+    "root_reviewed_all_seven_journal_entries": true,
+    "root_translated_twelve_bibliography_rows": true,
+    "journal_entries": 7,
+    "bibliography_rows": 12,
+    "cjk_characters": 1402,
+    "unique_cjk_characters": 476,
+    "cjk_font_missing": 0,
+    "utf8_readback_checked": true,
+    "semantic_corrections": [
+      "Keep Scenario 3 distinct from the whole Shining Force III trilogy, especially same-scenario clear-data restart.",
+      "Audio processing effects are distinct from sound effects; preserve uncertainty about the driver failure cause.",
+      "Keep 200% and fiscal-year wording without converting either to a different numerical claim.",
+      "Correct Dreamcast casting wordplay and retain the source bibliography year, including 1997 for its third-part entry."
+    ]
+  },
+  "su": {
+    "result": "SU_semantics_still_unresolved_no_translation",
+    "source_file_hashes": {
+      "X008.BIN": "cb92e089cf737fba5b04ab043efaa6c76e11e1bed7a9547b1d70d14bee23b5ad",
+      "X013.BIN": "2856dd36bedf5a86003b2e6b099048eb1d30704b0f93878e3b6274cb71e605dd",
+      "X021.BIN": "8a1f66376af7bcf8240e93dd7a7b4f7b9d55f435117e0f2163d82ac381f641f2",
+      "X024.BIN": "aa854875dc2be9d5eedba1b31a2e9a38ed40c10e36570f85238d924a45a50995"
+    },
+    "previous_remaining_unknown_calls": 229,
+    "new_local_exclusion_count": 5,
+    "remaining_original_unknown_calls": 224,
+    "other_width_size_unknown_calls_unchanged": 17,
+    "local_exclusions": [
+      {
+        "file": "X008.BIN",
+        "call_offset": "0x4c0e",
+        "local_formula": "(word & 0x1FF) + 0x51C",
+        "minimum_text_id": "0x51c",
+        "maximum_text_id": "0x71b",
+        "contains_0085": false
+      },
+      {
+        "file": "X008.BIN",
+        "call_offset": "0x4c48",
+        "local_formula": "(word & 0x1FF) + 0x51C",
+        "minimum_text_id": "0x51c",
+        "maximum_text_id": "0x71b",
+        "contains_0085": false
+      },
+      {
+        "file": "X008.BIN",
+        "call_offset": "0x4d10",
+        "local_formula": "zero_extend_u8(actor list entry) + 0x4D2",
+        "minimum_text_id": "0x4d2",
+        "maximum_text_id": "0x5d1",
+        "contains_0085": false
+      },
+      {
+        "file": "X008.BIN",
+        "call_offset": "0x628c",
+        "local_formula": "zero_extend_u8(actor[0x78]) + 0x19F",
+        "minimum_text_id": "0x19f",
+        "maximum_text_id": "0x29e",
+        "contains_0085": false
+      },
+      {
+        "file": "X021.BIN",
+        "call_offset": "0x1418",
+        "local_formula": "(value & 0x1FF) + 0x3A6",
+        "minimum_text_id": "0x3a6",
+        "maximum_text_id": "0x5a5",
+        "contains_0085": false
+      }
+    ],
+    "x013_partial_chain": {
+      "file": "X013.BIN",
+      "callee_function_offset": "0xeac",
+      "callee_text_call_offset": "0xee0",
+      "argument_provenance": "caller r7 -> helper r11 -> text call delay-slot r4",
+      "caller_function_offset": "0xf20",
+      "local_pointer_offset": "0x10a4",
+      "call_instructions": 10,
+      "possible_message_ids": [
+        "0x906",
+        "0x907",
+        "0x908",
+        "0x909",
+        "0x90a",
+        "0x90b",
+        "0x90c",
+        "0x90d",
+        "0x910",
+        "0x914",
+        "0x915"
+      ],
+      "global_call_excluded": false,
+      "limitations": "Only this concrete pointer-based caller is traced. Computed or indirect entry from elsewhere is not excluded; this generic call is not removed from unresolved totals."
+    },
+    "limitations": [
+      "No new positive association between text ID 0x85 and any stat value or friendship effect.",
+      "Local operand provenance relies on normal call/stack behavior and standard callee-saved r8-r14 registers.",
+      "No complete CFG or interprocedural simulation; unknown global/indirect/computed paths remain.",
+      "X008 base is not independently established by this report; PC-relative original-file offsets/literals and actual wrapper targets are used.",
+      "No conclusion of SU being unused, and no Support/Succumb expansion.",
+      "Read-only original extracted bytes; no game execution, RAM writes, game file edits, public edits or text-bank changes."
+    ]
+  },
+  "tail_provenance_comparison": {
+    "scope": "Exact target bank names in three local English-v24 source discs; not all equivalent scripts.",
+    "findings": [
+      {
+        "scenario": 1,
+        "bank": "X5DREAM.BIN",
+        "present": true,
+        "sha256": "70d2b038fe7bdae42f5b00d074ab1b09341cb7be5b9cebe5a829a399f5e17c2f",
+        "last_location": "08:5A",
+        "short_target_matches": []
+      },
+      {
+        "scenario": 1,
+        "bank": "X5LEMO2J.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 1,
+        "bank": "X5LEMO3J.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 1,
+        "bank": "X5LEMO_J.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 2,
+        "bank": "X5DREAM.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 2,
+        "bank": "X5LEMO2J.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 2,
+        "bank": "X5LEMO3J.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 2,
+        "bank": "X5LEMO_J.BIN",
+        "present": false,
+        "sha256": null,
+        "last_location": null,
+        "short_target_matches": null
+      },
+      {
+        "scenario": 3,
+        "bank": "X5DREAM.BIN",
+        "present": true,
+        "sha256": "ac94b7a7136cf7d1f96ee1b5e9978ce6ad75616744a136d2d4c5ac5812670d82",
+        "last_location": "09:CD",
+        "short_target_matches": [
+          {
+            "location": "09:CD",
+            "words": [
+              101,
+              115,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "scenario": 3,
+        "bank": "X5LEMO2J.BIN",
+        "present": true,
+        "sha256": "705dc8ae3cfded6f8bab94fd9b2c114461e03c624ed1666d6a54ba82f887d7f1",
+        "last_location": "09:F5",
+        "short_target_matches": [
+          {
+            "location": "09:F5",
+            "words": [
+              107,
+              107,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "scenario": 3,
+        "bank": "X5LEMO3J.BIN",
+        "present": true,
+        "sha256": "04a48622ee26e295ce2ffc809ce9ba9c0ff8b00ca70612c0cc8129caf1658177",
+        "last_location": "0A:03",
+        "short_target_matches": [
+          {
+            "location": "0A:03",
+            "words": [
+              107,
+              107,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "scenario": 3,
+        "bank": "X5LEMO_J.BIN",
+        "present": true,
+        "sha256": "5f2e8c20c9d3f0e594c8ada5f6d599104d625f9308bd0db2e3b251e1c8f572af",
+        "last_location": "0A:16",
+        "short_target_matches": [
+          {
+            "location": "0A:16",
+            "words": [
+              107,
+              107,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "semantic_result": "unresolved_no_translation",
+    "limitations": [
+      "Absent same-named banks do not imply absence of equivalent scripts.",
+      "Repeated tail strings across inputs would establish provenance, not meaning or unreachability.",
+      "No text, engine, source image or save changes."
+    ]
+  },
+  "preservation_check": {
+    "active_input_fingerprints_unchanged": 46,
+    "active_and_pending_x5_files_unchanged": 45,
+    "combined_input_files_unchanged_from_HEAD": 48,
+    "active_image_sha256": "f1a9e4ab412034bae446bafb15b8c3e47483722b29cf9d4d58ae0efaa3fe5c9e",
+    "bank_or_wording_changes": false,
+    "capacity_or_engine_changes": false,
+    "new_runtime_executed": false,
+    "runtime_evidence_date": "2026-11-13",
+    "formal_release_created": false
+  },
+  "limits": [
+    "Ancillary disc document translations; game UI and dialogue key metrics remain unchanged.",
+    "Historical developer statements are not new tests, emulator configuration advice, or evidence of trilogy save compatibility.",
+    "Bibliography subtitles translate the Japanese source document, not the different English-v24 release subtitles.",
+    "No original TXT, X5 bank, image, font, engine, emulator configuration or save has been modified.",
+    "File runtime use is not established. Copyright notices, original URLs and author attribution are preserved.",
+    "No SU/es/kk semantic resolution. Draft completion is not complete gameplay localization.",
+    "Prior X5 structural validation remains dated 2026-11-20. New ancillary review is not a fresh X5 or runtime test."
+  ],
+  "public_content_check": {
+    "indexed_files": 204,
+    "issues": 0,
+    "source_txt_files_checked_directly_from_disc": 3,
+    "relative_document_links_checked": 89,
+    "bank_rebuild_repeated": false,
+    "new_runtime_executed": false
+  },
+  "independent_ancillary_semantic_review": {
+    "status": "passed_no_material_semantic_corrections_required",
+    "journal_entries": 7,
+    "bibliography_rows": 12
+  }
+}

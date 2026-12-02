@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "status": "private conservative S3 page-00 seed; review required",
+  "source_sha256": "5f843eedc1ff5b680c0a3437a75091db3d6f2216075aa94a910b71ba46701b5a",
+  "source_bank": "X5DREAM.BIN",
+  "source_bank_sha256": "ac94b7a7136cf7d1f96ee1b5e9978ce6ad75616744a136d2d4c5ac5812670d82",
+  "source_page": "00",
+  "scenario1_release": "B30-R2",
+  "scenario1_translation_files": 34,
+  "scenario1_unique_translation_keys": 5535,
+  "scenario1_preserve_keys_skipped": 210,
+  "review_edits": {
+    "path": "data/scenario3-ui-edits.json",
+    "sha256": "99c7038daff76c0e0b3daf0359d41bf54c9a81bb4bab2901e8273906f86af776",
+    "hash_basis": "canonical-json-utf8",
+    "applied": 2
+  },
+  "fonts": [
+    {
+      "path": "assets/fonts/ArkPixel/ark-pixel-12px-monospaced-zh_tw.bdf",
+      "sha256": "3fbc06870e11f4c32ba0e24aa28e0de60a29bbb43fafa02001720e3299186649"
+    },
+    {
+      "path": "assets/fonts/FusionPixel/fusion-pixel-12px-monospaced-zh_tw.bdf",
+      "sha256": "8232a657b1af25a3e543e313a3659394310d68373a4d77a6edc8edf39c51b2fd"
+    }
+  ],
+  "supported_glyphs_used": 283,
+  "counts": {
+    "page00_records": 256,
+    "page00_unique_source_keys": 226,
+    "matched_unique_keys": 187,
+    "matched_locations": 212,
+    "skipped_preserve": 16,
+    "skipped_no_match": 28,
+    "skipped_control_mismatch": 0,
+    "skipped_without_cjk": 0,
+    "skipped_unsupported_glyph": 0,
+    "skipped_non_byte_words": 0
+  },
+  "coverage_locations": 212,
+  "coverage_unique_keys": 187,
+  "candidate_schema": [
+    "key",
+    "location",
+    "zh"
+  ],
+  "public_candidate_path": "translations/scenario3/ui.json",
+  "no_source_or_raw_words_in_public_rows": true,
+  "not_compiled_or_playable": true
+}

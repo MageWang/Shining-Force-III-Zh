@@ -1,40 +1,217 @@
 {
   "schema_version": 1,
-  "status": "experimental-unverified-in-game",
-  "base_release": "B30-R2",
-  "pixel_format": "big-endian RGB555, red in bits 0..4; preserve bit 15",
-  "resources": {
-    "STTL1.SPR": {"bytes": 442368, "sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20"},
-    "NOWLOAD.SPR": {"bytes": 12288, "sha256": "c63193deedbe57fa698c9bc629b90cea4334c5ce2973f1d9178e99aa342914cf", "width": 192, "height": 32},
-    "LOGO.SPR": {"bytes": 143360, "sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7", "width": 320, "height": 224},
-    "X1LOGO.BIN": {"bytes": 10560, "sha256": "eb032b1812b09975b65f1060a575eb0174b5d1be125c3ae6e07ab18480429268"},
-    "X1OPMOV.BIN": {"bytes": 7232, "sha256": "410fd46cdeb0b11b07504ff055b4e9df9e83eac32ff7a2d9cd1a385414049056"},
-    "ENDLOGO.SPR": {"bytes": 143360, "sha256": "71ef4ee592f8f5cc1e86a87ff58fdc11202d3a01b5340d6b315b1869301e7888", "width": 320, "height": 224}
-  },
-  "compressed_prompts": {
-    "X1LOGO.BIN": {"offset": 8308, "compressed_bytes": 1968},
-    "X1OPMOV.BIN": {"offset": 5212, "compressed_bytes": 1968}
-  },
-  "prompt_layout": {"width": 192, "height": 32, "decoded_bytes": 12288, "decoded_sha256": "1f8670d8f89bfc5dc2e7d7d519f00298d56ced68c0900d59f19c6f85082f3b56", "editable_top": 8, "editable_bottom": 24},
-  "chapter_layout": {
-    "end_count": 12, "end_width": 48, "end_height": 48,
-    "cards_offset": 55296, "card_width": 288, "card_height": 96,
-    "chapter_count": 6, "blank_card_index": 6
-  },
-  "chapters": [
-    {"number": 1, "heading": "第一章", "lines": ["浮遊都市薩拉班德", "的惡夢"]},
-    {"number": 2, "heading": "第二章", "lines": ["橫貫大陸鐵路"]},
-    {"number": 3, "heading": "第三章", "lines": ["目標：", "艾爾貝瑟姆守護神像"]},
-    {"number": 4, "heading": "第四章", "lines": ["阿斯皮尼亞共和國", "的叛亂"]},
-    {"number": 5, "heading": "第五章", "lines": ["瞭望城的古塔遺跡"]},
-    {"number": 6, "heading": "第六章", "lines": ["阿斯皮亞的巨神"]}
+  "review_date": "2026-11-03",
+  "baseline_release": "B30-R2",
+  "scope": "All six SPR files on the supported Scenario 1 disc; not all graphical assets",
+  "resources": [
+    {
+      "file": "LOGO.SPR",
+      "bytes": 143360,
+      "sha256": "96fbb18e975eed57bbef8c29bc00edb92e79f997fa5373a17d05c7ea5dad7fb7",
+      "purpose": "title_screen",
+      "status": "released_B30_R3",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 320,
+          "height": 224
+        }
+      ],
+      "runtime_verified": true,
+      "patch_integrated": true,
+      "proposed_labels_zh": [
+        "第一部",
+        "阿斯皮亞巨神"
+      ],
+      "preserve_brand_and_copyright": true,
+      "compiled_preview_sha256": "37d82750b4be16e03b7358794167842ba07dd52262b1931ca94602c85c3bf20f",
+      "local_test_image_integrated": true,
+      "integrated_release": "B30-R3"
+    },
+    {
+      "file": "ENDLOGO.SPR",
+      "bytes": 143360,
+      "sha256": "71ef4ee592f8f5cc1e86a87ff58fdc11202d3a01b5340d6b315b1869301e7888",
+      "purpose": "ending_screen",
+      "status": "held_pending_user_review",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 320,
+          "height": 224
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false,
+      "proposed_labels_zh": [
+        "終"
+      ],
+      "preserve_brand_and_copyright": true,
+      "approval": "not_approved"
+    },
+    {
+      "file": "NOWLOAD.SPR",
+      "bytes": 12288,
+      "sha256": "c63193deedbe57fa698c9bc629b90cea4334c5ce2973f1d9178e99aa342914cf",
+      "purpose": "english_translation_project_credit",
+      "status": "preserve_upstream_credit",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 192,
+          "height": 32
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false
+    },
+    {
+      "file": "KODERA.SPR",
+      "bytes": 3200,
+      "sha256": "676d3380337cf7cd00da256e16f581d33d16d0e806f32ae313ea8149562705ae",
+      "purpose": "character_sprite",
+      "status": "no_text_in_preview",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 40,
+          "height": 40
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false
+    },
+    {
+      "file": "TOMEGA.SPR",
+      "bytes": 401408,
+      "sha256": "f97cfbfda80856b741cbd7019ab042d2f4e99d4722439ee5381175becba90ac2",
+      "purpose": "scene_image_atlas",
+      "status": "no_text_in_preview",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "full",
+          "offset": 0,
+          "width": 448,
+          "height": 448
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": false
+    },
+    {
+      "file": "STTL1.SPR",
+      "bytes": 442368,
+      "sha256": "eb4644256eaca7c33ee43a186f436c4a6c4e18579090557505a8f31996ad7e20",
+      "purpose": "six_chapter_banners",
+      "status": "released_B30_R3",
+      "format": "big-endian-rgb555",
+      "regions": [
+        {
+          "id": "held-end-strip",
+          "offset": 0,
+          "width": 48,
+          "height": 576,
+          "protected": true,
+          "status": "held_pending_user_review"
+        },
+        {
+          "id": "chapter-1",
+          "offset": 55296,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第一章",
+          "title_zh": "薩拉班德浮城的夢魘",
+          "translation_status": "integrated_B30_R3_runtime_pending",
+          "runtime_verified": false
+        },
+        {
+          "id": "chapter-2",
+          "offset": 110592,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第二章",
+          "title_zh": "橫貫大陸鐵路",
+          "translation_status": "integrated_B30_R3_runtime_pending",
+          "runtime_verified": false
+        },
+        {
+          "id": "chapter-3",
+          "offset": 165888,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第三章",
+          "title_zh": "目標：艾爾貝瑟姆守護神像",
+          "translation_status": "integrated_B30_R3_runtime_pending",
+          "render_lines_zh": [
+            "目標：",
+            "艾爾貝瑟姆守護神像"
+          ],
+          "runtime_verified": false
+        },
+        {
+          "id": "chapter-4",
+          "offset": 221184,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第四章",
+          "title_zh": "阿斯皮尼亞共和國的叛亂",
+          "translation_status": "integrated_B30_R3_runtime_pending",
+          "runtime_verified": false
+        },
+        {
+          "id": "chapter-5",
+          "offset": 276480,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第五章",
+          "title_zh": "瞭望塔遺跡",
+          "translation_status": "integrated_B30_R3_runtime_pending",
+          "runtime_verified": false
+        },
+        {
+          "id": "chapter-6",
+          "offset": 331776,
+          "width": 288,
+          "height": 96,
+          "heading_zh": "第六章",
+          "title_zh": "阿斯皮亞巨神",
+          "translation_status": "integrated_B30_R3_runtime_pending",
+          "runtime_verified": false
+        },
+        {
+          "id": "blank-banner",
+          "offset": 387072,
+          "width": 288,
+          "height": 96
+        }
+      ],
+      "runtime_verified": false,
+      "patch_integrated": true,
+      "held_end_prefix_bytes": 55296,
+      "end_prefix_layout": {
+        "tile_width": 48,
+        "tile_height": 48,
+        "tile_bytes": 4608,
+        "identical_copies": 12,
+        "status": "held_pending_user_review"
+      },
+      "compiled_preview_sha256": "73651164cf092fbf2f86667bd535a21eb4c85718b5ef84f9442529147f63ed61",
+      "local_test_image_integrated": true,
+      "integrated_release": "B30-R3"
+    }
   ],
-  "end_label": "完",
-  "loading_label": "讀取中…",
-  "title_heading": "第一部",
-  "title_subtitle": "阿斯皮亞的巨神",
-  "start_label": "請按開始鈕",
-  "ending_label": "完",
-  "ending_label_panel": {"left": 228, "top": 154, "width": 88, "height": 66, "radius": 18, "text_y": 20},
-  "translation_note": "章名為待覆核試譯；地名沿用 terminology.json。讀取畫面保留下半部英文專案網址；標題保留原作拉丁字標與版權資訊。"
+  "limitations": [
+    "B30-R3 is released locally; End artwork and embedded program labels remain held.",
+    "Title verified in runtime; six chapter transitions and complete playthrough remain unverified.",
+    "All original End bytes, blank banner and upstream credits are preserved."
+  ]
 }
